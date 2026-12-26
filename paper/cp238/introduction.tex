@@ -1,0 +1,151 @@
+\section{Introduction and main result}\label{sec:intro}
+
+We write $\N$ for the nonnegative integers. For a positive integer $n$, let $\sigma(n)=\sum_{d\mid n}d$, where the sum
+includes $n$ itself. Write
+\[
+ a_0(n)=n,\qquad a_{t+1}(n)=\sigma(a_t(n)),\qquad
+ a_t(n)=\sigma^{[t]}(n).
+\]
+The two divisors $1$ and $n$ give strict growth as soon as $n>1$.
+The difficulty in estimating its rate is already visible at a prime $p$,
+where the increase is just one. We prove a bound uniform in the starting value.
+
+\begin{theorem}[Main theorem]\label{thm:main}
+For each $d\in\N$ there is a cutoff $T_0(d)\in\N$ such that
+\begin{equation}\label{eq:main}
+            \sigma^{[T]}(n)>T^d
+    \qquad\text{for all integers }T\ge T_0(d)\text{ and }n>1 .
+\end{equation}
+\end{theorem}
+
+In particular, one may take the minimum over all $n>1$ before comparing
+with a fixed power of $T$. Applying the theorem at an integer degree
+larger than a given real exponent shows that the ratio to that power
+tends to infinity.
+
+Erd\H{o}s and Graham \cite[p.~81]{EG} asked about the growth of the
+roots of these iterates. In the formulation of Erd\H{o}s, Granville,
+Pomerance and Spiro \cite[p.~169, (iii)]{EGPS}, the question is whether
+for each fixed integer $n>1$ one has
+\begin{equation}\label{eq:problem}
+             \lim_{T\to\infty}a_T(n)^{1/T}=+\infty .
+\end{equation}
+This is Problem~410 in Bloom's catalogue \cite{Bloom}. It remains open.
+For comparison, $\exp(\sqrt T)$ eventually dominates every fixed power
+of $T$ and has $T$-th root tending to one.
+
+\subsection{The scale of the result}
+The following estimate is the main input. Here $X$ is an integer at least two and $b\ge 2$ is a fixed integer.
+An \emph{orbit segment} of length $N$ consists of $N+1$ integers
+$a_0,\ldots,a_N$ with $a_{t+1}=\sigma(a_t)$. Call the segment
+\emph{rough} at $(X,b)$ if
+\begin{equation}\label{eq:rough}
+       1<a_t\le X^b,\qquad p\mid a_t\ \Longrightarrow\ p>X
+            \quad (0\le t\le N,\ p\text{ prime}).
+\end{equation}
+
+\begin{theorem}[Length of rough segments]\label{thm:rough}
+For every $b\ge 2$ and every real $\epsilon>0$, there is an
+$X_0(b,\epsilon)$ such that every rough segment at $(X,b)$ has
+length at most $X^\epsilon$ when $X\ge X_0(b,\epsilon)$.
+\end{theorem}
+
+The fixed height exponent in \eqref{eq:rough} bounds the total number of
+prime factors, with multiplicity, by $b$. The proof uses this bound both
+to control dimensions and to terminate two inductions. It gives no
+uniformity as $b$ grows with $X$. For instance, allowing a cap $C^T$
+with $C>1$ at the scale $X=\floor{T^{1/4}}$ below would require an
+exponent of order $T/\log T$. Even a fixed exponential lower bound
+does not follow from our argument.
+
+\subsection{From rough segments to growth}
+We separate the following elementary equivalence from the proof of
+\cref{thm:rough}. Its endpoint convention will also be useful later.
+
+\begin{proposition}[Window criterion]\label{prop:window}
+The assertion of \cref{thm:main} is equivalent to the following
+statement. For every $B\in\N$ and every sufficiently large $X$ depending
+only on $B$, if $m>1$ and $a_X(m)\le X^B$, then some $a_i(m)$ with
+$0\le i<X$ has a prime divisor at most $X$.
+\end{proposition}
+
+\begin{proof}
+The main theorem at degree $B$ excludes the premise of the criterion.
+Conversely, set $B=8d$ and $X=\floor{T^{1/4}}$. Take $T$ large enough
+for the criterion at $B$ to apply and for $X\ge\max(2,B)$. Suppose that
+$a_T(n)\le T^d$. Since $X^4\le T<(X+1)^4\le X^8$, every term through
+time $T$ is at most $X^B$. Suppress $n$ in the notation.
+
+Apply the criterion to every segment of $X$ steps ending by time $T$.
+If $p\le X$ divides a term $a$ before the last step has been taken,
+the distinct divisors $a$ and $a/p$ give $\sigma(a)\ge a+a/X$.
+Thus $a_{i+X}-a_i\ge a_i/X$ whenever $i+X\le T$. Adding this
+inequality over $X$ successive blocks and using monotonicity gives
+$a_{i+X^2}\ge 2a_i$. Adding $X$ such doubling increments gives
+$a_{i+X^3}\ge Xa_i$, in each case provided the endpoint is available.
+There is room for $B$ applications of the last estimate because
+$BX^3\le X^4$. Hence $a_T\ge X^Bn>X^B$, a contradiction. The same
+argument with zero applications covers $d=0$.
+\end{proof}
+
+If the criterion failed, dates $0$ through $X-1$ would form a rough
+segment of length $X-1$ with $b=\max(B,2)$. The hypothesis at date $X$
+supplies the height bound by monotonicity. Taking $\epsilon=1/2$ in
+\cref{thm:rough} rules this out for all sufficiently large $X$.
+
+\subsection{Proof architecture}
+Consider an interval on which every prime is large. Factoring each
+$\sigma(p^e)$ separately tells us how the powers at one date contribute
+to the next. Keep the exponents in these factorizations and erase the
+names of the primes. We call the resulting sequence a \emph{word}.
+A long orbit gives many short words, and a single word can occur with
+many different choices of primes. We need to control both sources of
+multiplicity.
+
+The first observation (\cref{sec:words}) is that a prime cannot recur often once every
+moderately long segment is connected. Follow its descendants, taking
+their full powers at each step. Each contribution from an outside
+ancestor multiplies this product by an extra factor greater than $X$.
+Only boundedly many such events fit below $X^b$. This yields many
+samples with disjoint prime sets, by induction on the maximum number
+of primes at a date.
+
+For a fixed word (\cref{sec:rank,sec:geometry,sec:poles}), put the logarithms of the terminal primes in a small
+box. Running the equations backwards changes distances by very little
+in suitable coordinates. Taylor approximation and integrality of minors
+then put the \emph{entire} array of primes in bounded affine dimension.
+The transfer equations cut out varieties of bounded degree there.
+A single increasing filtration of a space of polynomials detects every
+failure of equality in the pole order inequalities, simultaneously over
+all discrete valuations.
+
+Equality has two uses. First, integer pole orders give a common set of
+slots on which the logarithms evolve by averaging with small shifts.
+Two applications of contraction bring those shifts to the scale of
+individual primes. A spacing argument bounds the length of a word
+with many samples (\cref{sec:spacing,sec:weights}). Second, a block with enough connected segments to
+its right projects to a curve. We find two such blocks which each span
+all the affine functions of a given representation. After grouping the
+samples at both ends, the intervening word determines an affine
+identification of two fixed curves.
+
+The key to counting these identifications (\cref{sec:heights,sec:maps}) is to retain two coefficients
+at one pole. The leading coefficients of the prime functions satisfy
+another averaging law, this time in the rational vector space of
+algebraic numbers modulo roots of unity, with the Weil height as norm.
+It bounds the number of possible second coefficients of the map. The
+real locus of the terminal curve then allows us to recover the transfer
+matrices from the map (\cref{sec:real}). Induction on width and on the dimension of an
+affine span gives a bound for the number of frequent words. Counting
+samples at the first prefix of low multiplicity completes the argument.
+
+\subsection{Notation and conventions}
+Write $H=\log X$ with the natural logarithm, and put
+$\wordlength=\ceil{H^A}$ for $A\in\N$. A nonnegative quantity is
+\emph{subpower}, written $X^{o(1)}$, if it is at most $X^\epsilon$
+eventually for each fixed $\epsilon>0$. This is an upper bound.
+Parameters declared fixed, including $b$, may affect all cutoffs and
+implied constants. The estimates are uniform in the orbits, words and
+algebraic varieties under consideration unless further parameters are
+specified. Intervals $[a,c]$ of dates have $c-a$ steps. Two such
+intervals can be disjoint in steps and share a boundary date.

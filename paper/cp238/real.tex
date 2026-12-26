@@ -1,0 +1,192 @@
+\section{Real points and recovery of the transfers}\label{sec:real}
+
+A map fixes both boundary lists of a word. To recover the intermediate
+lists, we will evaluate one representation on the integer points
+belonging to a second. The difficulty is to ensure positivity at those
+points. We need a uniform bound on the number of connected sets
+covering the real points, even when the original curve was given
+over $\C$.
+
+\subsection{Comparing curves}
+\begin{lemma}\label{lem:inter}
+Distinct irreducible affine curves in the same space of degrees at
+most $D_1,D_2$ have at most $2D_1D_2+D_1+D_2$ common points.
+\end{lemma}
+
+\begin{proof}
+Suppose there are more. A coordinate $t$ nonconstant on the first
+curve is nonconstant on the second by \cref{lem:degree}. View both
+function fields as extensions of $\C(t)$. For each complex linear
+combination $u$ of the coordinates, take its minimal polynomial on
+the first curve over $\C(t)$ and clear denominators, taking the
+primitive part. The bidegree in $t,u$ is at most $(D_1,D_1)$ by the
+argument of \cref{lem:lead}, with a linear equation if $u$ is constant.
+The resulting polynomial has degree at most $2D_1$ in the coordinates.
+It vanishes on the second curve by \cref{lem:degree}, so the second
+minimal polynomial divides the first. Reversing roles gives equality.
+
+Fix an embedding of the first function field into an algebraic closure
+of $\C(t)$. For each $u$ one of the finitely many embeddings of the
+second field into that closure gives the same value of $u$, by equality
+of the minimal polynomials and extension of field embeddings.
+For each embedding the coefficients of linear combinations on which
+it agrees form a complex linear subspace. Finitely many proper subspaces
+cannot cover a vector space over an infinite field, as the product of
+nonzero linear forms vanishing on them is a nonzero polynomial.
+Hence one embedding agrees on all coordinates. Their polynomial
+relations, and thus the two curves, coincide.
+\end{proof}
+
+\subsection{A connected cover from a discriminant}
+Put
+\[
+       B(r,D)=1+\max\{2D^2+2D,\ D(2(D+D^4+rD)+1)\}.
+\]
+\begin{lemma}[Real cover]\label{lem:real}
+For an irreducible affine curve $C\subseteq\C^r$ of degree at most $D$,
+its real locus $C(\R)=C\cap\R^r$ can be covered by at most $B(r,D)$
+connected subsets of $C(\R)$.
+\end{lemma}
+
+\begin{proof}
+If $C$ differs from its complex conjugate, all real points are in the
+intersection. Conjugation preserves the degree, so \cref{lem:inter}
+suffices using singletons. Otherwise the prime ideal of $C$ is generated
+by its real polynomials, by taking real and imaginary parts. Let $E$
+be the fraction field of the resulting real coordinate ring.
+Then $\C(C)=E(\sqrt{-1})$, and $1,\sqrt{-1}$ are independent over
+$E$ by conjugation. For any nonconstant real linear form $t$ the
+tower law and \cref{lem:field} give
+$[E:\R(t)]=[\C(C):\C(t)]\le D$. Such a form is transcendental over
+$\R$, since an element algebraic over $\R$ in $\C(C)$ is constant.
+
+Choose $t$ to be a nonconstant coordinate. There is a real linear
+combination $u$ of the coordinates generating $E$ over $\R(t)$.
+Indeed, choose one separating the finitely many distinct embeddings
+over $\R(t)$, avoiding a proper linear subspace for each pair.
+As in \cref{lem:lead}, its primitive equation
+$\sum_{i=0}^d a_i(t)u^i=0$ has $1\le d\le D$, $a_d\ne0$ and
+$\deg a_i\le D$. For a constant generator use its linear equation.
+Set $y=a_d(t)u$. Its monic equation is
+\[
+         M(t,Y)=Y^d+\sum_{i<d}a_i(t)a_d(t)^{d-1-i}Y^i .
+\]
+The coefficients have degree at most $dD$ in $t$. Its discriminant
+$\Delta(t)$ is nonzero by separability and has degree at most $D^4$.
+Indeed the matrix of multiplication by $y$ in the power basis has
+entries of degree at most $dD$. In the trace determinant the entry
+$(i,j)$ is the trace of its $(i+j)$-th power, for $0\le i,j<d$.
+The sum of $i+j$ in a determinant term is $d(d-1)$, giving the bound.
+
+Likewise, for every coordinate $x_j$ there is a nonzero polynomial
+$b_j(t)$ of degree at most $D$ such that $b_j(t)x_j$ is integral over
+$\R[t]$. Use the leading coefficient of its primitive equation, or
+one for a constant coordinate. Expanding this integral element in
+$1,y,\ldots,y^{d-1}$ and pairing by traces with the same basis gives
+a linear system with determinant $\Delta$. The right sides are in
+$\R[t]$ since traces of integral elements are integral and $\R[t]$
+is integrally closed. Cramer's rule gives polynomials $A_j$ with
+\begin{equation}\label{eq:trace}
+                \Delta(t)b_j(t)x_j=A_j(t,y).
+\end{equation}
+Outside the zeros of $a_d\Delta\prod_j b_j$, these expressions identify
+the real points over a value of $t$ with the real roots of $M(t,Y)$.
+In fact every such point supplies a root. Conversely substitute
+\eqref{eq:trace} into a defining polynomial, or into the identities
+for $t$ and $y$, and clear denominators. The numerator vanishes at
+$y$ in the function field, hence is divisible by $M$ already in
+$\R[t,Y]$ by monic division. Specialization therefore gives the required
+point and identities for every root.
+
+There are at most $q=D+D^4+rD$ exceptional real values. Each fibre
+there has at most $D$ points by \cref{lem:degree}. On any complementary
+interval all roots are simple. Near a given parameter, isolate each
+real root by disjoint small intervals with opposite signs at the ends
+and derivative of constant nonzero sign inside. These conditions
+persist locally and give one root in each interval. No additional real
+roots can appear arbitrarily close to that parameter. Monicity gives
+a uniform local bound on the roots by one plus the maximum absolute
+coefficient, so a sequence of extra roots would have a subsequence
+converging to an unaccounted real root. Thus the number of real roots
+is locally constant, and their increasing enumeration is continuous
+by shrinking the isolating intervals. Each interval consequently gives
+at most $D$ continuous images under \eqref{eq:trace}. Together with the
+exceptional points this uses at most $D(q+1)+Dq$ connected sets.
+\end{proof}
+
+\subsection{A fixed map}
+Define
+\[
+      Q(b,D)=(b+1)^b(bD+1)+D+1,\qquad
+      T(r,D,b)=\max\{2D^2,B(r,D)Q(b,D)\}.
+\]
+In the setting of \cref{sec:maps}, let $r$ denote the ambient dimension
+of $C_+$. An \emph{integer sample point} on $C_+$ is a point in
+$\Z^r$ at which the prime functions give an actual rough realization.
+
+\begin{proposition}[Recovery]\label{prop:recover}
+Fix the two boundary lists and the affine map. Among representations
+on $C_+$ with more than $B(r,D)Q(b,D)$ distinct integer sample points
+apiece, there are at most $B(r,D)$ unlabelled words.
+\end{proposition}
+
+\begin{proof}
+Choose for each representation a set in the cover of \cref{lem:real}
+carrying more than $Q(b,D)$ of its points. Compare two representations,
+called I and II, with the same chosen set $U$.
+
+First every prime function in either representation has rational
+affine coefficients. Its own sample points in $U$ span the ambient
+space, since a proper hyperplane meets the spanning curve in at most
+$D$ points by \cref{lem:degree}. Solve for the coefficients on an
+affine basis of integer points with integer values. Thus each
+function takes rational values at the other sample points as well.
+
+For every even positive $e$, the polynomial $U_e(x)$ is positive for
+all real $x$. For $x\ne1$ use $(x^{e+1}-1)/(x-1)$ and strict increase
+of the odd power. The value at one is $e+1$. Each function at a
+positive date occurs in some row product, so it is nowhere zero on
+the real locus. It is positive on $U$ by connectedness and its own
+samples. Evaluate II at any sample point of I in $U$. The last values
+are integers by the common final list. Working backwards, each source
+value is a rational root of a monic polynomial $U_e(x)-m$ with
+$m\in\Z$, hence is integral. The same holds in the other direction.
+In particular the competing outputs are positive integers. We have
+not assumed them to be prime.
+
+Now proceed forwards. The initial functions and exponents agree
+because the map is fixed. Suppose they have been matched at one date.
+Multiplying the row identities gives equal products of next functions
+with their full exponents. At a sample point of I each output $y$ of
+II is a positive divisor of the product of the actual primes $q_j$
+of I raised to their full powers. Thus $y=\prod_jq_j^{\beta_j}$,
+where $0\le\beta_j\le e'_j$ and $\sum_j\beta_j\le b$. There are at
+most $(b+1)^b$ choices. One exponent vector occurs at more than $bD$
+sample points, so this monomial identity holds on $C_+$ by
+\cref{lem:degree}. Apply the same reasoning with the two roles exchanged.
+
+Composing the two monomial expressions and evaluating on each side's
+own prime sample shows by unique factorization that the two nonnegative
+integer matrices are inverse in both orders. Such matrices are
+permutation matrices. Indeed the induced inverse maps of free additive
+monoids preserve the indecomposable nonzero elements, precisely the
+coordinate vectors. The resulting permutation matches the output
+functions. Comparing individual rows at a prime sample matches their
+entries, and column sums match the new exponents. This extends the
+previous matching coherently. Induction gives one unlabelled word
+per chosen set $U$.
+\end{proof}
+
+\begin{corollary}[Middle words]\label{cor:middle}
+Under the common pole and boundary conditions of \cref{sec:maps},
+require more than $T(r,D,b)$ distinct integer sample points for each
+representation. For every $\epsilon>0$ and all sufficiently large $X$
+depending only on $b,D,A,\epsilon$, there are at most
+$B(r,D)X^\epsilon$ pairs of an unlabelled word and its affine map.
+\end{corollary}
+
+\begin{proof}
+At a sample point all prime values, including the chosen $f$, are
+integers at most $X^b$. The threshold permits \cref{prop:maps} and
+then \cref{prop:recover} for each map.
+\end{proof}

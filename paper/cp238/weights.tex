@@ -1,0 +1,146 @@
+\section{Integer weights bound the length of a word}\label{sec:weights}
+
+\subsection{Putting prime powers on a common set of slots}
+Suppose a realized word admits the weights in \eqref{eq:weight}.
+Give prime $i$
+a block of $e_i\omega_i$ slots and send $m_{ij}\omega'_j$ of these
+slots to block $j$ at the next date. The two sums in
+\eqref{eq:transfer} and \eqref{eq:weight} give exactly the required
+block sizes. Subdividing each block in this way and taking unions of
+the incoming parts produces partitions of one fixed set of $s$ slots.
+The construction can equally well start at the final partition and
+proceed backwards.
+
+On each slot $u$ of block $i$ at date $t$ put
+\[
+        x_{tu}=\frac{\log p_{ti}}{\omega_{ti}},\qquad
+        d_{tu}=\frac{1}{e_{ti}\omega_{ti}}
+               \log\frac{U_{e_{ti}}(p_{ti})}{p_{ti}^{e_{ti}}}
+               \quad(t<L\text{ for }d_{tu}).
+\]
+The average of the next vector over the block is
+$\sum_j m_{ij}\log q_j/(e_i\omega_i)$. Thus
+\begin{equation}\label{eq:xrec}
+       x_t=B_tx_{t+1}-d_t,\qquad 0<d_{tu}\le 2/X
+\end{equation}
+for large $X$. We will use the elementary inequalities, for $e\ge1$
+and $p\ge4$,
+\begin{equation}\label{eq:log}
+ \frac1p-\frac1{p^2}\le\log\frac{U_e(p)}{p^e}
+                           \le\frac1p+\frac2{p^2}.
+\end{equation}
+For the lower bound retain $1+1/p$. For the upper bound use
+$\log(1+y)\le y$ and sum the geometric series.
+
+\begin{proposition}[Weighted length]\label{prop:weighted}
+Fix an integer $S\ge1$, a slot count $1\le s\le S$, and a set
+$\calW\subseteq\{1,\ldots,S\}$ of $k$ allowed weights. Define
+\[
+ E(0,k)=E(s,0)=0,\qquad
+ E(s,k)=E(s,k-1)+E(s-1,k)+2\quad(s,k\ge1).
+\]
+Consider arbitrary partitions at the source dates and the recurrence
+\eqref{eq:xrec} with
+\[
+ x_{tu}=\frac{\log p_{tu}}{\omega_{tu}},\qquad
+ d_{tu}=\frac{\log(U_{e_{tu}}(p_{tu})/p_{tu}^{e_{tu}})}{e_{tu}\omega_{tu}}
+\]
+at each source slot, where $X<p_{tu}\le X^b$ is prime, $1\le e_{tu}\le S$
+and $\omega_{tu}\in\calW$. Allow any terminal vector in $[0,bH]^s$.
+For all sufficiently large $X$ the length is less than
+$\ceil{H^{E(s,k)}}$.
+\end{proposition}
+
+\begin{proof}
+The slightly greater generality permits us to truncate the system or
+restrict to a component of its slots. Indeed all source entries belong
+to $[0,bH]$, and on a component the same averages still apply.
+Induct on $s+k$. For $k=0$ no source date is possible.
+Otherwise truncate a putative counterexample to
+$N=\ceil{H^{E(s,k)}}$ steps. Let $m=\min\calW$. Mark every step with
+a source slot of weight $m$, and let $K$ be the number of marks.
+Set
+\[
+         L_w=\ceil{H^{E(s,k-1)}},\qquad
+         L_s=\ceil{H^{E(s-1,k)}} .
+\]
+Every $L_w$ consecutive steps contain a mark, by induction after
+deleting $m$ from $\calW$. Every $L_s$ consecutive steps are connected
+on the slots. Otherwise restriction to a smaller component contradicts
+induction, since $E$ is nondecreasing in each argument by its recurrence.
+For $s=1$ connectivity holds automatically. Consequently
+\[
+                  K\ge\floor{N/L_w}\gg H^{E(s-1,k)+2}.
+\]
+Split the steps at two dates $T_1<T_2$ into three consecutive groups
+by number of marks, putting $\floor{K/3}$ marks in each of the first
+two and the rest in the last. The second and third groups each contain
+$\gg H^2$ disjoint strings of $L_s$ steps.
+
+\smallskip
+\noindent\emph{First contraction.}
+Put $a=\bar x_0$ and $P=\exp(ma)$. All weights at date zero are at
+least $m$, so $P\le X^b$. For $0\le t\le T_2$, the unshifted product
+from $N$ back to $t$ sends $x_N$ to a vector of diameter at most
+$X^{-b-2}$, by \eqref{eq:contract} and the strings in the last group.
+Indeed $H\theta_s^{c_1 H^2}\ll X^{-b-2}$ for any fixed $c_1>0$
+when $s\ge2$, and the diameter is zero for one slot.
+The sum of the transported shifts has sup norm at most $2N/X$.
+The mean changes by at most $2N/X$ over the whole system. Hence
+\begin{equation}\label{eq:first}
+                  |x_{tu}-a|\le(4N+1)/X\qquad (t\le T_2).
+\end{equation}
+At a marked slot in the first group this implies $P\ge X/2$ for
+large $X$. At every source slot before $T_2$ it gives
+\[
+                  p_{tu}=P^{\omega_{tu}/m}(1+O_S(N/X)).
+\]
+
+\smallskip
+\noindent\emph{Second contraction.}
+The error in \eqref{eq:first} may still be large after multiplication
+by $P$. Put $Y_t=mP(x_t-a\one)$ and $u_t=mP d_t$. This gives
+\eqref{eq:shift}. By \eqref{eq:log}, before $T_2$ the shifts at
+weight $m$ are $(1+o(1))/e_{tu}$, between $1/(2S)$ and $2$.
+At heavier slots the shifts are $O_S(X^{-1/S})$, since
+$\omega_{tu}/m\ge1+1/S$. As $N$ is a fixed power of $H$ up to rounding,
+\[
+                   \sum_{t<T_2}\|u_t\|_1\ll_S K .
+\]
+For $t\le T_1$ use the strings in the second group to contract the
+unshifted product applied to $x_{T_2}\in[0,bH]^s$. In the scaled
+variables its diameter is at most $mP X^{-b-2}$. The shifts now cost
+$O_S(K)$, and the scaled mean starts at zero and moves by $O_S(K)$.
+Therefore $|Y_{tu}|\ll_S K$ throughout the first group, including
+its endpoint.
+
+For a slot of weight $m$ at a mark before $T_1$ we have
+\[
+           p_{tu}=P\exp(Y_{tu}/P)
+                   =P+Y_{tu}+O_S(K^2/P)=P+Y_{tu}+o(1),
+\]
+since $K\le N$ and $P\ge X/2$. The spread $F(Y_{T_1})$ is $O_S(K)$.
+By \eqref{eq:cost} the total cost of the first group is also $O_S(K)$.
+It has $\floor{K/3}$ marks. Applying \cref{lem:space} with $c=1/(2S)$
+bounds their number, contradicting the lower bound for $K$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{prop:single}]
+Apply \cref{prop:colour} with $\eta=\xi/2$ and let $R$ be its dimension
+bound. Set
+\[
+       J=\binom{R+b}{b},\qquad S=b^2D(b,R),\qquad A=E(S,S)+1 .
+\]
+These choices are made before $X$ tends to infinity, and
+$\wordlength\le X^{1/8}$ eventually. If a word of this length were
+frequent, two disjoint samples would be in the same class. Their
+representation has at most $J$ exceptional steps by \cref{lem:cuts}.
+On each of the at most $J+1$ remaining intervals,
+\cref{prop:exact} gives weights with total at most $S$. Use one of
+the actual samples to form \eqref{eq:xrec}. Every weight and exponent
+is at most $S$. The terminal condition holds, and \cref{prop:weighted}
+applies with the full set of $S$ weights. There are finitely many
+possible slot counts, so one cutoff works for all intervals.
+The total length is at most
+$J+(J+1)\ceil{H^{E(S,S)}}$, less than $\wordlength$ for large $X$.
+\end{proof}

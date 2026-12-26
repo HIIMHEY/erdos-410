@@ -1,0 +1,98 @@
+\section{A dimension bound from the terminal primes}\label{sec:rank}
+
+A realization of a long word has many coordinates. We first show that
+when the last layer is confined to a small logarithmic box, a bounded
+number of these coordinates determine all the others by rational affine
+functions. The determinant used to prove this has bounded size even
+when the length of the word tends to infinity.
+
+\begin{proposition}[Affine dimension]\label{prop:rank}
+Fix $\kappa>0$. For all sufficiently large $X$ let $W$ be an ordered
+word of length $L\le X^{1/8}$. Suppose that, for each final index $j$,
+the values of $\log p_{Lj}$ in a family of realizations of $W$ lie in
+an interval of length $X^{-\kappa}$. Put
+\[
+      d=\floor{3b/\kappa}+1,\qquad M=\binom{b+d}{d},\qquad R=2M .
+\]
+There are $r<R$ prime coordinates such that every prime coordinate is
+a rational affine function of those $r$ coordinates throughout the family.
+\end{proposition}
+
+\begin{proof}
+Assume the family is nonempty and choose a reference sample. At each
+step put $h_i=e_i\log p_i$, $h'_j=e'_j\log q_j$ and $F_{ij}=m_{ij}/e'_j$.
+Taking logarithms gives
+\begin{equation}\label{eq:back}
+   g_{e_i}(h_i)=(Fh')_i,\qquad
+   g_e(x)=x+\rho_e(x),\qquad
+   \rho_e(x)=\log\Bigl(1+\sum_{\nu=1}^e\exp(-\nu x/e)\Bigr).
+\end{equation}
+The columns of $F$ sum to one. Thus its operator norm for the
+$\ell^1$ norms is one, even when the widths differ.
+The identity $g_e(x)=\log\sum_{\nu=0}^e\exp(\nu x/e)$ shows that
+$g_e$ has positive derivative and maps $\R$ onto $(0,\infty)$.
+
+\smallskip
+\noindent\emph{Uniform backward estimates.}
+For $1\le e\le b$, $x\ge e\log X-1$ and each fixed $k\ge0$,
+\begin{equation}\label{eq:rho}
+                       |\rho_e^{(k)}(x)|\ll_{b,k} X^{-1}.
+\end{equation}
+Indeed, the sum after the $1$ in \eqref{eq:back} and each of its
+derivatives have this bound. Differentiation of the logarithm preserves
+it since the denominator is at least one.
+
+Let $u$ be the difference of the final mass vectors of another sample
+and the reference. Then $\|u\|_1\le bX^{-\kappa}$. Move the last vector
+from the reference by $\tau u$ and solve \eqref{eq:back} backwards,
+writing $h_t(\tau)$ for the resulting vector at date $t$. These solutions
+are smooth on an open interval containing $[0,1]$. To see the needed
+uniformity, take $-1<\tau<2$. At a source coordinate within one of its
+reference value the derivative of $g_e$ is at least $1-C_b/X$.
+A change of at most $1/2$ in the right side therefore has a unique
+inverse within that interval for large $X$. The new displacement in
+$\ell^1$ is at most $(1-C_b/X)^{-1}$ times the next displacement.
+The product of all these factors is $1+o(1)$ since $L\le X^{1/8}$.
+Induction keeps the displacements below $1/2$ and proves the assertion.
+Uniqueness identifies the solutions at $\tau=0,1$ with the two samples.
+
+For each fixed $k\ge1$ we have, uniformly in $t$,
+\begin{equation}\label{eq:der}
+      \sup_{0\le\tau\le1}\|h_t^{(k)}(\tau)\|_1
+                     \ll_{b,k}\|u\|_1^k .
+\end{equation}
+The derivative of order one satisfies the same product estimate.
+For larger $k$ the equation for the $k$-th derivative has diagonal
+coefficient $1+\rho'_{e_i}(h_i)$ on the left. Besides $Fh_{t+1}^{(k)}$,
+its right side consists of terms with a derivative of $\rho_{e_i}$ of
+order at least two multiplied by lower derivatives of $h_{ti}$ of total
+order $k$. By induction and \eqref{eq:rho} the sum of their absolute
+values at a step is $O_{b,k}(\|u\|_1^k/X)$. The terminal derivative
+vanishes. Summing over the steps gives \eqref{eq:der}. At $\tau=0$
+the coefficients in the differentiated equations depend only on the
+reference. The same induction shows that each derivative there is a
+homogeneous polynomial of degree $k$ in $u$.
+
+\smallskip
+\noindent\emph{Integrality of minors.}
+Divide each prime coordinate by its reference value. The resulting
+quantity at time $\tau$ is $\exp((h_{ti}(\tau)-h_{ti}(0))/e_{ti})$.
+The preceding bounds and Taylor's formula at zero express its value
+at one as a polynomial in $u$ of degree at most $d$, plus an error
+$O_{b,d}(X^{-\kappa(d+1)})$. The polynomial for a given coordinate
+is the same for all samples.
+
+Form the matrix with samples as columns and normalized coordinates
+as rows, adjoining a row of ones. Its polynomial part factors through
+the at most $M$ monomials of degree at most $d$ in the final variables.
+In a $2M$-rowed square minor, multilinearity in the columns leaves
+only terms with at least $M$ error columns. All polynomial entries
+are bounded. Restoring the original rows costs at most $X^{2Mb}$,
+so the corresponding integer determinant has absolute value
+\[
+              O_{b,d}\bigl(X^{2Mb-\kappa(d+1)M}\bigr)=o(1).
+\]
+It is zero. The rank over $\Q$ is therefore less than $2M$, also when
+there are too few rows or columns to take the minor. Extend the row of
+ones to a basis using coordinate rows to obtain the claimed functions.
+\end{proof}

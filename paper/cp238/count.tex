@@ -1,0 +1,234 @@
+\section{Counting frequent words}\label{sec:count}
+
+We prove \cref{prop:count}. The estimates of the last three sections
+apply once two curves and two boundary lists have been fixed. The main
+issue is that different words may originally have representations on
+quite different varieties. We will choose two blocks of the word
+with a common geometric description across a family of words, while
+retaining enough samples of each word to determine its projections.
+
+\subsection{The two inductions}
+Fix $b$ and $A$. In this section a family has \emph{subpower count}
+if the number of its distinct unlabelled words at any one length
+$L\le\wordlength$ is $X^{o(1)}$, uniformly in $L$. This property
+passes to finite unions. It also passes to concatenations of a bounded
+number of pieces from families with subpower count. Indeed each cut
+has at most $\wordlength+1$ locations, and the only information needed
+at a join is a bijection of the two boundary lists. Choosing one
+ordered representative for each piece shows that at most $b!$ such
+choices suffice, even if a piece has symmetries. The one-date and
+one-step words have bounded count.
+
+Induct on a width bound $w$, proving the assertion for every frequency
+exponent $\xi>0$. Width zero is impossible. Assume the assertion for
+width at most $w-1$, where $w\ge1$. Disconnected frequent words of
+width at most $w$ have subpower count for every fixed exponent. In
+fact split off one component and take the union of the others.
+Both parts have width at most $w-1$ by \cref{lem:reach} and inherit
+disjoint samples by restriction. The two unlabelled parts determine
+their disjoint union, since independent orderings at each date are
+allowed.
+
+For a representation on $V$ define its rank to be
+\[
+           \dim_{\C}\Span_{\C}\bigl(\{1\}\cup\{P_{ti}\}_{t,i}\bigr)
+                                      \quad\text{in }\C[V].
+\]
+The rank of a block is computed on the same variety using only its
+dates. It cannot increase on restriction. If it equals the rank of the
+whole representation, the two spans agree. We call such a block
+\emph{spanning}.
+
+For fixed $R,D,k$ and $\zeta>0$, consider the family
+$\mathcal E(R,D,k,\zeta)$ of words of width at most $w$ admitting
+an exact representation in $\C^r$, $r<R$, of degree at most $D$
+and rank at most $k$, carrying at least $X^\zeta$ realizations
+disjoint in primes. The degree here is that of the underlying variety.
+All these conditions persist on restriction to any interval of dates.
+
+\begin{lemma}[Reduction to exact representations]\label{lem:reduction}
+If the families $\mathcal E(R,D,k,\xi/2)$ have subpower count for
+all fixed $R,D,k$, the frequent words of width at most $w$ with
+exponent $\xi$ have subpower count.
+\end{lemma}
+
+\begin{proof}
+Apply \cref{prop:colour} at $\eta=\xi/4$. Some class contains at least
+$X^{\xi/2}$ of the disjoint samples for large $X$, in particular two.
+This gives a representation of degree at most $D(b,R)$ and rank at most
+$R$ because $1$ and the $r$ ambient coordinates span its affine functions.
+Separate the at most $\binom{R+b}{b}$ exceptional steps from
+\cref{lem:cuts} as individual pieces. The intervening intervals belong
+to $\mathcal E(R,D(b,R),R,\xi/2)$. The concatenation bound applies.
+\end{proof}
+
+\begin{proposition}[Rank induction]\label{prop:rankind}
+Under the induction hypothesis for width at most $w-1$, the family
+$\mathcal E(R,D,k,\zeta)$ has subpower count for every fixed
+$R,D,k$ and $\zeta>0$.
+\end{proposition}
+
+\begin{proof}
+We induct on $k$. Rank zero is impossible since the span contains
+one. Suppose the result known through rank $k-1$. We may discard the
+words admitting the smaller rank, and choose one rank-$k$ representation
+and its disjoint samples for each remaining word. Fix a target
+$\epsilon>0$ for the exponent in the count. Put
+\begin{equation}\label{eq:parameters}
+    \eta=\frac{\min(\zeta,\epsilon)}{16},\quad
+    R'=R(b,\eta),\quad
+    J=\binom{R'+b}{b}+1,\quad D'=\max\{1,D,D(b,R')\},
+\end{equation}
+using \cref{prop:colour}. In particular, these parameters are
+independent of the length of a word and of $X$.
+
+\smallskip
+\noindent\emph{Selecting the end blocks.}
+Starting at the left, take the shortest prefix whose rank is $k$.
+It may be a single date. Otherwise deleting its last step leaves
+rank at most $k-1$, so there are subpower choices for the prefix
+by the rank induction and a one-step join. Immediately to its right
+take successively $b$ shortest connected prefixes of positive length
+of the remaining word. Each has subpower count, since removing its
+last step leaves a disconnected word or a single date. We call these
+$b$ segments the padding of the spanning block. Repeat the entire
+operation $J$ times.
+
+From the right of the unused interval, first take $b$ shortest connected
+suffixes of positive length, then a shortest spanning suffix of the
+remaining interval. Repeat $J$ times. The same counting bounds hold
+by deleting the first step of each shortest suffix. Thus in the forward
+direction each spanning block on \emph{either} end has its own padding
+on its right. Consecutive intervals share boundary dates and have no
+steps in common.
+
+If a required spanning block is unavailable, the entire unused interval
+has smaller rank. If a connected segment is unavailable, that interval
+is disconnected or has just one date. In either case the word is a
+concatenation of a bounded number of pieces of subpower count, including
+the already selected pieces. All failures together have subpower count.
+
+\smallskip
+\noindent\emph{Grouping by the two ends.}
+For a successful selection, record the two end words with the boundaries
+of the $J$ groups and their spanning blocks. These records have subpower
+count. Indeed each end consists of a bounded number of the pieces just
+counted, with at most $(L+1)^{2J+1}$ choices of marked dates on it.
+Fix the lengths, records and an ordering of each end. A relabelling
+permutes the coordinates and transports each realization. It leaves
+the ranks, the row equations and connectivity unchanged. If the ends
+touch, the extra boundary bijection has at most $b!$ possibilities.
+
+Apply \cref{prop:colour} separately to the two ordered ends with the
+parameter $\eta$ of \eqref{eq:parameters}. For each complete word,
+classify its chosen samples by the pair of classes of the restricted
+end samples. Some pair retains at least $X^{\zeta/2}$ samples, since
+$2\eta+\zeta/2<\zeta$. Assign the word one such pair and group words
+according to this assignment. There are at most $X^{2\eta}$ groups.
+The use of just two partitions, regardless of $J$, is essential to
+this bound.
+
+In any nonempty group there is now a common representation of each
+end, on a variety in fewer than $R'$ variables of degree at most $D'$.
+Indeed two retained samples of a single word differ in every coordinate
+at each end. The conclusion of \cref{prop:colour} applies to every
+sample in the same class. It does not require disjointness across
+different complete words.
+
+\smallskip
+\noindent\emph{Two common curves.}
+On each common end variety use \cref{lem:cuts}. Since
+$J>\binom{R'+b}{b}$, at least one whole spanning block together with
+its padding avoids all exceptional steps. Fix one such group on each
+side. Restrict the common end representation to that group, retaining
+the variety. The $b$ connected segments of the padding give the
+reachability hypothesis of \cref{prop:exact} for every coordinate of
+the block. Projecting to all its prime coordinates therefore gives,
+after taking closure, an irreducible curve of degree at most $D'$.
+Denote these two curves in block coordinates by $\widetilde C_-$ and
+$\widetilde C_+$.
+
+Return to the chosen exact representation of an individual complete
+word on its own variety $V$. For either selected block the same
+padding gives reachability to the end of the whole word. Indeed, once
+all vertices at the end of the padding are reached, all later vertices
+are reached. Thus its individual projection to the block also has
+image closure an irreducible curve of degree at most $D'$.
+The individual and common curves share at least $X^{\zeta/2}$ distinct
+points, since disjoint samples remain distinct on every nonempty block.
+For large $X$ this exceeds $2(D')^2+2D'$. By \cref{lem:inter} the two
+curves coincide on each side.
+
+\smallskip
+\noindent\emph{Passing to affine spans.}
+On each common curve keep a subset of its block coordinates which,
+together with one, form a basis for the span of the affine functions.
+Every omitted coordinate is recovered by an affine expression, so
+the coordinate projection and this reconstruction are inverse on the
+curves. Denote the new curves by $C_-$ and $C_+$. They span their
+ambient spaces and have degree at most $D'$ by \cref{lem:field}.
+Each ambient dimension is at most $R'$ since the block functions
+came from the common end variety. The use of actual coordinate
+projections preserves integrality of the sample points.
+
+For each individual representation, pull the two coordinate bases
+back to $\C[V]$. They are independent with one because the corresponding
+images are dense. Both span exactly the space of all prime functions
+and one, since both blocks are spanning in the individual representation.
+Change of affine basis gives an invertible affine map
+$\phi\colon C_+\to C_-$ on the ambient spans. It sends one curve onto
+the other because it relates the two projections on $V$ and hence on
+their image closures. This argument requires no injectivity of the
+projection from $V$ itself.
+
+Express now \emph{every} prime function of the word in the right-hand
+basis. The resulting functions on $C_+$ are nonconstant and satisfy
+the transfer identities, since these assertions can be checked after
+pullback to $V$. The representation of the entire word on $C_+$ is
+exact by the last assertion of \cref{prop:exact}. Its retained sample
+points are distinct integers in the ambient coordinates. At least one
+coordinate is kept since the image has dimension one.
+
+\smallskip
+\noindent\emph{The intervening word.}
+Take the middle interval from the first date of the selected left block
+to the first date of the selected right block. Its length is positive,
+as the left block is followed by its padding. Both boundary lists are
+fixed functions on the two curves, with the initial one pulled back
+by $\phi$. Choose a pole $v$ of the first prime function at the first
+date of the right block, on $C_+$. It is common to the group. The pole
+total there is positive. Each middle vertex, including every vertex
+of the last middle date, reaches all vertices of the final date of
+the complete word by the right padding. Exactness of the \emph{whole}
+representation and \cref{prop:exact} therefore put a pole at $v$ on
+every middle function.
+
+For large $X$, the retained number of points exceeds $T(R',D',b)$.
+Use \cref{cor:middle} with exponent $\epsilon/4$. There are at most
+$B(R',D')X^{\epsilon/4}$ middle word and map pairs. The portions
+strictly outside the middle, with the joining dates included, are
+fixed by the end records. Each pair reconstructs at most a bounded
+number of complete unlabelled words, by the boundary identifications.
+One can retain the permutations at both ends of each of the three
+pieces, a bound depending on $b$ alone.
+
+\smallskip
+\noindent\emph{Accounting for the choices.}
+All factors of subpower size from the marked ends, lengths, and
+bounded identifications together are at most $X^{\epsilon/8}$ eventually,
+absorbing the fixed cover bound as well. The successful words are
+therefore at most
+\[
+          X^{\epsilon/8+2\eta+\epsilon/4}\le X^{\epsilon/2}.
+\]
+The previously discarded families together have subpower count, hence
+eventually at most $X^{\epsilon/2}$ words. The sum is at most
+$X^\epsilon$ for large $X$, uniformly in $L$. This proves the induction.
+\end{proof}
+
+\begin{proof}[Proof of \cref{prop:count}]
+At width $w$, use \cref{prop:rankind} with $\zeta=\xi/2$ and then
+\cref{lem:reduction}. The hypothesis on smaller widths was available
+at every positive exponent. This closes the width induction. Taking
+$w=b$ includes all words.
+\end{proof}

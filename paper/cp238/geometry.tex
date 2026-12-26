@@ -1,0 +1,173 @@
+\section{Bounded degree and a partition of the samples}\label{sec:geometry}
+
+We work over $\C$. For an irreducible affine variety $V$ write
+$\C[V]$ for its coordinate ring and $\C(V)$ for its fraction field.
+Its dimension is the transcendence degree of this field. An affine
+function on $V$ is the restriction of a polynomial of degree at most one.
+We use the degree of the projective closure, or equivalently the integer
+$\deg V$ for which the degree-$n$ piece of the homogenized coordinate
+ring has eventual dimension polynomial with leading term
+$(\deg V)n^q/q!$, where $q=\dim V$. We recall the degree estimates
+with their proofs, since the ambient space of all prime coordinates
+need not have bounded dimension.
+
+\subsection{Sections and field degrees}
+\begin{lemma}[Sections]\label{lem:degree}
+If a polynomial of degree $m$ does not vanish identically on $V$, the
+sum of the degrees of the irreducible components of its zero set on
+$V$ is at most $m\deg V$. In particular a polynomial of degree at most
+$m$ vanishing at more than $mD$ distinct points of an irreducible curve
+of degree at most $D$ vanishes on the curve.
+
+In $\C^r$, the sum of the degrees of the components defined by any
+family of polynomials of degree at most $b$ is at most
+\begin{equation}\label{eq:D}
+                    D(b,r)=b^{\binom{r+b}{b}} .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+We give details of the Hilbert polynomial calculation. For general
+background on graded modules, prime filtrations and dimension see
+\cite[Tags \tagref{00K1}, \tagref{00L0}, \tagref{00OO}]{Stacks}.
+For a finite graded module over a polynomial ring with variables of
+degree one the dimensions of the graded pieces are eventually polynomial.
+Indeed multiplication by the last variable expresses the first difference
+of the dimensions as the difference of the dimensions of the quotient
+by that variable and the shifted kernel. Both are finite modules over
+the ring in one fewer variable. Induction and summation of polynomials
+give the assertion.
+
+Such a module has a finite filtration by shifted homogeneous prime
+quotients. In a nonzero quotient choose a nonzero homogeneous element
+with maximal annihilator among such elements. Its annihilator is prime,
+as is seen by multiplying the element by a homogeneous factor outside
+the annihilator and using maximality. Testing on homogeneous factors
+suffices by taking highest nonzero homogeneous parts in the quotient
+ring. Continue in the quotient by the cyclic submodule. Noetherianity
+terminates the process. Hilbert polynomials add in the filtration, and
+every minimal prime of the support occurs, as one sees by localizing
+at that prime.
+
+For a homogeneous prime quotient of dimension $q+1$ the polynomial
+has degree $q$ and positive integral leading coefficient after
+multiplication by $q!$. Here is the induction. A zero-dimensional
+graded domain contributes zero in high degrees. A one-dimensional
+standard graded domain over $\C$ has constant Hilbert polynomial one.
+Indeed a nonzero degree-one generator is transcendental, and the
+ratio of any other such generator to it is algebraic over $\C$ by a
+homogeneous dependence, and hence is in $\C$. For larger dimension cut by a nonzero linear
+form. Multiplication is injective, so the polynomial of the quotient
+is the first difference. Each minimal prime has dimension one less
+by the principal ideal theorem and the dimension formula for affine
+domains. The filtration just described and induction give the required
+positive integral coefficient for the difference and hence for the
+original polynomial.
+
+The homogenized ring of $V$ is a domain of dimension $q+1$, as can be
+seen by inverting the homogenizing variable. For $q\ge1$ and $m>0$,
+multiplication by the homogenized equation is injective. If $P$ is the
+Hilbert polynomial, the section has polynomial $P(n)-P(n-m)$, with
+leading term $m(\deg V)n^{q-1}/(q-1)!$. Each distinct component of the
+affine section gives a minimal prime of the homogeneous section away
+from infinity. It contributes at least its degree to this normalized
+coefficient. All other contributions at this degree are nonnegative.
+The cases $q=0$ or $m=0$ are immediate. A point has degree one, giving
+the curve assertion.
+
+Finally, take a basis from the given equations for their linear span.
+There are at most $\binom{r+b}{b}$ basis elements. Starting with affine
+space of degree one, intersect successively, retaining a component
+unchanged if the next equation vanishes on it. Each step multiplies
+the degree sum by at most $b$. Removing repeats and nonmaximal pieces
+can only decrease that sum.
+\end{proof}
+
+\begin{lemma}[Field degree and projection]\label{lem:field}
+Let $V$ be irreducible of dimension $q$ and degree at most $D$.
+For algebraically independent affine functions $g_1,\ldots,g_q$ on
+$V$ one has
+\begin{equation}\label{eq:field}
+            [\C(V):\C(g_1,\ldots,g_q)]\le D .
+\end{equation}
+If the Zariski closure $C$ of the image of $V$ under an affine map
+has dimension one, then $\deg C\le D$.
+\end{lemma}
+
+\begin{proof}
+The field extension in \eqref{eq:field} is finite since the functions
+form a transcendence basis and the field is finitely generated. Write
+$B=\C[g_1,\ldots,g_q]$. Choose a primitive element $\theta$ in the
+coordinate ring, using separability and a linear combination of
+generators. Express the coordinates in the power basis and write $Q$
+for the monic minimal polynomial of $\theta$. Invert a single nonzero
+element of $B$ clearing all denominators in these expressions, in $Q$
+and in a polynomial identity expressing coprimality of $Q$ and $Q'$.
+Over this localization the coordinate ring is $B_{\rm loc}[z]/(Q)$.
+Surjectivity follows from the coordinate expressions and injectivity
+from division by the monic polynomial and independence over the field.
+Specializing the $g_i$ away from the excluded zero set gives exactly
+$\deg Q$ distinct points. This is an affine linear section. Successive
+linear cuts in \cref{lem:degree} show that $\deg Q\le D$.
+
+On $C$ choose a linear form $t$ nonconstant on $C$ whose homogenization
+does not vanish at any point at infinity of its projective closure.
+There are finitely many such points to avoid, so only finitely many
+proper linear subspaces of the coefficient space are excluded.
+Put $h=[\C(C):\C(t)]$. The same localization argument gives a value
+$\alpha$ for which the coordinate algebra of $t=\alpha$ has dimension
+$h$ over $\C$.
+
+To compare this dimension with $\deg C$, cut the homogeneous coordinate
+ring by $t-\alpha x_0$, where $x_0$ is the homogenizing variable. The
+Hilbert function of the quotient is eventually $\deg C$, by first
+differences. In high degrees dehomogenization injects its graded
+piece into the affine section algebra. Indeed its kernel on that
+piece is $x_0$-power torsion. The torsion is a finite graded module
+supported at the cone vertex, since the section has no points at
+infinity. A power of the ideal of all variables annihilates it, so it
+vanishes in high degrees. This proves $\deg C\le h$.
+
+Pull $t$ back to $V$ and extend it to a transcendence basis by affine
+coordinates $g_2,\ldots,g_q$. These additional elements remain
+algebraically independent over $\C(C)$ since this field is algebraic
+over $\C(t)$. A basis of $\C(C)$ over $\C(t)$ therefore stays linearly
+independent over $\C(t,g_2,\ldots,g_q)$, by clearing denominators and
+comparing coefficients. Now \eqref{eq:field} gives $h\le D$.
+\end{proof}
+
+\subsection{A common variety for many samples}
+A \emph{representation} of an ordered word on an irreducible variety
+$V\subseteq\C^r$ is a family of nonconstant affine functions $P_{ti}$
+satisfying \eqref{eq:transfer} identically on $V$. We say the representation
+\emph{carries} a sample if at some point of $V$ all these functions take
+the prescribed prime values. When restricting to a subword we can retain
+the same variety and the same points.
+
+\begin{proposition}[Partition by components]\label{prop:colour}
+Fix $\eta>0$. There exists $R=R(b,\eta)\ge1$ such that for all
+sufficiently large $X$ and every ordered word of length at most
+$X^{1/8}$, its realizations can be partitioned into at most
+$\floor{X^\eta}$ classes with the following property. If two samples
+in a class differ at every corresponding coordinate, that whole class
+is carried by one representation in $\C^r$ with $r<R$ and degree
+at most $D(b,R)$.
+\end{proposition}
+
+\begin{proof}
+Take $\kappa=\eta/(4b)$. Partition each terminal log coordinate in
+$[0,bH]$ into intervals of length at most $X^{-\kappa}$. There are at
+most $(2+bHX^\kappa)^b$ boxes. On each occupied box use
+\cref{prop:rank} to express all prime coordinates as affine functions
+of $r<R$ selected ones. Impose \eqref{eq:transfer} on these functions.
+The degrees are at most $b$, since each row sum is at most the sum of the
+target exponents. Assign each sample to one component containing its
+point. By \cref{lem:degree} there are at most $D(b,R)$ choices, each
+of degree at most $D(b,R)$. If the class contains the stated pair,
+no prime function is constant. The total number of classes is at most
+$D(b,R)(2+bHX^\kappa)^b<X^\eta$ for large $X$.
+\end{proof}
+
+The partition can be chosen once for all realizations of an ordered
+word. This will allow us to compare samples coming from different
+longer words in \cref{sec:count}.

@@ -1,0 +1,87 @@
+\newcommand{\DoNotLoadEpstopdf}{}
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[letterpaper,textwidth=5.98in,textheight=8.8in,centering,headsep=17pt]{geometry}
+\usepackage[expansion=false]{microtype}
+\usepackage{enumitem,booktabs,array,longtable}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\usepackage[capitalize,nameinlink,noabbrev]{cleveref}
+
+\hypersetup{pdftitle={Uniform superpolynomial growth of the iterated sum of divisors},
+ pdfauthor={Gabriel Chan},pdfsubject={Number theory, MSC 11N56, 11A25, 68V20},
+ pdfkeywords={sum of divisors, arithmetic functions, iteration, Lean 4}}
+\numberwithin{equation}{section}
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\calW}{\mathcal W}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\ceil}[1]{\left\lceil #1\right\rceil}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\DeclareMathOperator{\diam}{diam}
+\DeclareMathOperator{\trdeg}{trdeg}
+\DeclareMathOperator{\Span}{span}
+\newcommand{\tagref}[1]{\href{https://stacks.math.columbia.edu/tag/#1}{\textup{#1}}}
+\newcommand{\wordlength}{L_A(X)}
+\setlist[enumerate]{leftmargin=2em,label=\textup{(\roman*)},itemsep=3pt,topsep=4pt}
+\allowdisplaybreaks[1]
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\emergencystretch=1em
+\begin{document}
+
+\title[Growth of the iterated sum of divisors]{Uniform superpolynomial growth\\ of the iterated sum of divisors}
+\author{Gabriel Chan}
+\date{December 27, 2026}
+\subjclass[2020]{Primary 11N56\@. Secondary 11A25, 68V20}
+\keywords{Sum of divisors, iterated arithmetic functions, prime factors, algebraic curves,
+Weil height, formal verification}
+\begin{abstract}
+Let $\sigma$ denote the sum of all positive divisors. For every integer
+$d\ge 0$ we prove that the $T$-fold iterate of $\sigma$ exceeds $T^d$
+at every integer $n>1$ once $T$ is sufficiently large in terms of $d$ alone.
+The main estimate bounds the length of an orbit segment below $X^b$
+on which all prime factors exceed $X$ by $X^{o(1)}$ for each fixed $b$.
+We encode the transfer of prime powers between successive terms. A
+determinant estimate and a filtration by pole orders reduce the counting
+of frequently occurring encodings to a problem about affine maps of curves.
+The proof has been formalized and checked in Lean~4. The question of
+divergence of the $T$-th roots, Erd\H{o}s Problem~410, remains open.
+\end{abstract}
+\maketitle
+
+\input{introduction}
+\input{transfers}
+\input{rank}
+\input{geometry}
+\input{poles}
+\input{spacing}
+\input{weights}
+\input{heights}
+\input{maps}
+\input{real}
+\input{count}
+\input{conclusion}
+\appendix
+\input{verification}
+\urlstyle{same}
+\raggedright
+\bibliographystyle{amsplain}
+\bibliography{references}
+\end{document}

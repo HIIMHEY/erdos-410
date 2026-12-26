@@ -1,0 +1,77 @@
+\section{From words back to an orbit}\label{sec:finish}
+
+The estimate for a single word holds at one particular length, whereas
+the count of frequent words holds uniformly at all shorter lengths.
+A count by prefixes reconciles these two conclusions.
+
+\begin{lemma}[Packing by prefixes]\label{lem:pack}
+Fix $b\ge2$ and $\delta>0$. There is an $A\in\N$ such that for all
+sufficiently large $X$, a family of rough segments of length
+$\wordlength$ disjoint in primes has cardinality at most $X^\delta$.
+The segments may realize different words.
+\end{lemma}
+
+\begin{proof}
+Take $\xi=\delta/3$ and choose $A$ by \cref{prop:single} with this
+exponent. Put $L=\wordlength$ and $K=\floor{X^\xi}$. Group samples
+at each level $j$, $0\le j\le L$, by the unlabelled word of their
+first $j$ steps, retaining the initial date. Each group has a unique
+parent at the preceding level, and a word has at most $C_b$ possible
+one-step extensions. Indeed one may fix a representative, give the
+new ordered step, and specify the boundary identification. Let $C'_b$
+bound the number of initial one-date lists.
+
+A group with more than $K$ samples gives a frequent prefix, since
+restriction preserves disjointness. By \cref{prop:count} at most
+$K$ such groups occur at each level, taking the exponent in that
+bound to be $\xi$. By \cref{prop:single} all groups at level $L$
+have at most $K$ samples. Count each sample where its group first
+has size at most $K$. At level zero these samples number at most
+$C'_bK$. At each subsequent level they come from at most $K$ large
+parents and at most $C_b$ children per parent. The total is at most
+\[
+                     (C'_b+LC_bK)K\le X^\delta
+\]
+for all sufficiently large $X$, since $L=X^{o(1)}$ and $2\xi<\delta$.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:rough}]
+Let $N_w(X)$ be the maximum length of a rough segment of width at most
+$w$, with maximum zero for the empty family. The maximum is finite by
+strict growth and the cap $X^b$. We prove $N_w(X)=X^{o(1)}$ by
+induction on $w$, starting with $N_0(X)=0$.
+
+Suppose the bound holds at $w-1$. Put $R=N_{w-1}(X)+1$.
+Every interval of $R$ steps in a rough segment of width at most $w$
+is connected, since otherwise \cref{lem:reach} gives a segment of
+that length of smaller width. By \cref{lem:visits}, each prime occurs
+on at most $M=M_b(R)$ dates. This is subpower since \eqref{eq:visits}
+is bounded by a fixed polynomial in $R$.
+
+Given $\epsilon>0$, choose $A$ by \cref{lem:pack} with
+$\delta=\epsilon/2$ and put $L=\wordlength$. In a segment of length
+$N\ge L$ consider all $N-L+1$ windows of $L$ steps. A chosen window
+contains at most $b(L+1)$ distinct primes. Each occurs at most $M$
+times, and each occurrence belongs to at most $L+1$ windows.
+Select a window and discard it and all windows sharing any of its primes.
+Repeating gives a family disjoint in primes of size at least
+\[
+                     \floor{\frac{N-L+1}{b(L+1)^2M+1}} .
+\]
+The packing bound therefore yields
+\[
+                N\le L+(\floor{X^{\epsilon/2}}+1)
+                                  \bigl(b(L+1)^2M+1\bigr).
+\]
+This also holds for $N<L$. The right side is at most $X^\epsilon$
+eventually, since all factors apart from the displayed power and its
+rounding are subpower. This proves the induction. Taking $w=b$
+proves the theorem.
+\end{proof}
+
+\begin{proof}[Proof of \cref{thm:main}]
+Apply \cref{thm:rough} to the first $X$ dates as in
+\cref{sec:intro}, then use \cref{prop:window}. The height exponent
+and all subsequent cutoffs are chosen in terms of $d$ alone. Thus
+the same $T_0(d)$ works simultaneously for every integer $n>1$.
+\end{proof}

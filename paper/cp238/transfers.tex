@@ -1,0 +1,130 @@
+\section{Transfers of prime powers}\label{sec:words}
+
+\subsection{Words and samples}
+Write the factorization at date $t$ as
+$a_t=\prod_{i=1}^{w_t}p_{ti}^{e_{ti}}$ with distinct primes.
+The primes exceed $X$, so $\sum_i e_{ti}\le b$. Each term is odd.
+Since $\sigma(p^e)$ is even for odd $p$ and odd $e$, every exponent
+before the final date is even. There is no parity restriction at the
+final date.
+
+Put $U_e(x)=1+x+\cdots+x^e$. At a single step write $p_i,e_i$
+for the source data and $q_j,e'_j$ for the target data. Multiplicativity
+and unique factorization give a matrix of nonnegative integers
+$m_{ij}$ satisfying
+\begin{equation}\label{eq:transfer}
+       U_{e_i}(p_i)=\prod_j q_j^{m_{ij}},\qquad
+       \sum_i m_{ij}=e'_j .
+\end{equation}
+Every row and every column is nonempty. In particular, the contribution
+$m_{ij}$ of one row can be smaller than the new exponent $e'_j$.
+
+\begin{definition}\label{def:word}
+An \emph{ordered word} of length $L$ consists of nonempty lists of
+positive exponents at dates $0,\ldots,L$, each of sum at most $b$ and
+even entrywise before the final date, together with a nonnegative
+integer matrix for each step, with nonempty rows and the column sums
+in \eqref{eq:transfer}. Its \emph{width} is $\max_t w_t$.
+A \emph{realization} or \emph{sample} assigns distinct primes at each
+date, all greater than $X$, satisfying \eqref{eq:transfer} with the
+product at each date at most $X^b$.
+\end{definition}
+
+By multiplying the rows, each realization gives a rough segment.
+Two orderings give the same \emph{unlabelled word} if there is a
+permutation of each list respecting the exponents and matrices. The
+same permutation must act on the two matrices incident to an interior
+date. Thus cutting a word into two pieces and later joining them calls
+for at most $b!$ identifications. A family of samples is
+\emph{disjoint in primes} if no prime in any one sample occurs anywhere
+in another. A prime may recur within a sample.
+
+For $\xi>0$, call a word \emph{frequent} if it admits at least $X^\xi$
+samples disjoint in primes. This property is invariant under relabelling.
+It passes to every nonempty interval of dates, including a single date.
+Here are the two estimates that will be proved separately.
+
+\begin{proposition}[One word]\label{prop:single}
+For every $b\ge2$ and $\xi>0$ there exists $A\in\N$ such that for all
+sufficiently large $X$ no word of length $\wordlength$ is frequent.
+\end{proposition}
+
+\begin{proposition}[Counting words]\label{prop:count}
+Fix $b\ge2$, $A\in\N$ and $\xi>0$. For each $L\le\wordlength$ the
+number of frequent unlabelled words of length $L$ is $X^{o(1)}$,
+uniformly in $L$.
+\end{proposition}
+
+Different words in \cref{prop:count} can use overlapping prime sets.
+The distinction between the two propositions matters. The first controls
+the multiplicity at the last level of a tree of prefixes. The second
+controls the number of prefixes that can have large multiplicity at
+each earlier level.
+
+\subsection{Connectivity}
+Make a vertex for each pair $(t,i)$ and draw a forward edge to
+$(t+1,j)$ when $m_{ij}>0$. A segment is \emph{connected} when its
+graph, with directions forgotten, is connected. A vertex \emph{reaches}
+another when there is a forward path, possibly of length zero.
+
+\begin{lemma}[Splitting and reachability]\label{lem:reach}
+Every connected component of the graph of a realized word gives a rough
+segment of the same length. If the graph is disconnected, each component
+has strictly smaller width. If a segment contains $b$ connected
+subsegments of positive length disjoint in steps, every initial vertex
+reaches every final vertex.
+\end{lemma}
+
+\begin{proof}
+Every vertex except at the ends has both a predecessor and a successor,
+and the corresponding one-sided assertion holds at the ends. Thus every
+component meets every date. Restricting the rows and columns to a component
+retains both equations in \eqref{eq:transfer} and decreases the number
+of vertices at every date when there are other components.
+
+Start from one vertex and let $D_t$ be the product of the full powers
+of all primes reached at date $t$. The column sum identity gives
+\begin{equation}\label{eq:extra}
+                     D_{t+1}=\sigma(D_t)E_t ,
+\end{equation}
+where $E_t$ consists of the contributions to reached columns from
+unreached rows. Its prime factors already divide $\sigma(D_t)$.
+Every $E_t>1$ exceeds $X$. Since $D_0>X$, $\sigma(D_t)>D_t$ and
+$D_t\le X^b$, there are fewer than $b$ such steps.
+
+Once an entire date is reached, so are all later dates. Otherwise, if
+the final date is only partly reached, both classes occur at every date.
+There is no edge from a reached row to an unreached column. Each
+connected subsegment must therefore contain an edge in the opposite
+direction between the classes, forcing $E_t>1$. The stated $b$ subsegments
+would require $b$ different such steps.
+\end{proof}
+
+\begin{lemma}[Visits of a prime]\label{lem:visits}
+Let $R\ge1$ be an integer. Suppose every segment of $R$ steps in a
+rough orbit segment is connected. Each prime occurs on at most
+\begin{equation}\label{eq:visits}
+       M_b(R)=bR+b\sum_{j=0}^b\binom{bR}{j}(b+1)^{bj}
+\end{equation}
+dates of the segment.
+\end{lemma}
+
+\begin{proof}
+Fix the prime $p$ and an occurrence with $\ell=bR$ steps still
+available. Follow \eqref{eq:extra} from its power $p^e$. The initial
+exponent has at most $b$ choices. Specify the $j$ positions at which
+$E_t>1$. Given $D_t$, order the primes of $\sigma(D_t)$ increasingly.
+Their list has length at most $b$, since they divide the next term.
+The exponents of $E_t$ on this known list have at most $(b+1)^b$
+possibilities. These records recursively determine $D_\ell$.
+
+By \cref{lem:reach} applied to the $\ell$ steps in successive groups of
+$R$, the value of $D_\ell$ is the entire term at the end of those steps.
+Different starting dates give different terminal terms, since the
+original orbit is strictly increasing. The sum in \eqref{eq:visits}
+counts the possible records with room to spare. At most $\ell$ dates
+remain too close to the end.
+\end{proof}
+
+The proof of the two propositions now occupies \cref{sec:rank,sec:geometry,sec:poles,sec:spacing,sec:weights,sec:heights,sec:maps,sec:real,sec:count}.
+We return to visits in \cref{sec:finish}.

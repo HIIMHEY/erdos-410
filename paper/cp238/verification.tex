@@ -1,0 +1,194 @@
+\section{Formal verification and correspondence}\label{sec:verification}
+
+\subsection{Scope of the check}
+The Lean~4 development proves \cref{thm:main} for the inclusive
+sum of divisors. In the formal statement the degree, cutoff, time
+and seed are natural numbers, in that order. The cutoff is existential
+and precedes both universal variables $T,n$. The two hypotheses on
+these variables are $N\le T$ and $1<n$. The strict conclusion uses
+natural powers. The arithmetic function \texttt{ArithmeticFunction.sigma 1}
+sums first powers over all positive divisors, and iteration starts at
+the identity. The auxiliary challenge has no custom orbit definition. In \cref{sec:poles} we write valuations
+additively. On a nonzero element the formal multiplicative value is
+the formal exponential of $-v(f)$, so the positive part of its
+integer logarithm is exactly $\ell_v(f)$.
+
+The protected judge accepted \texttt{Audit238.uniformSuperpolynomial}.
+Its proof in \texttt{Submission/Spec.lean} applies
+\texttt{Research410.CP238.uniformSuperpolynomial}. This is the
+auxiliary growth assertion \eqref{eq:main}. The real root limit
+\eqref{eq:problem} remains a separate open problem.
+
+\subsection{Provenance}
+The author directed the research and verification workflow.
+AI assistants contributed to the mathematical argument, the Lean
+formalization, the checking of the correspondence and the preparation
+of this text. The independent check described here is a machine check
+of the submitted formal proof. It does not certify the English exposition,
+priority or external peer review.
+
+The \href{https://github.com/HIIMHEY/erdos-410/tree/d0a38c242234d9cd776a29955411655c1c274ea4}{public proof archive}
+contains the 50 source modules, the challenge and submission wrapper,
+the strict build log and the protected Comparator receipt.
+Staging changed internal import paths in 48 modules. The additional
+wrapper filled the challenge's proof slot. The accepted submission
+contains no admitted proofs. All 50 canonical modules and the check
+file passed with \texttt{-DautoImplicit=false} and
+\texttt{-DwarningAsError=true}, with zero warnings. The transitive
+axiom check for the submitted theorem returned exactly
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+
+The protected run used an isolated \texttt{bwrap} environment.
+Its integrity check recorded \texttt{SEAL 0} on 170\,384 paths.
+Comparator returned \texttt{accepted = true} with exit status zero
+after replay by Lean's default kernel. These statements refer to the
+archived receipt \texttt{UNIFORM\_COMPARATOR.log} and the accompanying
+\texttt{FINAL\_VERIFICATION\_AUDIT.md}. The following identifiers pin
+that run and the source snapshot.
+
+\begingroup
+\small
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Component & Revision or digest \\
+\midrule
+Lean 4.33.1 & \texttt{819816b2e0a3bf405af45ae5c7af2491d8f5bee6}\\
+Mathlib & \texttt{0df444a360eaa60ab8c11dca51a86af692955474}\\
+Comparator & \texttt{19e111e2141cf333c7daff0f64c5f24acc91dd2e}\\
+Proof archive & \texttt{d0a38c242234d9cd776a29955411655c1c274ea4}\\
+\addlinespace[3pt]
+Challenge SHA-256 & \texttt{964df6982b4f4c92b3d0ef33648706b9}\\
+ & \texttt{6fb8e4db61de37701a1dca19e9f8afaf}\\
+Inventory SHA-256 & \texttt{748eb522893e61aa5e89d9323873ba5b}\\
+ & \texttt{3055c746c7fdd2f1089d769ce6dd9552}\\
+\bottomrule
+\end{tabular}
+\end{center}
+\endgroup
+\noindent Each SHA-256 digest is printed on two consecutive lines.
+
+\subsection{Guide to the formal proof}
+In the following table the module column omits the common prefix
+\texttt{Research410.Lemmas.CP238}. Declaration names are relative to
+\texttt{Research410.CP238}. Each name links to its defining line in
+the proof archive at the revision above. A row may identify an input
+or a step in the proof of the indicated result. The statements in
+\cref{sec:count} combine several such declarations.
+\newcommand{\entry}[4]{\cref{#1}&\texttt{#2}&%
+\href{https://github.com/HIIMHEY/erdos-410/blob/d0a38c242234d9cd776a29955411655c1c274ea4/research/Research410/Lemmas/CP238#2.lean\#L#3}{\texttt{#4}}\\}
+\begingroup
+\footnotesize
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.01}
+\begin{longtable}{@{}lll@{}}
+\toprule
+Paper & Module suffix & Declaration \\
+\midrule
+\endfirsthead
+\toprule
+Paper & Module suffix & Declaration \\
+\midrule
+\endhead
+\midrule
+\multicolumn{3}{r@{}}{\itshape Continued on the next page}\\
+\endfoot
+\bottomrule
+\endlastfoot
+\entry{thm:main}{Growth}{14}{UniformGrowth}
+\entry{thm:main}{Words}{160}{uniformSuperpolynomial}
+\entry{prop:window}{Growth}{154}{growth\_iff\_window}
+\entry{thm:rough}{Transfers}{107}{RoughOrbit}
+\entry{prop:count}{Subpower}{14}{Subpower}
+\entry{thm:rough}{RunLength}{169}{rough\_interval\_length\_bound\_of\_wordCount}
+\entry{prop:window}{RunLength}{178}{window\_of\_wordCount}
+\entry{prop:window}{Words}{158}{window}
+\entry{def:word}{Transfers}{227}{OrderedWord}
+\entry{def:word}{Transfers}{486}{Realization}
+\entry{def:word}{Transfers}{412}{OrderedWord.UnlabelledWord}
+\entry{lem:reach}{Transfers}{831}{Realization.restrictComponent\_width\_lt}
+\entry{lem:reach}{Transfers}{1099}{Realization.reachability}
+\entry{lem:visits}{Transfers}{1247}{RoughOrbit.prime\_visit\_bound}
+\entry{prop:rank}{Rank}{1709}{hLine\_iteratedDeriv\_bound}
+\entry{prop:rank}{Rank}{2899}{real\_taylor\_rank\_bound}
+\entry{lem:degree}{AlgGeom}{4285}{affine\_hypersurface\_section\_le}
+\entry{lem:degree}{AlgGeom}{4468}{ag1\_vanish\_of\_card\_gt}
+\entry{lem:degree}{AlgGeom}{4369}{ag2\_component\_decomposition}
+\entry{lem:field}{AlgGeom}{4747}{ag4\_field\_degree\_le}
+\entry{lem:field}{AlgGeom}{6516}{ag3\_linear\_projection\_curve}
+\entry{prop:colour}{Components}{152}{component\_bound}
+\entry{prop:colour}{Boxes}{157}{component\_colouring}
+\entry{lem:poles}{Poles}{317}{exists\_curveVal\_pole\_trivial\_on}
+\entry{lem:poles}{Poles}{343}{card\_and\_order\_curveVal\_pole\_le}
+\entry{lem:poles}{CurveDef}{211}{CurveVal}
+\entry{lem:poles}{Variety}{200}{exists\_pole\_val\_avoiding}
+\entry{lem:poles}{Gauss}{285}{exists\_curveVal\_extend\_scaled}
+\entry{lem:cuts}{Exact}{156}{VarWordRep.simultaneous\_exact\_cuts}
+\entry{prop:exact}{Exact}{183}{VarWordRep.exact\_interval\_weights}
+\entry{prop:exact}{Exact}{266}{VarWordRep.exact\_positive\_total\_forces\_poles}
+\entry{prop:exact}{Projection}{435}{exact\_prefix\_varDim\_eq\_one}
+\entry{prop:exact}{Exact}{234}{VarWordRep.exactness\_descends\_projection}
+\entry{lem:contract}{Spacing}{296}{variance\_contraction}
+\entry{lem:contract}{Spacing}{589}{row\_dist\_contraction}
+\entry{eq:cost}{Spacing}{1151}{sum\_withinBlockDiff2\_le}
+\entry{lem:space}{Spacing}{769}{primorial\_sieve}
+\entry{lem:space}{Spacing}{1723}{spacing\_lemma}
+\entry{prop:weighted}{WeightedLen}{173}{SlotData}
+\entry{prop:weighted}{WeightedLen}{2073}{Realization.toSlotData}
+\entry{prop:weighted}{WeightedLen}{1889}{weighted\_slot\_length\_bound}
+\entry{prop:single}{SingleWord}{84}{eventually\_no\_long\_component}
+\entry{prop:single}{SingleWord}{131}{single\_word\_corollary}
+\entry{lem:height}{Heights}{190}{algLogHeight}
+\entry{lem:height}{Heights}{1361}{AlgHeightGroup.normG}
+\entry{lem:height}{Heights}{3653}{normG\_sub\_gap\_of\_deg\_le}
+\entry{lem:lead}{Heights}{2530}{exists\_laurentExpand\_param}
+\entry{lem:lead}{Heights}{3302}{leadingCoeff\_deg\_height\_bound}
+\entry{lem:changes}{Heights}{3848}{card\_changing\_steps\_le}
+\entry{lem:J}{Heights}{4566}{card\_J\_values\_explicit\_bound}
+\entry{lem:jet}{Heights}{5777}{affineIso\_eq\_of\_jet\_eq}
+\entry{prop:maps}{Heights}{5207}{telescoping\_laurent\_coeffs}
+\entry{prop:maps}{Heights}{6794}{curve\_map\_count\_bound}
+\entry{lem:inter}{RealCurve}{712}{affineCurve\_inter\_card\_le}
+\entry{lem:real}{RealCurve}{3423}{realLocus\_connected\_cover}
+\entry{prop:recover}{RealCurve}{4161}{recover\_unlabelled\_word\_of\_fixed\_map}
+\entry{prop:recover}{RealCurve}{4738}{card\_unlabelled\_words\_of\_fixed\_map\_le}
+\entry{cor:middle}{MiddleBound}{86}{middle\_word\_map\_count\_bound}
+\entry{lem:reduction}{ExactClass}{173}{Family.few\_widthClass\_of\_exact}
+\entry{lem:reduction}{Partition}{18}{Family.Piece}
+\entry{lem:reduction}{Slices}{25}{OrderedWord.slice\_nested}
+\entry{lem:reduction}{Few}{124}{Family.Few.joined}
+\entry{lem:reduction}{Chunks}{35}{Family.Few.chunks}
+\entry{prop:rankind}{ExactClass}{152}{Family.exactClass}
+\entry{prop:rankind}{Split}{201}{Family.few\_broken}
+\entry{prop:rankind}{EndPlan}{21}{Family.few\_endPiece}
+\entry{prop:rankind}{Peel}{73}{Family.Chain.to\_chunks}
+\entry{prop:rankind}{Alignment}{72}{VarWordRep.transport\_rank}
+\entry{prop:rankind}{MarkedEnds}{138}{VarWordRep.RankData.mark\_ends}
+\entry{prop:rankind}{MarkCodes}{95}{GroupChain.end\_link}
+\entry{prop:rankind}{EndViews}{44}{EndView.label}
+\entry{prop:rankind}{SampleColours}{37}{SamplePack.choose\_pair}
+\entry{prop:rankind}{CommonEnds}{35}{EndRanges.common\_curve}
+\entry{prop:rankind}{BlockCurves}{64}{VarWordRep.blockCurve\_ideal\_eq}
+\entry{prop:rankind}{FixedCandidates}{29}{EndView.Link.fit}
+\entry{prop:rankind}{AffineEnds}{104}{affineIso\_of\_equal\_spans}
+\entry{prop:rankind}{FullRep}{83}{VarWordRep.of\_spanning\_projection}
+\entry{prop:rankind}{AlignedBlocks}{131}{CurveBlock.represent\_whole}
+\entry{prop:rankind}{CurveBlocks}{74}{CurveBlock.first\_has\_pole}
+\entry{prop:rankind}{MiddleConstruct}{34}{construct\_middle}
+\entry{prop:rankind}{Relabel}{81}{MiddleRep.of\_endpoint\_equivs}
+\entry{prop:rankind}{FixedCount}{42}{count\_fixed\_components}
+\entry{prop:rankind}{FrameCount}{43}{three\_frame\_card\_bound}
+\entry{prop:rankind}{FixedColours}{15}{count\_fixed\_ends}
+\entry{prop:rankind}{MarkedCount}{107}{count\_marked}
+\entry{prop:rankind}{Words}{45}{Family.few\_exact\_succ}
+\entry{prop:count}{Words}{129}{Family.few\_widthClass}
+\entry{prop:count}{Words}{148}{unlabelled\_word\_count\_bound}
+\entry{lem:pack}{WordKeys}{272}{OrderedWord.key\_next}
+\entry{lem:pack}{PrefixMass}{88}{PrefixMass.total}
+\entry{lem:pack}{WordMass}{69}{prefix\_packing}
+\entry{lem:pack}{WordMass}{125}{disjoint\_packing\_of\_wordCount}
+\entry{thm:rough}{Transfers}{1611}{RoughOrbit.greedy\_disjoint\_windows}
+\entry{thm:rough}{RunLength}{93}{RoughOrbit.packed\_length}
+\entry{thm:rough}{RunLength}{139}{RoughOrbit.longest\_subpower}
+\end{longtable}
+\endgroup

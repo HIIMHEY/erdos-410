@@ -1,0 +1,118 @@
+\section{Leading coefficients at a common pole}\label{sec:heights}
+
+We turn to \cref{prop:count}. Its geometric part concerns a word
+represented on an irreducible affine curve $C$ of degree at most $D$.
+In this and the next two sections the integer $D\ge1$ is fixed but
+the curve may vary. The role of the many samples is to impose arithmetic
+restrictions on functions initially defined over $\C$.
+
+\subsection{Heights}
+For a nonzero algebraic number $\alpha$, let
+$F_\alpha(z)=a\prod_{j=1}^m(z-\alpha_j)$ be its primitive irreducible
+integer polynomial, with $a>0$. Use the absolute logarithmic height
+\[
+                  h(\alpha)=\frac{1}{m}
+          \left(\log a+\sum_{j=1}^m\log\max(1,|\alpha_j|)\right).
+\]
+Write $\mu_\infty$ for the roots of unity. We use additive notation
+for $G=\overline{\Q}^{\,\times}/\mu_\infty$ and write $[\alpha]$
+for a class. Rational scalar multiplication is defined by taking powers
+and roots. The ambiguity of roots disappears in $G$.
+
+\begin{lemma}[Height and separation]\label{lem:height}
+The function $\|[\alpha]\|=h(\alpha)$ is a norm over $\Q$ on $G$.
+If a nonzero $Q(z)=\sum_j a_jz^j\in\Z[z]$ vanishes at $\alpha$,
+then $h(\alpha)\le\log\sum_j|a_j|$. For algebraic numbers of degree
+at most $D$ and integers $1\le u,v\le D$, distinct values
+$[\alpha]/u$ and $[\beta]/v$ are separated by a positive constant
+depending only on $D$. Each class has at most $N_D$ representatives
+of degree at most $D$, for a constant $N_D$.
+\end{lemma}
+
+\begin{proof}
+For the height interpretation see \cite[\S1]{AV}. We recall the
+ingredients. In a finite normal number field $K$ containing the numbers
+being compared, the formula above equals
+\[
+  \frac{1}{[K:\Q]}\sum_\nu [K_\nu:\Q_\nu]\log\max(1,|\alpha|_\nu),
+\]
+with absolute values extending the usual ones. Indeed the archimedean
+terms count conjugates with equal multiplicity. At a finite place
+the maximum coefficient norm of $F_\alpha$ is one by primitivity.
+It is multiplicative by reduction after scaling to unit norm. Factoring
+$F_\alpha$ therefore gives the finite contribution $\log a/m$ after
+summing and using the product formula. The place formula gives
+subadditivity for products, invariance under inversion by the product
+formula, and homogeneity under integral powers.
+
+The Mahler measure of $F_\alpha$ is $\exp(mh(\alpha))$. It is at
+most the Mahler measure of $Q$, since $F_\alpha$ divides $Q$ over
+$\Z$ and every nonzero integer polynomial has measure at least one.
+The measure of $Q$ is at most $\sum_j|a_j|$. Indeed its logarithm is
+the mean of $\log|Q|$ on the unit circle, where $|Q|\le\sum_j|a_j|$.
+For the mean identity factor the polynomial into linear factors and
+use the mean $\log\max(1,|\gamma|)$ of $\log|e^{it}-\gamma|$.
+For $|\gamma|\ne1$ this follows by expanding the logarithm after
+factoring out the larger modulus. For $|\gamma|=1$ take radial limits,
+using the integrability of $\log|t|$ near the zero after rotation. This proves the height bound.
+By elementary symmetric functions each coefficient of $F_\alpha$ has
+absolute value at most $2^m\exp(mh(\alpha))$. Bounded degree and height
+thus give a finite set. If $h(\alpha)=0$, all positive powers have
+bounded degree and height zero, so two powers coincide. Conversely
+torsion has height zero. These facts give the norm assertion, including
+rational homogeneity.
+
+There is consequently a positive gap above height zero in degree
+at most $D^2$. Multiplying the difference of the two classes by $uv$
+gives $[\alpha^v/\beta^u]$, represented in a field of degree at most
+$D^2$. Dividing the gap by $D^2$ proves the separation. Two representatives
+of the same class of degrees at most $D$ differ by a root of unity of
+degree at most $D^2$, of which there are only finitely many.
+\end{proof}
+
+\subsection{Normalization of a parameter}
+Fix a pole $v$ of a nonconstant affine function $f$ on $C$ and let
+$d=\ell_v(f)$. Use a formal parameter $z$ in which $f=z^{-d}$.
+Indeed, choose an element $\pi$ of order one. The residue field is
+$\C$ by \cref{lem:poles}. Successively subtracting the residue times
+the current power of $\pi$ embeds the field into $\C((\pi))$,
+preserving orders. Addition and multiplication follow by truncating
+to each finite order. The series $1/f$ is $\pi^d$ times a unit.
+Take a $d$-th root of the constant term of that unit and solve for
+the higher coefficients recursively, dividing at each stage by $d$
+times a nonzero $(d-1)$-st power. This gives $z$ with nonzero linear
+coefficient, hence an invertible change of parameter.
+
+\begin{lemma}[Arithmetic of a leading coefficient]\label{lem:lead}
+Let $P$ be another affine function with a pole at $v$, and write
+$P=\lambda z^{-w}(1+O(z))$, where $w=\ell_v(P)$. Suppose $f,P$
+have integer values of absolute value at most $B\ge1$ at more than
+$2D^2$ distinct common points of $C$, with $B$ an integer.
+Then $\lambda\ne0$ is algebraic of degree at most $D$ and
+$h(\lambda)\ll_D 1+\log B$.
+\end{lemma}
+
+\begin{proof}
+There is a nonzero complex relation in $f,P$ of degree at most $D$
+in each variable. Take the primitive polynomial over $\C[x]$ obtained
+from the minimal polynomial of $P$ over $\C(f)$. Its degree in the
+second variable is at most $D$ by \cref{lem:field}. Irreducibility
+and Gauss's lemma after interchanging the variables give the other
+bound from $[\C(C):\C(P)]\le D$.
+
+Evaluate the $(D+1)^2$ monomials $f^iP^j$, $0\le i,j\le D$, at the
+given points. The integer matrix has a nontrivial kernel over $\C$
+and entries bounded by $B^{2D}$. Take a maximal independent set of
+columns, a further column, and rows giving a nonsingular minor on the
+independent columns. Cramer's rule after multiplying by the determinant
+gives an integer dependence on all rows, with coefficients bounded by
+$((D+1)^2)!\,B^{2D(D+1)^2}$. The resulting polynomial
+$\sum a_{ij}f^iP^j$ has total degree at most $2D$ in the ambient
+coordinates and vanishes identically by \cref{lem:degree}.
+
+Among pairs with $a_{ij}\ne0$ let $m$ be the maximum of $di+wj$.
+Taking the coefficient of $z^{-m}$ gives
+$\sum_{di+wj=m}a_{ij}\lambda^j=0$. The exponents $j$ here are
+distinct because $d>0$. This is a nonzero integer polynomial of degree
+at most $D$, and \cref{lem:height} gives the stated bound.
+\end{proof}

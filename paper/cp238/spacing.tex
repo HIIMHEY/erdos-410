@@ -1,0 +1,109 @@
+\section{Averaging and the spacing of primes}\label{sec:spacing}
+
+We first isolate two facts about averaging. They will be used on
+different scales. At the scale of logarithms we need a strict
+contraction. At the scale of differences of primes we need a bound on
+the number of steps at which a prescribed shift occurs.
+
+\subsection{Contraction}
+Call the members of a fixed set of size $s\ge1$ \emph{slots}. For a
+partition of the slots let $B$ replace each entry of a vector by the
+average on its block. Such a matrix is doubly stochastic.
+A string of partitions is \emph{connected on the slots} if the graph
+joining every two slots that lie together in some block of the string
+is connected. This definition concerns just the partitions at the
+source dates of the steps.
+
+\begin{lemma}[Contraction on slots]\label{lem:contract}
+For $s\ge2$ put $\theta_s=(1-1/(2s^3))^{1/2}$. Write
+$\bar x=s^{-1}\sum_i x_i$ and $V(x)=\sum_i(x_i-\bar x)^2$.
+If $B$ is a product of block averages from a connected string, then
+$V(Bx)\le\theta_s^2V(x)$. If a product $B$ contains $M$ connected
+strings disjoint in steps, then any two rows satisfy
+\begin{equation}\label{eq:contract}
+                     \sum_j|B_{ij}-B_{kj}|\le 2s^2\theta_s^M .
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+A block average preserves the mean and decreases $V$ by the sum of
+squared deviations from block means. Order the input values and split
+them at a largest gap. If the range is $R>0$, this gap is at least
+$R/(s-1)$. Until the first block meeting both sides, in the order of
+application, the two classes stay within their respective original
+intervals. Such a block must occur by connectivity. Two of its entries
+alone contribute at least $R^2/(2(s-1)^2)$ to the loss, by minimizing
+their joint squared deviation over the choice of centre. Since
+$V(x)\le sR^2$, this proves the first bound, also immediate for $R=0$.
+Apply it to each coordinate unit vector through all $M$ strings, using
+nonincrease elsewhere. Each output entry differs from its column
+mean by at most $\theta_s^M$ since the initial squared deviation
+is at most one. Summation gives \eqref{eq:contract}.
+\end{proof}
+
+\subsection{A cost for changes}
+For a vector $Y$ set $F(Y)=\sum_{i,j}|Y_i-Y_j|$. At step $t$ let
+$D_t(Y)$ be the same sum restricted to ordered pairs in a common
+block of the partition of $B_t$. Consider a recurrence on $N$ steps
+\begin{equation}\label{eq:shift}
+                 Y_t=B_tY_{t+1}-u_t,\qquad u_t\ge0
+\end{equation}
+with entrywise inequality, and put $J_t=D_t(Y_{t+1})+\|u_t\|_1$.
+The within-block terms vanish on averaging. For two distinct blocks,
+the absolute difference of means is bounded by the average of the
+pairwise absolute differences. Hence
+$F(B_tY)\le F(Y)-D_t(Y)$. A shift adds at most $2s\|u_t\|_1$ to
+$F$. Summing gives
+\begin{equation}\label{eq:cost}
+         \sum_{t<N}D_t(Y_{t+1})
+         \le F(Y_N)-F(Y_0)+2s\sum_{t<N}\|u_t\|_1 .
+\end{equation}
+
+\begin{lemma}[Spacing]\label{lem:space}
+Fix $s\ge1$, $c>0$ and $C\ge0$. Mark $K$ distinct steps in
+\eqref{eq:shift}. Suppose that for a common real number $P$, at each
+marked step $t$ some slot $i_t$ and some prime $p_t$ satisfy
+\[
+        u_{t,i_t}\ge c,\qquad |Y_{t,i_t}-(p_t-P)|\le1 .
+\]
+If $\sum_{t<N}J_t\le CK$, then $K$ is bounded in terms of $s,c,C$.
+\end{lemma}
+
+\begin{proof}
+We first recall that for fixed $C_1,C_2$ any interval of length at
+most $C_1K+C_2$ contains $o(K)$ primes, uniformly in its position.
+Take the product $Q$ of the primes up to a fixed $z$. Apart from those
+primes, only $\varphi(Q)$ classes modulo $Q$ can occur. Partitioning
+the interval into periods of length $Q$ gives an upper bound
+$(C_1K+C_2)\varphi(Q)/Q+O_Q(1)$. The reciprocal of $\varphi(Q)/Q$
+is a product of geometric series containing $\sum_{m\le z}1/m$.
+First take $K$ large, then let $z$ tend to infinity.
+
+Suppose $K$ is unbounded. In forward time the mean increases by
+$\|u_t\|_1/s$, hence by at least $c/s$ at each mark. Its total change
+is at most $CK/s$. For fixed $A$, the marks with
+$\diam Y_t=\max_iY_{ti}-\min_iY_{ti}\le A$ have mean within $A+1$
+of a translated prime. Each such prime accounts for boundedly many
+marks, by the separation of the means at the marked dates. The uniform
+interval estimate shows that there are $o(K)$ such marks. This settles
+$s=1$.
+
+Induct on $s$. Choose an integer $L$ so large that $L/s$ exceeds the
+bounds already proved for all smaller positive slot counts with constants
+$c,2sC$. Divide the marks in order into groups of $L$, ignoring a final
+remainder. Use the steps from the first through the last mark of each
+group, inclusively. At least $K/(2L)-1$ groups have cost at most $2CL$,
+since these step intervals are disjoint. If one of them is disconnected
+on the slots, a component contains the designated slots of at least
+$L/s$ marks. Restrict the recurrence to that component and keep those
+marks. Its cost cannot increase, and is at most $2sC$ times their number.
+This contradicts induction.
+
+In a connected group starting at $a$, each slot changes at a step by
+at most $J_t$. Two slots meeting in a block at $t$ differ at $t+1$
+by at most $D_t(Y_{t+1})$. Bringing both entries back to $a$ bounds
+their difference there by three times the group cost. Along a simple
+path of at most $s-1$ edges this gives $\diam Y_a\le6sCL$.
+Thus a positive proportion of the marks have bounded diameter, contrary
+to the first part of the proof.
+\end{proof}

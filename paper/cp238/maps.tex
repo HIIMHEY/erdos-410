@@ -1,0 +1,167 @@
+\section{Counting affine identifications of two curves}\label{sec:maps}
+
+Fix $A\in\N$ and $1\le l\le\wordlength$. Let $C_-$ and $C_+$ be
+irreducible affine curves of degree at most $D$, each in coordinates
+spanning its ambient affine space. On each curve fix a nonempty ordered
+list of nonconstant affine functions with positive exponents of sum at
+most $b$. Let $A_-$ and $A_+$ denote the products of the corresponding
+powers. Fix a pole $v$ of one function $f$ of the final list on $C_+$.
+Use the parameter of \cref{sec:heights} for this $f$ throughout.
+
+Consider an affine isomorphism $\phi$ of the ambient spaces sending
+$C_+$ onto $C_-$. We require an ordered word of length $l$ represented
+on $C_+$ with initial list pulled back by $\phi$ from $C_-$ and final
+list the specified one on $C_+$, including all exponents. Require also
+that every prime function, including both ends, have a pole at $v$,
+and that at more than $2D^2$ distinct points on $C_+$ all these
+functions take integer values of absolute value at most $X^b$.
+Call such a map admissible. The word and the sample points may vary
+with the map.
+
+\begin{proposition}[Map count]\label{prop:maps}
+For every $\epsilon>0$ the number of admissible maps is at most
+$X^\epsilon$ for all sufficiently large $X$ depending only on
+$b,D,A,\epsilon$.
+\end{proposition}
+
+\subsection{An averaging law without shifts}
+For each map under consideration choose one witnessing word and write
+\[
+           P_{ti}=\lambda_{ti}z^{-\omega_{ti}}(1+O(z)).
+\]
+Here and below $O(z^j)$ means a formal series of order at least $j$.
+By \cref{lem:poles,lem:lead}, all $\omega_{ti}$ are in $[1,D]$,
+the coefficients $\lambda_{ti}$ have degree at most $D$ and their
+heights are $O_{b,D}(H)$ for large $X$. Comparing orders and leading
+terms of \eqref{eq:transfer} gives
+\begin{equation}\label{eq:lead}
+       e_i\omega_i=\sum_j m_{ij}\omega'_j,\qquad
+       \lambda_i^{e_i}=\prod_j(\lambda'_j)^{m_{ij}} .
+\end{equation}
+In particular $s=\sum_i e_{ti}\omega_{ti}\le bD$ is determined by
+the final list and $v$. Use the slots of \cref{sec:weights}, fixing
+the final partition once and assigning the earlier slots backwards.
+Put $x_{tu}=[\lambda_{ti}]/\omega_{ti}$ on each slot $u$ of block $i$.
+The two equalities in \eqref{eq:lead} yield the exact identity
+\begin{equation}\label{eq:heightmean}
+                         x_t=B_t x_{t+1}\quad\text{in }G^s .
+\end{equation}
+Consequently the final vector is fixed and the norms at all dates are
+$O_{b,D}(H)$. Unequal entries at any one date have distance at least
+$c_D>0$ by \cref{lem:height}.
+
+\begin{lemma}[Changes of the height vector]\label{lem:changes}
+In fixed slot names, there are $O_{b,D}((1+\log H)^s)$ steps at
+which $x_t\ne x_{t+1}$.
+\end{lemma}
+
+\begin{proof}
+Choose $M=\ceil{C(1+\log H)}$ with $C$ sufficiently large in terms of
+$b,D$. For every $2\le s'\le bD$, the right side of \eqref{eq:contract}
+on $s'$ slots times the norm bound for the entries is less than $c_D$.
+The row estimate applies to vectors over $G$ by the triangle inequality
+and rational homogeneity, since the matrix entries are rational.
+Thus after $M$ disjoint connected strings in backward order all entries
+are equal. All earlier vectors are then unchanged.
+
+For a precise induction define $K_1=0$ and
+$K_j=M+(M+1)jK_{j-1}$ for $j\ge2$. We claim that $K_s$ bounds the
+number of changes. Remove a shortest positive connected suffix, and
+continue from the right until $M$ suffixes are removed or none is
+available. Each suffix with its first step deleted is disconnected
+or empty. A disconnected interval splits into at most $s$ systems
+on fewer slots, inheriting the norm and separation bounds. By induction
+each contributes at most $K_{s-1}$ changes. Charge one step for each
+deleted first step and allow one more disconnected interval for the
+remainder. If $M$ suffixes were removed the remainder has no changes.
+This gives $K_s$, which is at most $(2s(M+1))^s$ by induction.
+\end{proof}
+
+\begin{lemma}[The first correction]\label{lem:J}
+Over the admissible representations the sum
+\begin{equation}\label{eq:J}
+                  J=\sum_{t<l}\ \sum_{i:\,\omega_{ti}=1}
+                                      \lambda_{ti}^{-1}
+\end{equation}
+takes at most $X^{o(1)}$ values, uniformly for the fixed parameters
+$b,D,A$.
+\end{lemma}
+
+\begin{proof}
+Record the position and source partition of every changing step.
+A partition can be specified by the least slot of each slot's block.
+With $K_s$ as above there are at most $(1+ls^s)^{K_s}$ records, using
+empty entries to pad shorter lists. The final vector and this record
+determine the entire sequence by \eqref{eq:heightmean}, since at
+unrecorded positions the vector remains unchanged. Thus at most
+$s(K_s+1)$ distinct classes occur for a fixed record.
+
+Only simple poles occur in \eqref{eq:J}. For these the class is
+$[\lambda_{ti}]$ itself. Each class allows at most $N_D$ actual
+coefficients by \cref{lem:height}. It suffices to give the multiplicity
+of each possible coefficient, an integer between zero and $bl$.
+The resulting bound is
+\[
+             (1+ls^s)^{K_s}(bl+1)^{s(K_s+1)N_D}.
+\]
+Its logarithm is $O_{b,D,A}((1+\log H)^{bD+1})=o(H)$.
+In particular no ordering of roots of unity along the word has to be
+counted.
+\end{proof}
+
+\subsection{Determination by two coefficients}
+\begin{lemma}[Rigidity]\label{lem:jet}
+Suppose two affine identifications of $C_+$ with $C_-$ send $v$ to
+the same place of $C_-$. If the pullbacks of a local parameter there
+agree through the quadratic term in $z$, the two maps coincide.
+\end{lemma}
+
+\begin{proof}
+Composing one map with the inverse of the other gives an affine
+automorphism of $C_+$ fixing $v$. On series its pullback acts by a
+substitution $z\mapsto z+O(z^3)$, since the two substitutions have
+invertible linear parts and equal quadratic terms. This description
+holds on the function field by expanding in the chosen parameters to
+each finite order.
+
+Suppose the first nonzero difference from $z$ is $c z^k$, $k\ge3$.
+Write $\Delta$ for pullback minus identity. For a series of nonzero
+order $m$ with leading coefficient $a$, binomial expansion gives
+$\Delta$ of that series order $m+k-1$ with coefficient $amc$.
+This also holds for negative $m$, by expansion of reciprocal units.
+There is a nonzero element of $\C[C_+]$ of order not divisible by
+$k-1$. Otherwise all fractions would have orders divisible by $k-1$,
+contrary to normalization. Iterating $\Delta$ on this element gives
+strictly increasing orders, none zero, hence linearly independent
+elements. But restrictions of polynomials of any fixed bounded degree
+form a finite-dimensional space preserved by $\Delta$, since the map
+is affine. Taking the degree of a representative of our element gives
+a contradiction. The substitution is the identity, hence so is the
+pullback on the field. The affine span hypothesis gives equality on
+the ambient spaces.
+\end{proof}
+
+\begin{proof}[Proof of \cref{prop:maps}]
+Multiplying \eqref{eq:transfer} at each date and telescoping gives
+\begin{equation}\label{eq:jet}
+ \frac{A_+}{A_-\circ\phi}
+   =\prod_{t<l}\prod_i
+          \bigl(1+P_{ti}^{-1}+\cdots+P_{ti}^{-e_{ti}}\bigr)
+   =1+Jz+O(z^2).
+\end{equation}
+Only a simple pole can contribute a linear term. The image of $v$
+is a pole of the first function in the fixed initial list, so has
+at most $D$ possibilities. At each possible image place fix a
+uniformizer $u$. The pole orders of both products at the corresponding
+places are $s$ by \eqref{eq:lead}. Write
+\[
+   A_-=a u^{-s}(1+r u+O(u^2)),\qquad
+   u\circ\phi=c z(1+h z+O(z^2)),\qquad ac\ne0 .
+\]
+By \eqref{eq:jet} the leading coefficient of $A_+$ is $ac^{-s}$,
+so there are at most $s$ choices for $c$. Its next coefficient
+divided by its leading coefficient is $rc-sh+J$. This determines
+$h$ once $c$ and $J$ are known. By \cref{lem:jet} each record gives
+at most one map. Multiplying the bound of \cref{lem:J} by $Ds\le bD^2$
+proves the proposition.
+\end{proof}
