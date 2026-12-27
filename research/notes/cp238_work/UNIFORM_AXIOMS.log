@@ -1,4 +1,0 @@
-'Research410.CP238.unlabelled_word_count_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Research410.CP238.window' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Research410.CP238.uniformSuperpolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
-'Audit238.uniformSuperpolynomial' depends on axioms: [propext, Classical.choice, Quot.sound]

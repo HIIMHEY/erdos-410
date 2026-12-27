@@ -1,0 +1,239 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Uniform Superpolynomial Growth of the Iterated Sum-of-Divisors Function (Erdős #410 Partial Result)"
+  description: >-
+    Formal proof in Lean 4 of a uniform superpolynomial lower bound for iterates
+    of the inclusive sum-of-divisors function σ(n) = ∑_{d ∣ n} d
+    (ArithmeticFunction.sigma 1): for every natural number d, there exists a
+    cutoff N depending only on d such that T^d < σ^[T](n) for all T ≥ N and
+    every integer n > 1. The proof bounds the length of any orbit segment below
+    X^b whose prime factors all exceed X by X^{o(1)} for each fixed b ≥ 2, using
+    prime-power transfer encodings, backward logarithmic Taylor rank bounds,
+    algebraic-curve degree and pole-order filtrations, Weil-height averaging on
+    leading Laurent coefficients, and real-locus recovery. This is a partial
+    result toward Erdős Problem #410; the original conjecture asking whether
+    (σ^[T](n))^(1/T) → +∞ for each fixed n > 1 remains open.
+  authors:
+    - "Gabriel Chan"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Gabriel Chan"
+
+classification:
+  arxiv:
+    - "math.NT"
+  msc2020:
+    - "11N56"
+    - "11A25"
+    - "11G50"
+
+sources:
+  - title: "Uniform superpolynomial growth of the iterated sum of divisors (CP238 proof and accompanying preprint)"
+    authors:
+      - "Gabriel Chan"
+    type: "original-proof"
+    location: "Erdos410_Uniform_Superpolynomial_Growth.pdf"
+    relationship: "other"
+    note: >-
+      First presentation of this proof and formalization, originally developed
+      and verified in Lean 4.33.1 in HIIMHEY/erdos-410 (commits d0a38c2 and
+      f52e590) and migrated here to Lean 4.37.1 with the Lean module system.
+      The accompanying preprint Erdos410_Uniform_Superpolynomial_Growth.pdf
+      (LaTeX sources in paper/cp238/) gives a self-contained mathematical
+      exposition and a 95-entry correspondence table. Novelty beyond our
+      literature survey is not asserted; whether an equivalent uniform
+      superpolynomial bound has appeared elsewhere in the literature is not
+      definitively established.
+  - title: "Old and New Problems and Results in Combinatorial Number Theory"
+    authors:
+      - "Paul Erdős"
+      - "Ronald L. Graham"
+    type: "book"
+    location: "Monographies de L'Enseignement Mathématique, vol. 28, Université de Genève, 1980, p. 81"
+    relationship: "background"
+    note: >-
+      Poses the root-divergence question for iterates of the inclusive
+      sum-of-divisors function (Erdős Problem #410), which remains open.
+  - title: "On the normal behavior of the iterates of some arithmetic functions"
+    authors:
+      - "Paul Erdős"
+      - "Andrew Granville"
+      - "Carl Pomerance"
+      - "Claudia Spiro"
+    contributors:
+      - name: "Bruce C. Berndt"
+        role: "editor"
+      - name: "Harold G. Diamond"
+        role: "editor"
+      - name: "Heini Halberstam"
+        role: "editor"
+      - name: "Adolf Hildebrand"
+        role: "editor"
+    type: "paper"
+    location: "Analytic Number Theory, Birkhäuser, Boston, 1990, pp. 165–204 (statement (iii) on p. 169)"
+    relationship: "background"
+    note: >-
+      Explicitly formulates the open problem lim_{T → ∞} (σ^[T](n))^(1/T) = +∞
+      for every fixed integer n > 1. Our proved theorem gives a weaker uniform
+      superpolynomial bound and does not resolve statement (iii).
+  - title: "Erdős Problems, Problem #410"
+    authors:
+      - "Thomas F. Bloom"
+    type: "other"
+    location: "https://www.erdosproblems.com/410"
+    relationship: "background"
+    note: "Catalogue entry tracking Erdős Problem #410 (status: open)."
+  - title: "A Banach space determined by the Weil height"
+    authors:
+      - "Daniel Allcock"
+      - "Jeffrey D. Vaaler"
+    id: "arXiv:0808.1038"
+    type: "paper"
+    location: "https://arxiv.org/abs/0808.1038"
+    relationship: "background"
+    note: >-
+      Background reference for the norm interpretation of the absolute
+      logarithmic Weil height on Q̄^× / μ_∞ used in Erdos410.CP238Heights.
+  - title: "The Stacks Project (Tags 00K1, 00L0, 00OO, 09E8)"
+    authors:
+      - "The Stacks Project Authors"
+    type: "other"
+    location: "https://stacks.math.columbia.edu"
+    relationship: "background"
+    note: >-
+      Background references for graded modules, Hilbert polynomials, prime
+      filtrations, dimension, and extensions of discrete valuation rings
+      formalized directly in Erdos410.CP238AlgGeom and Erdos410.CP238Poles.
+
+related_formalizations:
+  - id: "https://github.com/HIIMHEY/erdos-410/tree/f52e590c93dc0b9f872f735d4464e294172c418c"
+    relationship: "adapts"
+    note: >-
+      Original Lean 4.33.1 formalization (50 CP238 modules, archived at commits
+      d0a38c2 and f52e590 on main), where Comparator accepted
+      Audit238.uniformSuperpolynomial and commit f52e590 received an independent
+      VERIFIED verdict at https://erdosproblemaday.com/submission/65zi9k. This
+      palomar-submission branch migrates those 50 modules to Lean 4.37.1 and
+      Lean's module system with a mathematically identical theorem statement.
+  - id: "https://github.com/google-deepmind/formal-conjectures/blob/4cd9f908559b43f5c381bd90efdee87d94377ad2/FormalConjectures/ErdosProblems/410.lean"
+    relationship: "other"
+    note: >-
+      Upstream formal statement of the full (still open) Erdős Problem #410
+      root-limit conjecture using the same Mathlib iterate (sigma 1)^[k] n.
+  - id: "https://github.com/jarredbarber/erdos-410-v2/tree/8fab6edfffd97660ac83e74779cf4060a16d9885"
+    relationship: "independent"
+    note: >-
+      Earlier public Lean exploration of Erdős #410 (leaves the main conjecture
+      admitted with sorry and records separate informal notes and an axiomatic
+      smooth-escape helper).
+
+status:
+  scope: >-
+    Proves unconditionally that for every d : ℕ there exists N : ℕ such that
+    T ^ d < (ArithmeticFunction.sigma 1)^[T] n for all T ≥ N and all n > 1.
+    This is a uniform superpolynomial lower bound, strictly weaker than
+    exponential growth and strictly weaker than Erdős Problem #410, which asks
+    whether ((sigma 1)^[T] n : ℝ)^(1 / T) → +∞ for each fixed n > 1. Erdős
+    Problem #410 itself remains open; the proof's fixed height exponent b gives
+    no uniformity as b grows with X and does not yield even a fixed exponential
+    lower bound C^T (C > 1).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "GPT-6.3 Astra"
+      framework: "ChatGPT"
+      tool_setup: "Mathematical proof architecture, lemma decomposition, and prose manuscript drafting"
+      prompting_notes: "Designed the CP238 rough-segment reduction, pole-order filtration, height averaging, and rank/width inductions."
+    - method: "agent"
+      models:
+        - "Gemini 4 Neon"
+      framework: "Antigravity"
+      tool_setup: "Lean 4 / Mathlib formalization, module-system migration to Lean 4.37.1, proofreading, and Palomar packaging"
+      prompting_notes: >-
+        Formalized the 50 CP238* Lean modules (including replacing a general
+        Milnor Betti bound with a direct 1D discriminant and intermediate-value
+        proof in CP238RealCurve.lean) and migrated the complete proof to Lean
+        4.37.1 and the Lean module system.
+    - method: "agent"
+      models:
+        - "Codex"
+      framework: "Codex CLI"
+      tool_setup: "Independent read-only verification audit on the original Lean 4.33.1 archive"
+      prompting_notes: >-
+        Performed disk-to-log SHA-256 verification, fresh axiom checks, and
+        anti-cheating loophole scans (FINAL_VERIFICATION_AUDIT.md and
+        LOOPHOLE_SCAN.tsv on main).
+  notes: >-
+    Gabriel Chan (a computer science undergraduate) directed the overall
+    research strategy and pivot to uniform superpolynomial growth, enforced
+    anti-specification-gaming and verification protocols, ran the isolated
+    Bubblewrap Comparator verification locally to completion, verified statement
+    fidelity against ArithmeticFunction.sigma 1 and
+    FormalConjectures/ErdosProblems/410.lean, and maintained write-locked
+    checksummed archives. Human review covered statement fidelity, scope, and
+    mechanical verification workflow; the detailed mathematical proof was
+    developed and formalized with substantial AI assistance and has not
+    undergone traditional human mathematical peer review.
+
+fidelity:
+  divergences: >-
+    No divergence from the advertised uniform superpolynomial theorem
+    (Theorem 1.1 in Erdos410_Uniform_Superpolynomial_Growth.pdf). Compared to
+    Erdős Problem #410 (Erdős–Graham 1980, p. 81; Erdős–Granville–Pomerance–Spiro
+    1990, p. 169, (iii)), this result is a strictly weaker partial bound
+    (uniform superpolynomial growth rather than divergence of T-th roots). In
+    the internal proof, Section 5 of the preprint writes discrete valuations
+    additively whereas Erdos410.CP238CurveDef uses Mathlib's multiplicative
+    valuation convention WithZero (Multiplicative ℤ), giving identical pole
+    orders. The Lean proof in Erdos410.CP238RealCurve uses a direct 1D
+    discriminant and intermediate-value connected cover of the real locus
+    matching Section 10 of the preprint.
+
+review:
+  status: "external-automated-check"
+  reviewers:
+    - "Gabriel Chan (author/maintainer statement-fidelity and local Comparator audit)"
+    - "Erdős Problem a Day (Patrick White with Claude, external verification of commit f52e590)"
+  notes: >-
+    The original Lean 4.33.1 proof (commit d0a38c2 / f52e590 on main) passed an
+    isolated Bubblewrap Comparator run (SEAL 0, accepted: true, exit 0) and
+    received an independent VERIFIED verdict at
+    https://erdosproblemaday.com/submission/65zi9k (reviewed by Patrick White
+    with Claude — explicitly noted there as a verification of what was checked,
+    not mathematical peer review or community acceptance). The migrated Lean
+    4.37.1 module-system branch has been rebuilt from a clean checkout and
+    rechecked with Lean 4.37.1's lake comparator (including Lean's default
+    kernel, con-ron, and NanoDa). No traditional human mathematical peer review
+    has been performed.
+
+alignment:
+  namespace: "Erdos410"
+  statements:
+    - source: "Theorem 1.1 (Erdos410_Uniform_Superpolynomial_Growth.pdf)"
+      lean: "Erdos410.uniformSuperpolynomial"
+      module: "Challenge"
+      status: "proved"
+      note: >-
+        Exact statement match: ∀ d : ℕ, ∃ N : ℕ, ∀ T : ℕ, N ≤ T → ∀ n : ℕ,
+        1 < n → T ^ d < (ArithmeticFunction.sigma 1)^[T] n. Uses standard
+        Mathlib ArithmeticFunction.sigma 1 (inclusive sum of positive divisors)
+        and Nat.iterate. Quantifier order places N before both T and n, giving
+        uniformity over all seeds n > 1. Mathematically identical to
+        Audit238.uniformSuperpolynomial and
+        Research410.CP238.uniformSuperpolynomial on main (commit f52e590).
+
+acknowledgements: >-
+  Lean 4, Mathlib, Lean Comparator, con-ron, NanoDa, Google DeepMind's
+  Formal Conjectures repository (for the reference formalization of Erdős #410),
+  Thomas F. Bloom's Erdős Problems catalogue, and Patrick White (Erdős Problem a
+  Day) for external verification of commit f52e590.
