@@ -1,0 +1,147 @@
+{
+  "primitive_galois_decomposition": {
+    "3": {
+      "squarefree": true,
+      "n_d": 1,
+      "n_d_minus": 1,
+      "n_d_plus": 0,
+      "gram_det_odd": 0.75,
+      "gram_det_even": null
+    },
+    "5": {
+      "squarefree": true,
+      "n_d": 2,
+      "n_d_minus": 2,
+      "n_d_plus": 1,
+      "gram_det_odd": 1.5625,
+      "gram_det_even": 10.0
+    },
+    "7": {
+      "squarefree": true,
+      "n_d": 3,
+      "n_d_minus": 3,
+      "n_d_plus": 2,
+      "gram_det_odd": 5.359375,
+      "gram_det_even": 147.0
+    },
+    "9": {
+      "squarefree": false,
+      "n_d": 3,
+      "n_d_minus": 2,
+      "n_d_plus": 2,
+      "gram_det_odd": 15.1875,
+      "gram_det_even": 243.0
+    },
+    "11": {
+      "squarefree": true,
+      "n_d": 5,
+      "n_d_minus": 5,
+      "n_d_plus": 4,
+      "gram_det_odd": 157.2763671875,
+      "gram_det_even": 73205.0
+    },
+    "13": {
+      "squarefree": true,
+      "n_d": 6,
+      "n_d_minus": 6,
+      "n_d_plus": 5,
+      "gram_det_odd": 1178.420166015625,
+      "gram_det_even": 2227758.0
+    },
+    "15": {
+      "squarefree": true,
+      "n_d": 4,
+      "n_d_minus": 4,
+      "n_d_plus": 3,
+      "gram_det_odd": 4.39453125,
+      "gram_det_even": 4500.0
+    },
+    "21": {
+      "squarefree": true,
+      "n_d": 6,
+      "n_d_minus": 6,
+      "n_d_plus": 5,
+      "gram_det_odd": 110.788330078125,
+      "gram_det_even": 2722734.0
+    },
+    "25": {
+      "squarefree": false,
+      "n_d": 10,
+      "n_d_minus": 8,
+      "n_d_plus": 8,
+      "gram_det_odd": 58207660.91346741,
+      "gram_det_even": 3814697265625.0
+    },
+    "27": {
+      "squarefree": false,
+      "n_d": 9,
+      "n_d_minus": 6,
+      "n_d_plus": 6,
+      "gram_det_odd": 2553797.168701172,
+      "gram_det_even": 10460353203.0
+    },
+    "45": {
+      "squarefree": false,
+      "n_d": 12,
+      "n_d_minus": 8,
+      "n_d_plus": 8,
+      "gram_det_odd": 831314182.5199127,
+      "gram_det_even": 54481006265625.0
+    }
+  },
+  "unicyclic_isolation": {
+    "5": {
+      "n_l": 2,
+      "even_cycle_nonsing_count": 2,
+      "odd_cycle_nonsing_count": 1,
+      "even_cycle_det_S_always_2": true,
+      "even_cycle_2Sinv_integral": true,
+      "odd_cycle_2Sinv_integral": true
+    },
+    "7": {
+      "n_l": 3,
+      "even_cycle_nonsing_count": 2,
+      "odd_cycle_nonsing_count": 3,
+      "even_cycle_det_S_always_2": true,
+      "even_cycle_2Sinv_integral": true,
+      "odd_cycle_2Sinv_integral": true
+    },
+    "11": {
+      "n_l": 5,
+      "even_cycle_nonsing_count": 4,
+      "odd_cycle_nonsing_count": 5,
+      "even_cycle_det_S_always_2": true,
+      "even_cycle_2Sinv_integral": true,
+      "odd_cycle_2Sinv_integral": true
+    },
+    "13": {
+      "n_l": 6,
+      "even_cycle_nonsing_count": 4,
+      "odd_cycle_nonsing_count": 3,
+      "even_cycle_det_S_always_2": true,
+      "even_cycle_2Sinv_integral": true,
+      "odd_cycle_2Sinv_integral": true
+    },
+    "17": {
+      "n_l": 8,
+      "even_cycle_nonsing_count": 8,
+      "odd_cycle_nonsing_count": 1,
+      "even_cycle_det_S_always_2": true,
+      "even_cycle_2Sinv_integral": true,
+      "odd_cycle_2Sinv_integral": true
+    }
+  },
+  "phi5_tree_exclusions": {
+    "K15_max_gap_limit": 0.25,
+    "K15_exclusion_margin_factor": 8.0,
+    "S22_total_leaf_orbits": 16,
+    "S22_1111_classification": {
+      "deg3_ufd": 1,
+      "z3_sign_definite": 10,
+      "z3_product_eq": 1,
+      "forces_X0_eq_X0p": 2,
+      "forces_X3X4_lt_2sum": 2
+    },
+    "Z_zeta5_unit_isolation_gap": 0.6180339887498949
+  }
+}

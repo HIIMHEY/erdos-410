@@ -1,0 +1,44 @@
+{
+  "python": "3.12.13 (main, Jun  2 2026, 22:47:20) [MSC v.1944 64 bit (AMD64)]",
+  "mod30": {
+    "B4": 19,
+    "B21": 7,
+    "B22": 7,
+    "P": 11,
+    "Q": 11,
+    "verified": true
+  },
+  "prime_powers_2_3_5": {
+    "mod8_exact_uniform_cover": true,
+    "mod16_subgroup_closure": true,
+    "all_powers_of_2_exact_uniform": true,
+    "all_powers_of_3_exact_uniform": true,
+    "all_powers_of_5_exact_uniform": true
+  },
+  "odd_primes": {
+    "primes_checked_up_to": 500,
+    "count": 92,
+    "all_passed": true
+  },
+  "m5_structure": {
+    "total_slots": 320,
+    "A": 12,
+    "B": 8,
+    "W": "24",
+    "U": 4,
+    "L": "80",
+    "q5_ratio": "3/16",
+    "ev_quart_top3": [
+      1.0,
+      0.586452,
+      0.420162
+    ],
+    "ev_quad_top3": [
+      1.0,
+      0.862318,
+      0.659349
+    ],
+    "bipartite_second_singular_quart": 0.765802,
+    "bipartite_second_singular_quad": 0.928611
+  }
+}

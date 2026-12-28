@@ -1,0 +1,58 @@
+'Audit239.mod3ParityAndQ6' depends on axioms: [propext, Classical.choice, Quot.sound]
+Audit239.mod3ParityAndQ6 :
+  (∀ (p : ℕ),
+      Nat.Prime p →
+        p % 3 = 1 →
+          (sigma 1) (p ^ 4) % 3 = 2 ∧
+            (∑ q ∈ ((sigma 1) (p ^ 4)).primeFactors with q % 3 = 2, ((sigma 1) (p ^ 4)).factorization q) % 2 = 1) ∧
+    (∀ (p q : ℕ),
+        Nat.Prime p →
+          Nat.Prime q → q ∣ (sigma 1) (p ^ 4) → ¬5 ∣ (sigma 1) (p ^ 4) → q % 5 = 1 ∧ 5 ∣ (sigma 1) (q ^ 4)) ∧
+      (∀ (k : ℕ) (u d : ℝ), k % 2 = 1 → 0 ≤ d → ↑k ≤ u → 4 ≤ u + 4 * d → ↑k + 5 ≤ 2 * u + 8 * d) ∧
+        (∀ (K lam : ℝ), 0 ≤ K → K / 2 ≤ lam → 2 * max (K - lam) 0 - K ≤ 0) ∧
+          (∀ (f : ℕ) (K lam sig : ℝ),
+              6 ≤ f →
+                0 ≤ K →
+                  0 < sig →
+                    sig ≤ 1 →
+                      sig * K ≤ lam →
+                        ↑f * max (K - lam) 0 ≤ (1 - sig) / sig * (↑f * lam - 6 * K) + 6 / sig * max (K - lam) 0) ∧
+            ∀
+              (c2 c41 c42 c61 c62 x2 x41 x42 x61 x62 r41 r61 sh61 f241 f261 f422 f612 f6141 f6142 f622 f6241 f6242 s412
+                s422 s612 s622 γ ε : ℝ),
+              0 ≤ c2 →
+                0 ≤ c41 →
+                  0 ≤ c42 →
+                    0 ≤ c61 →
+                      0 ≤ c62 →
+                        0 ≤ f6141 →
+                          0 ≤ f6241 →
+                            0 ≤ γ →
+                              γ ≤ 1 →
+                                0 ≤ ε →
+                                  x2 + x41 + x42 + x61 + x62 ≤ 1 + ε →
+                                    4 * c41 ≤ x41 + ε →
+                                      4 * c42 ≤ x42 + ε →
+                                        6 * c61 ≤ x61 + ε →
+                                          6 * c62 ≤ x62 + ε →
+                                            f241 + f261 ≤ x2 + ε →
+                                              x41 ≤ f241 + f6141 + f6241 + ε →
+                                                x42 ≤ f6142 + f6242 + ε →
+                                                  f422 ≤ x42 + ε →
+                                                    f612 + f6141 + f6142 ≤ x61 + ε →
+                                                      f622 + f6241 + f6242 ≤ x62 + ε →
+                                                        r41 ≤ c41 →
+                                                          r61 ≤ c61 →
+                                                            r61 ≤ f261 + ε →
+                                                              3 * c2 ≤ r41 + r61 + x2 + sh61 + ε →
+                                                                sh61 ≤ γ * (x61 - 6 * c61 + ε) + ε →
+                                                                  sh61 ≤ γ * (f261 - r61 + ε) + ε →
+                                                                    2 * c2 ≤ s412 + s422 + s612 + s622 + ε →
+                                                                      s422 ≤ f422 + ε →
+                                                                        s612 ≤ f612 + ε →
+                                                                          s622 ≤ f622 + ε →
+                                                                            s412 + 5 * c41 ≤ 2 * x41 + ε →
+                                                                              c2 + c41 + c42 + c61 + c62 ≤
+                                                                                39 / 119 + 373 / 119 * ε
+
+EXIT_CODE=0

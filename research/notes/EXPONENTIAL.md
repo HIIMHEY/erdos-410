@@ -1,0 +1,41 @@
+# Research toward exponential growth for Erdős Problem #410
+
+Let $a_0=n>1$, $a_{t+1}=\sigma(a_t)$, and $L_t=\log a_t$, where $\sigma$ includes all positive divisors. The next goal is $\liminf_{T\to\infty}L_T/T>0$ for every fixed seed. The full problem asks for $L_T/T\to\infty$. Both remain open in this project. [Problem statement](https://www.erdosproblems.com/410)
+
+Cp238 proves that $a_T>T^d$ eventually for every fixed $d$, with a cutoff that works for all seeds. Its paper and protected Lean Comparator receipt are available from the [repository README](../../README.md). The later research starts at [cp239's reduction to logarithmic height bands](cp239_draft/RESIDENCE.md). A hypothetical zero lower growth rate gives bands $[H,2H)$ occupied for $N$ dates with $N/H\to\infty$. Ruling out those long stays would prove exponential growth.
+
+## Research directions
+
+| Route | What is established and what remains |
+| --- | --- |
+| Joint cyclotomic constraints across dates | The first route to investigate combines cp255's split relations with cp274's conjugate ratio laws in clean $\{2,4\}$ segments. The open step is to show that useful constraints survive the maps that transport them to a common date. Single date rank can disappear or align across dates. [Split relations](cp255/SPLIT_RANK.md) · [Exact ratio laws](cp274/TEMPLATE_FREE_MECHANISMS.md) · [Audit and scope](cp275/AUDIT_CP273_274.md) |
+| Entropy and backward weights | Cp274's paper bounds allow weights with no positive lower bound and apply without a bound on width. An arithmetic argument is still needed to turn consistency of the edge distributions into a cost on an actual orbit. [Entropy estimate](cp274/TEMPLATE_FREE_MECHANISMS.md) |
+| Dispersion in a bounded prime range | Cp269 gives $N\ll 1+L_N$, with an absolute implied constant, for actual $\{2,4\}$ segments with primes in $[P,P^{8/5}]$ for sufficiently large $P$. Cp270 supplies stopping estimates with their own hypotheses. The challenge is a residence bound across scales. Small increases in the admissible span leave that challenge open. [Dispersion](cp269/TWO_STEP.md) · [Stopping](cp270/EXTREME_WEIGHTS.md) · [Control model](cp270/CONTROL.md) |
+| Unbounded exponents and diffuse mass | A large exponent can account for much of the logarithmic height even when its base prime is on a small scale. The atomic argument has hypotheses on such terms, and the completely diffuse case remains open. [Atomic analysis](cp265/UNBOUNDED_WIDTH_ATOMIC_COLLAPSE.md) · [Audit](cp268/AUDIT_264_265.md) |
+| Fixed sign tables and covers | These supply tests and counterexamples for the other approaches. Cp273's mod 5 example gives three inactive returns in four where its claim allows one. Rank in a tested two sheet case also drops when only the active returns are used. Extending a table census has low priority for unrestricted orbits. [Theorem and census](cp273/CP256_EXHAUSTION.md) · [Audit](cp275/AUDIT_CP273_274.md) |
+
+## Paper audits and computation
+
+The research ideas and proof drafts were generated with AI assistance. Separate runs using different models, including Gemini and OpenAI models, independently reviewed selected paper arguments. These audits and finite computations can miss errors. The original notes retain their status descriptions from the time of writing. Later audits give corrected scopes and record failures. Computations on a symbolic transfer system test that system's assumptions. Realization by an integer orbit requires a separate argument.
+
+- [cp239 audit and limits](cp239_draft/AUDIT_239_GEMINI.md)
+- [cp240–cp244 audit](cp245/AUDIT_CP240_244.md) and [cp246–cp250 audit](cp251/AUDIT_CP246_250.md)
+- [cp259–cp260 audit](cp261/AUDIT_CP259_260.md), [cp262–cp267 verdict](cp268/VERDICT.md), and [cp269–cp271 audit](cp272/AUDIT_CP269_271.md)
+- [cp273–cp274 audit](cp275/AUDIT_CP273_274.md), [independent replay](../experiments/cp275_audit/REPLAY.json), and [exact checks](../experiments/cp275_audit/CHECKS.json)
+
+The notes and experiment folders follow checkpoint numbering. Cp239's historical folder is `cp239_draft`. Some earlier notes are included to supply mathematical dependencies. References to material retained locally are marked in the public copies. The public replay receipts replace workstation home paths with a checkout placeholder while retaining the recorded computational results and source digests. Scripts that call the original workbench or protected judge require that environment.
+
+## Formal record
+
+Besides cp238, the six cp239 auxiliary statements below have protected Comparator acceptance. The `.lean.in` files are the challenge templates. The proof and receipt alongside each template identify what was accepted.
+
+| Accepted declaration | Lean proof | Frozen template | Comparator log |
+| --- | --- | --- | --- |
+| `Audit239.largerReceiverAndQ5` | [Proof](cp239_draft/LargerReceiverQ5.lean) | [Challenge](cp239_draft/LargerReceiverQ5.lean.in) | [Receipt](cp239_draft/LARGER_RECEIVER_Q5_COMPARATOR.log) |
+| `Audit239.localComponentTransversalBound` | [Proof](cp239_draft/LocalComponentTransversal.lean) | [Challenge](cp239_draft/LocalComponentTransversal.lean.in) | [Receipt](cp239_draft/LOCAL_COMPONENT_TRANSVERSAL_COMPARATOR.log) |
+| `Audit239.resetContraction` | [Proof](cp239_draft/ResetContraction.lean) | [Challenge](cp239_draft/ResetContraction.lean.in) | [Receipt](cp239_draft/RESET_CONTRACTION_COMPARATOR.log) |
+| `Audit239.subsetCollisionBound` | [Proof](cp239_draft/SubsetCollision.lean) | [Challenge](cp239_draft/SubsetCollision.lean.in) | [Receipt](cp239_draft/SUBSET_COLLISION_COMPARATOR.log) |
+| `Audit239.tensorSquareContraction` | [Proof](cp239_draft/TensorSquare.lean) | [Challenge](cp239_draft/TensorSquare.lean.in) | [Receipt](cp239_draft/TENSOR_SQUARE_COMPARATOR.log) |
+| `Audit239.transversalBound` | [Proof](cp239_draft/Transversal.lean) | [Challenge](cp239_draft/Transversal.lean.in) | [Receipt](cp239_draft/TRANSVERSAL_COMPARATOR.log) |
+
+The separate [Q6 log](cp239_draft/MOD3_PARITY_Q6_STRICT_2.log) records local Lean exit 0. The [Z2 Part C log](cp239_draft/Z2_PART_C_STOPPING_STRICT_2.log) records local Lean exit 1. These two have local outcomes only in the available receipts. The full [formal inventory](../experiments/cp275_audit/INVENTORY.json) lists the source and receipt hashes.

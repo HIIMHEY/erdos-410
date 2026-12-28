@@ -1,0 +1,30 @@
+{
+  "infinite_atom_conservation": {
+    "mu_conserved": 0.3333333333333333,
+    "diffuse_mass": 0.6666666666666666,
+    "row1_infinite_outdegree_tail_leaks": {
+      "5": 0.005208333333333333,
+      "10": 0.00016276041666666666,
+      "20": 1.5894571940104166e-07,
+      "40": 1.5158245029548803e-13
+    }
+  },
+  "torus_free_galois_collapse": {
+    "5": {
+      "n_d": 2,
+      "class_size": 4,
+      "det_C_CT": 4.712462006175748,
+      "expected_rank": 2,
+      "irrational_2label_blocked": true,
+      "rational_2label_exact_zero": true
+    },
+    "7": {
+      "n_d": 3,
+      "class_size": 4,
+      "det_C_CT": 28.07087172955638,
+      "expected_rank": 3,
+      "irrational_2label_blocked": true,
+      "rational_2label_exact_zero": true
+    }
+  }
+}

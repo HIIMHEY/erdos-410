@@ -1,0 +1,68 @@
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Positivity
+
+open ArithmeticFunction
+namespace Audit239
+
+/-- Independent frozen statement for the restricted-family local-component transversal theorem
+of COMPONENTS.md §5. Uses only standard Mathlib primitives and no custom definitions. -/
+theorem localComponentTransversalBound (X b L R K : ℕ) (hX : 2 ≤ X) (P : Finset ℕ)
+    (hit : ∀ m : ℕ, 1 < m → (sigma 1)^[L] m ≤ X ^ b →
+      (∀ i ≤ L, ∀ p : ℕ, p.Prime → p ∣ (sigma 1)^[i] m → X < p) →
+      (∀ j : ℕ, j + R ≤ L →
+        ∃ Reps : Finset (ℕ × ℕ), Reps.card ≤ K ∧
+          ∀ t ≤ R, ∀ p : ℕ, p.Prime → p ∣ (sigma 1)^[t] ((sigma 1)^[j] m) →
+            ∃ u ∈ Reps,
+              Relation.ReflTransGen
+                (fun x y : ℕ × ℕ =>
+                  (x.1 < R ∧ y.1 = x.1 + 1 ∧ x.2.Prime ∧ y.2.Prime ∧
+                    x.2 ∣ (sigma 1)^[x.1] ((sigma 1)^[j] m) ∧
+                    y.2 ∣ (sigma 1)^[y.1] ((sigma 1)^[j] m) ∧
+                    y.2 ∣ sigma 1 (x.2 ^ (((sigma 1)^[x.1] ((sigma 1)^[j] m)).factorization x.2))) ∨
+                  (y.1 < R ∧ x.1 = y.1 + 1 ∧ y.2.Prime ∧ x.2.Prime ∧
+                    y.2 ∣ (sigma 1)^[y.1] ((sigma 1)^[j] m) ∧
+                    x.2 ∣ (sigma 1)^[x.1] ((sigma 1)^[j] m) ∧
+                    x.2 ∣ sigma 1 (y.2 ^ (((sigma 1)^[y.1] ((sigma 1)^[j] m)).factorization y.2))))
+                u (t, p)) →
+      ∃ i ≤ L, ∃ p ∈ P, p.Prime ∧ p ∣ (sigma 1)^[i] m) :
+    (∃ E : Finset ℕ, E.card ≤ (1 + (L + 1) * (P.card + b)) ^ b ∧
+      ∀ m : ℕ, 1 < m → (sigma 1)^[b * L] m ≤ X ^ b →
+      (∀ i ≤ b * L, ∀ p : ℕ, p.Prime → p ∣ (sigma 1)^[i] m → X < p) →
+      (∀ j : ℕ, j + R ≤ b * L →
+        ∃ Reps : Finset (ℕ × ℕ), Reps.card ≤ K ∧
+          ∀ t ≤ R, ∀ p : ℕ, p.Prime → p ∣ (sigma 1)^[t] ((sigma 1)^[j] m) →
+            ∃ u ∈ Reps,
+              Relation.ReflTransGen
+                (fun x y : ℕ × ℕ =>
+                  (x.1 < R ∧ y.1 = x.1 + 1 ∧ x.2.Prime ∧ y.2.Prime ∧
+                    x.2 ∣ (sigma 1)^[x.1] ((sigma 1)^[j] m) ∧
+                    y.2 ∣ (sigma 1)^[y.1] ((sigma 1)^[j] m) ∧
+                    y.2 ∣ sigma 1 (x.2 ^ (((sigma 1)^[x.1] ((sigma 1)^[j] m)).factorization x.2))) ∨
+                  (y.1 < R ∧ x.1 = y.1 + 1 ∧ y.2.Prime ∧ x.2.Prime ∧
+                    y.2 ∣ (sigma 1)^[y.1] ((sigma 1)^[j] m) ∧
+                    x.2 ∣ (sigma 1)^[x.1] ((sigma 1)^[j] m) ∧
+                    x.2 ∣ sigma 1 (y.2 ^ (((sigma 1)^[y.1] ((sigma 1)^[j] m)).factorization y.2))))
+                u (t, p)) →
+      (sigma 1)^[b * L] m ∈ E) ∧
+    (∀ T n : ℕ, 1 < n → (sigma 1)^[T] n ≤ X ^ b →
+      (∀ i ≤ T, ∀ p : ℕ, p.Prime → p ∣ (sigma 1)^[i] n → X < p) →
+      (∀ j : ℕ, j + R ≤ T →
+        ∃ Reps : Finset (ℕ × ℕ), Reps.card ≤ K ∧
+          ∀ t ≤ R, ∀ p : ℕ, p.Prime → p ∣ (sigma 1)^[t] ((sigma 1)^[j] n) →
+            ∃ u ∈ Reps,
+              Relation.ReflTransGen
+                (fun x y : ℕ × ℕ =>
+                  (x.1 < R ∧ y.1 = x.1 + 1 ∧ x.2.Prime ∧ y.2.Prime ∧
+                    x.2 ∣ (sigma 1)^[x.1] ((sigma 1)^[j] n) ∧
+                    y.2 ∣ (sigma 1)^[y.1] ((sigma 1)^[j] n) ∧
+                    y.2 ∣ sigma 1 (x.2 ^ (((sigma 1)^[x.1] ((sigma 1)^[j] n)).factorization x.2))) ∨
+                  (y.1 < R ∧ x.1 = y.1 + 1 ∧ y.2.Prime ∧ x.2.Prime ∧
+                    y.2 ∣ (sigma 1)^[y.1] ((sigma 1)^[j] n) ∧
+                    x.2 ∣ (sigma 1)^[x.1] ((sigma 1)^[j] n) ∧
+                    x.2 ∣ sigma 1 (y.2 ^ (((sigma 1)^[y.1] ((sigma 1)^[j] n)).factorization y.2))))
+                u (t, p)) →
+      T + 1 ≤ b * L + (1 + (L + 1) * (P.card + b)) ^ b) := by
+  sorry
+
+end Audit239

@@ -1,0 +1,156 @@
+{
+  "z2_part_a": {
+    "passed": true,
+    "cases": [
+      {
+        "m": 3,
+        "d": 4,
+        "j": 1,
+        "deg_H": 11,
+        "lc_H": "21/5",
+        "lc_Phi": "-9261/125"
+      },
+      {
+        "m": 3,
+        "d": 4,
+        "j": 2,
+        "deg_H": 10,
+        "lc_H": "21/5",
+        "lc_Phi": "9261/125"
+      }
+    ]
+  },
+  "z2_part_b": {
+    "passed": true,
+    "cases": [
+      {
+        "m": 3,
+        "d": 3,
+        "c_i": "-4/3",
+        "v_i": "0"
+      },
+      {
+        "m": 3,
+        "d": 4,
+        "c_i": "-3/2",
+        "v_i": "-25/24"
+      },
+      {
+        "m": 3,
+        "d": 5,
+        "c_i": "-8/5",
+        "v_i": "-2353/525"
+      },
+      {
+        "m": 3,
+        "d": 6,
+        "c_i": "-5/3",
+        "v_i": "-1231/126"
+      }
+    ]
+  },
+  "z2_part_c_and_complex_cancellation": {
+    "passed": true,
+    "lhs_cases_checked": 45,
+    "complex_var_c": "-3/4",
+    "complex_net_v_shift": "0"
+  },
+  "degenerating_torus_counterexample": {
+    "passed": true,
+    "records": [
+      {
+        "L": 6,
+        "max_abs_g1_on_band_L4_L2": 0.19844,
+        "max_abs_g2_on_band_L2_3L4": 0.19844,
+        "log_abs_g1_at_3iL4": 6.421539,
+        "ratio_over_pi_L": 0.340673,
+        "waist_winding_g1_low_high": [
+          2,
+          -1
+        ],
+        "waist_winding_g2_low_high": [
+          1,
+          -2
+        ]
+      },
+      {
+        "L": 10,
+        "max_abs_g1_on_band_L4_L2": 0.19844,
+        "max_abs_g2_on_band_L2_3L4": 0.19844,
+        "log_abs_g1_at_3iL4": 12.704402,
+        "ratio_over_pi_L": 0.404394,
+        "waist_winding_g1_low_high": [
+          2,
+          -1
+        ],
+        "waist_winding_g2_low_high": [
+          1,
+          -2
+        ]
+      },
+      {
+        "L": 14,
+        "max_abs_g1_on_band_L4_L2": 0.19844,
+        "max_abs_g2_on_band_L2_3L4": 0.19844,
+        "log_abs_g1_at_3iL4": 18.987587,
+        "ratio_over_pi_L": 0.43171,
+        "waist_winding_g1_low_high": [
+          2,
+          -1
+        ],
+        "waist_winding_g2_low_high": [
+          1,
+          -2
+        ]
+      }
+    ]
+  },
+  "rational_simple_pole_and_genus1_obstruction": {
+    "passed": true,
+    "rational_F1_real_roots_at_u1": 4,
+    "genus1_P6_real_root_counts": {
+      "3": {
+        "real_roots": 4,
+        "discriminant_nonzero": true
+      },
+      "4": {
+        "real_roots": 6,
+        "discriminant_nonzero": true
+      },
+      "5": {
+        "real_roots": 6,
+        "discriminant_nonzero": true
+      },
+      "10": {
+        "real_roots": 6,
+        "discriminant_nonzero": true
+      }
+    },
+    "genus1_u4_real_points": [
+      {
+        "x": -0.7599597904384858,
+        "y": 0.7490618608912969
+      },
+      {
+        "x": -0.4858979555742153,
+        "y": -0.9408937433495835
+      },
+      {
+        "x": 0.5175855114384388,
+        "y": -1.0670794006168456
+      },
+      {
+        "x": 1.104460885930768,
+        "y": 1.5320766211449577
+      },
+      {
+        "x": 3.2473766920582787,
+        "y": 5.936755511940272
+      },
+      {
+        "x": 4.376434656585216,
+        "y": -9.209920850010098
+      }
+    ]
+  }
+}

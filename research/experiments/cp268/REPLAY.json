@@ -1,0 +1,144 @@
+{
+  "python": "3.12.13",
+  "executable": "<checkout>\\computation\\.venv\\Scripts\\python.exe",
+  "cwd": "<checkout>",
+  "sympy": "1.14.0",
+  "mpmath": "1.3.0",
+  "hashes": {
+    "research/experiments/cp256/routes.py": "9e7330784f9d50a5e7ae95843a0bfc059cefe2c38be3ef1b598d7f641b8f1d88",
+    "research/experiments/cp261/audit_cp259_260.py": "0568bbae4cca5ae408adcdc9cae051b7bd1e3200de6c33ded9b2c94fd3005556",
+    "research/experiments/cp261/RESULT.json": "be389d32d709a1321c5652329a678e038dfff7082967ce67f3a07fa140bef622",
+    "research/experiments/cp262/RESULT.json": "18e1a65647f228f920afc36a5e0b83cbdf014471a680a68e3150d8465074efd4",
+    "research/experiments/cp262/verify_cp262.py": "f9e4f9e024afa6e3e437ea24350388163ba74a72f5eeb23307b84623724c06d1",
+    "research/experiments/cp263/RESULT.json": "86e402bbb43654da14a4f8760c7784542559d75231d415c2649202df1ee77ca7",
+    "research/experiments/cp263/verify_cp263.py": "6375fe0c7c44ca0885cad69b852b73f746002665f8e05c9eaa60166fb1f137b7",
+    "research/experiments/cp264/RESULT.json": "3f2389e61889a813ce5b3f887e9e14dd8fbd46bcc68289a117a6bb77d7f55f43",
+    "research/experiments/cp264/verify_cp264.py": "349e6c159a40b2adad435215cd382f0e3141f005a3bb436f7d5b74c1ce62865d",
+    "research/experiments/cp265/RESULT.json": "8a74910f45c1f5a5ba3fad453a556a27cef0a934e3ddad32b193ccb655a8e65a",
+    "research/experiments/cp265/verify_cp265.py": "1140c229013b55aee05c143a141977e90b5da614aa74a442a45840565df6537f",
+    "research/experiments/cp266/RESULT.json": "1a6ee0c93108eaafe7892b44ff2ab54e7ef0b2e779ece9fc0024487d69735aec",
+    "research/experiments/cp266/verify_cp266.py": "baa805800f2c7a32388bf61fde27b05bf7bfdf1a33fea1774e67eb9ba952ee43",
+    "research/experiments/cp267/RESULT.json": "de5380f11811c7760538f4b84640816384be6ba79031d1824c563e93f0047d77",
+    "research/experiments/cp267/verify_cp267.py": "e4b01a6f2ca9880a198d01805f797794854a68251b91ed183fdf6f27e34f552d",
+    "research/notes/checkpoints/cp261.json": "90a4c8a313aa1c113d9eb2573a100619edbc09b8eb803fdfd1ead12a34a3d139",
+    "research/notes/checkpoints/cp262.json": "8b75058dabddc891a8fb7193f18054da0dc770c756b81d2bdfc4305ba1c7093b",
+    "research/notes/checkpoints/cp263.json": "3c051a41fed749e9ab2c6903109a63aeabe6a048c19ff3de6f08ddc18a544974",
+    "research/notes/checkpoints/cp264.json": "103dda651eb48c59ee648bc67f9024325e330cfd18d790a07b4fe02429f71217",
+    "research/notes/checkpoints/cp265.json": "34c39143ad5413a8709cfdfe2651effe0cb21d12eb2f8c18a9f80a31dd9c2d16",
+    "research/notes/checkpoints/cp266.json": "49000a348e2eb9cb4444f112b43dac761dc40d5d5a67fffc018ac197d625b039",
+    "research/notes/checkpoints/cp267.json": "7b565b9eafc87837cb13432f9979ade7934f1f3de9da955a4ed590ac001da950",
+    "research/notes/cp259/OMITTED_FACTORS.md": "7892cfb15e4f25fd75b090a674687685041cdbe5bc3e6263ef06e645aa381c12",
+    "research/notes/cp259/PRIVATE_PATHS.md": "8d8880fb5fdca62d12e71b6836f389fa2b1f55f247b4fe5d67414a689368cadd",
+    "research/notes/cp259/SEVERAL_ANGLES.md": "ccad3981229e149d40726f5016d0db98bf3290f1848dc5dfbc23cd26c1e3756a",
+    "research/notes/cp259/SPLIT_AT_INFINITY.md": "9e31a4a68d485fb88435992765151a5ffc3a8fa7d5470363027d1d0eb58dc3eb",
+    "research/notes/cp260/CONTRACTION.md": "cc3b91f2002589d129deda334e6752d5a5ffdb05e8b773f6678c7d8bb945824e",
+    "research/notes/cp260/MINIMUM.md": "bb74332d8f32e586efb9caedf5313eefcfef833a904d94102c5f4cb886a6b358",
+    "research/notes/cp260/TORUS.md": "11c28485a140a2c3f1167c2bd7d00eca04b92d6b59d4ce8ba81fe824b4513dd2",
+    "research/notes/cp260/WEIGHTED_GERMS.md": "81725fd0748bdee4ff313df7a4997822176e85fab6471152b0ea66303c6f7839",
+    "research/notes/cp261/AUDIT_CP259_260.md": "fb9d23200edef405c5b8ebad0e80ac71fb85c698cc66202c5c42946498379ce4",
+    "research/notes/cp261_draft/GEMINI_PROMPT.md": "47f6dc4011b08d77791df96eaba80f96609c6b65d9df5275482f539e1821dd60",
+    "research/notes/cp261_draft/SINGULAR.md": "e4a8f5dcf563f3af14a196e690a11a05bd02f44e664145ea6d944d1eb067daef",
+    "research/notes/cp262/CYCLOTOMIC_TORUS_COLLAPSE.md": "39da13a6051233835712fdb894f87e884a6be6574c9e1ce6baa91c5da0990129",
+    "research/notes/cp262/SINGULAR_LIMITS_AND_MERGING.md": "deddca3c62fc8c92989cc965a44e1d08cad6e0b653ae403b53a71d8bc5e4eb44",
+    "research/notes/cp263/RANK_TWO_AND_RESULTANT_RIGIDITY.md": "23102470f8c32bda2a08bb4e53c0839b0e37da466d05251875c9a015f5f46d33",
+    "research/notes/cp263/VANDERMONDE_WEIGHT_EXCLUSION.md": "c580c0a957f1c39d26da18c530c3dee9955238a002b8b2b947087b58a6bda3d1",
+    "research/notes/cp264/OMITTED_FACTOR_TORUS_COLLAPSE.md": "7349951eb7f9aa5ae0b632b73cb7c904ad7b357f6d74a8d239211548fac58444",
+    "research/notes/cp265/UNBOUNDED_WIDTH_ATOMIC_COLLAPSE.md": "7beefebf064a264bf2807eda53fa726ebe2330776a08ba5449035fea9dd7f61c",
+    "research/notes/cp266/REAL_CYCLOTOMIC_AND_UNICYCLIC_RIGIDITY.md": "e270866167b9d47f1eb313f7af63ebffa149a7713b3684ff5fc77187aa57cdf7",
+    "research/notes/cp267/CODEX_HANDOFF.md": "370c5a7c513ae65130ed9c094a1e03ba21a5e502d6a02eee98102e698bffdd77",
+    "research/notes/cp267/SPLIT_FREE_LEAF_WEIGHT_SPAN.md": "121ee251cd8d471a8278e4a4e27bbcf8be72bb1d472cede4196cc50cab8c85fc"
+  },
+  "runs": {
+    "cp261": {
+      "command": [
+        "<checkout>\\computation\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "research/experiments/cp261/audit_cp259_260.py"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "byte_match": true,
+      "stdout_json_matches": true,
+      "replay_sha256": "be389d32d709a1321c5652329a678e038dfff7082967ce67f3a07fa140bef622"
+    },
+    "cp262": {
+      "command": [
+        "<checkout>\\computation\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "research/experiments/cp262/verify_cp262.py"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "byte_match": true,
+      "stdout_json_matches": true,
+      "replay_sha256": "18e1a65647f228f920afc36a5e0b83cbdf014471a680a68e3150d8465074efd4"
+    },
+    "cp263": {
+      "command": [
+        "<checkout>\\computation\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "research/experiments/cp263/verify_cp263.py"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "byte_match": true,
+      "stdout_json_matches": true,
+      "replay_sha256": "86e402bbb43654da14a4f8760c7784542559d75231d415c2649202df1ee77ca7"
+    },
+    "cp264": {
+      "command": [
+        "<checkout>\\computation\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "research/experiments/cp264/verify_cp264.py"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "byte_match": true,
+      "stdout_json_matches": true,
+      "replay_sha256": "3f2389e61889a813ce5b3f887e9e14dd8fbd46bcc68289a117a6bb77d7f55f43"
+    },
+    "cp265": {
+      "command": [
+        "<checkout>\\computation\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "research/experiments/cp265/verify_cp265.py"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "byte_match": true,
+      "stdout_json_matches": true,
+      "replay_sha256": "8a74910f45c1f5a5ba3fad453a556a27cef0a934e3ddad32b193ccb655a8e65a"
+    },
+    "cp266": {
+      "command": [
+        "<checkout>\\computation\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "research/experiments/cp266/verify_cp266.py"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "byte_match": true,
+      "stdout_json_matches": true,
+      "replay_sha256": "1a6ee0c93108eaafe7892b44ff2ab54e7ef0b2e779ece9fc0024487d69735aec"
+    },
+    "cp267": {
+      "command": [
+        "<checkout>\\computation\\.venv\\Scripts\\python.exe",
+        "-I",
+        "-B",
+        "research/experiments/cp267/verify_cp267.py"
+      ],
+      "exit": 0,
+      "stderr": "",
+      "byte_match": true,
+      "stdout_json_matches": true,
+      "replay_sha256": "de5380f11811c7760538f4b84640816384be6ba79031d1824c563e93f0047d77"
+    }
+  }
+}

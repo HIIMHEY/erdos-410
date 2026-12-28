@@ -1,0 +1,42 @@
+{
+  "quartic_injection": {
+    "passed": true,
+    "q_limit": 5000,
+    "primes_1_mod_5_checked": 163,
+    "single_prime_hits_found": 7,
+    "pairs_found": 0
+  },
+  "q5_identities": {
+    "passed": true,
+    "factored_receiver_diff": "-(f - 4)*(K*sig - lam)/sig",
+    "q4_minus_q5_low": "sig**2/(2*(sig - 4)*(5*sig - 4))",
+    "q4_minus_q5_high": "(sig - 1)/(6*(sig - 4))",
+    "comparison_table": [
+      {
+        "sigma_star": "1/4",
+        "Q4": 0.366667,
+        "Q5": 0.363636
+      },
+      {
+        "sigma_star": "1/3",
+        "Q4": 0.363636,
+        "Q5": 0.357143
+      },
+      {
+        "sigma_star": "1/2",
+        "Q4": 0.357143,
+        "Q5": 0.333333
+      },
+      {
+        "sigma_star": "2/3",
+        "Q4": 0.35,
+        "Q5": 0.333333
+      },
+      {
+        "sigma_star": "3/4",
+        "Q4": 0.346154,
+        "Q5": 0.333333
+      }
+    ]
+  }
+}

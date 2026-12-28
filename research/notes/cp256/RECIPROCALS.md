@@ -1,0 +1,16 @@
+# Local reciprocal sums in the alternating model
+
+This independent arithmetic check records the scope of [reciprocals.py](../../experiments/cp256/reciprocals.py). It does not enter [the three-cycle proof](THREE_CYCLES.md).
+
+Suppose \(q>3\) is a prime dividing \(p_i^2+p_i+1\) for four distinct primes \(p_i\). Choose signs so that \(X_i=\pm(2p_i+1)\) are congruent modulo \(2q\). This is possible since the squares are \(-3\bmod q\), and each \(X_i\) is odd. Put \(m_{ij}=(X_i-X_j)/(2q)\). For \(|a_i|\le T\) integral, if
+\[
+                  T\prod_{j\ne i}|m_{ij}|<|X_i|
+                      \quad\text{for each }i,
+\]
+then \(\sum_i a_i/X_i=0\) implies every \(a_i=0\). Indeed clear denominators and reduce modulo \(X_i\). The divisibility \(X_i\mid a_i\prod_{j\ne i}m_{ij}\) follows since \(2q\) is a unit modulo \(X_i\). All \(m_{ij}\) for \(i\ne j\) are nonzero. If the coefficients sum to zero, a nonzero such reciprocal sum has magnitude at least \(2q/\prod|X_i|\), since its numerator is a multiple of \(2q\).
+
+In the model group the four \(P\)'s around each anchor and the four \(Q\)'s around each \(d\). These \(3M\) groups partition the sources. For \((w,v)=(4,3)\) or \((8,6)\), if \(q=e^{vX}\) with \(X\ge200\) and \(|(\log p_i)/w-X|<1\), the test holds at \(T=2^{100}\). Indeed \(|X_i|\ge2e^{wX-w}\), \(|m_{ij}|\le3e^{(w-v)X+w}\), and \(3v-2w>0\). In a slow interval almost all groups meet these conditions at almost all returns by the edge estimate of THREE_CYCLES Section 2 and distinct labels.
+
+One can even choose a **single** short signed kernel relation nonzero on more than \(M\) good groups. Keep the rows of good groups only, at least \(11.9M\) rows for sufficiently small bad fraction. Map their integer box \([0,T]\) by the signed column sums. There are at most \((4T+1)^{8M}\) images. A largest fibre has size at least \((T+1)^{11.9M}/(4T+1)^{8M}>2^{374M}\) for \(T=2^{100}\), using \(4T+1\le4(T+1)\) and \(3.9\cdot100-16=374\). If every difference from a fixed point were supported on at most \(M\) groups, the whole fibre would have size at most \(2^{3M}(T+1)^{3M}<2^{306M}\), as in each group the signed sum at its unique anchor or \(d\) fixes a fourth entry given three. Take a difference exceeding this support bound. Each active group gives a nonzero reciprocal sum on absorbing the signs into its coefficients. In fact put \(a_i=S_{iq}c_i\) for the kernel vector \(c\) and \(X_i=S_{iq}(2p_i+1)\). The ideal sign makes these \(X_i\) congruent as in cp253, \(\sum_i a_i=0\) within the group, and \(a_i/X_i=c_i/(2p_i+1)\).
+
+This does not separate the groups in the exact angle identity. They can have both signs and unequal scales, and the elementary lower bound can be smaller than the cubic Taylor error. In particular a lower bound on the number of active groups is insufficient to deduce a contradiction. Compare [cp253 Section 2](../cp253/LOCAL_INDEPENDENCE.md) for the stronger, three-term estimate. The [receipt](../../experiments/cp256/RESULT.json) gives 3,528 finite groups and 4,452 zero-sum coefficient checks on those passing the test at \(T=2\), using the first nine eligible suppliers below 20,000 for each prime \(7\le q<300,\ q\equiv1\bmod3\). Run `.\computation\.venv\Scripts\python.exe -I -B research/experiments/cp256/reciprocals.py`. Solo paper proof and finite checks only.

@@ -1,0 +1,80 @@
+{
+  "odd_order_resultants": {
+    "even_pairs_nonzero_checked": 210,
+    "odd_sharpness_res_U2_U5_shift1": 0
+  },
+  "vandermonde_expansions": [
+    {
+      "d": 3,
+      "size_C": 2,
+      "t0": 1,
+      "k_C": 2,
+      "exact_match": true
+    },
+    {
+      "d": 5,
+      "size_C": 2,
+      "t0": 1,
+      "k_C": 2,
+      "exact_match": true
+    },
+    {
+      "d": 7,
+      "size_C": 2,
+      "t0": 1,
+      "k_C": 2,
+      "exact_match": true
+    },
+    {
+      "d": 3,
+      "size_C": 3,
+      "t0": 1,
+      "k_C": 2,
+      "exact_match": true
+    },
+    {
+      "d": 3,
+      "size_C": 3,
+      "t0": 2,
+      "k_C": 3,
+      "exact_match": true
+    },
+    {
+      "d": 5,
+      "size_C": 3,
+      "t0": 2,
+      "k_C": 3,
+      "exact_match": true
+    },
+    {
+      "d": 3,
+      "size_C": 4,
+      "t0": 3,
+      "k_C": 4,
+      "exact_match": true
+    }
+  ],
+  "m5_alt_Q_matrix": {
+    "SQ_all_positive_rank": 6,
+    "SQ_all_positive_right_kernel": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      -2,
+      -2
+    ],
+    "SQ_single_sign_flip_rank": 7
+  },
+  "algebraic_center_manifold_check": {
+    "algebraic_C0_linear_T_degree_orders_0_to_5": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  }
+}

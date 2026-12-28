@@ -1,0 +1,74 @@
+{
+  "split_at_infinity": {
+    "logp_coeff_with_half": "-2",
+    "logp_coeff_with_quarter": "0",
+    "corrected_series_in_1_over_p": "y**3/2 + y**2/4 - 3*y/2",
+    "leading_coeff_1_over_p": "-3/2"
+  },
+  "weighted_germs_countermodel": {
+    "matrix_M": [
+      [
+        3,
+        1
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "det_M": 8,
+    "exact_transport_Fh_eq_h": true,
+    "S": 8,
+    "l_weights": [
+      1,
+      1
+    ],
+    "asymptotic_samples": [
+      {
+        "log2_N": 40,
+        "log2_L0": 20,
+        "block_len_B": 5,
+        "reset_density_upper": "1/6",
+        "log2_x1_at_midpoint": 0,
+        "log2_share_error_max": -15
+      },
+      {
+        "log2_N": 80,
+        "log2_L0": 40,
+        "block_len_B": 10,
+        "reset_density_upper": "1/11",
+        "log2_x1_at_midpoint": 3,
+        "log2_share_error_max": -30
+      },
+      {
+        "log2_N": 160,
+        "log2_L0": 80,
+        "block_len_B": 20,
+        "reset_density_upper": "1/21",
+        "log2_x1_at_midpoint": 8,
+        "log2_share_error_max": -60
+      }
+    ]
+  },
+  "split_frequency_constants": {
+    "c": "49/40",
+    "good_ratio": "6/5",
+    "bad_ratio": "49/160",
+    "verified": true
+  },
+  "minimum_C_bounds": {
+    "strict_interval_verified": true
+  },
+  "audited_file_sha256": {
+    "cp259/PRIVATE_PATHS.md": "8d8880fb5fdca62d12e71b6836f389fa2b1f55f247b4fe5d67414a689368cadd",
+    "cp259/SEVERAL_ANGLES.md": "ccad3981229e149d40726f5016d0db98bf3290f1848dc5dfbc23cd26c1e3756a",
+    "cp259/OMITTED_FACTORS.md": "7892cfb15e4f25fd75b090a674687685041cdbe5bc3e6263ef06e645aa381c12",
+    "cp259/SPLIT_AT_INFINITY.md": "9e31a4a68d485fb88435992765151a5ffc3a8fa7d5470363027d1d0eb58dc3eb",
+    "cp260/TORUS.md": "11c28485a140a2c3f1167c2bd7d00eca04b92d6b59d4ce8ba81fe824b4513dd2",
+    "cp260/CONTRACTION.md": "cc3b91f2002589d129deda334e6752d5a5ffdb05e8b773f6678c7d8bb945824e",
+    "cp260/WEIGHTED_GERMS.md": "81725fd0748bdee4ff313df7a4997822176e85fab6471152b0ea66303c6f7839",
+    "cp260/MINIMUM.md": "bb74332d8f32e586efb9caedf5313eefcfef833a904d94102c5f4cb886a6b358",
+    "cp261_draft/GEMINI_PROMPT.md": "47f6dc4011b08d77791df96eaba80f96609c6b65d9df5275482f539e1821dd60",
+    "cp261_draft/SINGULAR.md": "e4a8f5dcf563f3af14a196e690a11a05bd02f44e664145ea6d944d1eb067daef"
+  }
+}

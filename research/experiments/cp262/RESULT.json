@@ -1,0 +1,120 @@
+{
+  "singular_nilpotent_matrices": {
+    "M1_A1_ranks": [
+      2,
+      1
+    ],
+    "M2_A2_ranks": [
+      2,
+      1
+    ],
+    "M2_x_lead_z1": [
+      "-7/72",
+      "-1/72",
+      "1/24"
+    ]
+  },
+  "lacunary_countermodels": {
+    "model_A_formal_check_order_6": true,
+    "model_B_functional_eq_residual_lt_1e_35": true,
+    "alpha_blowup_exponent": 0.415037,
+    "beta_singularity_exponent_log2_3": 1.584963,
+    "G2_second_derivative_samples": [
+      {
+        "y1": "2^-2",
+        "G2_pp": 9.306930362071121,
+        "G2_pp_times_y_alpha": 5.235148
+      },
+      {
+        "y1": "2^-4",
+        "G2_pp": 41.94578724669398,
+        "G2_pp_times_y_alpha": 13.271909
+      },
+      {
+        "y1": "2^-6",
+        "G2_pp": 108.42749803205406,
+        "G2_pp_times_y_alpha": 19.297765
+      },
+      {
+        "y1": "2^-8",
+        "G2_pp": 229.18891516234467,
+        "G2_pp_times_y_alpha": 22.94477
+      },
+      {
+        "y1": "2^-10",
+        "G2_pp": 444.55189821635315,
+        "G2_pp_times_y_alpha": 25.03428
+      }
+    ],
+    "Delta_over_y_log2_3_samples": [
+      {
+        "y1": "2^-2",
+        "Delta_over_y_log2_3": 17.235348
+      },
+      {
+        "y1": "2^-4",
+        "Delta_over_y_log2_3": 22.44454
+      },
+      {
+        "y1": "2^-6",
+        "Delta_over_y_log2_3": 25.66091
+      },
+      {
+        "y1": "2^-8",
+        "Delta_over_y_log2_3": 27.514492
+      },
+      {
+        "y1": "2^-10",
+        "Delta_over_y_log2_3": 28.56353
+      }
+    ]
+  },
+  "cyclotomic_torus_collapse": {
+    "sine_independence": {
+      "3": {
+        "squarefree": true,
+        "num_sines": 1,
+        "Q_rank": 1,
+        "independent": true
+      },
+      "5": {
+        "squarefree": true,
+        "num_sines": 2,
+        "Q_rank": 2,
+        "independent": true
+      },
+      "7": {
+        "squarefree": true,
+        "num_sines": 3,
+        "Q_rank": 3,
+        "independent": true
+      },
+      "9": {
+        "squarefree": false,
+        "num_sines": 3,
+        "Q_rank": 2,
+        "independent": false
+      },
+      "11": {
+        "squarefree": true,
+        "num_sines": 5,
+        "Q_rank": 5,
+        "independent": true
+      },
+      "15": {
+        "squarefree": true,
+        "num_sines": 4,
+        "Q_rank": 4,
+        "independent": true
+      },
+      "21": {
+        "squarefree": true,
+        "num_sines": 6,
+        "Q_rank": 6,
+        "independent": true
+      }
+    },
+    "d5_initial_form_exact_match": true,
+    "split_factor_leading_match": true
+  }
+}

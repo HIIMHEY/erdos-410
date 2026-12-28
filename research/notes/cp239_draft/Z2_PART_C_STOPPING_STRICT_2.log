@@ -1,0 +1,86 @@
+<stdin>:597:2: error: Tactic `clear` failed: target depends on 'hab'
+
+s N : ℕ
+blk : Fin N → Fin s → ℕ
+mark : Fin N → Finset (Fin s)
+c v : Fin (N + 1) → Fin s → ℝ
+lam : Fin N → Fin s → ℝ
+hlam_nn : ∀ (t : Fin N) (i : Fin s), 0 ≤ lam t i
+hstep :
+  ∀ (t : Fin N) (i : Fin s),
+    let S := {j | blk t j = blk t i};
+    v t.castSucc i ≤
+      (∑ j ∈ S, v t.succ j) / ↑S.card -
+          ((∑ j ∈ S, c t.succ j ^ 2) / ↑S.card - ((∑ j ∈ S, c t.succ j) / ↑S.card) ^ 2) / 2 -
+        lam t i
+hmark_zero : ∀ (t : Fin N), ∀ i ∈ mark t, v t.castSucc i = 0
+a d : ℕ
+hab : a ≤ a + d
+hb : a + d ≤ N
+⊢ ∑ i, max (v ⟨a, ⋯⟩ i) 0 ^ 2 ≤ ∑ i, max (v ⟨a + d, ⋯⟩ i) 0 ^ 2
+<stdin>:685:25: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  t.succ
+in the target expression
+  ?m.881 j ≤ ?m.882 j
+
+s N : ℕ
+hs : 1 ≤ s
+blk : Fin N → Fin s → ℕ
+mark : Fin N → Finset (Fin s)
+c v : Fin (N + 1) → Fin s → ℝ
+lam : Fin N → Fin s → ℝ
+hlam_nn : ∀ (t : Fin N) (i : Fin s), 0 ≤ lam t i
+hstep :
+  ∀ (t : Fin N) (i : Fin s),
+    let S := {j | blk t j = blk t i};
+    v t.castSucc i ≤
+      (∑ j ∈ S, v t.succ j) / ↑S.card -
+          ((∑ j ∈ S, c t.succ j ^ 2) / ↑S.card - ((∑ j ∈ S, c t.succ j) / ↑S.card) ^ 2) / 2 -
+        lam t i
+hmark_zero : ∀ (t : Fin N), ∀ i ∈ mark t, v t.castSucc i = 0
+a b : ℕ
+hab : a ≤ b
+hb : b ≤ N
+hconn : ∀ (i j : Fin s), Relation.ReflTransGen (fun x y => ∃ t, a ≤ ↑t ∧ ↑t < b ∧ blk t x = blk t y) i j
+hmk : ∃ t, a ≤ ↑t ∧ ↑t < b ∧ ∃ i, i ∈ mark t
+L : ℕ := b - a
+blk' : Fin L → Fin s → ℕ := fun k => blk ⟨b - 1 - ↑k, ⋯⟩
+mark' : Fin L → Finset (Fin s) := fun k => mark ⟨b - 1 - ↑k, ⋯⟩
+hconn' : ∀ (i j : Fin s), Relation.ReflTransGen (fun x y => ∃ k, blk' k x = blk' k y) i j
+hmk' : ∃ k i, i ∈ mark' k
+m : ℕ
+ih :
+  m ≤ L →
+    ∀ (i : Fin s),
+      max (v ⟨b - m, ⋯⟩ i) 0 ≤
+        List.foldl (step blk' mark') (fun j => max (v ⟨b, ⋯⟩ j) 0) (List.take m (List.finRange L)) i
+hm : m + 1 ≤ L
+i : Fin s
+htake : List.take (m + 1) (List.finRange L) = List.take m (List.finRange L) ++ [⟨m, ⋯⟩]
+t : Fin N := ⟨b - 1 - m, ⋯⟩
+ht_cast : ⟨b - (m + 1), ⋯⟩ = t.castSucc
+ht_succ : ⟨b - m, ⋯⟩ = t.succ
+h1 : max (v t.castSucc i) 0 ≤ step blk' mark' (fun j => max (v t.succ j) 0) ⟨m, ⋯⟩ i
+j : Fin s
+⊢ ?m.881 j ≤ ?m.882 j
+'Audit239.z2PartCStopping' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+Audit239.z2PartCStopping (s N J : ℕ) (hs : 1 ≤ s) (blk : Fin N → Fin s → ℕ) (mark : Fin N → Finset (Fin s))
+  (c v : Fin (N + 1) → Fin s → ℝ) (lam : Fin N → Fin s → ℝ) (M : ℝ) (hM : 0 < M)
+  (hlam_nn : ∀ (t : Fin N) (i : Fin s), 0 ≤ lam t i)
+  (hstep :
+    ∀ (t : Fin N) (i : Fin s),
+      have S := {j | blk t j = blk t i};
+      v t.castSucc i ≤
+        (∑ j ∈ S, v t.succ j) / ↑S.card -
+            ((∑ j ∈ S, c t.succ j ^ 2) / ↑S.card - ((∑ j ∈ S, c t.succ j) / ↑S.card) ^ 2) / 2 -
+          lam t i)
+  (hmark_zero : ∀ (t : Fin N), ∀ i ∈ mark t, v t.castSucc i = 0) (t0 : Fin N) (i0 : Fin s) (hi0 : i0 ∈ mark t0)
+  (hlam0 : 1 / (2 * ↑s) ≤ lam t0 i0) (hcap : ∀ (j : Fin s), v (Fin.last N) j ≤ M) (cut : Fin (J + 1) → ℕ)
+  (hcut0 : ↑t0 + 1 ≤ cut 0) (hcut_mono : ∀ (r : Fin J), cut r.castSucc ≤ cut r.succ) (hcut_le : cut (Fin.last J) ≤ N)
+  (hconn :
+    ∀ (r : Fin J) (i j : Fin s),
+      Relation.ReflTransGen (fun a b => ∃ t, cut r.castSucc ≤ ↑t ∧ ↑t < cut r.succ ∧ blk t a = blk t b) i j)
+  (hmark_int : ∀ (r : Fin J), ∃ t, cut r.castSucc ≤ ↑t ∧ ↑t < cut r.succ ∧ ∃ i, i ∈ mark t) :
+  1 ≤ 4 * ↑s ^ 3 * M ^ 2 * (1 - 1 / (2 * ↑s ^ 3)) ^ J ∧ ↑J ≤ 2 * ↑s ^ 3 * Real.log (4 * ↑s ^ 3 * M ^ 2)
+
+EXIT_CODE=1

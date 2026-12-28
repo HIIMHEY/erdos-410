@@ -1,0 +1,24 @@
+{
+  "width3_inequalities": {
+    "exact_min_max_pair_non444": "30/29",
+    "exact_min_max_pair_non444_float": 1.034483,
+    "grid_min_max_pair_non444": 1.035,
+    "444_below_101_z3_min": 0.33,
+    "444_below_101_z1_max": 0.34,
+    "min_star_non4_when_z3_ge_031": 1.091667,
+    "passed": true
+  },
+  "switch_star_check": {
+    "v_Q": [
+      0.82727,
+      0.77273,
+      0.39748
+    ],
+    "star_sum": 1.22475,
+    "passed": true
+  },
+  "puiseux_identity": {
+    "series_first_order_exact": "t*(-2/u2 - 1/u1 + 3/(u1**(1/3)*u2**(2/3))) + 1",
+    "passed": true
+  }
+}

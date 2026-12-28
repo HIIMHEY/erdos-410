@@ -1,0 +1,54 @@
+{
+  "eisenstein_angle_bound": {
+    "pairs_checked": 201,
+    "min_lhs_over_rhs": 3.130263,
+    "passed": true
+  },
+  "q_sqrt5_asymmetry": {
+    "primes_checked": 92,
+    "max_p3_times_remainder": 0.744236,
+    "passed": true
+  },
+  "m5_sign_rigidity": {
+    "VQ_trials": 10000,
+    "total_VQ_sP_tests": 160000,
+    "rank_distribution": {
+      "5": 103,
+      "6": 2591,
+      "7": 7306
+    },
+    "rk7_escapes": 0,
+    "rk6_nonconst_s_escapes": 0,
+    "rk6_const_s_escapes": 240,
+    "rk5_nonconst_s_escapes": 152,
+    "example_rk5_mixed": {
+      "sP": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "tP": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "dim_U": 1,
+      "U_basis_a": [
+        [
+          "1",
+          "-1",
+          "-1",
+          "1"
+        ]
+      ]
+    }
+  },
+  "spacetime_poincare": {
+    "exact_2step_gap": 0.375,
+    "spacetime_poincare_lb": 0.010417,
+    "ratio": 36.0,
+    "passed": true
+  }
+}

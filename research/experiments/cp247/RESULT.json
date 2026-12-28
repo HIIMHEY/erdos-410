@@ -1,0 +1,63 @@
+{
+  "ell_3": {
+    "ell": 3,
+    "e": 2,
+    "m": 1,
+    "num_primes": 46,
+    "prime_divisor_pairs_checked": 164,
+    "composite_G_sigma_checked": 2,
+    "max_thm1_ratio": 0.396264,
+    "max_thm2_single_ratio": 0.5,
+    "max_thm2_composite_ratio": 0.5
+  },
+  "ell_5": {
+    "ell": 5,
+    "e": 4,
+    "m": 2,
+    "num_primes": 46,
+    "prime_divisor_pairs_checked": 170,
+    "composite_G_sigma_checked": 2,
+    "max_thm1_ratio": 0.364232,
+    "max_thm2_single_ratio": 0.033951,
+    "max_thm2_composite_ratio": 0.001915
+  },
+  "ell_7": {
+    "ell": 7,
+    "e": 6,
+    "m": 2,
+    "num_primes": 17,
+    "prime_divisor_pairs_checked": 9,
+    "composite_G_sigma_checked": 0,
+    "max_thm1_ratio": 0.100895,
+    "max_thm2_single_ratio": 0.000122,
+    "max_thm2_composite_ratio": 0.0
+  },
+  "ell_11": {
+    "ell": 11,
+    "e": 10,
+    "m": 3,
+    "num_primes": 11,
+    "prime_divisor_pairs_checked": 10,
+    "composite_G_sigma_checked": 0,
+    "max_thm1_ratio": 0.562126,
+    "max_thm2_single_ratio": 9.2e-05,
+    "max_thm2_composite_ratio": 0.0
+  },
+  "frontier_3compartment_control": {
+    "Q2": 0.5,
+    "Q4": 0.25,
+    "M_inf": 0.25,
+    "flux_Q2_to_Q4": 0.25,
+    "flux_Q2_to_Minf": 0.25,
+    "flux_Q4_to_Q2": 0.25,
+    "flux_Minf_to_Q2": 0.25,
+    "checks": {
+      "mass_sum_1": true,
+      "Q2_no_self_flux": true,
+      "Q2_to_Minf_le_half_Q2": true,
+      "Minf_to_Minf_zero": true,
+      "2_Minf_le_1_minus_Minf": true,
+      "Minf_le_3_over_10": true
+    }
+  }
+}

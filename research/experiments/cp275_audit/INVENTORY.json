@@ -1,0 +1,167 @@
+{
+  "cp239": [
+    {
+      "target": "Audit239.largerReceiverAndQ5",
+      "accepted": true,
+      "comparator_exit": 0,
+      "challenge_sha256": "fca3747bfe04a903fb48fa05f9ff5b8a8e5ab56c9005575630f68782429c4f0a",
+      "modules_sha256": {
+        "Spec.lean": "b61e40ef21d851d749baad7ba28796ee9033077a6f7435fc71ffde1f0aca1869"
+      },
+      "log": "research/notes/cp239_draft/LARGER_RECEIVER_Q5_COMPARATOR.log",
+      "log_sha256": "ef51f9ae5a76c8244e617ebcd8c7d941dca7eda76cef1edf69ff9a731c1227b3",
+      "seal": "SEAL 0 {\"checked_paths\": 170384, \"inventory_sha256\": \"748eb522893e61aa5e89d9323873ba5b3055c746c7fdd2f1089d769ce6dd9552\"}",
+      "match": {
+        "Spec.lean": [
+          "LargerReceiverQ5.lean"
+        ],
+        "challenge": [
+          "LargerReceiverQ5.lean.in"
+        ]
+      }
+    },
+    {
+      "target": "Audit239.localComponentTransversalBound",
+      "accepted": true,
+      "comparator_exit": 0,
+      "challenge_sha256": "863f32e98bce0a7c21d7f9b848c4e453b99694d924aa0c22d1a5dbd10d9d6a52",
+      "modules_sha256": {
+        "Spec.lean": "a0df47aef300fd58da51ee876c0bcbb9480b78f40bb51fee0b9c1908ea264e8c"
+      },
+      "log": "research/notes/cp239_draft/LOCAL_COMPONENT_TRANSVERSAL_COMPARATOR.log",
+      "log_sha256": "fe655ceb1eb54c3a3a3243aed9c2b5881a0c578a19daedd26ef11639199b95b2",
+      "seal": "SEAL 0 {\"checked_paths\": 170384, \"inventory_sha256\": \"748eb522893e61aa5e89d9323873ba5b3055c746c7fdd2f1089d769ce6dd9552\"}",
+      "match": {
+        "Spec.lean": [
+          "LocalComponentTransversal.lean"
+        ],
+        "challenge": [
+          "LocalComponentTransversal.lean.in"
+        ]
+      }
+    },
+    {
+      "target": "Audit239.resetContraction",
+      "accepted": true,
+      "comparator_exit": 0,
+      "challenge_sha256": "0247ec86aae55cb65b0eb57dd250b850c96f48d2d7ce778a99b690575ef7fa02",
+      "modules_sha256": {
+        "Spec.lean": "51cec0b52eaf7c673ee3b1ba3f27211a8297017ee83fc2d26c5e252ef68edf86"
+      },
+      "log": "research/notes/cp239_draft/RESET_CONTRACTION_COMPARATOR.log",
+      "log_sha256": "84598f1a4957e0c2b898c9554dda70c573eb7c39e2f99d7dd9578b612467dcdf",
+      "seal": "SEAL 0 {\"checked_paths\": 170384, \"inventory_sha256\": \"748eb522893e61aa5e89d9323873ba5b3055c746c7fdd2f1089d769ce6dd9552\"}",
+      "match": {
+        "Spec.lean": [
+          "ResetContraction.lean"
+        ],
+        "challenge": [
+          "ResetContraction.lean.in"
+        ]
+      }
+    },
+    {
+      "target": "Audit239.subsetCollisionBound",
+      "accepted": true,
+      "comparator_exit": 0,
+      "challenge_sha256": "ebad05b45c6815a14540357b0ae91ba2d2bf3c5833f7760a39fd3d7f253be5a2",
+      "modules_sha256": {
+        "Spec.lean": "fbf4eac61777338bffff7ad2ba521ab607ef12af979678dea64e2c1515184279"
+      },
+      "log": "research/notes/cp239_draft/SUBSET_COLLISION_COMPARATOR.log",
+      "log_sha256": "acbb3c599bdc42aaa8d604966e2bd4f9b33611d7252e22a5918b3c7823f52652",
+      "seal": "SEAL 0 {\"checked_paths\": 170384, \"inventory_sha256\": \"748eb522893e61aa5e89d9323873ba5b3055c746c7fdd2f1089d769ce6dd9552\"}",
+      "match": {
+        "Spec.lean": [
+          "SubsetCollision.lean"
+        ],
+        "challenge": [
+          "SubsetCollision.lean.in"
+        ]
+      }
+    },
+    {
+      "target": "Audit239.tensorSquareContraction",
+      "accepted": true,
+      "comparator_exit": 0,
+      "challenge_sha256": "adf4c2052bcbee9cba3bb3c8fa52c7a52e3e428171f485184347688710911234",
+      "modules_sha256": {
+        "Spec.lean": "2de868c12f8a299599c114136d5b6e6e0abc95b0b5d5692deb51125706eb9dc6"
+      },
+      "log": "research/notes/cp239_draft/TENSOR_SQUARE_COMPARATOR.log",
+      "log_sha256": "1a1e36904ca90ff998dada14dad65bff9d23489b301627e399e0f86fef3c2a20",
+      "seal": "SEAL 0 {\"checked_paths\": 170384, \"inventory_sha256\": \"748eb522893e61aa5e89d9323873ba5b3055c746c7fdd2f1089d769ce6dd9552\"}",
+      "match": {
+        "Spec.lean": [
+          "TensorSquare.lean"
+        ],
+        "challenge": [
+          "TensorSquare.lean.in"
+        ]
+      }
+    },
+    {
+      "target": "Audit239.transversalBound",
+      "accepted": true,
+      "comparator_exit": 0,
+      "challenge_sha256": "269b772a608ac8ce941f7e16251e247add21d61a96cac190bfe2b0a65907dba3",
+      "modules_sha256": {
+        "Spec.lean": "9a2d73a3e15c8b2cb3fe84504a15a1689739af6d8027a4bfe627cbce6cb92dd4"
+      },
+      "log": "research/notes/cp239_draft/TRANSVERSAL_COMPARATOR.log",
+      "log_sha256": "d25a05277e3963f0def0ffac53e1160614b4f9eef6f96e8f13ee8e396b86cb43",
+      "seal": "SEAL 0 {\"checked_paths\": 170384, \"inventory_sha256\": \"748eb522893e61aa5e89d9323873ba5b3055c746c7fdd2f1089d769ce6dd9552\"}",
+      "match": {
+        "Spec.lean": [
+          "Transversal.lean"
+        ],
+        "challenge": [
+          "Transversal.lean.in"
+        ]
+      }
+    }
+  ],
+  "local_only": {
+    "MOD3_PARITY_Q6_STRICT_2.log": "EXIT_CODE=0",
+    "Z2_PART_C_STOPPING_STRICT_2.log": "EXIT_CODE=1"
+  },
+  "cp240_274_references": {
+    "240": [],
+    "241": [],
+    "242": [],
+    "243": [],
+    "244": [],
+    "245": [],
+    "246": [],
+    "247": [],
+    "248": [],
+    "249": [],
+    "250": [],
+    "251": [],
+    "252": [],
+    "253": [],
+    "254": [],
+    "255": [],
+    "256": [],
+    "257": [],
+    "258": [],
+    "259": [],
+    "260": [],
+    "261": [],
+    "262": [],
+    "263": [],
+    "264": [],
+    "265": [],
+    "266": [],
+    "267": [],
+    "268": [],
+    "269": [],
+    "270": [],
+    "271": [],
+    "272": [],
+    "273": [],
+    "274": []
+  },
+  "cp240_274_lean_or_comparator_files": [],
+  "cp239_274_canonical_modules": []
+}

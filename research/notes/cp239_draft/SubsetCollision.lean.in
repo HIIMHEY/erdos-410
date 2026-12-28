@@ -1,0 +1,18 @@
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+
+open ArithmeticFunction
+namespace Audit239
+
+/-- Independent frozen statement for the universal multiplicative subset-collision bound
+for high-exponent divisor-sum suppliers (Q5_WIDTH_AND_ATG.md Prop. 2b).
+Uses only standard Lean/Mathlib primitives and no custom definitions. -/
+theorem subsetCollisionBound :
+    (∀ (q d : ℕ) (S : Finset ℕ), q.Prime → 1 ≤ d →
+      (∀ p ∈ S, p.Prime) → (∀ p ∈ S, q ∣ p ^ d - 1) →
+      d < 2 ^ S.card → q ≤ ∏ p ∈ S, p) ∧
+    (∀ (q e : ℕ) (S : Finset ℕ), q.Prime → 1 ≤ e →
+      (∀ p ∈ S, p.Prime) → (∀ p ∈ S, q ∣ sigma 1 (p ^ e)) →
+      e + 1 < 2 ^ S.card → q ≤ ∏ p ∈ S, p) := by
+  sorry
+
+end Audit239

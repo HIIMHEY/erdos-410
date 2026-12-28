@@ -1,0 +1,29 @@
+import Mathlib.Data.Real.Basic
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Logic.Relation
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Positivity
+
+namespace Audit239
+
+/-- Independent frozen statement for the L2 reset-contraction theorem of
+TWO_SAMPLES.md (W6 §4) and JET_STOP.md (Z2 Part C). Uses only standard
+Lean/Mathlib primitives and no custom definitions. -/
+theorem resetContraction (s L : ℕ) (hs : 1 ≤ s)
+    (blk : Fin L → Fin s → ℕ)
+    (mark : Fin L → Finset (Fin s))
+    (hconn : ∀ i j : Fin s,
+      Relation.ReflTransGen (fun a b : Fin s => ∃ k : Fin L, blk k a = blk k b) i j)
+    (hmark : ∃ k : Fin L, ∃ i : Fin s, i ∈ mark k)
+    (x : Fin s → ℝ) :
+    ∑ i : Fin s,
+      ((List.finRange L).foldl
+        (fun (v : Fin s → ℝ) (k : Fin L) (i : Fin s) =>
+          if i ∈ mark k then 0
+          else (∑ j ∈ Finset.univ.filter (fun j => blk k j = blk k i), v j) /
+            ((Finset.univ.filter (fun j => blk k j = blk k i)).card : ℝ))
+        x i) ^ 2 ≤
+    (1 - 1 / (2 * (s : ℝ) ^ 3)) * ∑ i : Fin s, (x i) ^ 2 := by
+  sorry
+
+end Audit239

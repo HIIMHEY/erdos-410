@@ -1,0 +1,29 @@
+import Mathlib.Data.Real.Basic
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Positivity
+
+namespace Audit239
+
+/-- Independent frozen statement for the column-stochastic tensor-square diagonal-loss
+inequality of PAIR.md (P1) and its mixing contraction of MIXING.md (P2).
+Uses only standard Lean/Mathlib primitives and no custom definitions. -/
+theorem tensorSquareContraction (n m : ℕ) (hn : 1 ≤ n)
+    (A : Fin n → Fin m → ℝ)
+    (hA_nonneg : ∀ i j, 0 ≤ A i j)
+    (hA_col : ∀ j : Fin m, ∑ i : Fin n, A i j = 1)
+    (Bs : Fin n → Fin n → ℝ) (Bt : Fin m → Fin m → ℝ)
+    (hBs_diag : ∀ i : Fin n, Bs i i = 0)
+    (hBt_nonneg : ∀ j k : Fin m, 0 ≤ Bt j k)
+    (hle : ∀ i1 i2 : Fin n,
+      Bs i1 i2 ≤ ∑ j : Fin m, ∑ k : Fin m, A i1 j * Bt j k * A i2 k) :
+    (∑ i1 : Fin n, ∑ i2 : Fin n, Bs i1 i2 ≤
+      ∑ j : Fin m, ∑ k : Fin m, Bt j k * (1 - ∑ i : Fin n, A i j * A i k)) ∧
+    (∀ (w : Fin n → ℝ) (c : ℝ), 0 ≤ c → (∀ i, 0 ≤ w i) → (∑ i : Fin n, w i = 1) →
+      (∀ i j, c * w i ≤ A i j) →
+      ∑ i1 : Fin n, ∑ i2 : Fin n, Bs i1 i2 ≤
+        (1 - c ^ 2 / (n : ℝ)) * ∑ j : Fin m, ∑ k : Fin m, Bt j k) := by
+  sorry
+
+end Audit239

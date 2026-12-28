@@ -1,0 +1,37 @@
+{
+  "theorem1_tilt": {
+    "instances_verified": 136,
+    "max_weight_dynamic_range": 78.48646700111148,
+    "max_D_ratio": 0.6264126986172636,
+    "max_logZ_ratio": 0.6262169580950927
+  },
+  "theorem2_dp_ceiling": {
+    "control": {
+      "1e-3": 5,
+      "1e-6": 12,
+      "1e-9": 19,
+      "1e-12": 27
+    },
+    "cp256": {
+      "1e-3": 9,
+      "1e-6": 19,
+      "1e-9": 29,
+      "1e-12": 39
+    },
+    "superharmonic_perturbed": {
+      "1e-3": 3,
+      "1e-6": 3,
+      "1e-9": 3,
+      "1e-12": 3
+    }
+  },
+  "theorem3_ratio_laws": {
+    "unsplit_mod27_ok": true,
+    "split_first_mod27_ok": true,
+    "split_quotient_mod27_ok": true,
+    "unsplit_mod125_ok": true,
+    "split_mod25_ok": true,
+    "prime_packets_verified_below_5000": 40,
+    "legendre_edges_verified": 782
+  }
+}

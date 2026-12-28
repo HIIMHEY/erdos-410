@@ -1,0 +1,37 @@
+# Valuations of continuations on a fixed curve
+
+**V1. Solo paper lemma.** This addresses a scaling ambiguity in [cp237, BRANCHES](../cp237/BRANCHES.md). The number of steps and of competing continuations will not enter this estimate. The curve and its initial functions must be fixed. In particular, this lemma by itself does not count words with different initial curves.
+
+Let $C$ be a smooth projective geometrically integral curve over $\mathbb Q$ of genus $g$. Let $P_i$ be at most $b$ nonconstant rational functions over $\mathbb Q$ of degrees at most $D$ on $C$, making up a common initial list. A continuation consists of rational functions on $C$ over $\mathbb Q$ satisfying every transfer equation, of degrees $\le D$, with all poles among those of the initial list. Each continuation has more than $4(bD+1)^2$ distinct rational sample points of its own giving positive integer primes in $(X,X^b]$ throughout. We allow any finite family, $X,b,D\ge2$, $h=\log X$. Here and below the normalized projective curve is used even when sample arrays were originally affine. F1 §3 gives rational points outside a bounded exceptional set for generating blocks.
+
+For each prime $q\le X$ we can assign to each sample point a color among
+\[
+                (1+g)(bD)^{O(1)}(1+h)
+\]
+choices, so that if two continuations have same-color samples and two functions $Y,Z$, one in each, satisfy $Y=cZ$ for $c\in\mathbb Q^\times$, then $v_q(c)=0$. The functions can be at any dates. This applies simultaneously to all comparisons at the chosen prime. The constants are absolute.
+
+## 1. A bound at nonarchimedean points
+
+Choose a fixed integer linear combination $f$ of the initial functions of degree $d\le bD$ with every initial pole still a pole. At each such place avoid cancellation of the terms of largest order by a single nonzero linear condition on the coefficients. A grid through $bD$ suffices. Each $Y$ has a monic equation over $\mathbb Q[f]$ of bidegrees at most $bD$ and rational coefficient heights at most $H_0=(bD)^{O(1)}(1+h)$. In fact it has no poles over a finite value of $f$, so the coefficients of its monic minimal polynomial are integral over $\mathbb C[f]$ (extend each finite valuation to a normal closure and take symmetric functions). The bidegrees follow as in cp238 §8 by the two field degrees. Write $B=bD$. In the rectangle of monomials through bidegree $(B,B)$, impose the identity at the candidate's own integer samples. Every element of the resulting kernel is an identity by the zero bound $2B^2$, since $f,Y$ have degrees at most $B$. A monic solution with the true degree in $Y$ is unique for the monic minimal polynomial, imposing all terms above that degree zero and its top coefficient identically one. Cramer's rule gives the bound using at most $(B+1)^2$ unknowns, with $|f|\le b^2D X^b$ at these samples. This argument also establishes rationality of the relation.
+
+Normalize the absolute value by $|q|=1/q$ and work over the completed algebraic closure of $\mathbb Q_q$. At any analytic point $r$ where the initial functions have norm one, $|f(r)|\le1$ and hence
+\[
+                           \log |Y(r)|\le H_0
+\]
+for **every** candidate function, by the monic equation. Only an upper bound is needed.
+
+## 2. The graph and retraction
+
+Use the skeleton of the curve punctured at all zeros and poles of the initial list, adding extra punctures away from the finite samples if necessary to make the number of punctures $n\ge3$. We have $n\le2bD+3$. The results used are Baker, Payne and Rabinoff, [On the structure of nonarchimedean analytic curves](https://arxiv.org/pdf/1404.0279), specifically (4.18.1), Theorem 4.22, Proposition 2.10 and Theorem 5.15. The minimal skeleton has $O(1+g+n)$ vertices and edges including rays. Indeed the graph genus plus the sum of vertex genera equals $g$, and each vertex has valence at least three or positive genus. The degree sum gives the bound with $n$ legs. On the open edges $\log |Y|$ is convex with integer slopes because there are no poles in the corresponding open annuli. The sign here uses Proposition 2.10 for **minus** the log norm. Absolute slopes are at most $D$. To see this, include the zeros and poles of $Y$ in a refinement and apply harmonicity with outgoing slopes on the rays equal up to sign to the respective orders. Across a level avoiding the finitely many vertex values, the sum of absolute edge slopes crossing the level equals the total outgoing flux toward poles, at most $D$. One may take each nonzero-slope portion separately by choosing a level in its image. Equivalently integrate the vertex identities over the portion above that level, truncating all rays sufficiently far out.
+
+Let $r$ be the retraction of a sample point $x$. The initial functions have norm one there by the slope formula applied to the punctured curve, since they are units there and take $q$-units at $x$. All functions $Y$ of the continuation sampled at $x$ satisfy $|Y(r)|=1$. Indeed a function with poles only at the punctures satisfies $|Y(r)|\ge |Y(x)|$ by the maximum principle on the open ball attached at $r$, or by refining with its zero rays and summing slopes on that tree. This gives the lower bound one. Once the input functions have norm one, each row product has norm at most one by $U_e$ having integral coefficients. The lower bound for all outputs and the nonempty columns then give equality for each output. This proves the claim by induction. It is essential that the horizontal poles be controlled and that the full row products be used.
+
+## 3. Coloring even very long edges
+
+Separate vertices and open edges, including rays. On each open edge containing retractions, take the first and last retractions in the finite family in edge coordinates. Color the portions within $H_0+1$ of either of those two points by intervals of length at most $(\log 2)/(3D)$, using separate colors for each end and breaking overlaps consistently. Give everything farther in the interior a single additional color. This meets the asserted bound, independently of the total edge lengths.
+
+If $r,r'$ have a common color near an end, any function $Y$ with $|Y(r)|=1$ satisfies $|\log |Y(r')||\le (\log 2)/3$ by the slope bound. For the interior color, every such function has norm identically one throughout the interior between the end portions. In fact its log norm is convex, equals zero at $r$, and is at most $H_0$ at the two extreme retractions. A nonzero outgoing slope pointing upward at $r$, or anywhere before reaching either end portion from this flat interval, would reach at least $H_0+1$ at that extreme since positive slopes have size at least one. A downward slope at $r$ would give an upward slope in the other direction by convexity. Thus the claimed flatness holds. At a vertex there is nothing to check.
+
+For $Y=cZ$ and the other sample at $r'$, $|Z(r')|=1$. In all cases $|\log|c|_q|<\log2$, hence the asserted vanishing by integral rational valuations. This proves V1.
+
+**Control.** On a rational curve with two unrelated ends the function $t$ can be rescaled between points of distinct valuations along an annulus. Throwing away the edge coordinate, or using only valuations at a chosen place at infinity of the curve over $\mathbb C$, would not justify the conclusion. Counting all primes $q\le X$ separately gives no useful bound either. The application requires a small number of independent valuations.

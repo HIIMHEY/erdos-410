@@ -1,0 +1,15 @@
+{
+  "python": "3.12.13 (main, Jun  2 2026, 22:47:20) [MSC v.1944 64 bit (AMD64)]",
+  "base_integer_routing": {
+    "1": 3,
+    "2": 6,
+    "3": 8,
+    "4": 8,
+    "18": 8
+  },
+  "cubes_checked": 512,
+  "ratio_after_16": "33232930569601/281474976710656",
+  "total_sink": "8.0",
+  "core_unknowns_per_sheet": 314,
+  "core_rows_per_sheet": 360
+}

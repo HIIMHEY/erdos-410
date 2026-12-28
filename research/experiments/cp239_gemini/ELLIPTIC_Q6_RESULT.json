@@ -1,0 +1,189 @@
+{
+  "elliptic_z2": {
+    "curve": "y^2 = x^3 - x + 1",
+    "part_a_m2_d3_norm_deg": 5,
+    "part_a_m2_d3_norm_lc": "-4*alpha**2",
+    "part_b_m2_d5_nonzero_c51": "2*gamma/5",
+    "part_b_m3_d7_nonzero_c71_c72": [
+      "3*c1/7 + 2/7",
+      "3*c2/7"
+    ],
+    "part_b_trace_verified": true,
+    "part_c_cases": [
+      {
+        "m": 2,
+        "d": 2,
+        "r": "1",
+        "e": 2,
+        "lambda": "3/8"
+      },
+      {
+        "m": 2,
+        "d": 2,
+        "r": "1",
+        "e": 4,
+        "lambda": "5/32"
+      },
+      {
+        "m": 2,
+        "d": 3,
+        "r": "3/2",
+        "e": 2,
+        "lambda": "0"
+      },
+      {
+        "m": 2,
+        "d": 4,
+        "r": "2",
+        "e": 2,
+        "lambda": "1/4"
+      },
+      {
+        "m": 2,
+        "d": 4,
+        "r": "2",
+        "e": 4,
+        "lambda": "1/8"
+      },
+      {
+        "m": 2,
+        "d": 5,
+        "r": "5/2",
+        "e": 2,
+        "lambda": "0"
+      },
+      {
+        "m": 3,
+        "d": 3,
+        "r": "1",
+        "e": 2,
+        "lambda": "3/8"
+      },
+      {
+        "m": 3,
+        "d": 4,
+        "r": "4/3",
+        "e": 2,
+        "lambda": "0"
+      },
+      {
+        "m": 3,
+        "d": 6,
+        "r": "2",
+        "e": 2,
+        "lambda": "1/4"
+      },
+      {
+        "m": 3,
+        "d": 7,
+        "r": "7/3",
+        "e": 2,
+        "lambda": "0"
+      }
+    ]
+  },
+  "multipole_laurent_z2": {
+    "f": "t^2 + t^(-1)",
+    "c_inf": "a2s/2",
+    "c_0": "b1s/2",
+    "c_inf_1_cancelled": "a1s/2 - 1",
+    "v_inf": "-a2s**2/8 + c0s/2",
+    "v_0": "-b1s**2/8 + c0s/2",
+    "trace_top3_verified": true,
+    "chi_H_top3_verified": true
+  },
+  "theorem_q6": {
+    "limit_for_sigma_ge_half": "39/119",
+    "limit_float": 0.32773109,
+    "phi5_mod3_parity_primes_checked_up_to_20000": 1124,
+    "comparison_table": [
+      {
+        "sigma": "1/10",
+        "Q4": 0.3717948717948718,
+        "Q5": "13/35",
+        "Q6": "468/1277",
+        "Q6_float": 0.36648395,
+        "strictly_beats_Q5": true
+      },
+      {
+        "sigma": "1/5",
+        "Q4": 0.3684210526315789,
+        "Q5": "11/30",
+        "Q6": "88/247",
+        "Q6_float": 0.3562753,
+        "strictly_beats_Q5": true
+      },
+      {
+        "sigma": "1/4",
+        "Q4": 0.36666666666666664,
+        "Q5": "4/11",
+        "Q6": "48/137",
+        "Q6_float": 0.35036496,
+        "strictly_beats_Q5": true
+      },
+      {
+        "sigma": "1/3",
+        "Q4": 0.36363636363636365,
+        "Q5": "5/14",
+        "Q6": "18/53",
+        "Q6_float": 0.33962264,
+        "strictly_beats_Q5": true
+      },
+      {
+        "sigma": "2/5",
+        "Q4": 0.3611111111111111,
+        "Q5": "7/20",
+        "Q6": "75/224",
+        "Q6_float": 0.33482143,
+        "strictly_beats_Q5": true
+      },
+      {
+        "sigma": "9/20",
+        "Q4": 0.3591549295774648,
+        "Q5": "12/35",
+        "Q6": "255/773",
+        "Q6_float": 0.32988357,
+        "strictly_beats_Q5": true
+      },
+      {
+        "sigma": "1/2",
+        "Q4": 0.35714285714285715,
+        "Q5": "1/3",
+        "Q6": "39/119",
+        "Q6_float": 0.32773109,
+        "strictly_beats_Q5": true
+      },
+      {
+        "sigma": "3/5",
+        "Q4": 0.35294117647058826,
+        "Q5": "1/3",
+        "Q6": "39/119",
+        "Q6_float": 0.32773109,
+        "strictly_beats_Q5": true
+      },
+      {
+        "sigma": "2/3",
+        "Q4": 0.35,
+        "Q5": "1/3",
+        "Q6": "39/119",
+        "Q6_float": 0.32773109,
+        "strictly_beats_Q5": true
+      },
+      {
+        "sigma": "1",
+        "Q4": 0.3333333333333333,
+        "Q5": "1/3",
+        "Q6": "39/119",
+        "Q6_float": 0.32773109,
+        "strictly_beats_Q5": true
+      }
+    ]
+  },
+  "polynomial_obstructions": {
+    "reducible_U2_quadratic_param": {
+      "c(u)": "-(u_s - 1)*(u_s + 1)*(u_s**2 + 3)/(4*u_s**2)",
+      "d(u)": "(u_s**4 + 3)/(4*u_s**2)"
+    },
+    "mixed_degree_N1_identity_verified": true
+  }
+}

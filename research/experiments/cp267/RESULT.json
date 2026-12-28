@@ -1,0 +1,120 @@
+{
+  "eisenstein_splittings": {
+    "5": {
+      "Phi_l_mod_Phi3_xm1": "x - 1",
+      "Phi_l_at_1_plus_omega": "w",
+      "splits_in_Z_omega": true
+    },
+    "11": {
+      "Phi_l_mod_Phi3_xm1": "x - 1",
+      "Phi_l_at_1_plus_omega": "w",
+      "splits_in_Z_omega": true
+    },
+    "17": {
+      "Phi_l_mod_Phi3_xm1": "x - 1",
+      "Phi_l_at_1_plus_omega": "w",
+      "splits_in_Z_omega": true
+    },
+    "23": {
+      "Phi_l_mod_Phi3_xm1": "x - 1",
+      "Phi_l_at_1_plus_omega": "w",
+      "splits_in_Z_omega": true
+    },
+    "29": {
+      "Phi_l_mod_Phi3_xm1": "x - 1",
+      "Phi_l_at_1_plus_omega": "w",
+      "splits_in_Z_omega": true
+    },
+    "41": {
+      "Phi_l_mod_Phi3_xm1": "x - 1",
+      "Phi_l_at_1_plus_omega": "w",
+      "splits_in_Z_omega": true
+    },
+    "47": {
+      "Phi_l_mod_Phi3_xm1": "x - 1",
+      "Phi_l_at_1_plus_omega": "w",
+      "splits_in_Z_omega": true
+    },
+    "53": {
+      "Phi_l_mod_Phi3_xm1": "x - 1",
+      "Phi_l_at_1_plus_omega": "w",
+      "splits_in_Z_omega": true
+    }
+  },
+  "unicyclic_inverse_and_signatures": {
+    "L1_leaf": {
+      "L": 1,
+      "n": 2,
+      "num_leaves": 1,
+      "det_M": 2,
+      "distinct_cycle_signatures": 1,
+      "all_leaf_edges_singleton_signatures": true
+    },
+    "L1_depth2": {
+      "L": 1,
+      "n": 4,
+      "num_leaves": 2,
+      "det_M": 2,
+      "distinct_cycle_signatures": 1,
+      "all_leaf_edges_singleton_signatures": true
+    },
+    "L3_depth1": {
+      "L": 3,
+      "n": 6,
+      "num_leaves": 3,
+      "det_M": 2,
+      "distinct_cycle_signatures": 3,
+      "all_leaf_edges_singleton_signatures": true
+    },
+    "L3_depth3_deg5": {
+      "L": 3,
+      "n": 14,
+      "num_leaves": 9,
+      "det_M": 2,
+      "distinct_cycle_signatures": 3,
+      "all_leaf_edges_singleton_signatures": true
+    },
+    "L5_mixed": {
+      "L": 5,
+      "n": 14,
+      "num_leaves": 7,
+      "det_M": 2,
+      "distinct_cycle_signatures": 5,
+      "all_leaf_edges_singleton_signatures": true
+    },
+    "L7_deg5": {
+      "L": 7,
+      "n": 16,
+      "num_leaves": 9,
+      "det_M": 2,
+      "distinct_cycle_signatures": 7,
+      "all_leaf_edges_singleton_signatures": true
+    }
+  },
+  "sharpness_and_degree_bound": {
+    "B18_1_4_16_mass_conserved": true,
+    "B18_V_free": 6,
+    "B18_V_nf": 9,
+    "B18_ineq_lhs": 18,
+    "B18_ineq_rhs": 15,
+    "B18_distinct_free_leaf_signatures": 10,
+    "three_weight_min_parent_degree": {
+      "5": {
+        "min_deg_w_lower_bound": 7,
+        "verified_d_prime_exact": 6
+      },
+      "11": {
+        "min_deg_w_lower_bound": 19,
+        "verified_d_prime_exact": 18
+      },
+      "17": {
+        "min_deg_w_lower_bound": 31,
+        "verified_d_prime_exact": 30
+      },
+      "23": {
+        "min_deg_w_lower_bound": 43,
+        "verified_d_prime_exact": 42
+      }
+    }
+  }
+}

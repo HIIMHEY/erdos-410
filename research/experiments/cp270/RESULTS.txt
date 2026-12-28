@@ -1,0 +1,46 @@
+Working directory: <checkout>
+Python 3.12.13, SymPy 1.14.0. Each command below exited with status 0.
+
+.\computation\.venv\Scripts\python.exe -I -B research\experiments\cp270\verify_control.py
+{
+  "verification": "exact symbolic graph only",
+  "high_vertices": 24,
+  "quadratic_vertices": 36,
+  "max_rising_indegree": 1,
+  "counts": {
+    "7": 8,
+    "8": 8,
+    "9": 8
+  },
+  "count_8_to_9_copies": 16,
+  "far_two_factor_rows": 12,
+  "log_scale_span": "5/3",
+  "symbolic_log_mass_units": 4480
+}
+
+.\computation\.venv\Scripts\python.exe -I -B research\experiments\cp270\search_three_roles.py
+[]
+
+.\computation\.venv\Scripts\python.exe -I -B research\experiments\cp270\search_stationary_rows.py 24 --max-weight 39 --strict
+{
+  "denominator": 24,
+  "max_weight": 39,
+  "strict": true,
+  "variables": [
+    90,
+    116
+  ],
+  "feasible": false
+}
+
+.\computation\.venv\Scripts\python.exe -I -B research\experiments\cp270\search_stationary_rows.py 30 --max-weight 49 --strict
+{
+  "denominator": 30,
+  "max_weight": 49,
+  "strict": true,
+  "variables": [
+    174,
+    200
+  ],
+  "feasible": false
+}

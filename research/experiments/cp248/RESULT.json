@@ -1,0 +1,77 @@
+{
+  "truncated_energy": {
+    "trials": 2000,
+    "min_gap": -0.0,
+    "passed": true
+  },
+  "m5_covers_spectral": {
+    "base_template_gap": 0.125134,
+    "ring_1d_scaling": [
+      {
+        "M": 4,
+        "gamma": 0.01350782,
+        "M2_times_gamma": 0.216125,
+        "spanning_tree_lb": 2.19727e-05
+      },
+      {
+        "M": 8,
+        "gamma": 0.00344762,
+        "M2_times_gamma": 0.220648,
+        "spanning_tree_lb": 5.4932e-06
+      },
+      {
+        "M": 16,
+        "gamma": 0.00086607,
+        "M2_times_gamma": 0.221715,
+        "spanning_tree_lb": 1.3733e-06
+      },
+      {
+        "M": 32,
+        "gamma": 0.00021678,
+        "M2_times_gamma": 0.221979,
+        "spanning_tree_lb": 3.433e-07
+      }
+    ],
+    "torus_2d_scaling": [
+      {
+        "m": 4,
+        "M": 16,
+        "gamma": 0.01350782,
+        "M_times_gamma": 0.216125
+      },
+      {
+        "m": 8,
+        "M": 64,
+        "gamma": 0.00344762,
+        "M_times_gamma": 0.220648
+      },
+      {
+        "m": 16,
+        "M": 256,
+        "gamma": 0.00086607,
+        "M_times_gamma": 0.221715
+      }
+    ]
+  },
+  "switch_ratio_separation": {
+    "ratios": {
+      "959": {
+        "R_ratio_min": 1.870757,
+        "R_ratio_max": 1.879266,
+        "Q_ratio_min": 1.06835,
+        "Q_ratio_max": 1.06894
+      },
+      "989": {
+        "R_ratio_min": 1.909331,
+        "R_ratio_max": 1.918788,
+        "Q_ratio_min": 1.073274,
+        "Q_ratio_max": 1.073951
+      }
+    },
+    "disjoint_R_ratio": true,
+    "disjoint_Q_ratio": true,
+    "jacobian_det_num": "-528*u - 396*v + 5808",
+    "linear_inversion_det": "-2*c1*c2 - c1/2 - c2/2 + 1",
+    "min_abs_linear_det_on_box": 4.205
+  }
+}

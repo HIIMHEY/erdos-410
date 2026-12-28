@@ -1,0 +1,22 @@
+import Mathlib.NumberTheory.ArithmeticFunction.Misc
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.Positivity
+
+open ArithmeticFunction
+namespace Audit239
+
+/-- Independent statement for the auxiliary transversal theorem. The slot belongs to the challenge only. -/
+theorem transversalBound (X b L : ℕ) (hX : 2 ≤ X) (P : Finset ℕ)
+    (hit : ∀ m : ℕ, 1 < m → (sigma 1)^[L] m ≤ X ^ b →
+      (∀ i ≤ L, ∀ p : ℕ, p.Prime → p ∣ (sigma 1)^[i] m → X < p) →
+      ∃ i ≤ L, ∃ p ∈ P, p.Prime ∧ p ∣ (sigma 1)^[i] m) :
+    (∃ E : Finset ℕ, E.card ≤ (1 + (L + 1) * (P.card + b)) ^ b ∧
+      ∀ m : ℕ, 1 < m → (sigma 1)^[b * L] m ≤ X ^ b →
+      (∀ i ≤ b * L, ∀ p : ℕ, p.Prime → p ∣ (sigma 1)^[i] m → X < p) →
+      (sigma 1)^[b * L] m ∈ E) ∧
+    (∀ T n : ℕ, 1 < n → (sigma 1)^[T] n ≤ X ^ b →
+      (∀ i ≤ T, ∀ p : ℕ, p.Prime → p ∣ (sigma 1)^[i] n → X < p) →
+      T + 1 ≤ b * L + (1 + (L + 1) * (P.card + b)) ^ b) := by
+  sorry
+
+end Audit239

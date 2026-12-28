@@ -14,6 +14,14 @@ The same cutoff works for every starting value. The protected Lean Comparator ac
 
 The paper starts with the reduction to orbit segments that avoid small primes. Sections 2–11 develop the transfer and counting arguments, and Section 12 completes the proof. Appendix A links the results to their Lean declarations and records the verification environment.
 
+## Work toward exponential growth
+
+[Research index](research/notes/EXPONENTIAL.md) · [Independent audit of cp273–cp274](research/notes/cp275/AUDIT_CP273_274.md)
+
+For a fixed seed $n>1$, the next goal is a positive lower limit of $\log(\sigma^{[T]}(n))/T$. Erdős Problem #410 asks for this ratio to tend to infinity. Both questions remain open in this project.
+
+The ideas and proof drafts in this archive were generated with AI assistance. Separate runs using different models, including Gemini and OpenAI models, independently audited selected arguments on paper. These audits and finite computations can miss errors. The index identifies the assumptions, verification status, and known gaps for each route. Cp238 and six cp239 auxiliary theorems have protected Lean Comparator acceptance. Cp240–cp275 cover paper mathematics and computational checks.
+
 ## Proof and verification
 
 - [Formal statement](research/Research410/Lemmas/CP238Growth.lean#L14) · [All 50 proof modules](research/Research410/Lemmas) · [Exact theorem accepted by the judge](judge-input/Submission/Spec.lean)
