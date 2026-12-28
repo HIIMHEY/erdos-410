@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "polynomial_pair": {
+    "source_primes": [
+      37,
+      2110781437
+    ],
+    "square_successor_root_factors": {
+      "3": 1,
+      "7": 1,
+      "67": 1,
+      "56272501": 1
+    },
+    "actual_word": [
+      6099440238179001622561,
+      6268745375590654934649,
+      10692756559119164877711
+    ],
+    "square_membership": [
+      true,
+      true,
+      false
+    ],
+    "modulo_3": [
+      1,
+      0,
+      0
+    ],
+    "ratio_first_as_fraction": [
+      6268745375590654934649,
+      6099440238179001622561
+    ],
+    "replace_both_clocks_by_d_and_check_square": {
+      "5": false,
+      "7": false,
+      "9": false,
+      "11": false,
+      "13": false
+    }
+  },
+  "non_polynomial_pell_pair": {
+    "source_primes": [
+      653,
+      47116128896261596331524418282573
+    ],
+    "square_successor_root_factors": {
+      "7": 2,
+      "13": 1,
+      "19": 1,
+      "43": 1,
+      "12353161": 1,
+      "3416683": 1,
+      "1401752363863729": 1
+    },
+    "actual_word": [
+      946597961731339535521828435797277620660792585268645418068247219788561,
+      948049795691158151114443215966129590427400357545061380401820807903889,
+      1294041253533882090734539579949807967930387808871454815259318940624371
+    ],
+    "square_membership": [
+      true,
+      true,
+      false
+    ],
+    "modulo_3": [
+      1,
+      1,
+      0
+    ],
+    "ratio_first_as_fraction": [
+      948049795691158151114443215966129590427400357545061380401820807903889,
+      946597961731339535521828435797277620660792585268645418068247219788561
+    ],
+    "squarefree_kernel_of_both_packets": 7,
+    "pell_unit_steps": [
+      1,
+      13
+    ]
+  },
+  "lucas_certificates_verified": 14,
+  "scope": "Two actual words and a named higher-clock test. Trial division and recursive exact Lucas witnesses."
+}

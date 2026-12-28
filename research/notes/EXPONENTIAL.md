@@ -8,11 +8,15 @@ Cp238 proves that $a_T>T^d$ eventually for every fixed $d$, with a cutoff that w
 
 | Route | What is established and what remains |
 | --- | --- |
-| Joint cyclotomic constraints across dates | The first route to investigate combines cp255's split relations with cp274's conjugate ratio laws in clean $\{2,4\}$ segments. The open step is to show that useful constraints survive the maps that transport them to a common date. Single date rank can disappear or align across dates. [Split relations](cp255/SPLIT_RANK.md) · [Exact ratio laws](cp274/TEMPLATE_FREE_MECHANISMS.md) · [Audit and scope](cp275/AUDIT_CP273_274.md) |
+| Joint cyclotomic constraints across dates | The first route to investigate combines cp255's split relations with cp274's conjugate ratio laws in clean $\{2,4\}$ segments. The open step is to show that useful constraints survive the maps that transport them to a common date. Single date rank can disappear or align across dates. [Split relations](cp255/SPLIT_RANK.md) · [Joint pullback](cp271/JOINT.md) · [Exact ratio laws](cp274/TEMPLATE_FREE_MECHANISMS.md) · [Audit and scope](cp275/AUDIT_CP273_274.md) |
 | Entropy and backward weights | Cp274's paper bounds allow weights with no positive lower bound and apply without a bound on width. An arithmetic argument is still needed to turn consistency of the edge distributions into a cost on an actual orbit. [Entropy estimate](cp274/TEMPLATE_FREE_MECHANISMS.md) |
-| Dispersion in a bounded prime range | Cp269 gives $N\ll 1+L_N$, with an absolute implied constant, for actual $\{2,4\}$ segments with primes in $[P,P^{8/5}]$ for sufficiently large $P$. Cp270 supplies stopping estimates with their own hypotheses. The challenge is a residence bound across scales. Small increases in the admissible span leave that challenge open. [Dispersion](cp269/TWO_STEP.md) · [Stopping](cp270/EXTREME_WEIGHTS.md) · [Control model](cp270/CONTROL.md) |
+| Dispersion in a bounded prime range | Cp269 gives $N\ll 1+L_N$, with an absolute implied constant, for actual $\{2,4\}$ segments with primes in $[P,P^{8/5}]$ for sufficiently large $P$. For primes in $[P,P^\beta]$ with $8/5<\beta<29/18$, cp270 leaves a charge for endpoint copies sent from rows with eight endpoint copies to rows with nine. Bounding that charge and proving a residence bound across scales remain open. [Cp269 dispersion](cp269/TWO_STEP.md) · [Cp270 wider range and remaining charge](cp270/DISPERSION.md) · [Stopping](cp270/EXTREME_WEIGHTS.md) · [Control model](cp270/CONTROL.md) |
 | Unbounded exponents and diffuse mass | A large exponent can account for much of the logarithmic height even when its base prime is on a small scale. The atomic argument has hypotheses on such terms, and the completely diffuse case remains open. [Atomic analysis](cp265/UNBOUNDED_WIDTH_ATOMIC_COLLAPSE.md) · [Audit](cp268/AUDIT_264_265.md) |
 | Fixed sign tables and covers | These supply tests and counterexamples for the other approaches. Cp273's mod 5 example gives three inactive returns in four where its claim allows one. Rank in a tested two sheet case also drops when only the active returns are used. Extending a table census has low priority for unrestricted orbits. [Theorem and census](cp273/CP256_EXHAUSTION.md) · [Audit](cp275/AUDIT_CP273_274.md) |
+
+## An odd square counterexample on an actual orbit
+
+Cp104 gives an odd square whose divisor sum is also an odd square, with both terms coprime to 3. The following term is nonsquare. The replay verifies the full transitions and primality certificates with integer arithmetic. [Construction](cp104/solver-extended/slow-power/ODD_SQUARE_CONSTRUCTIONS.md) · [Replay script](cp104/solver-extended/slow-power/check_square_pairs.py) · [Recorded output](cp104/solver-extended/slow-power/square_pairs.json)
 
 ## Paper audits and computation
 
@@ -27,7 +31,9 @@ The notes and experiment folders follow checkpoint numbering. Cp239's historical
 
 ## Formal record
 
-Besides cp238, the six cp239 auxiliary statements below have protected Comparator acceptance. The `.lean.in` files are the challenge templates. The proof and receipt alongside each template identify what was accepted.
+Cp104 has protected Comparator acceptance for a theorem on every fixed orbit. For any cutoff and any positive modulus, it finds a common prime at two later dates in the same residue class. Adding one to each of the two full exponents gives two integers, neither of which divides the other. [Statement and proof](cp104/solver-extended/phase-final/PHASE_FINAL.md) · [Protected receipt](cp104/solver-extended/phase-final/protected/judge.stdout.jsonl)
+
+The six cp239 auxiliary statements below also have protected Comparator acceptance. The `.lean.in` files are the challenge templates. The proof and receipt alongside each template identify what was accepted.
 
 | Accepted declaration | Lean proof | Frozen template | Comparator log |
 | --- | --- | --- | --- |

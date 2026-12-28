@@ -1,0 +1,20 @@
+Solver6.SamePhaseIncomparability.orbit_rebase : ∀ (n s t : ℕ),
+  Solver6.OrbitVisibility.orbit (Solver6.OrbitVisibility.orbit n s) t = Solver6.OrbitVisibility.orbit n (s + t)
+'Solver6.SamePhaseIncomparability.orbit_rebase' depends on axioms: [propext, Classical.choice, Quot.sound]
+Solver6.SamePhaseIncomparability.sigma_orbit_incomparable_full_clocks_same_phase : ∀ (n s h : ℕ),
+  2 ≤ n →
+    0 < h →
+      ∃ p t u,
+        Nat.Prime p ∧
+          s ≤ t ∧
+            s ≤ u ∧
+              t % h = u % h ∧
+                p ∣ (⇑(ArithmeticFunction.sigma 1))^[t] n ∧
+                  p ∣ (⇑(ArithmeticFunction.sigma 1))^[u] n ∧
+                    ¬((⇑(ArithmeticFunction.sigma 1))^[t] n).factorization p + 1 ∣
+                          ((⇑(ArithmeticFunction.sigma 1))^[u] n).factorization p + 1 ∧
+                      ¬((⇑(ArithmeticFunction.sigma 1))^[u] n).factorization p + 1 ∣
+                          ((⇑(ArithmeticFunction.sigma 1))^[t] n).factorization p + 1
+'Solver6.SamePhaseIncomparability.sigma_orbit_incomparable_full_clocks_same_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
