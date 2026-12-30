@@ -1,0 +1,7 @@
+1. Theorem 1 (abc flux helpers) passed (0.0s)
+2. Theorem 2 (GRH sieve Stieltjes constants) passed: {'max_log_t0_over_5log3H': 0.847126, 'max_bdry_factor_le_1': 0.364464, 'max_int_factor_lt_2': 0.900546, 'min_logY_for_t0_lt_Y': 43, 'min_logY_for_t0_lt_sqrtY': 228} (0.0s)
+3. Theorem 3 (abc collapse at H=50/3) passed (17.3s):
+   13310 -> 1734 -> 3 edges; 2step={'AB2_to_BA1': True, 'AB2_to_BA2': True, 'BA1_to_AB2': True, 'BA2_to_AB2': True}; 3step={'AB2_BA1_AB2': True, 'BA1_AB2_BA1': True, 'BA1_AB2_BA2': True, 'BA2_AB2_BA1': True, 'AB2_BA2_AB2': True, 'BA2_AB2_BA2': True}
+4. Unconditional odd-square Legendre reciprocity passed: {'pairs_checked': 760, 'q_divides_d_cases_all_passed': 70} (17.8s)
+CP298 VERIFICATION PASSED
+EXIT 0

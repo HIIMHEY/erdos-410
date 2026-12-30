@@ -1,0 +1,145 @@
+{
+  "python": "3.12.13 (main, Jun  2 2026, 22:47:20) [MSC v.1944 64 bit (AMD64)]",
+  "flint": "0.7.1",
+  "sympy": "1.14.0",
+  "hashes": {
+    "checked": {
+      "research/notes/cp276_draft/RECIPROCAL.md": "f8a4d4b71a9c52b85df62fbcb788185755e6c33bcfe19e1801b331d604cd67a2",
+      "research/notes/cp276_draft/TIED.md": "b26127ad93ffef0b3f7e7956f03520745fcaf79c8b9774c4326ea10b534889a9",
+      "research/notes/cp277_draft/CONDENSATION.md": "050f8b935a5bef1c6f3a11c736cdb43d1088b6b3294b4a25341056361efd3407",
+      "research/notes/cp278_draft/CONNECTIONS.md": "c74102d463c392df25cc9cfd3462e804da2fb28d8194f40ce5658de48e5a0581"
+    },
+    "extra": {
+      "research/experiments/cp276_draft/tied.py": "9a91bfa247b37d3c064d4f77708a035fce6a1adb76af7cf4081d00cd9fc6df09",
+      "research/experiments/cp276_draft/TIED.json": "ed2fae50ac6f095c01881991ab3d13b6d963c53823ca72b91f45ad2e1dfdf2f8"
+    }
+  },
+  "tied_replay_stdout": [
+    "{'omit': 0, 'linear_nullity': 6, 'linear_classes': 27, 'survivors': 3, 'by_shift': [2, 0, 0]}",
+    "{'omit': 1, 'linear_nullity': 6, 'linear_classes': 27, 'survivors': 1, 'by_shift': [0, 0, 0]}",
+    "{'omit': 2, 'linear_nullity': 5, 'linear_classes': 9, 'survivors': 1, 'by_shift': [0, 0, 0]}"
+  ],
+  "tied_independent": {
+    "matches_saved_TIED_json": true,
+    "shifted_summary": [
+      {
+        "omit": 0,
+        "linear_nullity": 6,
+        "linear_classes": 27,
+        "survivors": 3,
+        "by_shift": [
+          2,
+          0,
+          0
+        ]
+      },
+      {
+        "omit": 1,
+        "linear_nullity": 6,
+        "linear_classes": 27,
+        "survivors": 1,
+        "by_shift": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "omit": 2,
+        "linear_nullity": 5,
+        "linear_classes": 9,
+        "survivors": 1,
+        "by_shift": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "mod3_all_9_pairs_have_1_tie": true,
+    "mod5_inactive_in_4": 3,
+    "eisenstein_negative_exp_expansion_tests": 24
+  },
+  "reciprocal_combinatorics": {
+    "odd_partitions_of_8_in_123": [
+      [
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        3,
+        0,
+        8
+      ],
+      [
+        3,
+        1,
+        1,
+        5
+      ],
+      [
+        6,
+        1,
+        0,
+        8
+      ]
+    ],
+    "unique_min_s_h_pattern": [
+      [
+        0,
+        1,
+        2,
+        2
+      ]
+    ],
+    "mod5_doubles_prod_3": [
+      [
+        2,
+        4
+      ]
+    ],
+    "mod5_triples_prod_3": [
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        3,
+        3
+      ],
+      [
+        3,
+        4,
+        4
+      ]
+    ]
+  },
+  "condensation_checks": {
+    "q_le_E_plus_1_counterexample_to_simple_root_remark": {
+      "E": 20,
+      "d": 21,
+      "q": 7,
+      "p": 68581,
+      "v_q_U_e_p": 6,
+      "cyclic_root_count_mod_q_pow_v": 21,
+      "note": "q=7 <= E+1=21 carries arbitrarily high valuation in U_20(p) with q|d (so X^d-1 is not simple mod q), yet cyclic unit group still bounds roots by gcd(d, phi(q^f)) <= d."
+    }
+  },
+  "connections_checks": {
+    "d_s_verified_1_to_100": true,
+    "three_label_control_verified": true,
+    "d_s_boundaries": {
+      "15": 0,
+      "16": 1,
+      "31": 1,
+      "32": 2,
+      "63": 2,
+      "64": 3
+    }
+  }
+}

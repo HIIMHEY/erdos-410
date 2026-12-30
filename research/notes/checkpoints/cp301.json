@@ -1,0 +1,424 @@
+{
+  "id": "cp301",
+  "parent": "cp300",
+  "parent_sha256": "00ca049e855e22c7fcac3e06fe608b7c456667fce3e220782388f1235a1382f3",
+  "status": "open",
+  "summary": "Independent pre-repair audit of all 16 Gemini claims in cp296-cp300 and a spot-check of cp295. Ten pass at their stated mathematical scope and six are limited. Four isolated submitted replays and three independent finite checks completed. Both Erdős #410 and the unrestricted exponential milestone remain open.",
+  "established": [
+    "Cp238 retains protected acceptance for uniform superpolynomial growth. Cp301 is a paper and computation audit. The acknowledged cp293 and cp294 sections 1-2 survive the cp295 spot-check.",
+    "Cp296's relative-window exclusion for H < 50/3, real residence with floor lambda > 3/50 and its finite-minimum/palette consequences, and odd-slot recursion pass. The 10,677 initial orbits and six survivors were independently reproduced. The AB[1]/BA[1] real construction survives. Its printed labelled word has one unit fixed point modulo 1024 and no recurrent modulo-7 realization, so the asserted general modular barrier is limited.",
+    "Cp297's master sieve, uniform Siegel-Walfisz/Page bounds, and extinction inequalities (7)-(11) pass. The larger L_t-dependent prefix criterion and the full M >= (log H)^B consequence at the printed Q_* are unsupported by the submitted arguments.",
+    "Cp298's odd-square Legendre law is unconditional. Its flux and GRH sieve conclusions pass under their respective hypotheses. Under plain abc three edges survive at H = 50/3. Rational SharpHigherABC gives an exceptional curve for AB[2], with exclusion on that curve still pending. Cp299's inspected proof architecture gives a limited scaling control, not an impossibility theorem. The external gln receipt is revision-specific.",
+    "Cp300's universal moment repulsion and both slow-band fusion bounds pass. The dyadic prime-length estimate (9) and the large-sieve estimate (10) survive. Their proof does not imply the stated little-oh at a merely constant-factor length threshold, or a general barrier for refined moments."
+  ],
+  "obstacle": "Unrestricted exponential growth for every fixed seed and full Erdős #410 remain open. The cp300 slow-band estimates give the stated two-share repulsion at a one-third-power output cutoff. The high-exponent sublinear cloud, super-linear quadratic transfers and unconditional fixed-width cases at and beyond the H = 50/3 boundary still require control. A fully sublinear slow orbit and a partial sublinear cloud have different annulus conclusions.",
+  "next": [
+    "At the operator's stop, solver work awaits the next authorized run. Read the cp301 verdict and reproduction record before developing any repair under separate credit.",
+    "For an authorized solver, start with the Regime II annulus or two-step target multiplicity, using the precise audited scope of cp297 and cp300. Check labelled residue and real coordinate compatibility before using the cp296 sharpness example. The Regime III quadratic cloud and unconditional fixed-width and even-slot obstructions remain open."
+  ],
+  "evidence": [
+    "research/notes/cp301/AUDIT_CP296_300.md",
+    "research/notes/cp301/REPRODUCTION.md",
+    "research/experiments/cp301_audit/INTEGRITY.json",
+    "research/experiments/cp301_audit/SOURCE_RECEIPT.json",
+    "research/experiments/cp301_audit/independent_windows.log",
+    "research/experiments/cp301_audit/independent_arithmetic.log",
+    "research/experiments/cp301_audit/independent_modular.log"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp301-audit-cp296-relative-below-50-3",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§1, Relative window",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The strict relative-window exclusion below 50/3 is supported, including the 10,677 matrices, six survivors and the algebraic height floor.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md",
+        "research/experiments/cp301_audit/independent_windows.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp296-real-residence-3-50",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§1, Real residence and odd slots",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "Constant residence for lambda > 3/50 without a minimum set and the stated finite-minimum and finite-palette powers are supported.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md",
+        "research/experiments/cp301_audit/independent_windows.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp296-sharpness-barrier-50-3",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§1, Sharpness and the label mismatch",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The exact real family and unordered modular support survive. The literal displayed matrices have one unit lift modulo 1024 and no recurrent labelled word modulo 7. The quoted mod-7 solution swaps rows in only one matrix.",
+      "mathematical_verdict": "LIMITED",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md",
+        "research/experiments/cp301_audit/independent_arithmetic.log",
+        "research/experiments/cp301_audit/independent_modular.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp296-odd-slot-collapse",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§1, Real residence and odd slots",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The parity and truncated-prefix recursion gives constant residence through odd s=35 and linear residence through odd s=87.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md",
+        "research/experiments/cp301_audit/independent_arithmetic.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp297-master-composite-sieve",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§2, Proposition 1 and Theorems 1–2",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The exact residue count, Selberg diagonal, explicit constant 17 and fixed-length consequence are supported.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp297/COMPOSITE_SIEVE_DIFFUSE_EXTINCTION.md",
+        "research/experiments/cp301_audit/independent_arithmetic.log",
+        "research/experiments/cp301_audit/replay/cp297.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp297-uniform-sw-page-sieve",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§2, Proposition 1 and Theorems 1–2",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The Siegel–Walfisz and effective Page inequalities hold with the submitted modulus cutoffs and avoidance count.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp297/COMPOSITE_SIEVE_DIFFUSE_EXTINCTION.md",
+        "research/experiments/cp301_audit/SOURCE_RECEIPT.json",
+        "research/experiments/cp301_audit/independent_arithmetic.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp297-growing-exponent-extinction",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§2, Extinction and the two unsupported consequences",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "Equations (7)–(11) hold and the prefix bound at min(M_j,L_t) survives. The larger Psi(L_t) criterion and the full first near-exponential corollary need separate arguments.",
+      "mathematical_verdict": "LIMITED",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp297/COMPOSITE_SIEVE_DIFFUSE_EXTINCTION.md",
+        "research/experiments/cp301_audit/independent_arithmetic.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp298-gln-verification-map",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§3, External provenance",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The selected sources and endpoint statements were checked. Sutherland's cited public verification run binds to its own challenge at 2e2c0bfdd88e, not the cp299 pin or the separate ABC library endpoints.",
+      "mathematical_verdict": "LIMITED",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+        "research/experiments/cp301_audit/SOURCE_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp298-abc-flux-width-collapse",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§3, Plain abc flux and conditional growth",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The flux, dual exponent ceiling, radical and mass floors and bounded-width density criterion are supported conditional on plain classical integer abc.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+        "research/experiments/cp301_audit/replay/cp298.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp298-grh-composite-sieve",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§3, GRH cutoff and constants",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The GRH sieve constants and slow-band deduction are valid, including the uniform cutoff at log Y' >= 43 and the Stieltjes boundary terms.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+        "research/experiments/cp301_audit/independent_arithmetic.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp298-abc-barrier-50-3",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§3, The abc edge filter, the exceptional curve and reciprocity",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The exact 13,310 to 3 filter and the symmetric limiting point survive. The signed contraction rates depend on alignment. Higher abc gives the pairwise exceptional curve, without excluding realizations on that curve.",
+      "mathematical_verdict": "LIMITED",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+        "research/experiments/cp301_audit/independent_windows.log",
+        "research/experiments/cp301_audit/independent_modular.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp298-unconditional-legendre",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§3, The abc edge filter, the exceptional curve and reciprocity",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The odd-square Legendre law includes q dividing the packet length. A separate unweighted biclique count in the discussion has the witness U_3(79)=3*7^2*43.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+        "research/experiments/cp301_audit/independent_arithmetic.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp299-gln-engine-obstruction",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§3, Cp299 architectural claim",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The pinned architecture, direct scale mismatch and squarefree negative control were checked. The sufficient VanishingRange bound and the observed nonconstructive steps do not prove non-extractability or rule out other encodings.",
+      "mathematical_verdict": "LIMITED",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp299/GLN_ENGINE_OBSTRUCTION.md",
+        "research/experiments/cp301_audit/SOURCE_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp300-moment-teichmuller-repulsion",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§4, LTE and Theorem 1",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The universal repulsion statement survives the even-length, repeated-prime, Regime A/B and high-power checks. The moment uses individual prime-power divisibility and the optimized Part 2 error remains a power saving.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp300/MOMENT_TEICHMULLER_SMOOTHNESS_REPULSION.md",
+        "research/experiments/cp301_audit/independent_arithmetic.log",
+        "research/experiments/cp301_audit/replay/cp300.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp300-slowband-superlinear-fusion",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§4, Slow-band fusion",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The balanced exponent 3/7 and both zero-slope and band bounds survive, including the input cutoff L_t (log U)^(1-delta).",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp300/MOMENT_TEICHMULLER_SMOOTHNESS_REPULSION.md",
+        "research/experiments/cp301_audit/independent_arithmetic.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp300-dyadic-large-sieve-barrier",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§4, Dyadic bound and Multiplicative Large Sieve",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The displayed estimates (9) and (10) survive, including p=q and real Q. The printed asymptotic corollary needs a little-oh size margin or additional input. The negative control concerns the tested summation.",
+      "mathematical_verdict": "LIMITED",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp300/MOMENT_TEICHMULLER_SMOOTHNESS_REPULSION.md",
+        "research/experiments/cp301_audit/independent_arithmetic.log",
+        "research/experiments/cp301_audit/replay/cp300.log"
+      ]
+    },
+    {
+      "id": "E410-cp301-audit-cp295-spot-check",
+      "source": "research/notes/cp301/AUDIT_CP296_300.md",
+      "source_sha256": "9fb240f23f6c0dde78ed292e5d8b9045bb0ebfe4d15029a30d682db90a5b0824",
+      "location": "§5, Cp295 spot-check",
+      "premises": "Independent pre-repair review of the corresponding verbatim sealed submission, under its original hypotheses.",
+      "conclusion": "The main cp293 and cp294 arguments checked here agree with cp295's passes. The original incomplete height-16.25 calculation remains inconclusive.",
+      "mathematical_verdict": "PASS (spot-check)",
+      "formal_level": "Independent paper audit and finite controls or source audit. No new formal submission.",
+      "evidence": [
+        "research/notes/cp301/AUDIT_CP296_300.md",
+        "research/notes/cp301/REPRODUCTION.md",
+        "research/notes/cp295/AUDIT_CP293_294.md",
+        "research/experiments/cp301_audit/INTEGRITY.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp301-audit-cp296-relative-below-50-3",
+      "relation": "uses",
+      "to": "E410-cp296-relative-below-50-3"
+    },
+    {
+      "from": "E410-cp301-audit-cp296-real-residence-3-50",
+      "relation": "uses",
+      "to": "E410-cp296-real-residence-3-50"
+    },
+    {
+      "from": "E410-cp301-audit-cp296-sharpness-barrier-50-3",
+      "relation": "limits",
+      "to": "E410-cp296-sharpness-barrier-50-3"
+    },
+    {
+      "from": "E410-cp301-audit-cp296-odd-slot-collapse",
+      "relation": "uses",
+      "to": "E410-cp296-odd-slot-collapse"
+    },
+    {
+      "from": "E410-cp301-audit-cp297-master-composite-sieve",
+      "relation": "uses",
+      "to": "E410-cp297-master-composite-sieve"
+    },
+    {
+      "from": "E410-cp301-audit-cp297-uniform-sw-page-sieve",
+      "relation": "uses",
+      "to": "E410-cp297-uniform-sw-page-sieve"
+    },
+    {
+      "from": "E410-cp301-audit-cp297-growing-exponent-extinction",
+      "relation": "limits",
+      "to": "E410-cp297-growing-exponent-extinction"
+    },
+    {
+      "from": "E410-cp301-audit-cp298-gln-verification-map",
+      "relation": "limits",
+      "to": "E410-cp298-gln-verification-map"
+    },
+    {
+      "from": "E410-cp301-audit-cp298-abc-flux-width-collapse",
+      "relation": "uses",
+      "to": "E410-cp298-abc-flux-width-collapse"
+    },
+    {
+      "from": "E410-cp301-audit-cp298-grh-composite-sieve",
+      "relation": "uses",
+      "to": "E410-cp298-grh-composite-sieve"
+    },
+    {
+      "from": "E410-cp301-audit-cp298-abc-barrier-50-3",
+      "relation": "limits",
+      "to": "E410-cp298-abc-barrier-50-3"
+    },
+    {
+      "from": "E410-cp301-audit-cp298-unconditional-legendre",
+      "relation": "uses",
+      "to": "E410-cp298-unconditional-legendre"
+    },
+    {
+      "from": "E410-cp301-audit-cp299-gln-engine-obstruction",
+      "relation": "limits",
+      "to": "E410-cp299-gln-engine-obstruction"
+    },
+    {
+      "from": "E410-cp301-audit-cp300-moment-teichmuller-repulsion",
+      "relation": "uses",
+      "to": "E410-cp300-moment-teichmuller-repulsion"
+    },
+    {
+      "from": "E410-cp301-audit-cp300-slowband-superlinear-fusion",
+      "relation": "uses",
+      "to": "E410-cp300-slowband-superlinear-fusion"
+    },
+    {
+      "from": "E410-cp301-audit-cp300-dyadic-large-sieve-barrier",
+      "relation": "limits",
+      "to": "E410-cp300-dyadic-large-sieve-barrier"
+    },
+    {
+      "from": "E410-cp301-audit-cp295-spot-check",
+      "relation": "uses",
+      "to": "E410-cp295-audit-cp293-dyadic"
+    },
+    {
+      "from": "E410-cp301-audit-cp295-spot-check",
+      "relation": "uses",
+      "to": "E410-cp295-audit-cp293-output"
+    },
+    {
+      "from": "E410-cp301-audit-cp295-spot-check",
+      "relation": "uses",
+      "to": "E410-cp295-audit-cp293-prefix"
+    },
+    {
+      "from": "E410-cp301-audit-cp295-spot-check",
+      "relation": "uses",
+      "to": "E410-cp295-audit-cp294-constant16"
+    },
+    {
+      "from": "E410-cp301-audit-cp295-spot-check",
+      "relation": "uses",
+      "to": "E410-cp295-audit-cp294-independent"
+    },
+    {
+      "from": "E410-cp301-audit-cp295-spot-check",
+      "relation": "uses",
+      "to": "E410-cp295-audit-cp294-relative16"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp301_audit": "1c1f13341fbae36c9d4dccaeeae777c6ff0de77f188976334484fd7e0b92ada2",
+    "research/notes/cp301": "e3e3a91c0bf0b9b5e8e11e3646deb9955b75ac02fbcf43398e90feee76d085d9"
+  }
+}

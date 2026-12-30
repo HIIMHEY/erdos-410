@@ -1,0 +1,76 @@
+{
+  "id": "cp277",
+  "parent": "cp276",
+  "parent_sha256": "191c99aedc386dabdd68b196485d89e0e4ef793680ced5e902d19f5280f31d2d",
+  "status": "open",
+  "summary": "A joint congruence bound limits how much many small rows of bounded exponent can send to a fixed number of moving primes. Large exponents sending a fixed share to one target require many different factors of its predecessor q-1. Solo paper results, independent review pending.",
+  "established": [
+    "Cp238 has protected Comparator acceptance for uniform superpolynomial growth. Cp275 is the independent paper audit of cp273 and cp274.",
+    "Cp276 gives pushed quadratic constraints on tied digits and exponential residence below span 29/18 on clean {2,4} intervals. The general estimate charges the reciprocal mass of deficits.",
+    "For bounded source exponents and individual log masses o(L), the joint log allowance per input to finitely many target primes is (log p-log L)_+ with total excess o(L).",
+    "For uniformly growing exponents, a positive share from individually small suppliers to a polynomial size target requires log p=L^(1-o(1)) and e=L^o(1). The general support restrictions are in (7)."
+  ],
+  "obstacle": "Many different orders can still feed a target with highly composite q-1. Fixed exponents can still supply a positive share. Persistent two-step deficits, arbitrary switching, exponential growth and full #410 remain open.",
+  "next": [
+    "Look for a scale invariant constraint through arbitrary switching, preserving the actual integer powers. Test on the cp270 and cp246 symbolic controls.",
+    "Use the order and residue bounds jointly on changing scales. The cp275 Gemini intake remains separate."
+  ],
+  "evidence": [
+    "research/notes/cp277_draft/CONDENSATION.md",
+    "research/notes/cp276_draft/RECIPROCAL.md",
+    "research/notes/cp276_draft/TIED.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp277-joint-cap",
+      "source": "research/notes/cp277_draft/CONDENSATION.md",
+      "source_sha256": "050f8b935a5bef1c6f3a11c736cdb43d1088b6b3294b4a25341056361efd3407",
+      "location": "§1",
+      "premises": "A fixed number of moving odd targets, bounded source exponents and maximum source log mass o(L), L the source log height.",
+      "conclusion": "Total positive excess of incoming log mass per source over (log p-log L)_+ is o(L), summed over the selected rows and using their combined contribution to the targets.",
+      "mathematical_verdict": "Solo paper proof. Independent review pending.",
+      "formal_level": "Paper proof.",
+      "evidence": [
+        "research/notes/cp277_draft/CONDENSATION.md"
+      ]
+    },
+    {
+      "id": "E410-cp277-orders",
+      "source": "research/notes/cp277_draft/CONDENSATION.md",
+      "source_sha256": "050f8b935a5bef1c6f3a11c736cdb43d1088b6b3294b4a25341056361efd3407",
+      "location": "§§2–3",
+      "premises": "One odd target q. Large-exponent suppliers each sending at least a fixed fraction of their own log mass, grouped by dyadic source mass.",
+      "conclusion": "Each group has pairwise coprime divisors of q-1 of size at least the square root of the respective lengths. Unbounded-exponent inputs with log mass at most L^(1/2-epsilon) together give o(L) at a fixed number of targets, with sharper scale restrictions in (7).",
+      "mathematical_verdict": "Solo paper proof. Independent review pending.",
+      "formal_level": "Paper proof.",
+      "evidence": [
+        "research/notes/cp277_draft/CONDENSATION.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp277-joint-cap",
+      "relation": "uses",
+      "to": "E410-cp265-atomic-conservation"
+    },
+    {
+      "from": "E410-cp277-orders",
+      "relation": "uses",
+      "to": "S11-cp129-clock-collision"
+    },
+    {
+      "from": "E410-cp277-orders",
+      "relation": "uses",
+      "to": "S16-cp210-scale"
+    },
+    {
+      "from": "E410-cp277-orders",
+      "relation": "uses",
+      "to": "E410-cp268-audit-265"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/notes/cp277_draft": "341a24e89e707fb0f5d98561727a5f0b3de73c8494b01407b030ed0aa0437ebb"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "cp304",
+  "parent": "cp303",
+  "parent_sha256": "405ba69e745f5f42ad4eea5ca79f1d8d5467e85a2c4b2cad474ab4cb4af4ae71",
+  "status": "open",
+  "summary": "A sifted second moment controls every length d with log d = o(log U) on slow bands, up to the half-power output cutoff. The estimate also covers some growing input multipliers and entire zero-slope prefixes. The unrestricted growth objectives remain open.",
+  "established": [
+    "Cp238 retains protected acceptance, cp301 the pre-repair audit, and cp302 the subsequent repairs. Cp303 and cp304 are unconditional solo paper arguments with exact finite controls, pending independent review.",
+    "On a rough output date with new minimum prime > Y, the log transfer fraction from p <= L Psi, d=e+1 <= D to q <= (L prime)^(1/2-eps) is O_eps(sqrt(Psi log D/log Y) + L^(-1/16)) in the stated range. Bombieri–Vinogradov averages savings over all prime factors of d.",
+    "For U=min(H,M) or u_t=min(T/L_T,L_t), the corresponding slow-band or zero-slope prefix transfer vanishes when Psi log D=o(log U) or its prefix analogue. Under cp303 the remaining sublinear suppliers are near L with d <= L^(1/4+eps), and only simple within-row copies matter."
+  ],
+  "obstacle": "To rule out positive mean transfer below the half-power cutoff unconditionally one still needs control of lengths above a small power of the slowdown, potentially far below a fixed power of L. Many suppliers can merge at one target. Transfers between large labels and superlinear clouds are also open.",
+  "next": [
+    "Use two-step target multiplicity. Bound the possible next transfer of the high exponents forced by positive input into primes below sqrt(L).",
+    "Examine the middle range of source lengths using exact order classes and the logarithmic incidence budget. Keep mixed inputs separate from the fully sublinear case."
+  ],
+  "evidence": [
+    "research/notes/cp304/SIFTED_ANNULUS.md",
+    "research/experiments/cp304/sieve.py",
+    "research/experiments/cp304/OUTPUT.txt",
+    "research/notes/cp303/POWER_TAILS.md",
+    "research/notes/cp302/REPAIRS.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp304-average-sieve",
+      "source": "research/notes/cp304/SIFTED_ANNULUS.md",
+      "source_sha256": "95d7a6d52f8686a01841280eb3f0538756e128e8cfddaef0f560c9d5466bf7ba",
+      "location": "§§2–4 (2)–(5)",
+      "premises": "Odd d, k distinct prime factors, sieve through Y^(gamma/k). Progression modulus at most L^(1-eps) with at most two prime divisors all >Y. D <= Y^eta for sufficiently small eta(eps).",
+      "conclusion": "Averaging the progression sieve factors against tau(d)^2/d over odd d from 3 to D costs O_eps(log D/log Y).",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp304/SIFTED_ANNULUS.md",
+        "research/experiments/cp304/sieve.py",
+        "research/experiments/cp304/OUTPUT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp304-rough-half-power",
+      "source": "research/notes/cp304/SIFTED_ANNULUS.md",
+      "source_sha256": "95d7a6d52f8686a01841280eb3f0538756e128e8cfddaef0f560c9d5466bf7ba",
+      "location": "§§1,5 (1)",
+      "premises": "L large, 3 <= Y <= L, output minimum prime >Y, 3 <= D <= Y, 1 <= Psi <= 2 log Y, fixed 0<eps<1/4.",
+      "conclusion": "All transfers from p <= L Psi with d <= D to q <= log(sigma(a))^(1/2-eps) cost O_eps(L sqrt(Psi log D/log Y)+L^(15/16)).",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp304/SIFTED_ANNULUS.md",
+        "research/experiments/cp304/sieve.py",
+        "research/experiments/cp304/OUTPUT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp304-slow-half-power",
+      "source": "research/notes/cp304/SIFTED_ANNULUS.md",
+      "source_sha256": "95d7a6d52f8686a01841280eb3f0538756e128e8cfddaef0f560c9d5466bf7ba",
+      "location": "§6 (6)",
+      "premises": "U=min(H,M) tends to infinity on bands, or zero-slope prefixes with u_t=min(T/L_T,L_t). Fixed 0<eps<1/4 and Psi log D=o(log U).",
+      "conclusion": "The normalized selected transfer has vanishing time average. With Psi=1, up to arbitrarily small cost, any remaining such transfer from p<=L needs p>L/log^6 L and U^eta < d <= L^(1/4+eps prime) for a sufficiently small eta, with only within-row unit valuations.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp304/SIFTED_ANNULUS.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp304-average-sieve",
+      "relation": "uses",
+      "to": "E410-cp291-selberg-sublinear"
+    },
+    {
+      "from": "E410-cp304-average-sieve",
+      "relation": "uses",
+      "to": "E410-cp297-master-composite-sieve"
+    },
+    {
+      "from": "E410-cp304-average-sieve",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp297-master-composite-sieve"
+    },
+    {
+      "from": "E410-cp304-rough-half-power",
+      "relation": "uses",
+      "to": "E410-cp304-average-sieve"
+    },
+    {
+      "from": "E410-cp304-rough-half-power",
+      "relation": "uses",
+      "to": "E410-cp300-moment-teichmuller-repulsion"
+    },
+    {
+      "from": "E410-cp304-rough-half-power",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp300-dyadic-large-sieve-barrier"
+    },
+    {
+      "from": "E410-cp304-slow-half-power",
+      "relation": "uses",
+      "to": "E410-cp304-rough-half-power"
+    },
+    {
+      "from": "E410-cp304-slow-half-power",
+      "relation": "uses",
+      "to": "E410-cp303-universal-near-root"
+    },
+    {
+      "from": "E410-cp304-slow-half-power",
+      "relation": "uses",
+      "to": "E410-cp303-quarter-length"
+    },
+    {
+      "from": "E410-cp304-slow-half-power",
+      "relation": "uses",
+      "to": "E410-cp303-repeat-tail"
+    },
+    {
+      "from": "E410-cp304-slow-half-power",
+      "relation": "uses",
+      "to": "E410-cp300-slowband-superlinear-fusion"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp304": "4f60abda71321fc19794d6994392843b3cb15695741161eff2d6ff8868f5a8a9",
+    "research/notes/cp304": "7b684c143752f8162e224157862a103081207013e4854bb09625d97b182c4070"
+  }
+}

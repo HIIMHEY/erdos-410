@@ -1,0 +1,5 @@
+cp319 exact verification PASSED (exit 0).
+e_*(2..9) = {2: '2', 3: '2', 4: '4', 5: '4', 6: '6', 7: '6', 8: '6', 9: '6'}; composite U_{e+1} verified over 95 primes.
+Quadratic spacing |p-q| >= sqrt(q)-1 verified over 754 edges (min margin 2.354249).
+Deficit bound ratios: E=2 ratio=0.000227 (D^-=14), E=4 ratio=1e-09 (D^-=75).
+Width-2 real-weight 2-cycle: mid_even_f2=-8, R_even=4, R_odd=4, 2-step net=0.

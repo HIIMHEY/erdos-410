@@ -1,0 +1,22 @@
+Canonicalizer brute-force check (100 random 4x4 matrices) PASSED!
+INDEP default S=4: shapes=1, stages=[0], final=0 (0.0s)
+INDEP default S=6: shapes=3, stages=[0], final=0 (0.0s)
+INDEP default S=8: shapes=8, stages=[3, 0], final=0 (0.01s)
+INDEP default S=10: shapes=15, stages=[17, 4], final=0 (0.04s)
+INDEP default S=12: shapes=30, stages=[93, 21, 9, 3, 2], final=0 (0.2s)
+INDEP default S=14: shapes=50, stages=[355, 188], final=0 (1.26s)
+INDEP default S=16: shapes=90, stages=[2245, 1272, 972, 939], final=0 (7.11s)
+  S=16 modular tests: [[3, [[939, 1465], [397, 671], [295, 526]]], [5, [[295, 9162], [141, 1587], [81, 670], [69, 436], [63, 317], [63, 310]]], [3, [[63, 132], [52, 74], [52, 73]]], [7, [[52, 9924], [8, 22], [1, 1], [0, 0]]]]
+INDEP strict S=16: stages=[2747, 2352], final=63 (38.74s)
+INDEP bare S=16: stages=[2828, 2431], final=63 (40.53s)
+  EXACT ORBIT SET EQUALITY with experimental_core.json (88 submitted -> 63 unique orbits) PASSED!
+  Two-way initial orbit equality (default, S=8): 3 submitted == 3 unique orbits PASSED!
+  Two-way initial orbit equality (default, S=10): 17 submitted == 17 unique orbits PASSED!
+  Two-way initial orbit equality (default, S=12): 97 submitted == 93 unique orbits PASSED!
+  Two-way initial orbit equality (default, S=14): 374 submitted == 355 unique orbits PASSED!
+  Two-way initial orbit equality (default, S=16): 2471 submitted == 2245 unique orbits PASSED!
+  Two-way initial orbit equality (strict, S=16): 3437 submitted == 2747 unique orbits PASSED!
+  Two-way initial orbit equality (bare, S=16): 3548 submitted == 2828 unique orbits PASSED!
+INDEP default S=18: shapes=142, stages=[10468, 6299, 5670], final=232 (45.92s)
+source_sha256=a67c216d1116622e38bf5e26a9f30f6f1229e0795a6cdab5315ca69b6f6c7406 receipt_sha256=b39c5c67e7962b3ee25dc9e23509883da1920bfea328bf552ba6866af1317e79
+replay_sha256=a3c575ec51c1f6b6bdc982976b00a438eb10b1ff6fa4d864f29974084c92dd4f normalized_receipts_equal=True

@@ -1,0 +1,124 @@
+{
+  "id": "cp290",
+  "parent": "cp289",
+  "parent_sha256": "35195da67ac5cc400fc646d01b3200c9bc03352b5967ff9177201f0ed5c31d1f",
+  "status": "open",
+  "summary": "Solo solver breakthroughs extending cp280 and cp288: (1) pure-paper ultra-tight equal-weight discrepancy, universal resultant collision exclusion, and prime-packet chain exclusion for arbitrary real weights, width, and exponents (annihilating bare S=16,18,20 and default S=22); (2) real-weight lambda=1/16 and lambda=1/32 boundary theorem giving N=O(log(2+H)) at lambda=1/16 without M and N=O_M(1+H) at lambda>=1/32; (3) weak-closeness exclusion at S=18,20 via composite cyclotomic factorization and quadratic square-parity, extending integer-slot linear residence through s=43.",
+  "established": [
+    "Cp238 remains separately Comparator accepted for uniform superpolynomial growth. Cp289 preserves the independent pre-repair audit passing all eight claims in cp285–cp288.",
+    "Cp290 Theorem 1 (provisional solo paper): on the cp278 §3 (6) ultra-tight prefix [0, W] of any real-weight orbit, every equal-weight edge obeys (e-k)w >= (e-k+1)m, every equal-weight pair sharing a target obeys v <= e1*e2*(w-m) (forbidding any shared target between minimum-weight primes and any all-minimum-weight layer), and no fixed-length prime-packet chain from weight m returns to weight m; demonstrated to annihilate bare S=16, 18, 20 and default S=22 to zero.",
+    "Cp290 Theorem 2 (provisional solo paper + finite computation): arbitrary positive real balanced weights w_{ti} >= 1/16 under |x_{ti}-A| <= A^{-10} empty all 11,334 canonical orbits across 58 shapes to zero in 72 active pruning rounds, giving N = O(log(2+H)) at lambda = 1/16 (no finite minimum set M needed), N = O_M(1+H) for all lambda >= 1/32, and N << (1+H)^(ceil(1/(16*lambda))-1) for all lambda > 0.",
+    "Cp290 Theorem 3 (provisional solo paper + finite computation): composite cyclotomic factorization, the elementary Quadratic Square-Parity Lemma, and 2-step joint modular stitching empty weak-closeness (|x_{ti}-A| <= 10^{-5}) canonical orbit graphs at S=16, 18, 20 (with exact row-vs-column orbit match at S=16, 18), extending integer-slot bounds to N = O(log(2+H)) for 16 <= s <= 21 and N = O(1+H) for 22 <= s <= 43."
+  ],
+  "obstacle": "Fixed-seed unconditional exponential growth and full Erdős #410 remain open. Bounded-slot real/integer bounds still require a positive weight floor lambda (or bounded s <= 43); clean {2,4} residence still stops at beta = 96/59; unrestricted slow-band prime distributions remain open.",
+  "next": [
+    "Pursue Route C (unrestricted slow band) in cp291: develop the self-contained Selberg sieve exclusion of sub-linear bounded-exponent mass (proving positive mean mass on bounded-exponent p <= L_t forces unconditional exponential growth L_T >> T) and fuse the p*x_{t,p} > (M/omega(M)) L_t gain identity with cp283 mesoscopic repulsion to push the 1/2 repulsion barrier dynamically from L_t^{1/2} toward M*e^{eta*b(L_t)}."
+  ],
+  "evidence": [
+    "research/notes/cp290/REAL_BOUNDARY_AND_RESULTANTS.md",
+    "research/experiments/cp290/verify_ultra_tight.py",
+    "research/experiments/cp290/ULTRA_TIGHT_RECEIPT.json",
+    "research/experiments/cp290/verify_real_lambda16.py",
+    "research/experiments/cp290/REAL_LAMBDA16_RECEIPT.json",
+    "research/experiments/cp290/verify_integer_s18_s20.py",
+    "research/experiments/cp290/INTEGER_S18_S20_RECEIPT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp290-ultra-tight-resultants",
+      "source": "research/notes/cp290/REAL_BOUNDARY_AND_RESULTANTS.md",
+      "source_sha256": "45703f7c122de6512b7f043a0f15ed2d4f04d167b8d924b07828e7494227d507",
+      "location": "§1 (Theorem 1)",
+      "premises": "Actual inclusive divisor-sum interval with arbitrary positive real balanced weights w_{ti} in [lambda, 1], bounded exponents <= E, and cp278 §3 (6) ultra-tight prefix |x_{ti}-A| <= C(N+1)e^{-mA} with log(N+1) = o(A).",
+      "conclusion": "Every equal-weight edge obeys (e-k)w >= (e-k+1)m; every pair of distinct equal-weight suppliers sharing target weight v obeys v <= e1*e2*(w-m) (forbidding any shared target among minimum-weight primes and any all-minimum-weight layer); no fixed-length prime-packet chain from weight m hits weight m. Demonstrated to empty bare S=16, 18, 20 and default S=22 to zero.",
+      "mathematical_verdict": "Solo solver paper proof with exact symbolic and finite demonstration; independent review pending.",
+      "formal_level": "Paper proof and exact finite check; no formal verification.",
+      "evidence": [
+        "research/notes/cp290/REAL_BOUNDARY_AND_RESULTANTS.md",
+        "research/experiments/cp290/verify_ultra_tight.py",
+        "research/experiments/cp290/ULTRA_TIGHT_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp290-real-boundary-16-32",
+      "source": "research/notes/cp290/REAL_BOUNDARY_AND_RESULTANTS.md",
+      "source_sha256": "45703f7c122de6512b7f043a0f15ed2d4f04d167b8d924b07828e7494227d507",
+      "location": "§§2–3 (Theorem 2)",
+      "premises": "Actual inclusive divisor-sum interval admitting arbitrary positive real balanced weights w_{ti} >= lambda, cp232 §13 height/Siegel/Nagell-Ljunggren inputs, cp278/cp280 contraction and group refinement, and standalone exact finite automaton.",
+      "conclusion": "All 11,334 canonical orbits across 58 even-exponent shapes with sum <= 16 empty to zero in 72 active pruning rounds (K0 = 200). Hence N = O(log(2+H)) at lambda = 1/16 without any finite minimum set M, N = O_M(1+H) for all lambda >= 1/32, and N <<_{lambda,M} (1+H)^(ceil(1/(16*lambda))-1) for all lambda > 0.",
+      "mathematical_verdict": "Solo solver paper proof with standalone exact finite automaton; independent review pending.",
+      "formal_level": "Paper proof and single-implementation finite computation; no formal verification.",
+      "evidence": [
+        "research/notes/cp290/REAL_BOUNDARY_AND_RESULTANTS.md",
+        "research/experiments/cp290/verify_real_lambda16.py",
+        "research/experiments/cp290/REAL_LAMBDA16_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp290-integer43",
+      "source": "research/notes/cp290/REAL_BOUNDARY_AND_RESULTANTS.md",
+      "source_sha256": "45703f7c122de6512b7f043a0f15ed2d4f04d167b8d924b07828e7494227d507",
+      "location": "§§2, 4 (Theorem 3)",
+      "premises": "Actual inclusive divisor-sum interval with positive integer balanced weights of constant total s <= 43, composite cyclotomic factorization, Quadratic Square-Parity Lemma, cp288 §3 weak-contraction prefix, and standalone finite computation.",
+      "conclusion": "Weak closeness |x_{ti}-A| <= 10^{-5} empties all canonical orbits at S = 16, 18, 20 (with exact row-vs-column orbit match verified at S=16, 18). Hence N = O(log(2+H)) for 16 <= s <= 21 and N = O(1+H) for 22 <= s <= 43 with absolute constants.",
+      "mathematical_verdict": "Solo solver paper proof with standalone exact finite computation; independent review pending.",
+      "formal_level": "Paper proof and exact finite computation; no formal verification.",
+      "evidence": [
+        "research/notes/cp290/REAL_BOUNDARY_AND_RESULTANTS.md",
+        "research/experiments/cp290/verify_integer_s18_s20.py",
+        "research/experiments/cp290/INTEGER_S18_S20_RECEIPT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp290-ultra-tight-resultants",
+      "relation": "uses",
+      "to": "E410-cp278-connections"
+    },
+    {
+      "from": "E410-cp290-ultra-tight-resultants",
+      "relation": "uses",
+      "to": "E410-cp289-audit-288-close16"
+    },
+    {
+      "from": "E410-cp290-real-boundary-16-32",
+      "relation": "supersedes",
+      "to": "E410-cp280-separation-repair"
+    },
+    {
+      "from": "E410-cp290-real-boundary-16-32",
+      "relation": "uses",
+      "to": "E410-cp286-competing"
+    },
+    {
+      "from": "E410-cp290-real-boundary-16-32",
+      "relation": "uses",
+      "to": "E410-cp243-powers"
+    },
+    {
+      "from": "E410-cp290-real-boundary-16-32",
+      "relation": "uses",
+      "to": "E410-cp289-audit-288-integer35"
+    },
+    {
+      "from": "E410-cp290-integer43",
+      "relation": "supersedes",
+      "to": "E410-cp288-integer35"
+    },
+    {
+      "from": "E410-cp290-integer43",
+      "relation": "uses",
+      "to": "E410-cp289-audit-288-close16"
+    },
+    {
+      "from": "E410-cp290-integer43",
+      "relation": "uses",
+      "to": "E410-cp289-audit-288-integer35"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp290": "a5a14146aab1590cd5d4ce2a1872f3457ad4aef4b71cf5b1fa8622c16ccca050",
+    "research/notes/cp290": "15ef771e456b3a6e2da74990925917d404c87af47e921d9c3ef19853056a4abd"
+  }
+}

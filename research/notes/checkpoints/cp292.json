@@ -1,0 +1,246 @@
+{
+  "id": "cp292",
+  "parent": "cp291",
+  "parent_sha256": "ad7de80c211a769d23ac241bfdfb944b6811557dca6b5e309440b5d5c67097b3",
+  "status": "open",
+  "summary": "Independent verifier checkpoint for Gemini cp289–cp291. Replays agree, with exact initial orbit cross-checks at the cp290 real and integer boundaries. The review identifies arbitrary real weight uniformity gaps in cp290, an unsupported constant bound at lambda = 1/16, and parameter gaps in cp291's global repulsion derivation.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth. Cp289's audit of cp285–cp288 stands with two exposition qualifications about singleton layers and rough receiving primes. Cp287's absolute clean {2,4} residence bound through span 16^(24/59) P^(96/59) remains paper checked.",
+    "Cp290 exact finite results pass at the real floor lambda = 1/16 and integer slots s = 16, 18, 20. Real residence is O(log(2+H)) at lambda = 1/16 and O_M(1+H) for lambda >= 1/32 with a finite layer-minimum set. Integer residence is logarithmic through s = 21 and linear through s = 43 in the stated ranges.",
+    "Cp290's minimum-weight collision and fixed-length prime-packet chain exclusions stand on ultra-tight rough prefixes. The proof of the two general real weight inequalities controls their error and does not give exact finite signs without further separation.",
+    "Cp291's fixed-modulus cyclotomic sieve, zero-slope bounded-exponent extinction, product-weighted gain, and bounded-exponent integral pass on paper. Positive lower mean on bounded exponents at p <= L_t or on p*e_p*log(p) <= C*L_t suffices for an exponential lower rate.",
+    "Cp291's pointwise and dyadic repulsion inequalities pass at the audited cutoffs. The range 0 <= gamma < beta/208 in (9) is covered. The supplied global proof does not cover all parameters in (9) and (10)."
+  ],
+  "obstacle": "Unrestricted exponential growth for every fixed seed and full Erdős #410 remain open. The verified rate criteria require time-average mass hypotheses. The proof of cp290 (5) has no constant bound at exactly lambda = 1/16. The two cp290 real weight signs and the full cp291 global repulsion parameter ranges require the proof obligations recorded in the audit.",
+  "next": [
+    "Read the cp292 verdict and exact reproduction record before reusing the cp290–cp291 claims.",
+    "When solver mode is authorised, decide whether to address the audited real-weight margins, the lambda = 1/16 constant-bound assertion, or the inadmissible parameters in cp291 (9) and (10)."
+  ],
+  "evidence": [
+    "research/notes/cp292/AUDIT_CP289_291.md",
+    "research/notes/cp292/REPRODUCTION.md",
+    "research/experiments/cp292_audit/replay_submission.py",
+    "research/experiments/cp292_audit/check_analytic_controls.py",
+    "research/experiments/cp292_audit/crosscheck_cp290.py",
+    "research/experiments/cp292_audit/crosscheck_cp289.py",
+    "research/experiments/cp292_audit/ANALYTIC_CONTROLS.json",
+    "research/experiments/cp292_audit/CROSSCHECK_REAL.json",
+    "research/experiments/cp292_audit/CROSSCHECK_INTEGER.json",
+    "research/experiments/cp292_audit/CROSSCHECK_CP289.json",
+    "research/experiments/cp292_audit/cp289_calculus.log",
+    "research/experiments/cp292_audit/cp289_graph.log",
+    "research/experiments/cp292_audit/cp290_ultra_mathematical.log",
+    "research/experiments/cp292_audit/cp290_real.log",
+    "research/experiments/cp292_audit/cp290_integer.log",
+    "research/experiments/cp292_audit/cp291.log",
+    "research/experiments/cp292_audit/cp290_ultra.log",
+    "research/experiments/cp292_audit/cross_cp289.log",
+    "research/experiments/cp292_audit/cross_integer.log",
+    "research/experiments/cp292_audit/cross_real.log",
+    "research/experiments/cp292_audit/REPLAY_AUDIT_CHECKS.json",
+    "research/experiments/cp292_audit/REPLAY_CP286.json",
+    "research/experiments/cp292_audit/REPLAY_CP288_18.txt",
+    "research/experiments/cp292_audit/REPLAY_CP288_BARE.txt",
+    "research/experiments/cp292_audit/REPLAY_CP288_DEFAULT.txt",
+    "research/experiments/cp292_audit/REPLAY_CP288_STRICT.txt",
+    "research/experiments/cp292_audit/REPLAY_CP291_RECEIPT.json",
+    "research/experiments/cp292_audit/REPLAY_INDEPENDENT_CP288.json",
+    "research/experiments/cp292_audit/REPLAY_INTEGER_S18_S20_RECEIPT.json",
+    "research/experiments/cp292_audit/REPLAY_REAL_LAMBDA16_RECEIPT.json",
+    "research/experiments/cp292_audit/REPLAY_ULTRA_TIGHT_RECEIPT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp292-audit-cp289",
+      "source": "research/notes/cp292/AUDIT_CP289_291.md",
+      "location": "§1",
+      "premises": "Gemini's sealed cp289 audit of cp285–cp288 and cross-check of cp284, original notes, and independent arithmetic and graph receipts.",
+      "conclusion": "All nine cp289 verdicts are upheld. The width-one explanation uses the next square and the order argument needs a rough receiving prime.",
+      "mathematical_verdict": "Independent audit upheld with two expository qualifications. Paper and exact finite checks.",
+      "formal_level": "Independent paper review with finite evidence where indicated. No formal submission.",
+      "evidence": [
+        "research/notes/cp292/AUDIT_CP289_291.md",
+        "research/notes/cp289/AUDIT_CP285_288.md",
+        "research/experiments/cp292_audit/cp289_graph.log",
+        "research/experiments/cp292_audit/CROSSCHECK_CP289.json"
+      ],
+      "source_sha256": "cb36319fe74dd8d767898463412e194b58f898756ffe2ea710402928051f5f65"
+    },
+    {
+      "id": "E410-cp292-audit-ultra-tight",
+      "source": "research/notes/cp292/AUDIT_CP289_291.md",
+      "location": "§2",
+      "premises": "Cp290 Theorem 1 and local filters, bounded exponents, real balanced weights with floor, and the ultra-tight prefix estimate.",
+      "conclusion": "The Taylor and resultant estimates have errors O((1+log(N+1))/A) after division by A. Exact inequalities (2)–(3) need a margin or a finite weight palette. The minimum-weight corollaries, bounded-length chain exclusion, and finite integer demonstrations pass in their scopes. Cp290 §2 needs rough receiving primes.",
+      "mathematical_verdict": "Qualified pass. Uniform finite exact signs for arbitrary varying real weights are unsupported.",
+      "formal_level": "Independent paper review with finite evidence where indicated. No formal submission.",
+      "evidence": [
+        "research/notes/cp292/AUDIT_CP289_291.md",
+        "research/notes/cp290/REAL_BOUNDARY_AND_RESULTANTS.md",
+        "research/experiments/cp292_audit/cp290_ultra_mathematical.log",
+        "research/experiments/cp292_audit/ANALYTIC_CONTROLS.json"
+      ],
+      "source_sha256": "cb36319fe74dd8d767898463412e194b58f898756ffe2ea710402928051f5f65"
+    },
+    {
+      "id": "E410-cp292-audit-real-boundaries",
+      "source": "research/notes/cp292/AUDIT_CP289_291.md",
+      "location": "§3",
+      "premises": "Cp290 Theorem 2, exact arithmetic predicate and finite state checks, cp278 connected-interval count, cp280 above-floor estimate, cp238 uniform growth.",
+      "conclusion": "All 11,334 initial real matrix orbits match exactly. The close-window obstruction, logarithmic bound at lambda=1/16 and linear bound at lambda>=1/32 with finite minima pass. Formula (5) holds in its checked recursion for 0<lambda<1/16 and the cp280 constant bound applies for lambda>1/16. O(1) at lambda=1/16 is unsupported.",
+      "mathematical_verdict": "Qualified paper and finite computation pass. Constant bound at the equality endpoint remains open under the submitted proof.",
+      "formal_level": "Independent paper review with finite evidence where indicated. No formal submission.",
+      "evidence": [
+        "research/notes/cp292/AUDIT_CP289_291.md",
+        "research/notes/cp290/REAL_BOUNDARY_AND_RESULTANTS.md",
+        "research/experiments/cp292_audit/CROSSCHECK_REAL.json",
+        "research/experiments/cp292_audit/cp290_real.log"
+      ],
+      "source_sha256": "cb36319fe74dd8d767898463412e194b58f898756ffe2ea710402928051f5f65"
+    },
+    {
+      "id": "E410-cp292-audit-integer43",
+      "source": "research/notes/cp292/AUDIT_CP289_291.md",
+      "location": "§3",
+      "premises": "Cp290 Theorem 3, actual inclusive divisor-sum intervals with positive integer balanced weights, rough close-prefix finite tests and cp278–cp280 separation.",
+      "conclusion": "At s=16,18,20 the weak-closeness automata empty. At s=20 the exact row and column orbit sets coincide on all 46,201 entries. Logarithmic residence through s=21 and linear residence through s=43 follow in their stated ranges.",
+      "mathematical_verdict": "Independent paper and exact finite computation pass.",
+      "formal_level": "Independent paper review with finite evidence where indicated. No formal submission.",
+      "evidence": [
+        "research/notes/cp292/AUDIT_CP289_291.md",
+        "research/notes/cp290/REAL_BOUNDARY_AND_RESULTANTS.md",
+        "research/experiments/cp292_audit/CROSSCHECK_INTEGER.json",
+        "research/experiments/cp292_audit/cp290_integer.log"
+      ],
+      "source_sha256": "cb36319fe74dd8d767898463412e194b58f898756ffe2ea710402928051f5f65"
+    },
+    {
+      "id": "E410-cp292-audit-sieve",
+      "source": "research/notes/cp292/AUDIT_CP289_291.md",
+      "location": "§4",
+      "premises": "Cp291 Theorem 1 and Corollary 1.1, Lambda-squared sieve, fixed-modulus Mertens in arithmetic progressions, odd-square and roughness date counts.",
+      "conclusion": "The uniform sieve bound, zero-slope extinction, growing-exponent variant for a fixed finite prime divisor set, and positive lower mean exponential criterion pass. The dyadic logarithmic estimate holds after absorbing a bounded range of M into its constant.",
+      "mathematical_verdict": "Independent paper pass with finite range and wording qualifications.",
+      "formal_level": "Independent paper review with finite evidence where indicated. No formal submission.",
+      "evidence": [
+        "research/notes/cp292/AUDIT_CP289_291.md",
+        "research/notes/cp291/SELBERG_SIEVE_AND_MESOSCOPIC_FUSION.md",
+        "research/experiments/cp292_audit/ANALYTIC_CONTROLS.json",
+        "research/experiments/cp292_audit/cp291.log"
+      ],
+      "source_sha256": "cb36319fe74dd8d767898463412e194b58f898756ffe2ea710402928051f5f65"
+    },
+    {
+      "id": "E410-cp292-audit-gain",
+      "source": "research/notes/cp292/AUDIT_CP289_291.md",
+      "location": "§5",
+      "premises": "Cp291 Theorem 2, prime gain lower bound and left endpoint integration.",
+      "conclusion": "The unrestricted p*e*log(p) cutoff inequalities and bounded-exponent integral pass. Positive lower mean at p*e*log(p)<=C*L forces positive lower exponential rate. This is a different mass hypothesis from the earlier p*e<=L criterion.",
+      "mathematical_verdict": "Independent paper pass with rational finite controls and cutoff scope.",
+      "formal_level": "Independent paper review with finite evidence where indicated. No formal submission.",
+      "evidence": [
+        "research/notes/cp292/AUDIT_CP289_291.md",
+        "research/notes/cp291/SELBERG_SIEVE_AND_MESOSCOPIC_FUSION.md",
+        "research/experiments/cp292_audit/ANALYTIC_CONTROLS.json"
+      ],
+      "source_sha256": "cb36319fe74dd8d767898463412e194b58f898756ffe2ea710402928051f5f65"
+    },
+    {
+      "id": "E410-cp292-audit-repulsion",
+      "source": "research/notes/cp292/AUDIT_CP289_291.md",
+      "location": "§6",
+      "premises": "Cp291 Theorem 3, cp283 equations (3) and (8) with positive Stewart parameter and cp291 gain inequality.",
+      "conclusion": "Pointwise (8), (11) and dyadic (12), (13) pass at their exact cutoffs with the audit qualifications. Proofs of (9) and (10) choose a negative Stewart parameter for some admissible inputs. The (9) application with 0<=gamma<beta/208 is within the checked range.",
+      "mathematical_verdict": "Qualified paper pass. The supplied proof of the global result does not cover the full stated parameter ranges.",
+      "formal_level": "Independent paper review with finite evidence where indicated. No formal submission.",
+      "evidence": [
+        "research/notes/cp292/AUDIT_CP289_291.md",
+        "research/notes/cp291/SELBERG_SIEVE_AND_MESOSCOPIC_FUSION.md",
+        "research/experiments/cp292_audit/ANALYTIC_CONTROLS.json",
+        "research/experiments/cp292_audit/cp291.log"
+      ],
+      "source_sha256": "cb36319fe74dd8d767898463412e194b58f898756ffe2ea710402928051f5f65"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp292-audit-cp289",
+      "relation": "uses",
+      "to": "E410-cp289-audit-285-positive-moment"
+    },
+    {
+      "from": "E410-cp292-audit-cp289",
+      "relation": "uses",
+      "to": "E410-cp289-audit-285-cutoff-integral"
+    },
+    {
+      "from": "E410-cp292-audit-cp289",
+      "relation": "uses",
+      "to": "E410-cp289-audit-285-cascade"
+    },
+    {
+      "from": "E410-cp292-audit-cp289",
+      "relation": "uses",
+      "to": "E410-cp289-audit-286-competing"
+    },
+    {
+      "from": "E410-cp292-audit-cp289",
+      "relation": "uses",
+      "to": "E410-cp289-audit-286-rewiring"
+    },
+    {
+      "from": "E410-cp292-audit-cp289",
+      "relation": "uses",
+      "to": "E410-cp289-audit-287-critical-span"
+    },
+    {
+      "from": "E410-cp292-audit-cp289",
+      "relation": "uses",
+      "to": "E410-cp289-audit-288-close16"
+    },
+    {
+      "from": "E410-cp292-audit-cp289",
+      "relation": "uses",
+      "to": "E410-cp289-audit-288-integer35"
+    },
+    {
+      "from": "E410-cp292-audit-cp289",
+      "relation": "uses",
+      "to": "E410-cp289-audit-cp284"
+    },
+    {
+      "from": "E410-cp292-audit-ultra-tight",
+      "relation": "limits",
+      "to": "E410-cp290-ultra-tight-resultants"
+    },
+    {
+      "from": "E410-cp292-audit-real-boundaries",
+      "relation": "limits",
+      "to": "E410-cp290-real-boundary-16-32"
+    },
+    {
+      "from": "E410-cp292-audit-integer43",
+      "relation": "uses",
+      "to": "E410-cp290-integer43"
+    },
+    {
+      "from": "E410-cp292-audit-sieve",
+      "relation": "uses",
+      "to": "E410-cp291-selberg-sublinear"
+    },
+    {
+      "from": "E410-cp292-audit-gain",
+      "relation": "limits",
+      "to": "E410-cp291-px-gain"
+    },
+    {
+      "from": "E410-cp292-audit-repulsion",
+      "relation": "limits",
+      "to": "E410-cp291-dynamic-repulsion"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp292_audit": "a5571e8faa130bb3f760970284a888cb53db71f5ae561bd7c22d656ef5b214c5",
+    "research/notes/cp292": "ac94fca32645abcf43c9d0d9d760fd6880fc5197e0f74853d00d12e0178c113d"
+  }
+}

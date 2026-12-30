@@ -1,0 +1,25 @@
+{
+  "scope": "Historical fingerprint recovery after a completed exploratory process. Its later output is preserved as received.",
+  "base": "cp321",
+  "review_record": "research/notes/checkpoints/cp309.json",
+  "later_outputs": [
+    {
+      "previous_location": "research/experiments/cp308/height17.log",
+      "preserved_location": "research/experiments/cp322_audit/cp308_late/height17.log",
+      "sha256": "7173954469275abdc737ef2b1c07e0629b28d1f65c0acdcea2c58cc43e5007b8",
+      "bytes": 2413
+    },
+    {
+      "previous_location": "research/experiments/cp308/survivors17.json",
+      "preserved_location": "research/experiments/cp322_audit/cp308_late/survivors17.json",
+      "sha256": "f7441a688e58f0dfa48ac7dada731308d18ba871bf894ffe57a7456dbb472407",
+      "bytes": 130229
+    }
+  ],
+  "tree": "research/experiments/cp308",
+  "after_late_write_sha256": "39a8ee68ed2b4572c9539297cac6dc5087f9a16c4bcd36e3efd88881375b744c",
+  "restored_sha256": "826eeb4f67b5440e8ef48815946e4940f9edd733609756eaf5f1e7595b71a55a",
+  "restored_log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "restored_state": "Only the two later outputs are separated. The reviewed log has zero bytes and survivors17.json was absent from the reviewed tree.",
+  "mathematical_disposition": "Late exploratory run at cap 17 and height 18. This is provenance evidence, outside the CP310\u2013CP321 audit."
+}

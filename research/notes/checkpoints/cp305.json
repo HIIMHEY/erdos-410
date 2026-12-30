@@ -1,0 +1,180 @@
+{
+  "id": "cp305",
+  "parent": "cp304",
+  "parent_sha256": "607ae459a58dc9b084e266285187248d507756e786155c8b0d58e54b20bf7293",
+  "status": "open",
+  "summary": "Unconditional solo paper result pending audit. The actual successor support and a second moment over exact orders give half-power repulsion for all lengths at arbitrary slowdown. The same sieve closes the remaining cp297 prefix criterion. Unrestricted exponential growth and full Erdős #410 remain open.",
+  "established": [
+    "Cp238 retains protected acceptance. Cp301 is the pre-repair verdict, cp302 the first repairs. Cp303–305 are solo paper work with targeted exact checks.",
+    "For any a, L=log a, G=sum of reciprocal primes dividing sigma(a), X>=L, R<=X^(1/2-eps), the total normalized transfer from p<=X into q<=R is O(L^(-eps/10)+sqrt((X/L) G^(1-xi))) for fixed 0<eps<1/8 and 0<xi<1. The proof sifts by primes absent from the actual output and uses every length.",
+    "For M=T/L_T tending to infinity on prefixes, or M=N/H tending to infinity on slow bands, the mean transfer from p<=L_t M^(1-delta) into q<=(L_{t+1} M^(1-delta))^(1/2-eps) vanishes for fixed positive margins. Under full sublinear occupation this clears the lower half-power range. Partial occupation permits other suppliers.",
+    "Cp305 §8 proves the original cp297 fixed-divisor L_t-scale growth criterion by a separate argument without any relation between M and L_t. Cp302's other repairs still apply."
+  ],
+  "obstacle": "The remaining Regime II includes transfers with q above L^(1/2-eps), where the product of two target primes can exceed the available sieve range. Mixed sublinear and superlinear inputs, and the global growth questions, remain open.",
+  "next": [
+    "Challenge the order-weighted sieve and the shifted divisor moment independently. Seek an improvement at the square root or above by retaining the sparsity and exact merged exponents of targets.",
+    "Look for two-step restrictions on prime and exponent scales when q is large, then attack the superlinear diffuse and fixed-width regimes as warranted."
+  ],
+  "evidence": [
+    "research/notes/cp305/TARGET_SIEVE.md",
+    "research/experiments/cp305/target.py",
+    "research/experiments/cp305/OUTPUT.txt",
+    "research/notes/cp304/SIFTED_ANNULUS.md",
+    "research/notes/cp303/POWER_TAILS.md",
+    "research/notes/cp302/REPAIRS.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp305-omitted-primes",
+      "source": "research/notes/cp305/TARGET_SIEVE.md",
+      "source_sha256": "e6214007a6765effe9cfc3efb6ddb6006299b76faae0d20e7f3c0ea8253ba474",
+      "location": "§2 (2)–(3)",
+      "premises": "Any finite prime set S with reciprocal sum G<=1, Z>1.",
+      "conclusion": "The reciprocal prime sum of sieve factors A_ell(Z;S) up to Z is O(1), uniformly in S, including sets concentrated in progressions.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp305/TARGET_SIEVE.md",
+        "research/experiments/cp305/target.py",
+        "research/experiments/cp305/OUTPUT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp305-shifted-divisors",
+      "source": "research/notes/cp305/TARGET_SIEVE.md",
+      "source_sha256": "e6214007a6765effe9cfc3efb6ddb6006299b76faae0d20e7f3c0ea8253ba474",
+      "location": "§3 (4)–(5)",
+      "premises": "S as in §2, w(h) using Z_k=L^(gamma/k), fixed gamma>0 and moment order.",
+      "conclusion": "The sum W(q-1) of these divisor weights has bounded fixed moments against log q/(q log L) on primes q<=L. Its first moment restricted to S is O(G^(1-xi)).",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp305/TARGET_SIEVE.md",
+        "research/experiments/cp305/target.py",
+        "research/experiments/cp305/OUTPUT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp305-all-length-transfer",
+      "source": "research/notes/cp305/TARGET_SIEVE.md",
+      "source_sha256": "e6214007a6765effe9cfc3efb6ddb6006299b76faae0d20e7f3c0ea8253ba474",
+      "location": "§§1,4,5 (1) and (7)",
+      "premises": "Any a with L=log a large, G the reciprocal prime sum on its successor, X>=L, R<=X^(1/2-eps), fixed 0<eps<1/8, 0<xi<1.",
+      "conclusion": "All input lengths and all valuations contribute O(L^(-eps/10)+sqrt(X G^(1-xi)/L)) normalized mass from p<=X to q<=R.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp305/TARGET_SIEVE.md",
+        "research/experiments/cp305/target.py",
+        "research/experiments/cp305/OUTPUT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp305-slow-all-length",
+      "source": "research/notes/cp305/TARGET_SIEVE.md",
+      "source_sha256": "e6214007a6765effe9cfc3efb6ddb6006299b76faae0d20e7f3c0ea8253ba474",
+      "location": "§6 (8)–(9)",
+      "premises": "M=N/H on dyadic bands or T/L_T on prefixes, tending to infinity, fixed 0<delta<1 and 0<eps<1/8.",
+      "conclusion": "Vanishing mean transfer from p<=L_t M^(1-delta) to q<=(L_{t+1} M^(1-delta))^(1/2-eps) for all lengths. Positive excess of the stated two shares forces a positive lower slope.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp305/TARGET_SIEVE.md"
+      ]
+    },
+    {
+      "id": "E410-cp305-fixed-divisor-prefix",
+      "source": "research/notes/cp305/TARGET_SIEVE.md",
+      "source_sha256": "e6214007a6765effe9cfc3efb6ddb6006299b76faae0d20e7f3c0ea8253ba474",
+      "location": "§8",
+      "premises": "Fixed odd d0>=3 and D(x)F(x)=o((log x)^(tau(d0)-1)), positive lower mean mass with d0 dividing e+1, e<=D(L_t), p<=L_t F(L_t).",
+      "conclusion": "The lower slope is positive. No comparison of the slowdown to current log height is needed.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp305/TARGET_SIEVE.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp305-omitted-primes",
+      "relation": "uses",
+      "to": "E410-cp304-average-sieve"
+    },
+    {
+      "from": "E410-cp305-shifted-divisors",
+      "relation": "uses",
+      "to": "E410-cp305-omitted-primes"
+    },
+    {
+      "from": "E410-cp305-all-length-transfer",
+      "relation": "uses",
+      "to": "E410-cp305-shifted-divisors"
+    },
+    {
+      "from": "E410-cp305-all-length-transfer",
+      "relation": "uses",
+      "to": "E410-cp304-average-sieve"
+    },
+    {
+      "from": "E410-cp305-all-length-transfer",
+      "relation": "uses",
+      "to": "E410-cp303-column-products"
+    },
+    {
+      "from": "E410-cp305-all-length-transfer",
+      "relation": "uses",
+      "to": "E410-cp293-output"
+    },
+    {
+      "from": "E410-cp305-all-length-transfer",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp300-moment-teichmuller-repulsion"
+    },
+    {
+      "from": "E410-cp305-slow-all-length",
+      "relation": "uses",
+      "to": "E410-cp305-all-length-transfer"
+    },
+    {
+      "from": "E410-cp305-slow-all-length",
+      "relation": "uses",
+      "to": "E410-cp291-px-gain"
+    },
+    {
+      "from": "E410-cp305-slow-all-length",
+      "relation": "supersedes",
+      "to": "E410-cp304-slow-half-power"
+    },
+    {
+      "from": "E410-cp305-fixed-divisor-prefix",
+      "relation": "uses",
+      "to": "E410-cp305-omitted-primes"
+    },
+    {
+      "from": "E410-cp305-fixed-divisor-prefix",
+      "relation": "uses",
+      "to": "E410-cp297-master-composite-sieve"
+    },
+    {
+      "from": "E410-cp305-fixed-divisor-prefix",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp297-growing-exponent-extinction"
+    },
+    {
+      "from": "E410-cp305-fixed-divisor-prefix",
+      "relation": "corrects",
+      "to": "E410-cp297-growing-exponent-extinction"
+    },
+    {
+      "from": "E410-cp305-fixed-divisor-prefix",
+      "relation": "supersedes",
+      "to": "E410-cp302-prefix-scope"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp305": "6ca4e71372e634ea1e42e35998935627cd8561126f970bfe8c93399289e9853c",
+    "research/notes/cp305": "64530ad3a66b6cc243054b1d758b5e5e64cf94d8fee706ef0502b0dd50744f40"
+  }
+}

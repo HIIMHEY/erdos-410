@@ -1,0 +1,13 @@
+.\computation\.venv\Scripts\python.exe -I -B -u research/experiments/cp304/sieve.py
+sieve nonempty root sets 54 rational diagonalizations 12
+d 3 sifted cardinality 389 second moment 255
+d 5 sifted cardinality 643 second moment 347
+d 7 sifted cardinality 1170 second moment 654
+d 9 sifted cardinality 389 second moment 764
+d 15 sifted cardinality 174 second moment 424
+ordered pairs 2205
+k 1 Euler bound OK, nonempty True
+k 2 Euler bound OK, nonempty True
+k 3 Euler bound OK, nonempty True
+telescoping identities 8
+exit 0

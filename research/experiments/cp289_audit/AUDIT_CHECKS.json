@@ -1,0 +1,92 @@
+{
+  "cp285": {
+    "amgm_vals": {
+      "1": 102942.875,
+      "2": 85.75,
+      "3": 9.605677,
+      "4": 3.5,
+      "5": 2.00881,
+      "6": 1.434698,
+      "7": 1.155411,
+      "8": 1.0
+    },
+    "schedule_exact_binomial_match": true,
+    "k1_m4_counts": {
+      "len": 10,
+      "counts": {
+        "1": 4,
+        "0": 6
+      }
+    }
+  },
+  "cp286": {
+    "primes_r_checked_for_sec1": 45,
+    "graph_96_59_indices_verified": true,
+    "graph_23_14_w17_low_count": 4,
+    "graph_23_14_w16_low_count": 4,
+    "graph_23_14_indices_verified": true,
+    "cp284_duplicate_row_witnesses_confirmed": true,
+    "table_qualifying_contacts": {
+      "96/59": 3,
+      "23/14": 3,
+      "5/3": 2
+    }
+  },
+  "cp287": {
+    "valid_mod5_double_endpoints": [
+      [
+        2,
+        4
+      ],
+      [
+        4,
+        2
+      ]
+    ],
+    "smallest_valid_k": 17,
+    "exact_critical_identity_verified": true,
+    "empirical_prime_u_gt_16r_pairs_checked": 2
+  },
+  "cp288_power_test": {
+    "power_test_pairs_checked": 24,
+    "sample": [
+      {
+        "e": 2,
+        "k": 2,
+        "d": 1,
+        "c_{d+1}": "3/8"
+      },
+      {
+        "e": 4,
+        "k": 2,
+        "d": 2,
+        "c_{d+1}": "5/16"
+      },
+      {
+        "e": 4,
+        "k": 4,
+        "d": 1,
+        "c_{d+1}": "5/32"
+      },
+      {
+        "e": 6,
+        "k": 2,
+        "d": 3,
+        "c_{d+1}": "35/128"
+      },
+      {
+        "e": 6,
+        "k": 3,
+        "d": 2,
+        "c_{d+1}": "14/81"
+      },
+      {
+        "e": 6,
+        "k": 6,
+        "d": 1,
+        "c_{d+1}": "7/72"
+      }
+    ]
+  },
+  "status": "ALL_INDEPENDENT_CHECKS_PASSED"
+}

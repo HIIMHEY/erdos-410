@@ -1,0 +1,5 @@
+TYPE-I S=16: shapes=90, stages=[1909, 783, 566, 505], active_rounds=14, col_xcheck=True, FINAL=0 (7.6s)
+TYPE-I S=18: shapes=142, stages=[7986, 3865, 2394, 2061], active_rounds=38, col_xcheck=True, FINAL=0 (47.4s)
+TYPE-I S=20: shapes=240, stages=[46201, 25213, 20134, 19470], active_rounds=57, col_xcheck=False, FINAL=0 (148.7s)
+source_sha256=dc752fbc6685f9c9b4b04c01d8b311d52f2276b45c282f0188bfa2a2521f7d57 receipt_sha256=183d953e387273e204928f4d0eac0f28685a9f184df53ac22aa2e391034c8ed7
+replay_sha256=17f0074cdd26cd91d9ef4f4328af1dd1d0ac8a9b8b9dd6ee96bb26051deade50 normalized_receipts_equal=True

@@ -1,0 +1,137 @@
+{
+  "id": "cp310",
+  "parent": "cp309",
+  "parent_sha256": "0ff0454c19f4b6f1cac8db93835a5976e4fb335c2712df6e156bca507611a66d",
+  "status": "open",
+  "summary": "Unconditional L^(2/3) static in-degree <= 1 arithmetic graph G_{Y,X}, universal power-saving transfer bound outside G_{Y,X}, static Heavy-Light functional subgraph H_X with sharp floor(log_2 pi(X)) outgoing rigidity, and exact static exponent locking e_p(t)=ord_{phi_X(p)}(p)-1 on slow bands with mean upper mass o(1/log H). Any polynomial abc bound rules out such bands; unrestricted exponential growth and full Erdős #410 remain open.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth; cp309 independently audited cp301-cp308. Cp310 is a solo Phase 2 solver checkpoint with paper proofs and exact Python/Fraction controls, pending independent review.",
+    "Static graph G_{Y,X} (edges nu_q(p) log q > sqrt(2q) log Y for p<=Y, odd q<=X) has in-degree <= 1 unconditionally (Lemma 1), and non-edge deep column sums satisfy < 16 sqrt(q) log Y (Lemma 2; extremal peak 8.2707 up to q=99991). Every transfer below (L^alpha, L^alpha) outside G_{L^alpha} has universal power-saving total F^out(L^alpha, L^alpha)/L <<_alpha L^(3alpha/2 - 1 + o(1)) at every date for all alpha < 2/3, with an explicit zero-L^o(1) Holder/reciprocal-sum variant (Theorem 1).",
+    "Heavy-Light selection on G_X yields a static partial injection phi_X (disjoint cycles and paths) bounding total off-phi_X flow by floor(log_2 pi(X)) times final mass plus (1+floor(log_2 pi(X))) times non-G_X and >X escape flow (Theorem 2). Complete binary trees of depth K=1..10 prove the logarithmic factor is sharp up to a factor of 2 (50% light flow at eta_bar=1/K for every phi).",
+    "On any slow band H<=L_t<2H with M=N/H -> infinity and eta_bar(X) log H -> 0 at X=(2H)^alpha (alpha<2/3), for every fixed eps in (0,1/3) a locked set carrying (1-o(1)) mean mass obeys exact static exponent locking e_p(t)=ord_{phi_X(p)}(p)-1, zero lifting v_q(d_p)=0, nu_q(p) log q > (1-eps) e_*(p) log p, and parameter window sqrt(H log H)/loglog H < q <= (2H)^alpha and max(sqrt(2q), H^((1-alpha)/2)/alpha) < h < q exp(-c_* b(q)) (Theorem 3).",
+    "Conditional corollaries: every deep locked prime yields coprime triples (1, p^h-1, p^h) of unbounded abc quality, ruling out eta_bar=o(1/log H) slow bands under any polynomial abc bound C <<_Q rad(ABC)^Q (Corollary 4A); if E(G_{X,X}) is empty (verified for X<=1500), then mu_t(L_t^alpha)+mu_{t+1}(L_t^alpha) <= 1 + O_alpha(L_t^(3alpha/2 - 1 + o(1))) unconditionally at every date (Corollary 4B)."
+  ],
+  "obstacle": "Two unconditional barriers remain below L^(2/3): (1) arbitrary orbits are not yet forced to have eta_bar(L^alpha) = o(1/log H) (and binary trees show o(1/log H) cannot be weakened by graph flow alone), leaving the upper annulus (L^(1/2), L) and superlinear suppliers open; (2) eliminating hypothetical super-Wieferich cycles in H_X unconditionally without abc.",
+  "next": [
+    "Investigate whether cycle arithmetic on locked cycles of H_X (chaining nu_{p_{i+1}}(p_i) <= ord_{p_{i+2}}(p_{i+1})-1 and h_i | p_{i+1}-1) or two-step upper-annulus transfer p in (L^(2/3), L) -> q in (L^(1/2), L^(2/3)) -> r yields new unconditional constraints.",
+    "Explore upgrading cp306's Fourier pair-energy estimate (higher multiplicative-subgroup additive energies or merged target multiplicity on the next date) to attack the upper annulus (L^(1/2), L), and test superlinear/bounded-exponent extensions of cp307-cp308."
+  ],
+  "evidence": [
+    "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+    "research/experiments/cp310/verify_static_graph.py",
+    "research/experiments/cp310/OUTPUT.txt",
+    "research/experiments/cp310/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp310-static-graph-transfer",
+      "source": "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+      "source_sha256": "88c8bc0f370e2824117ebb521f088c7d4e5583f9de76b3d5db3ccb666341c6af",
+      "location": "§§1-2 (Lemmas 1-2, Theorem 1)",
+      "premises": "Any integer a >= 2 with L = log a, b = sigma(a), real Y >= 2, X >= 3; static graph G_{Y,X} with edges nu_q(p) log q > sqrt(2q) log Y for p <= Y and odd q <= X.",
+      "conclusion": "G_{Y,X} has in-degree <= 1 at every vertex, non-edge deep column sums are < 16 sqrt(q) log Y, and F^out(Y, X) satisfies both the universal bound (8) (giving F^out(L^alpha, L^alpha)/L <<_alpha L^(3alpha/2 - 1 + o(1)) for every alpha < 2/3 with no slowdown assumption) and the zero-L^o(1) Holder/reciprocal-sum bound (10).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact computational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+        "research/experiments/cp310/verify_static_graph.py",
+        "research/experiments/cp310/OUTPUT.txt",
+        "research/experiments/cp310/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp310-heavy-light-rigidity",
+      "source": "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+      "source_sha256": "88c8bc0f370e2824117ebb521f088c7d4e5583f9de76b3d5db3ccb666341c6af",
+      "location": "§3 (Theorem 2 & Sharpness Negative Control)",
+      "premises": "Any orbit window a_0, ..., a_N and cutoff X >= 3; static Heavy-Light functional subgraph H_X subseteq G_X (in-deg <= 1, out-deg <= 1) via partial map phi_X.",
+      "conclusion": "Total light-edge flow is bounded by floor(log_2 pi(X)) times (mu_N(X)L_N + sum_{t<N}(F_t^out(X,X) + eta_{t+1}(X)L_{t+1})), and total off-phi_X mass exiting V_X satisfies (13). Complete binary trees of depth K prove the factor log_2|V| is sharp up to a factor of 2 for abstract in-degree <= 1 flows.",
+      "mathematical_verdict": "Unconditional solo solver paper proof and exact sharpness control; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Fraction controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+        "research/experiments/cp310/verify_static_graph.py",
+        "research/experiments/cp310/OUTPUT.txt",
+        "research/experiments/cp310/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp310-static-exponent-locking",
+      "source": "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+      "source_sha256": "88c8bc0f370e2824117ebb521f088c7d4e5583f9de76b3d5db3ccb666341c6af",
+      "location": "§4 (Theorem 3)",
+      "premises": "Fixed alpha in (0, 2/3), eps in (0, 1/3); slow band H <= L_t < 2H (0 <= t <= N) with H -> infinity, M = N/H -> infinity, and mean upper mass eta_bar((2H)^alpha) log H -> 0.",
+      "conclusion": "A locked prime set L_t(eps) subseteq P_t cap dom(phi_X) carries (1-o(1)) average mass, every p in L_t(eps) obeys exact static locking e_p(t) = ord_{phi_X(p)}(p) - 1, zero lifting v_q(d_p(t)) = 0, and nu_q(p) log q > (1-eps) e_*(p) log p; on (1-o(1)) of locked mass, sqrt(H log H)/loglog H < q <= (2H)^alpha and max(sqrt(2q), H^((1-alpha)/2)/alpha) < h < q exp(-5 b(q)/519).",
+      "mathematical_verdict": "Unconditional solo solver paper proof; independent audit pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+        "research/experiments/cp310/verify_static_graph.py",
+        "research/experiments/cp310/OUTPUT.txt",
+        "research/experiments/cp310/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp310-conditional-collapse",
+      "source": "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+      "source_sha256": "88c8bc0f370e2824117ebb521f088c7d4e5583f9de76b3d5db3ccb666341c6af",
+      "location": "§5 (Corollaries 4A-4B)",
+      "premises": "Theorem 3 (for 4A, plus an arbitrary fixed polynomial abc bound C <= C_Q rad(ABC)^Q on triples (1, p^h-1, p^h)); Theorem 1 (for 4B, plus E(G_{X,X}) empty at X = L_t^alpha).",
+      "conclusion": "Under any fixed polynomial abc bound, no orbit has a sequence of slow bands with M -> infinity and eta_bar((2H)^alpha) log H -> 0 for any alpha < 2/3. Separately, emptiness of E(G_{X,X}) implies pointwise mu_t(L_t^alpha) + mu_{t+1}(L_t^alpha) <= 1 + O_alpha(L_t^(3alpha/2 - 1 + o(1))).",
+      "mathematical_verdict": "Conditional solo solver corollaries; independent audit pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+        "research/experiments/cp310/verify_static_graph.py",
+        "research/experiments/cp310/OUTPUT.txt",
+        "research/experiments/cp310/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp310-static-graph-transfer",
+      "relation": "uses",
+      "to": "E410-cp309-audit-cp303"
+    },
+    {
+      "from": "E410-cp310-heavy-light-rigidity",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp310-static-exponent-locking",
+      "relation": "uses",
+      "to": "E410-cp310-heavy-light-rigidity"
+    },
+    {
+      "from": "E410-cp310-static-exponent-locking",
+      "relation": "uses",
+      "to": "E410-cp306-root-endpoint"
+    },
+    {
+      "from": "E410-cp310-static-exponent-locking",
+      "relation": "uses",
+      "to": "E410-cp306-order-extension"
+    },
+    {
+      "from": "E410-cp310-static-exponent-locking",
+      "relation": "uses",
+      "to": "E410-cp293-output"
+    },
+    {
+      "from": "E410-cp310-conditional-collapse",
+      "relation": "uses",
+      "to": "E410-cp310-static-exponent-locking"
+    },
+    {
+      "from": "E410-cp310-conditional-collapse",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp310": "4433f1806e16516b20126e61128fe013f7537eb7c6d91958e97de452b48c1ada",
+    "research/notes/cp310": "2d00bbf051337b3abc59370530692844fcad1530ca20cc20fcc5b6bfced7236c"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "cp293",
+  "parent": "cp292",
+  "parent_sha256": "c60d95084eed4aa8ce986cceaccd3363006325467339513d2301d871c4324f89",
+  "status": "open",
+  "summary": "Repair of Gemini cp291 (9) and (10) across the full ranges after the cp292 audit. A direct estimate by multiplicative order also covers the old endpoints and the larger dyadic cutoff.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth. The later results below are paper deductions pending independent review.",
+    "The cutoff R exp(-5 b(R)/519) with a subleading margin separates the rows sending negligible mass to q <= R. The constant uses Stewart Lemma 8 with its log h factor.",
+    "The cp291 prefix bounds hold even at the printed limiting exponents. At beta = 1/2 the consecutive-date sum is at most 1+o(1) at gamma = 5/2076 with a further positive second-order term. Dyadic (5) uses b(sqrt(M L_t)) for every permitted kappa.",
+    "Cp292's cp290 qualifications still apply, including the logarithmic residence bound at lambda = 1/16."
+  ],
+  "obstacle": "Neither unrestricted positive lower exponential rate nor the full root limit follows. Two adjacent dates can both carry diffuse mass at larger primes with growing exponents.",
+  "next": [
+    "Control the incoming multiplicities from several distinct bases at one target using the orders and the actual prime labels.",
+    "Return to the cp290 real weights and the boundary residence assertion with the cp292 audit in hand."
+  ],
+  "evidence": [
+    "research/notes/cp293/OUTPUT_CUTOFF.md",
+    "research/experiments/cp293/check.py",
+    "research/experiments/cp293/check.json",
+    "research/notes/cp292/AUDIT_CP289_291.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp293-output",
+      "source": "research/notes/cp293/OUTPUT_CUTOFF.md",
+      "source_sha256": "9349cc6817145b83cbd3f8709f1b61c6dc0dc7babbc61ca9f612025b86378080",
+      "location": "§1",
+      "premises": "Stewart arXiv:1008.1274v1 Lemma 8 for a rational prime base, elementary order bounds, lifting the exponent, and cp291 (5).",
+      "conclusion": "With rho(R)=R exp(-5 b(R)/519), rows of length d>=rho(R) exp(u) send O(exp(-u/3)) of log mass below R, uniformly for log(R)^(2/3)<=u<=log R. This gives (3) with the minimum of two gain bounds.",
+      "mathematical_verdict": "Codex solo solver paper deduction. Independent audit pending.",
+      "formal_level": "Paper only. No formal submission.",
+      "evidence": [
+        "research/notes/cp293/OUTPUT_CUTOFF.md",
+        "research/experiments/cp293/check.py",
+        "research/experiments/cp293/check.json",
+        "research/notes/cp292/AUDIT_CP289_291.md"
+      ]
+    },
+    {
+      "id": "E410-cp293-prefix",
+      "source": "research/notes/cp293/OUTPUT_CUTOFF.md",
+      "source_sha256": "9349cc6817145b83cbd3f8709f1b61c6dc0dc7babbc61ca9f612025b86378080",
+      "location": "§2",
+      "premises": "Output estimate (3), or cp291 (8) on the original strict parameter ranges, and the harmonic gain bound.",
+      "conclusion": "The global bound (4) proves cp291 (9) and (10) including their exponent endpoints. At beta=1/2 and gamma=5/2076 the pointwise adjacent mass sum is <=1+o(1) even with the stated second-order increase.",
+      "mathematical_verdict": "Codex solo solver paper deduction. Independent audit pending.",
+      "formal_level": "Paper only. No formal submission.",
+      "evidence": [
+        "research/notes/cp293/OUTPUT_CUTOFF.md",
+        "research/experiments/cp293/check.py",
+        "research/experiments/cp293/check.json",
+        "research/notes/cp292/AUDIT_CP289_291.md"
+      ]
+    },
+    {
+      "id": "E410-cp293-dyadic",
+      "source": "research/notes/cp293/OUTPUT_CUTOFF.md",
+      "source_sha256": "9349cc6817145b83cbd3f8709f1b61c6dc0dc7babbc61ca9f612025b86378080",
+      "location": "§3",
+      "premises": "The output estimate (3) and a band H<=L_t<2H of length MH with M tending to infinity, M<=H.",
+      "conclusion": "The larger b(sqrt(M L_t)) cutoff in cp291's introduction obeys the half cap with O(kappa)+O_c(exp(-delta b(sqrt(M L_l)))) error for 0<kappa<=1, 0<c<5/519.",
+      "mathematical_verdict": "Codex solo solver paper deduction. Independent audit pending.",
+      "formal_level": "Paper only. No formal submission.",
+      "evidence": [
+        "research/notes/cp293/OUTPUT_CUTOFF.md",
+        "research/experiments/cp293/check.py",
+        "research/experiments/cp293/check.json",
+        "research/notes/cp292/AUDIT_CP289_291.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp293-output",
+      "relation": "uses",
+      "to": "E410-cp283-fractional-moment"
+    },
+    {
+      "from": "E410-cp293-output",
+      "relation": "uses",
+      "to": "E410-cp291-px-gain"
+    },
+    {
+      "from": "E410-cp293-prefix",
+      "relation": "uses",
+      "to": "E410-cp293-output"
+    },
+    {
+      "from": "E410-cp293-prefix",
+      "relation": "uses",
+      "to": "E410-cp292-audit-repulsion"
+    },
+    {
+      "from": "E410-cp293-prefix",
+      "relation": "corrects",
+      "to": "E410-cp291-dynamic-repulsion"
+    },
+    {
+      "from": "E410-cp293-dyadic",
+      "relation": "uses",
+      "to": "E410-cp293-output"
+    },
+    {
+      "from": "E410-cp293-dyadic",
+      "relation": "uses",
+      "to": "E410-cp292-audit-repulsion"
+    },
+    {
+      "from": "E410-cp293-dyadic",
+      "relation": "corrects",
+      "to": "E410-cp291-dynamic-repulsion"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp293": "56ded9f06ce234143a12920b7b6e9dc744faff083ddaaaffc020f24134ee4727",
+    "research/notes/cp293": "84208ffc44f999c8bb8aa0b1e0131d0a0ecda77a7911417a072dde2c80e8c1f7"
+  }
+}

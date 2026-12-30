@@ -4,7 +4,18 @@ Let $a_0=n>1$, $a_{t+1}=\sigma(a_t)$, and $L_t=\log a_t$, where $\sigma$ include
 
 Cp238 proves that $a_T>T^d$ eventually for every fixed $d$, with a cutoff that works for all seeds. Its paper and protected Lean Comparator receipt are available from the [repository README](../../README.md). The later research starts at [cp239's reduction to logarithmic height bands](cp239_draft/RESIDENCE.md). A hypothetical zero lower growth rate gives bands $[H,2H)$ occupied for $N$ dates with $N/H\to\infty$. Ruling out those long stays would prove exponential growth.
 
-## Research directions
+## Current research through CP323
+
+Read the [GitHub checkpoint index](GITHUB_CHECKPOINT_INDEX.md) for the files available in this repository and the [public handover](../../HANDOVER.md) for reproduction. For recent claims, read [CP322's independent audit](cp322/AUDIT_CP310_321.md) before [CP323's completion](cp323/PREFIX_BANDS.md).
+
+| Route | Reviewed frontier and remaining obligation |
+| --- | --- |
+| Unrestricted transfer | CP293, CP297, CP300, and CP303–CP318 develop successive cutoff and transfer bounds. The scales and gain hypotheses differ. CP322 gives an exact counterexample to CP318 (9), qualifies its mean deduction, and records strict parameter margins for the other transfer bounds. The zero rate range near $\sqrt{L\log L}$ remains open. [Cutoff](cp293/OUTPUT_CUTOFF.md) · [Higher moments](cp300/MOMENT_TEICHMULLER_SMOOTHNESS_REPULSION.md) · [CP309 review](cp309/AUDIT_CP301_308.md) · [CP322 review](cp322/AUDIT_CP310_321.md#claim-dispositions) |
+| Static locking and high valuations | CP310 proves the static graph bound. CP321 proves exact locking under the small upper mass and window hypotheses. Its finite band lower bound uses polynomial abc. CP323 supplies the prefix proof with that premise intact. High valuation cycles and unbounded exponent mass still require unconditional control. [Static graph](cp310/STATIC_GRAPH_TWO_THIRDS.md) · [Locking](cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md) · [Prefix proof](cp323/PREFIX_BANDS.md) |
+| Local deficit and mass estimates | CP312's reciprocal drift has a gap. CP320 repairs the prime endpoint accounting and proves the stated arbitrary band estimate. At CP320's global cutoff the fixed bounded exponent mass vanishes pointwise by the direct CP323 count. [CP322 findings](cp322/AUDIT_CP310_321.md#deficit-accounting-and-the-latest-prefixes) · [CP320](cp320/UNRESTRICTED_BOUNDED_EXPONENT_ESCAPE.md) · [CP323](cp323/PREFIX_BANDS.md) |
+| Restricted weight, size and slot ranges | CP287 extends the bounded size dispersion result. CP294 and CP308 are unsealed submissions reviewed in CP295 and CP309. Use CP309 for the strict height 17 bound and integer slot limits. The boundary probes at equality are inconclusive. [CP287](cp287/ENDPOINT.md) · [CP295](cp295/AUDIT_CP293_294.md) · [CP309](cp309/AUDIT_CP301_308.md) |
+
+## Earlier research directions through CP275
 
 | Route | What is established and what remains |
 | --- | --- |
@@ -26,6 +37,10 @@ The research ideas and proof drafts were generated with AI assistance. Separate 
 - [cp240–cp244 audit](cp245/AUDIT_CP240_244.md) and [cp246–cp250 audit](cp251/AUDIT_CP246_250.md)
 - [cp259–cp260 audit](cp261/AUDIT_CP259_260.md), [cp262–cp267 verdict](cp268/VERDICT.md), and [cp269–cp271 audit](cp272/AUDIT_CP269_271.md)
 - [cp273–cp274 audit](cp275/AUDIT_CP273_274.md), [independent replay](../experiments/cp275_audit/REPLAY.json), and [exact checks](../experiments/cp275_audit/CHECKS.json)
+
+- [CP276–CP278 audit](cp279/AUDIT_CP276_278.md) and [CP280–CP283 audit](cp284/AUDIT_CP280_283.md)
+- [CP285–CP288 audit](cp289/AUDIT_CP285_288.md), [CP289–CP291 audit](cp292/AUDIT_CP289_291.md), and [CP293–CP294 audit](cp295/AUDIT_CP293_294.md)
+- [CP296–CP300 audit](cp301/AUDIT_CP296_300.md), [CP301–CP308 audit](cp309/AUDIT_CP301_308.md), and [CP310–CP321 audit](cp322/AUDIT_CP310_321.md)
 
 The notes and experiment folders follow checkpoint numbering. Cp239's historical folder is `cp239_draft`. Some earlier notes are included to supply mathematical dependencies. References to material retained locally are marked in the public copies. The public replay receipts replace workstation home paths with a checkout placeholder while retaining the recorded computational results and source digests. Scripts that call the original workbench or protected judge require that environment.
 

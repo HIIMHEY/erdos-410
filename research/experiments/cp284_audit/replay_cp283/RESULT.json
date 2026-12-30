@@ -1,0 +1,57 @@
+{
+  "analytic_lemmas": {
+    "max_deriv_neg_term": 0.0048076923,
+    "exact_1_over_208": 0.0048076923,
+    "c_gain_exact": 1.2331517312,
+    "div_sum_checks": [
+      {
+        "theta": 0.25,
+        "max_log_upper_over_logd_pow_theta": 1.381096
+      },
+      {
+        "theta": 0.5,
+        "max_log_upper_over_logd_pow_theta": 1.560744
+      },
+      {
+        "theta": 0.75,
+        "max_log_upper_over_logd_pow_theta": 2.419767
+      }
+    ],
+    "duality_fixed_point_bound": "1/416"
+  },
+  "empirical_moments": {
+    "0.25": {
+      "pairs_tested": 130,
+      "max_ratio_at_c_1_over_104": 1.178209,
+      "worst_pair": [
+        2,
+        36
+      ]
+    },
+    "0.5": {
+      "pairs_tested": 130,
+      "max_ratio_at_c_1_over_104": 1.533011,
+      "worst_pair": [
+        2,
+        36
+      ]
+    },
+    "0.75": {
+      "pairs_tested": 130,
+      "max_ratio_at_c_1_over_104": 2.181183,
+      "worst_pair": [
+        2,
+        36
+      ]
+    }
+  },
+  "actual_orbits_and_gain_integral": {
+    "seeds_checked": 10,
+    "total_orbit_steps": 394,
+    "max_pointwise_ratio_to_crude": 0.620378,
+    "max_integral_ratio": 0.020435,
+    "max_rho1_integral_ratio": 0.077563,
+    "single_atom_sharpness_ratio_at_p_1000003": 1.0000005
+  },
+  "status": "ALL_CHECKS_PASSED"
+}

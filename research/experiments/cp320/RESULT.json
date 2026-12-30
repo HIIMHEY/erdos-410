@@ -1,0 +1,121 @@
+{
+  "lemma1_thresholds": {
+    "M_samples": [
+      {
+        "M": 16,
+        "u0_over_sqrtM": 1.154156,
+        "log_ratio": 0.441368
+      },
+      {
+        "M": 17,
+        "u0_over_sqrtM": 1.169224,
+        "log_ratio": 0.446054
+      },
+      {
+        "M": 20,
+        "u0_over_sqrtM": 1.212329,
+        "log_ratio": 0.458245
+      },
+      {
+        "M": 50,
+        "u0_over_sqrtM": 1.535463,
+        "log_ratio": 0.517862
+      },
+      {
+        "M": 100,
+        "u0_over_sqrtM": 1.887392,
+        "log_ratio": 0.554474
+      },
+      {
+        "M": 1000,
+        "u0_over_sqrtM": 4.160398,
+        "log_ratio": 0.641962
+      },
+      {
+        "M": 1000000,
+        "u0_over_sqrtM": 68.924364,
+        "log_ratio": 0.76787
+      },
+      {
+        "M": 1000000000000,
+        "u0_over_sqrtM": 35305.537996,
+        "log_ratio": 0.857476
+      }
+    ]
+  },
+  "mixed_exponent_test": {
+    "P": 120,
+    "K_E": 52,
+    "D_le_P": 7,
+    "D_gt_2P": 68,
+    "cube_lhs": 0.000772,
+    "sum_R_bounded": 256.405471,
+    "sum_R_all": 974.534326,
+    "G_next_float": 1.301169,
+    "D_le_2P_over_6P2G": 6.2e-05
+  },
+  "exponents": {
+    "slow_band_table": [
+      {
+        "E": 2,
+        "e_star": "2",
+        "gamma": "1/2",
+        "theta": "3/4"
+      },
+      {
+        "E": 2,
+        "e_star": "2",
+        "gamma": "1",
+        "theta": "1"
+      },
+      {
+        "E": 3,
+        "e_star": "2",
+        "gamma": "1/2",
+        "theta": "3/4"
+      },
+      {
+        "E": 3,
+        "e_star": "2",
+        "gamma": "1",
+        "theta": "1"
+      },
+      {
+        "E": 4,
+        "e_star": "4",
+        "gamma": "1/2",
+        "theta": "3/8"
+      },
+      {
+        "E": 4,
+        "e_star": "4",
+        "gamma": "1",
+        "theta": "1/2"
+      },
+      {
+        "E": 5,
+        "e_star": "4",
+        "gamma": "1/2",
+        "theta": "3/8"
+      },
+      {
+        "E": 5,
+        "e_star": "4",
+        "gamma": "1",
+        "theta": "1/2"
+      },
+      {
+        "E": 6,
+        "e_star": "6",
+        "gamma": "1/2",
+        "theta": "1/4"
+      },
+      {
+        "E": 6,
+        "e_star": "6",
+        "gamma": "1",
+        "theta": "1/3"
+      }
+    ]
+  }
+}

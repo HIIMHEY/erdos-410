@@ -1,0 +1,12 @@
+d=32 w=52 beta=1.625000 (52/32): vars= 229 INFEASIBLE (Farkas exact!)
+d=40 w=65 beta=1.625000 (65/40): vars= 340 INFEASIBLE (Farkas exact!)
+d=37 w=60 beta=1.621622 (60/37): vars= 279 INFEASIBLE (Farkas exact!)
+d=35 w=57 beta=1.628571 (57/35): vars= 253 INFEASIBLE (Farkas exact!)
+d=27 w=44 beta=1.629630 (44/27): vars= 164 FEASIBLE (exact!) max_def=7/20 (0.3500) dual_opt=True
+d=38 w=62 beta=1.631579 (62/38): vars= 342 INFEASIBLE (Farkas exact!)
+d=30 w=49 beta=1.633333 (49/30): vars= 205 INFEASIBLE (Farkas exact!)
+d=33 w=54 beta=1.636364 (54/33): vars= 256 FEASIBLE (exact!) max_def=2/5 (0.4000) dual_opt=True
+d=22 w=36 beta=1.636364 (36/22): vars= 129 FEASIBLE (exact!) max_def=8/23 (0.3478) dual_opt=True
+d=36 w=59 beta=1.638889 (59/36): vars= 344 FEASIBLE (exact!) max_def=2/5 (0.4000) dual_opt=True
+d=25 w=41 beta=1.640000 (41/25): vars= 143 INFEASIBLE (Farkas exact!)
+d=14 w=23 beta=1.642857 (23/14): vars=  60 FEASIBLE (exact!) max_def=1/3 (0.3333) dual_opt=True

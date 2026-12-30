@@ -1,0 +1,250 @@
+{
+  "hensel_lte_teichmuller": {
+    "lte_triples_checked": 9690,
+    "teichmuller_pairs_checked": 48,
+    "hensel_triples_checked": 1872,
+    "even_2adic_pairs_checked": 675
+  },
+  "combinatorial_identities": {
+    "idempotent_identities": {
+      "1": {
+        "partition_sum": 1,
+        "idempotent_count": 1,
+        "k_pow_k": 1
+      },
+      "2": {
+        "partition_sum": 3,
+        "idempotent_count": 3,
+        "k_pow_k": 4
+      },
+      "3": {
+        "partition_sum": 10,
+        "idempotent_count": 10,
+        "k_pow_k": 27
+      },
+      "4": {
+        "partition_sum": 41,
+        "idempotent_count": 41,
+        "k_pow_k": 256
+      },
+      "5": {
+        "partition_sum": 196,
+        "idempotent_count": 196,
+        "k_pow_k": 3125
+      },
+      "6": {
+        "partition_sum": 1057,
+        "idempotent_count": 1057,
+        "k_pow_k": 46656
+      }
+    },
+    "binomial_pairs_checked": 1206,
+    "third_moment_exact_checks": {
+      "3": {
+        "exact_sum_S3": 114972.063,
+        "M_d_R": 1.6322,
+        "exact_part_bound": 31759407.1192,
+        "ratio_actual_to_bound": 0.00362
+      },
+      "5": {
+        "exact_sum_S3": 76311.0006,
+        "M_d_R": 1.417,
+        "exact_part_bound": 25613955.857,
+        "ratio_actual_to_bound": 0.002979
+      },
+      "7": {
+        "exact_sum_S3": 34018.9983,
+        "M_d_R": 0.7216,
+        "exact_part_bound": 9944524.599,
+        "ratio_actual_to_bound": 0.003421
+      },
+      "9": {
+        "exact_sum_S3": 247934.5966,
+        "M_d_R": 2.6137,
+        "exact_part_bound": 68163371.6873,
+        "ratio_actual_to_bound": 0.003637
+      },
+      "15": {
+        "exact_sum_S3": 627269.1053,
+        "M_d_R": 3.965,
+        "exact_part_bound": 142942421.2883,
+        "ratio_actual_to_bound": 0.004388
+      },
+      "21": {
+        "exact_sum_S3": 253567.7008,
+        "M_d_R": 2.3538,
+        "exact_part_bound": 57137733.2703,
+        "ratio_actual_to_bound": 0.004438
+      }
+    }
+  },
+  "analytic_constants": {
+    "max_ratio_regime_A": 1.0,
+    "dirichlet_tail_checks": {
+      "3": {
+        "10": {
+          "partial_sum_to_20000": 21.481,
+          "analytic_bound": 31924.9501
+        },
+        "50": {
+          "partial_sum_to_20000": 12.253742,
+          "analytic_bound": 81135.964
+        },
+        "200": {
+          "partial_sum_to_20000": 6.621494,
+          "analytic_bound": 109407.3361
+        }
+      },
+      "4": {
+        "10": {
+          "partial_sum_to_20000": 3.601151,
+          "analytic_bound": 374943624.3837
+        },
+        "50": {
+          "partial_sum_to_20000": 0.818184,
+          "analytic_bound": 2421766787.7636
+        },
+        "200": {
+          "partial_sum_to_20000": 0.19162,
+          "analytic_bound": 4403504105.5363
+        }
+      }
+    },
+    "theorem2_partB_grid_count": 19,
+    "theorem2_partB_samples": [
+      {
+        "delta": "1/40",
+        "k": 202,
+        "alpha": "1/404",
+        "sw_exp": "-1/160",
+        "mom_exp": -0.001354679802955665
+      },
+      {
+        "delta": "1/4",
+        "k": 22,
+        "alpha": "1/44",
+        "sw_exp": "-1/16",
+        "mom_exp": -0.021739130434782608
+      },
+      {
+        "delta": "19/40",
+        "k": 13,
+        "alpha": "1/26",
+        "sw_exp": "-19/160",
+        "mom_exp": -0.05580357142857143
+      }
+    ]
+  },
+  "empirical_and_large_sieve": {
+    "X": 50000,
+    "R3": 37,
+    "empirical_B_table": {
+      "5": {
+        "num_primes_hi": 5085,
+        "max_B_p_d_R3": 0.336,
+        "cnt_B_ge_0_25": 19,
+        "cnt_B_ge_0_50": 0
+      },
+      "7": {
+        "num_primes_hi": 5085,
+        "max_B_p_d_R3": 0.1768,
+        "cnt_B_ge_0_25": 0,
+        "cnt_B_ge_0_50": 0
+      },
+      "11": {
+        "num_primes_hi": 5085,
+        "max_B_p_d_R3": 0.11,
+        "cnt_B_ge_0_25": 0,
+        "cnt_B_ge_0_50": 0
+      },
+      "13": {
+        "num_primes_hi": 5085,
+        "max_B_p_d_R3": 0.0372,
+        "cnt_B_ge_0_25": 0,
+        "cnt_B_ge_0_50": 0
+      },
+      "17": {
+        "num_primes_hi": 5085,
+        "max_B_p_d_R3": 0.0323,
+        "cnt_B_ge_0_25": 0,
+        "cnt_B_ge_0_50": 0
+      },
+      "19": {
+        "num_primes_hi": 5085,
+        "max_B_p_d_R3": 0.0301,
+        "cnt_B_ge_0_25": 0,
+        "cnt_B_ge_0_50": 0
+      },
+      "9": {
+        "num_primes_hi": 5085,
+        "max_B_p_d_R3": 0.2865,
+        "cnt_B_ge_0_25": 3,
+        "cnt_B_ge_0_50": 0
+      },
+      "15": {
+        "num_primes_hi": 5085,
+        "max_B_p_d_R3": 0.2071,
+        "cnt_B_ge_0_25": 0,
+        "cnt_B_ge_0_50": 0
+      },
+      "21": {
+        "num_primes_hi": 5085,
+        "max_B_p_d_R3": 0.115,
+        "cnt_B_ge_0_25": 0,
+        "cnt_B_ge_0_50": 0
+      }
+    },
+    "large_sieve_checks": {
+      "5": {
+        "card_Q_set": 7,
+        "S_adv_size": 50,
+        "E_adv_actual": 54,
+        "large_sieve_rhs": 1097.803,
+        "ratio_actual_to_rhs": 0.04919
+      },
+      "7": {
+        "card_Q_set": 5,
+        "S_adv_size": 50,
+        "E_adv_actual": 53,
+        "large_sieve_rhs": 1075.875,
+        "ratio_actual_to_rhs": 0.04926
+      },
+      "11": {
+        "card_Q_set": 3,
+        "S_adv_size": 50,
+        "E_adv_actual": 53,
+        "large_sieve_rhs": 916.347,
+        "ratio_actual_to_rhs": 0.05784
+      },
+      "13": {
+        "card_Q_set": 1,
+        "S_adv_size": 50,
+        "E_adv_actual": 35,
+        "large_sieve_rhs": 614.456,
+        "ratio_actual_to_rhs": 0.05696
+      },
+      "17": {
+        "card_Q_set": 2,
+        "S_adv_size": 50,
+        "E_adv_actual": 52,
+        "large_sieve_rhs": 1075.394,
+        "ratio_actual_to_rhs": 0.04835
+      },
+      "19": {
+        "card_Q_set": 1,
+        "S_adv_size": 50,
+        "E_adv_actual": 50,
+        "large_sieve_rhs": 870.192,
+        "ratio_actual_to_rhs": 0.05746
+      },
+      "23": {
+        "card_Q_set": 1,
+        "S_adv_size": 50,
+        "E_adv_actual": 50,
+        "large_sieve_rhs": 870.192,
+        "ratio_actual_to_rhs": 0.05746
+      }
+    }
+  },
+  "elapsed_seconds": 0.843
+}

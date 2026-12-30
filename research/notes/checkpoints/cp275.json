@@ -1,0 +1,184 @@
+{
+  "id": "cp275",
+  "parent": "cp274",
+  "parent_sha256": "c62b8869745cf42e3562f2fb8f5b54cf0393e188ed34c5d614ba47c84401475c",
+  "status": "open",
+  "summary": "Independent pre-repair paper audit of Gemini Neon cp273–cp274. Nine script outputs reproduced, including the full base sign census. Cp273 has a false universal backward existence claim, a counterexample to its mod 5 active-window estimate and insufficient rank after selecting the active dates in the stated M=2 test. Cp274's three theorem statements pass within their hypotheses.",
+  "established": [
+    "Cp238 is separately Comparator accepted for uniform superpolynomial growth. Cp239 has six protected auxiliary receipts. The inspected cp240–cp275 research is paper mathematics and computation.",
+    "Cp273 A and E pass within their hypotheses. B and C(1–2) pass with compatible residue branches at all relevant dates and the stated rank. The actual active mask is necessary.",
+    "Cp273 D is false as written over the reals and over the l-adics. A coherent branch with unit derivatives supports the local collapsed model. The fixed (2,4,3) mod 5 backward state (22,24,3) yields three inactive dates in four, and the tested M=2 word has no sharp rank on its three-date active substack.",
+    "The exact sign-table counts describe fixed-branch base tests and sampled words. The 224 skipped mod 9 cases are unresolved, distinct from the 55 checked lifts.",
+    "Cp274's weight-free entropy, bounded-span ceiling and stopping theorem, and split ratio laws pass. Cp270 already gives the one-sided stopping theorem. The moving localization and independent joint pullback conclusions remain open."
+  ],
+  "obstacle": "No exponential or superexponential proof. Surviving local relations have no established rank or cost at common terminal coordinates under arbitrary switching. Unbounded prime span, width and exponents remain open.",
+  "next": [
+    "Verifier phase complete. A later authorized publication can use the file selection and suggested public wording in PUBLICATION_GUIDE.md.",
+    "On later solver authorization prioritize joint cp255–cp274 pullback or an arithmetic obstruction for weight-free TILT. Keep the cp269 bounded-span result as a benchmark and avoid treating fixed-table tests as general orbit exclusions.",
+    "The pre-existing unindexed Gemini cp275 solver scripts were fingerprinted as separate intake. Their claims were outside this audit and remain available for a later review."
+  ],
+  "evidence": [
+    "research/notes/cp275/AUDIT_CP273_274.md",
+    "research/notes/cp275/PUBLICATION_GUIDE.md",
+    "research/experiments/cp275_audit/replay.py",
+    "research/experiments/cp275_audit/REPLAY.json",
+    "research/experiments/cp275_audit/census.py",
+    "research/experiments/cp275_audit/CENSUS.json",
+    "research/experiments/cp275_audit/subsets.py",
+    "research/experiments/cp275_audit/SUBSETS.json",
+    "research/experiments/cp275_audit/checks.py",
+    "research/experiments/cp275_audit/CHECKS.json",
+    "research/experiments/cp275_audit/inventory.py",
+    "research/experiments/cp275_audit/INVENTORY.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp275-audit-273-a-e",
+      "source": "research/notes/cp275/AUDIT_CP273_274.md",
+      "source_sha256": "40e322de163e344bebd9168ef3da5a87db8e017ae9786e2bb3dc00e4c2a8072d",
+      "location": "cp273 §A and §E",
+      "premises": "The sealed cp273 Theorems A and E with their original clean-return and cp256 cover hypotheses.",
+      "conclusion": "The four-term and modular Eisenstein laws and the bound for real-quadratic balanced dates on cp256 covers pass. The reported 23 matches on the cp270 control count one search convention.",
+      "mathematical_verdict": "Independent paper audit accepts the stated theorem scopes.",
+      "formal_level": "Paper audit and exact finite checks.",
+      "evidence": [
+        "research/notes/cp275/AUDIT_CP273_274.md",
+        "research/experiments/cp275_audit/CHECKS.json",
+        "research/experiments/cp275_audit/REPLAY.json"
+      ]
+    },
+    {
+      "id": "E410-cp275-audit-273-d",
+      "source": "research/notes/cp275/AUDIT_CP273_274.md",
+      "source_sha256": "40e322de163e344bebd9168ef3da5a87db8e017ae9786e2bb3dc00e4c2a8072d",
+      "location": "cp273 §D",
+      "premises": "The literal arbitrary terminal-representative quantifiers in cp273 Theorem D and the consequence at all primes.",
+      "conclusion": "Positive terminal tuple (1,1,1) on cp256 forces F(p_P)=1. The arbitrary Z_3 case (1,2,1) forces F(p_P)=2 mod 3. At 5 even clean terminal data allow more than one earlier branch. Local uniqueness and the ratio cancellation work on a coherent prescribed sequence of residue balls with unit derivatives.",
+      "mathematical_verdict": "Rejected as written. Qualified local algebra retained in the report.",
+      "formal_level": "Paper counterexamples and paper audit.",
+      "evidence": [
+        "research/notes/cp275/AUDIT_CP273_274.md",
+        "research/experiments/cp275_audit/CHECKS.json"
+      ]
+    },
+    {
+      "id": "E410-cp275-audit-273-b-c",
+      "source": "research/notes/cp275/AUDIT_CP273_274.md",
+      "source_sha256": "40e322de163e344bebd9168ef3da5a87db8e017ae9786e2bb3dc00e4c2a8072d",
+      "location": "cp273 §B and C(1–4)",
+      "premises": "The sealed cp273 Hensel arguments, fixed-pattern cp256 mod 25 digit map and the submitted four-return M=2 example.",
+      "conclusion": "B and C(1–2) pass with agreement on the actual residue branch at each date and the required rank. C(3) has three inactive dates in four at fixed pattern (2,4,3). The tested M=2 base step passes, but all three correct rank masks after the shift have nullity greater than 3. The same finite word has identical ordinary rows and no distinct-prime realization for that separate reason.",
+      "mathematical_verdict": "Independent mixed verdict. Counterexample to the local density claim and missing rank inference identified.",
+      "formal_level": "Paper audit and exact finite-field checks.",
+      "evidence": [
+        "research/notes/cp275/AUDIT_CP273_274.md",
+        "research/experiments/cp275_audit/checks.py",
+        "research/experiments/cp275_audit/CHECKS.json",
+        "research/experiments/cp275_audit/REPLAY.json"
+      ]
+    },
+    {
+      "id": "E410-cp275-audit-273-census",
+      "source": "research/notes/cp275/AUDIT_CP273_274.md",
+      "source_sha256": "40e322de163e344bebd9168ef3da5a87db8e017ae9786e2bb3dc00e4c2a8072d",
+      "location": "cp273 sign census",
+      "premises": "All 2^24 base sign tables in the sealed cp273 census, partitioned by rational image, fixed residue branches, rank and pushed-rank tests.",
+      "conclusion": "All finite counts reproduced. The mod 9 subset splits into 205 failures, 55 checked lifts and 224 skipped. The 946 combined cases and the 1,213 mod 5 cases include pushed-rank tests. Fixed-branch counts and sampled covers do not yield a general orbit exclusion.",
+      "mathematical_verdict": "Independent computational reproduction with scope qualifications.",
+      "formal_level": "Exact finite enumeration and sampled cover replay.",
+      "evidence": [
+        "research/notes/cp275/AUDIT_CP273_274.md",
+        "research/experiments/cp275_audit/census.py",
+        "research/experiments/cp275_audit/CENSUS.json",
+        "research/experiments/cp275_audit/subsets.py",
+        "research/experiments/cp275_audit/SUBSETS.json",
+        "research/experiments/cp275_audit/REPLAY.json"
+      ]
+    },
+    {
+      "id": "E410-cp275-audit-274",
+      "source": "research/notes/cp275/AUDIT_CP273_274.md",
+      "source_sha256": "40e322de163e344bebd9168ef3da5a87db8e017ae9786e2bb3dc00e4c2a8072d",
+      "location": "cp274 Theorems 1–3",
+      "premises": "The sealed cp274 entropy, ceiling, stopping and clean {2,4} Eisenstein arguments.",
+      "conclusion": "The entropy bounds, bounded-span canonical ceiling, stopping estimate and ratio laws pass under their stated hypotheses. Cp270 already covers one-sided stopping. Sharp moving localization and independent pullback rank are not established by the accompanying remarks.",
+      "mathematical_verdict": "Independent paper acceptance at theorem scope. Scope and comparison corrections recorded.",
+      "formal_level": "Paper audit with exact residue checks and model computations.",
+      "evidence": [
+        "research/notes/cp275/AUDIT_CP273_274.md",
+        "research/experiments/cp275_audit/checks.py",
+        "research/experiments/cp275_audit/CHECKS.json",
+        "research/experiments/cp275_audit/REPLAY.json"
+      ]
+    },
+    {
+      "id": "E410-cp275-audit-formal-inventory",
+      "source": "research/notes/cp275/PUBLICATION_GUIDE.md",
+      "source_sha256": "d604680b8cdd4dc5d0eb77821614b876e1257f49acecb483e8b88971846ad59e",
+      "location": "File selection and suggested README text",
+      "premises": "The protected cp239 logs, sealed ledger records cp240 through cp274 and corresponding note and experiment trees.",
+      "conclusion": "Six named cp239 auxiliary statements have matching protected Comparator receipts. The Q6 and Z2 local strict receipts are separate. No Lean or Comparator receipt was found for the cp240–cp274 claims in the inspected records. Cp238 acceptance is separate.",
+      "mathematical_verdict": "Read-only inventory of existing evidence. No new formal submissions.",
+      "formal_level": "Source and receipt hash inventory.",
+      "evidence": [
+        "research/notes/cp275/PUBLICATION_GUIDE.md",
+        "research/experiments/cp275_audit/inventory.py",
+        "research/experiments/cp275_audit/INVENTORY.json",
+        "research/notes/checkpoints/cp239.json",
+        "research/notes/cp238_work/FINAL_VERIFICATION_AUDIT.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp275-audit-273-a-e",
+      "relation": "uses",
+      "to": "E410-cp273-quadratic-law"
+    },
+    {
+      "from": "E410-cp275-audit-273-a-e",
+      "relation": "uses",
+      "to": "E410-cp273-phi5-real-tilt"
+    },
+    {
+      "from": "E410-cp275-audit-273-d",
+      "relation": "corrects",
+      "to": "E410-cp273-hensel-rigidity"
+    },
+    {
+      "from": "E410-cp275-audit-273-b-c",
+      "relation": "limits",
+      "to": "E410-cp273-hensel-rigidity"
+    },
+    {
+      "from": "E410-cp275-audit-273-census",
+      "relation": "limits",
+      "to": "E410-cp273-cp256-exhaustion"
+    },
+    {
+      "from": "E410-cp275-audit-274",
+      "relation": "uses",
+      "to": "E410-cp274-weight-free-tilt"
+    },
+    {
+      "from": "E410-cp275-audit-274",
+      "relation": "corrects",
+      "to": "E410-cp274-dp-ceiling"
+    },
+    {
+      "from": "E410-cp275-audit-274",
+      "relation": "uses",
+      "to": "E410-cp274-norm-free-ratio-laws"
+    },
+    {
+      "from": "E410-cp275-audit-274",
+      "relation": "uses",
+      "to": "E410-cp255-split"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp275": "c09a1b00815d92293fbf9469c83fb6266b06f6503f322d8cd6b29999ee3b0089",
+    "research/experiments/cp275_audit": "47915b3992d57a224a13fa5f27cb29c8d055f1e671c059f3b126e228ef5fd7fc",
+    "research/notes/cp275": "dbd2f116452afe802a7670b68e9c561c3ffd29b4312e9f736eee969b3fc33f4f"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "parent": "cp300",
+  "parent_sha256": "00ca049e855e22c7fcac3e06fe608b7c456667fce3e220782388f1235a1382f3",
+  "cwd": "<checkout-root>",
+  "py": "3.12.13 (main, Jun  2 2026, 22:47:20) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "python-flint": "0.7.1"
+  },
+  "read_only_sources": {
+    "research/notes/checkpoints/cp295.json": "353e965c2faa6845044ca8cdc10ed3e95cce0c3b75ced1409df6ca5a33b8d42a",
+    "research/notes/cp295/AUDIT_CP293_294.md": "618ab603aa9f6c2aa74a35cd3759f40c8d56fa4d49f95d18260a75ebf94e102b",
+    "research/notes/checkpoints/cp296.json": "570fd3d4882555ba8f8b6ae25f7fab8fb0bcfe0b4fc4881849aeae350775cc8f",
+    "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md": "d1c135ee1030f492bbefb2b18467ddce54c10ed53f57593fe3e8cd5ef4415831",
+    "research/notes/checkpoints/cp297.json": "b92cff45163ebb8a1d4ed1ea5ff556bda56a9e10f951bb7339db7c7a40c50a8d",
+    "research/notes/cp297/COMPOSITE_SIEVE_DIFFUSE_EXTINCTION.md": "379680159d7ee9bf9be07c277ffb49aefc2d8ac9a399aa47672faeb4dea5ffd2",
+    "research/notes/checkpoints/cp298.json": "61e6323167cf3b291f58333f93862264f846ea9777ea238bd18f75663086b2b1",
+    "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md": "e4b54ec3825d100b06761a52a8d9638236e287259560bef2c4efe2a43a7b6733",
+    "research/notes/checkpoints/cp299.json": "aec88075ab603095184708d5ebca96d65718baafaf379dd0b3b46927c0990cb4",
+    "research/notes/cp299/GLN_ENGINE_OBSTRUCTION.md": "7a57fabd753ef8f6e6509d28c07c61ffd86cb2ceaa877d900b9f3b8e3fade18d",
+    "research/notes/checkpoints/cp300.json": "00ca049e855e22c7fcac3e06fe608b7c456667fce3e220782388f1235a1382f3",
+    "research/notes/cp300/MOMENT_TEICHMULLER_SMOOTHNESS_REPULSION.md": "449b2b005bd938c4b234e7d969a2432af6103c60cb7cd8a4f65f0f8667ca867a",
+    "reference/410.lean": "da1fccaf21a342355937acdc1a6123de46811b99fb1ab0b93f8450142c1e656d",
+    "research/Research410/Targets.lean": "5f5f77fdb610d161dfe6070abec16ac8d64c03d7f451ad1b405b1e185599c9e4",
+    "research/notes/cp238_work/FINAL_VERIFICATION_AUDIT.md": "5a87fd06bdf8816dfc6a659887d4823a00d7c4b811fdc6863b8dba3d33f34e3a",
+    "research/notes/cp294/RELATIVE_BOUNDARY.md": "be5ed02b1d9b1d36e8e49ff576165756b35378cd29c20ca0b0c7821883cf3d40"
+  },
+  "submitted_replays": {
+    "cp296": {
+      "original_script": "research/experiments/cp296/verify_relative_50_3.py",
+      "copy_script": "research/experiments/cp301_audit/replay/cp296/verify_relative_50_3.py",
+      "script_sha256": "3d7ffb87778ce4a74145e4d9f6b0b692041514c7862cad57c8db70732ae725cd",
+      "original_receipt_sha256": "bfcf7a98c3ea80d32895464dd960de0b592efc322d54e9e655465e0958d351d5",
+      "replay_receipt_sha256": "4776fae0e1d2e46b99dcc62edb88609f68363870d20dcfdc309ad2de12b712ad",
+      "equal_receipt_json_excluding_runtime": true,
+      "log": "research/experiments/cp301_audit/replay/cp296.log",
+      "log_sha256": "f9777d465acb403bce86c4fd14591c74b7cc9f4a43c3d9a796983aba8d3d5529",
+      "exit": 0
+    },
+    "cp297": {
+      "original_script": "research/experiments/cp297/verify_composite_sieve.py",
+      "copy_script": "research/experiments/cp301_audit/replay/cp297/verify_composite_sieve.py",
+      "script_sha256": "7a21a776108490956b74d068463aadda7d216408c7adc0c8171c4e1ac893e4c4",
+      "original_receipt_sha256": "1ebd1c5cb6b058d40edd10b932bbab94342372ec9300a7e697b93026494ed996",
+      "replay_receipt_sha256": "3d8ba1ecead0918743d69618f9471b6a0aa0afebcc974a85b6bd1a5c7dbc677b",
+      "equal_receipt_json_excluding_runtime": true,
+      "log": "research/experiments/cp301_audit/replay/cp297.log",
+      "log_sha256": "bb9f68e72fda4c790dd3ed2e5ddab1b68ad780c5046ad50a6d96185662133034",
+      "exit": 0
+    },
+    "cp298": {
+      "original_script": "research/experiments/cp298/verify_gln_erdos410.py",
+      "copy_script": "research/experiments/cp301_audit/replay/cp298/verify_gln_erdos410.py",
+      "script_sha256": "94425caf34225fcd38c70f8b0ea2221464f9dc052eca9c62feb700e12db157e4",
+      "original_receipt_sha256": "7ab06a5251650c3fe7edc60573a304a80b3e8cefab496153e6873e6cea0e0903",
+      "replay_receipt_sha256": "1e9d0f6b971eaf3eb2e6e1516d8b17dbd0a75d976119a51173d093c33bbddf88",
+      "equal_receipt_json_excluding_runtime": true,
+      "log": "research/experiments/cp301_audit/replay/cp298.log",
+      "log_sha256": "f9980f59b42b1b578044b03698656b0b749ed1411a90a15bf436264b1936719d",
+      "exit": 0
+    },
+    "cp300": {
+      "original_script": "research/experiments/cp300/verify_moment_repulsion.py",
+      "copy_script": "research/experiments/cp301_audit/replay/cp300/verify_moment_repulsion.py",
+      "script_sha256": "eb6b309f0f62167c1fed953c9710d5618ab9e3d5e7b6de948238c85b0f0e4168",
+      "original_receipt_sha256": "22ef76a18a8b3df81694d1f5da2953622509cf74385f7416c38a20ae24da1f13",
+      "replay_receipt_sha256": "1c4d23565d360fab5af10e0527e192d9401d1393b4ab8c4adcfedc18a4d32fcb",
+      "equal_receipt_json_excluding_runtime": true,
+      "log": "research/experiments/cp301_audit/replay/cp300.log",
+      "log_sha256": "000468e3b2e7a1ea6b7102611342fae14469fe2431d003052f42412f1c083b89",
+      "exit": 0
+    }
+  },
+  "independent_checks": {
+    "windows": {
+      "script": "research/experiments/cp301_audit/independent_windows.py",
+      "script_sha256": "e567d281c908ffe472aacabcdc50893c106f04045b19bcea664f0b056c20094b",
+      "log": "research/experiments/cp301_audit/independent_windows.log",
+      "log_sha256": "20de9f462fefc113088f4acd1cc977b0ef5aa7bcce28b91d9480afceecd55459",
+      "exit": 0
+    },
+    "arithmetic": {
+      "script": "research/experiments/cp301_audit/independent_arithmetic.py",
+      "script_sha256": "873ecc22a24fb8ead40c5a2d368a4d9680de963de503d4adea68bab3a31105e4",
+      "log": "research/experiments/cp301_audit/independent_arithmetic.log",
+      "log_sha256": "9b3ab40669e1e8fc914651afd6b0ca8c56051c72a51ec639de3ac87d11086d61",
+      "exit": 0
+    },
+    "modular": {
+      "script": "research/experiments/cp301_audit/independent_modular.py",
+      "script_sha256": "e57615034ceab51af52c9eda959396b9132b281ccb98c2d91206633d7913922f",
+      "log": "research/experiments/cp301_audit/independent_modular.log",
+      "log_sha256": "185b7c499eb857f08d46ad9b7a4952a7a078957c514543aaa590cd14ac34da95",
+      "exit": 0
+    }
+  }
+}

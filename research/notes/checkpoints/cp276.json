@@ -1,0 +1,128 @@
+{
+  "id": "cp276",
+  "parent": "cp275",
+  "parent_sha256": "42aeb01978d273344ba0ed625131a677a48ca34aeb743e7cabeb2fdeeaab02f9",
+  "status": "open",
+  "summary": "A reciprocal sum gives exponential residence below span 29/18 and a deficit estimate for arbitrary spans on clean {2,4} chains. A higher digit test recovers a pushed digit on the exact cp275 control. Solo paper work, independent review pending.",
+  "established": [
+    "Cp238 is protected Comparator accepted for uniform superpolynomial growth. Cp275 remains the independent audit of cp273 and cp274.",
+    "On full alternating chains the reciprocal sum of high primes grows by a constant factor at small gain and small reciprocal share of deficit rows. A deficit has fewer than eight two-step endpoints.",
+    "Cp270 bounds the number of deficit dates below span 29/18. Charging each such date by the mean high log prime removes the eight-to-nine term.",
+    "At ties of two low roles a common kernel yields a quadratic next-digit restriction. The three shifted cp275 masks leave 3,1,1 classes modulo roles. Every survivor becomes role constant after one push. The sampled word already failed distinctness."
+  ],
+  "obstacle": "Persistent deficits may dominate reciprocal mass. The required joint digit successes on unrestricted switching, arbitrary exponents, unconditional exponential growth and full #410 remain open.",
+  "next": [
+    "Try to pay for concentrated deficits by following several scales and retaining the opposite endpoint of every double. Test cp270 CONTROL and cp246 M5.",
+    "Seek a mechanism covering unbounded exponents and arbitrary switching. Keep the three unindexed Gemini cp275 scripts distinct from the cp275 audit."
+  ],
+  "evidence": [
+    "research/notes/cp276_draft/RECIPROCAL.md",
+    "research/notes/cp276_draft/TIED.md",
+    "research/experiments/cp276_draft/tied.py",
+    "research/experiments/cp276_draft/TIED.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp276-reciprocal",
+      "source": "research/notes/cp276_draft/RECIPROCAL.md",
+      "source_sha256": "f8a4d4b71a9c52b85df62fbcb788185755e6c33bcfe19e1801b331d604cd67a2",
+      "location": "§§1–4 through (1)",
+      "premises": "Full nonempty clean high-low-high chains in the inclusive sigma orbit with the interior residues, exponents 4,2,4 and arbitrary prime span. Z is high reciprocal sum, C the deficit contribution to the log average weighted by reciprocals.",
+      "conclusion": "Z grows by a constant factor at small gain and small reciprocal share of rows with fewer than eight endpoints. Length is O(1+final log height+sum C), with C at most mean high log prime.",
+      "mathematical_verdict": "Solo paper argument. Independent review pending.",
+      "formal_level": "Paper proof.",
+      "evidence": [
+        "research/notes/cp276_draft/RECIPROCAL.md"
+      ]
+    },
+    {
+      "id": "E410-cp276-reset",
+      "source": "research/notes/cp276_draft/RECIPROCAL.md",
+      "source_sha256": "f8a4d4b71a9c52b85df62fbcb788185755e6c33bcfe19e1801b331d604cd67a2",
+      "location": "§4 corollary",
+      "premises": "Full exponents in {2,4}, all primes in [P,P^beta] with fixed 8/5 < beta < 29/18, sufficiently large P.",
+      "conclusion": "N = O_beta(1+L_N) independently of count-eight to count-nine transfers, width and seed.",
+      "mathematical_verdict": "Solo paper argument. Independent review pending.",
+      "formal_level": "Paper proof.",
+      "evidence": [
+        "research/notes/cp276_draft/RECIPROCAL.md"
+      ]
+    },
+    {
+      "id": "E410-cp276-tied",
+      "source": "research/notes/cp276_draft/TIED.md",
+      "source_sha256": "b26127ad93ffef0b3f7e7956f03520745fcaf79c8b9774c4326ea10b534889a9",
+      "location": "§§1–3",
+      "premises": "Clean full alternating chains with the specified class counts and branches, signed and ordinary common kernel rows of zero class sums and the stated initial congruences.",
+      "conclusion": "Separated classes impose linear tests and ties impose quadratic tests on pulled digits. Disjoint pushed successes cost log height. On the shifted sampled cp275 word 3,1,1 classes survive and all collapse one return earlier.",
+      "mathematical_verdict": "Solo paper argument. Independent review pending.",
+      "formal_level": "Paper proof and exact control computation.",
+      "evidence": [
+        "research/notes/cp276_draft/TIED.md",
+        "research/experiments/cp276_draft/tied.py",
+        "research/experiments/cp276_draft/TIED.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp276-reciprocal",
+      "relation": "uses",
+      "to": "E410-cp269-flat-count"
+    },
+    {
+      "from": "E410-cp276-reciprocal",
+      "relation": "uses",
+      "to": "E410-cp243-powers"
+    },
+    {
+      "from": "E410-cp276-reciprocal",
+      "relation": "uses",
+      "to": "E410-cp243-mod5"
+    },
+    {
+      "from": "E410-cp276-reciprocal",
+      "relation": "uses",
+      "to": "E410-cp271-tilt"
+    },
+    {
+      "from": "E410-cp276-reset",
+      "relation": "uses",
+      "to": "E410-cp276-reciprocal"
+    },
+    {
+      "from": "E410-cp276-reset",
+      "relation": "uses",
+      "to": "E410-cp270-unmatched-rising"
+    },
+    {
+      "from": "E410-cp276-reset",
+      "relation": "uses",
+      "to": "E410-cp272-audit-cp269-270"
+    },
+    {
+      "from": "E410-cp276-tied",
+      "relation": "uses",
+      "to": "E410-cp271-affine"
+    },
+    {
+      "from": "E410-cp276-tied",
+      "relation": "uses",
+      "to": "E410-cp275-audit-273-b-c"
+    },
+    {
+      "from": "E410-cp276-tied",
+      "relation": "uses",
+      "to": "E410-cp275-audit-273-a-e"
+    },
+    {
+      "from": "E410-cp276-tied",
+      "relation": "uses",
+      "to": "E410-cp275-audit-274"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp276_draft": "973b995f3c772cd4acf6893ed572e4d981a7a02061a5d7ca999e76366ddcf724",
+    "research/notes/cp276_draft": "e0f07f309c5f213967a4d9a0bf1a6192ea5ee7982cd3de67c89286caad0fa5e3"
+  }
+}

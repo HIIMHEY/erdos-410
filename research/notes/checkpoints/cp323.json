@@ -1,0 +1,84 @@
+{
+  "id": "cp323",
+  "parent": "cp322",
+  "parent_sha256": "27887ff70a07f498ad16dc0e4ac2d717a03a10f351efa7219997d75733257f79",
+  "status": "open",
+  "summary": "Completes CP321's prefix arguments from its audited conditional band bound and closes CP320's adjacent prefix statement by a direct count. The final dyadic band is restricted to the observed dates. Each long segment is charged for its actual transitions. This is the stopping point after the CP322 audit and the requested completion.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. CP322 independently audited the 34 submitted CP310–CP321 claims and reproduced all 12 controls.",
+    "CP310's in-degree-one graph and CP321's exact static locking below L^(2/3) were paper-checked. The locking result requires mean upper mass o(1/log H) and windows longer than log H.",
+    "Under the fixed polynomial abc premise, the CP321 band estimate yields the finite prefix bound in CP323 (2), losing at most O((log L_T)^2) dates. It gives the original lower bound on mean upper mass along bounded-slope subsequences and the conditional double-exponential growth criterion under the eventual small upper-mass premise.",
+    "For fixed E, CP320's bounded-exponent mass at its global cutoff is O_E(L_t^(-1/2)) pointwise by counting available primes. The arbitrary-band estimate from CP320 remains a separate result within its stated scales."
+  ],
+  "obstacle": "The unconditional lower exponential rate and the full root limit remain open. Main obstacles include eliminating high-valuation locked cycles, controlling unbounded-exponent mass, and the zero-rate transfer range above the established cutoffs.",
+  "next": [
+    "Resume only when the operator selects the next scope. Read the CP322 caveats and the CP323 handoff before using the latest frontier."
+  ],
+  "evidence": [
+    "research/notes/cp323/PREFIX_BANDS.md",
+    "research/handover/CONTINUE_AFTER_CP323.md",
+    "research/notes/cp322/AUDIT_CP310_321.md",
+    "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+    "research/notes/cp320/UNRESTRICTED_BOUNDED_EXPONENT_ESCAPE.md",
+    "research/experiments/cp322_audit/INDEPENDENT.txt"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp323-cp321-prefix-completion",
+      "source": "research/notes/cp323/PREFIX_BANDS.md",
+      "source_sha256": "ff4d0dc7031b89c81f5de2c9de26677a4ab0ff59c614de238e3d1c5d18ca0be4",
+      "location": "Sections 1–2, equations (1)–(2)",
+      "premises": "A fixed seed, the stated fixed polynomial abc bound, 0<alpha<2/3, and CP321 Theorem 2(1) on any finite band segment. The growth conclusion additionally assumes the eventual small upper-mass premise.",
+      "conclusion": "The truncated-prefix lower bound (2) proves CP321 (8) with its original c_1 along all subsequences with (log L_T)^2=o(T). The complete-band date count gives L_T>=exp(c sqrt(T)) under the small upper-mass premise with the stated normalization.",
+      "mathematical_verdict": "Conditional paper completion of the CP321 prefix assembly. The local input was independently paper-checked in CP322.",
+      "formal_level": "Paper proof only.",
+      "evidence": [
+        "research/notes/cp323/PREFIX_BANDS.md",
+        "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp323-cp320-pointwise-prefix",
+      "source": "research/notes/cp323/PREFIX_BANDS.md",
+      "source_sha256": "ff4d0dc7031b89c81f5de2c9de26677a4ab0ff59c614de238e3d1c5d18ca0be4",
+      "location": "Section 3",
+      "premises": "Any fixed seed n>=2 and fixed E>=2, with the global cutoff in CP320 Theorem 2.",
+      "conclusion": "The fixed-E log-mass share at CP320's global cutoff is <= E/sqrt(2 L_t) for all sufficiently large t. For each fixed positive threshold there are only finitely many qualifying dates.",
+      "mathematical_verdict": "Unconditional elementary count. The stated positive-density premise for a growth conclusion at this cutoff is vacuous.",
+      "formal_level": "Paper proof only.",
+      "evidence": [
+        "research/notes/cp323/PREFIX_BANDS.md",
+        "research/notes/cp320/UNRESTRICTED_BOUNDED_EXPONENT_ESCAPE.md",
+        "research/notes/cp322/AUDIT_CP310_321.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp323-cp321-prefix-completion",
+      "relation": "corrects",
+      "to": "E410-cp321-conditional-double-exp-and-410"
+    },
+    {
+      "from": "E410-cp323-cp321-prefix-completion",
+      "relation": "uses",
+      "to": "E410-cp322-audit-cp321-conditional-double-exp-and-410"
+    },
+    {
+      "from": "E410-cp323-cp320-pointwise-prefix",
+      "relation": "corrects",
+      "to": "E410-cp320-counterexample-bounded-exp-vanishing"
+    },
+    {
+      "from": "E410-cp323-cp320-pointwise-prefix",
+      "relation": "uses",
+      "to": "E410-cp322-audit-cp320-counterexample-bounded-exp-vanishing"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/notes/cp323": "1c0b40aa436b6e36bf9dcf8e5c7ef3c6ff879b15b9ce46cf9d34e01450900f6e"
+  },
+  "title": "Completion of the latest prefix arguments"
+}

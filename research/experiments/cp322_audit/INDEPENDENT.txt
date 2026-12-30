@@ -1,0 +1,18 @@
+CP310 integer product budgets: 302 odd prime columns
+CP311/313/317 Hensel exact-order counts: 63 groups
+CP318 witness: M=91, weighted count=16, discrepancy=8
+CP318 witness: M=910, weighted count=160, discrepancy=80
+CP318 witness: M=9100, weighted count=1600, discrepancy=800
+CP317 CRT period invariance: 24 choices of class, step, start and remainder
+CP312/319 endpoint witness: 5^2 -> 31, n=1, K-D=2
+CP312 symbolic witness: four localized inequalities hold at D_t=0 but initial inner mass is 1
+CP319 G_even/G_odd at scale 4: 17/8
+CP319 G_even/G_odd at scale 16: 257/32
+CP319 G_even/G_odd at scale 256: 65537/512
+CP320/321 prefix witness (synthetic dates): 5 complete-band dates, 3 retained; mass 2 versus 0
+CP311/313/314/317 endpoint comparisons: exact rational witnesses
+CP318 dyadic totient moment H=4: 17/6
+CP318 dyadic totient moment H=8: 1279/360
+CP318 dyadic totient moment H=16: 866981/226800
+CP318 dyadic totient moment H=32: 16913822399/3738935200
+CP321 strict LTE quotient and conditional radical budgets: 24 choices of Q

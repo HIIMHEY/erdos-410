@@ -1,0 +1,92 @@
+{
+  "id": "cp286",
+  "parent": "cp285",
+  "parent_sha256": "e33a096bb78188993e767906ceb2ba62aa9e6d246b5b31dad8629f6ddaedbfde",
+  "status": "open",
+  "summary": "A joint quadratic-supplier inequality rules out long actual realizations of both cp281 controls, including arbitrary finite covers at arbitrary prime span. A dispersion proof also handles every rewiring of the two outgoing tables without fixed populations.",
+  "established": [
+    "Cp238 remains separately Comparator accepted for uniform superpolynomial growth. Cp284 preserves the audit and cp285 the independent repairs.",
+    "Two clean quadratic suppliers to r cannot both be at most 2r. If the first is below r the second exceeds 4r. This bounds all covers of the explicit 96/59 and 23/14 graphs by O(1+log p_max) steps, even with slack.",
+    "Every rewiring of either outgoing table with full columns admits O(1+log a_N) steps, with no fixed width, mixing, color or prime-span hypothesis beyond the stated clean residues. The proof counts three qualifying target copies per deficit. The 5/3 table has just two."
+  ],
+  "obstacle": "The table conditions do not follow from a span bound. Generic switching and far pairs can avoid the third qualifying copy. Unrestricted exponential growth and the root limit remain open.",
+  "next": [
+    "Analyze saturation in the count budget at the critical span and the remaining cases with distinct weights at every double."
+  ],
+  "evidence": [
+    "research/notes/cp286/COMPETING_SUPPLIERS.md",
+    "research/experiments/cp286/check_roles.py",
+    "research/experiments/cp286/ROLES.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp286-competing",
+      "source": "research/notes/cp286/COMPETING_SUPPLIERS.md",
+      "source_sha256": "40d9a5d43cea5d7398e66b64403b164e1edec097be6f2e634e6390c74b12efe8",
+      "location": "§§1–2",
+      "premises": "Two distinct clean quadratic suppliers, and for the length bound bounded superharmonic weights with collisions within k steps.",
+      "conclusion": "At most one supplier is <=2r. A smaller supplier forces any other above 4r. The maximum scaled logarithm rises by a fixed amount per disjoint reachable collision block. All finite covers of the cp281 graphs give O(1+log p_max) steps without span assumptions.",
+      "mathematical_verdict": "Solo solver paper argument, independent review pending.",
+      "formal_level": "Paper only. No formal verification.",
+      "evidence": [
+        "research/notes/cp286/COMPETING_SUPPLIERS.md"
+      ]
+    },
+    {
+      "id": "E410-cp286-rewiring",
+      "source": "research/notes/cp286/COMPETING_SUPPLIERS.md",
+      "source_sha256": "40d9a5d43cea5d7398e66b64403b164e1edec097be6f2e634e6390c74b12efe8",
+      "location": "§§3–5",
+      "premises": "Full columns, positive bounded balanced weights and the two outgoing tables or the stated count and density hypotheses.",
+      "conclusion": "Excess competing incidences cost O(S log a_N) for weighted total S. All rewirings of either cp281 table satisfying full column counts have length O(1+log a_N) even with varying populations and arbitrary span.",
+      "mathematical_verdict": "Solo solver paper argument, independent review pending.",
+      "formal_level": "Paper only. No formal verification.",
+      "evidence": [
+        "research/notes/cp286/COMPETING_SUPPLIERS.md",
+        "research/experiments/cp286/check_roles.py",
+        "research/experiments/cp286/ROLES.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp286-competing",
+      "relation": "uses",
+      "to": "E410-cp243-capacity"
+    },
+    {
+      "from": "E410-cp286-competing",
+      "relation": "limits",
+      "to": "E410-cp281-controls-96-59"
+    },
+    {
+      "from": "E410-cp286-competing",
+      "relation": "uses",
+      "to": "E410-cp284-audit-281-controls-96-59"
+    },
+    {
+      "from": "E410-cp286-rewiring",
+      "relation": "uses",
+      "to": "E410-cp286-competing"
+    },
+    {
+      "from": "E410-cp286-rewiring",
+      "relation": "uses",
+      "to": "E410-cp278-connections"
+    },
+    {
+      "from": "E410-cp286-rewiring",
+      "relation": "limits",
+      "to": "E410-cp281-controls-96-59"
+    },
+    {
+      "from": "E410-cp286-rewiring",
+      "relation": "uses",
+      "to": "E410-cp270-full-span-control"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp286": "4cc5a486933937b8b091e4f58514b0e7fbc86385229231655ec0a8c6d05fef37",
+    "research/notes/cp286": "b371ee35cdbae8f537550edf526fb43824d3d057e2c56fb1f63706b0ecf9d113"
+  }
+}

@@ -1,0 +1,14 @@
+input 223 alignments 9950
+mod 3 total 785
+mod 5 total 27634
+mod 7 total 129463
+mod 9 total 100269
+round 1 edges 221 pairs 4324 states 42631
+round 2 edges 218 pairs 2717 states 22054
+round 3 edges 216 pairs 2445 states 17218
+round 4 edges 216 pairs 2353 states 16784
+round 5 edges 215 pairs 2345 states 16760
+round 6 edges 211 pairs 2334 states 16700
+round 7 edges 211 pairs 2334 states 16697
+round 8 edges 211 pairs 2334 states 16697
+radius <= 16 count 211 digest fdd09a24b43f9e22d1b20d3ea88f30a08fd419bbcbebaf709c208a20a6150201

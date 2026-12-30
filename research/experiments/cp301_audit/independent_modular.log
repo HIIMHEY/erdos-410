@@ -1,0 +1,26 @@
+AB1/BA1 mod 2 permutation relaxation, recurrent A/B 1 1
+AB1/BA1 mod 3 permutation relaxation, recurrent A/B 1 1
+AB1/BA1 mod 4 permutation relaxation, recurrent A/B 1 3
+AB1/BA1 mod 5 permutation relaxation, recurrent A/B 1 1
+AB1/BA1 mod 7 permutation relaxation, recurrent A/B 1 1
+AB1/BA1 mod 8 permutation relaxation, recurrent A/B 5 10
+AB1/BA1 mod 9 permutation relaxation, recurrent A/B 10 16
+AB1/BA1 mod 11 permutation relaxation, recurrent A/B 41 15
+AB1/BA1 mod 13 permutation relaxation, recurrent A/B 70 44
+AB1/BA1 mod 16 permutation relaxation, recurrent A/B 28 36
+AB1/BA1 mod 17 permutation relaxation, recurrent A/B 402 168
+AB1/BA1 mod 19 permutation relaxation, recurrent A/B 439 147
+AB1/BA1 mod 23 permutation relaxation, recurrent A/B 2200 407
+AB1/BA1 mod 25 permutation relaxation, recurrent A/B 53 75
+AB1/BA1 mod 27 permutation relaxation, recurrent A/B 282 346
+AB1/BA1 mod 29 permutation relaxation, recurrent A/B 2994 593
+AB1/BA1 mod 31 permutation relaxation, recurrent A/B 2529 531
+AB2/BA2 mod 4 unordered recurrent A/B 1 3 order and height aligned A/B 1 1
+AB2/BA2 mod 8 unordered recurrent A/B 5 10 order and height aligned A/B 1 1
+AB2/BA2 mod 16 unordered recurrent A/B 28 36 order and height aligned A/B 1 1
+AB2/BA2 mod 32 unordered recurrent A/B 204 272 order and height aligned A/B 1 1
+AB2/BA2 mod 9 unordered recurrent A/B 7 16 order and height aligned A/B 6 6
+AB2/BA2 mod 27 unordered recurrent A/B 95 305 order and height aligned A/B 45 45
+AB2/BA2 mod 25 unordered recurrent A/B 30 75 order and height aligned A/B 75 75
+AB2/BA2 mod 49 unordered recurrent A/B 1225 609 order and height aligned A/B 224 203
+EXIT 0

@@ -1,0 +1,217 @@
+{
+  "lp": [
+    {
+      "grid": [
+        59,
+        96
+      ],
+      "columns": 64,
+      "optimum": "2/7"
+    },
+    {
+      "grid": [
+        32,
+        52
+      ],
+      "columns": 229,
+      "farkas_bound": "-1"
+    },
+    {
+      "grid": [
+        40,
+        65
+      ],
+      "columns": 340,
+      "farkas_bound": "-1"
+    },
+    {
+      "grid": [
+        37,
+        60
+      ],
+      "columns": 279,
+      "farkas_bound": "-1"
+    },
+    {
+      "grid": [
+        35,
+        57
+      ],
+      "columns": 253,
+      "farkas_bound": "-1"
+    },
+    {
+      "grid": [
+        27,
+        44
+      ],
+      "columns": 164,
+      "optimum": "7/20"
+    },
+    {
+      "grid": [
+        38,
+        62
+      ],
+      "columns": 342,
+      "farkas_bound": "-1"
+    },
+    {
+      "grid": [
+        30,
+        49
+      ],
+      "columns": 205,
+      "farkas_bound": "-1"
+    },
+    {
+      "grid": [
+        33,
+        54
+      ],
+      "columns": 256,
+      "optimum": "2/5"
+    },
+    {
+      "grid": [
+        22,
+        36
+      ],
+      "columns": 129,
+      "optimum": "8/23"
+    },
+    {
+      "grid": [
+        36,
+        59
+      ],
+      "columns": 344,
+      "optimum": "2/5"
+    },
+    {
+      "grid": [
+        25,
+        41
+      ],
+      "columns": 143,
+      "farkas_bound": "-1"
+    },
+    {
+      "grid": [
+        14,
+        23
+      ],
+      "columns": 60,
+      "optimum": "1/3"
+    }
+  ],
+  "graphs": {
+    "96/59": {
+      "counts": {
+        "7": 16,
+        "8": 24,
+        "9": 16
+      },
+      "duplicate_high_rows": [
+        [
+          16,
+          24
+        ],
+        [
+          17,
+          25
+        ],
+        [
+          18,
+          26
+        ],
+        [
+          19,
+          27
+        ],
+        [
+          20,
+          28
+        ],
+        [
+          21,
+          29
+        ],
+        [
+          22,
+          30
+        ],
+        [
+          23,
+          31
+        ]
+      ],
+      "duplicate_low_rows": [],
+      "dp": {
+        "max_steps_to_ceiling": 3,
+        "stop_returns": [
+          6,
+          9,
+          12
+        ],
+        "guaranteed_returns_at_slack_0.001": [
+          3,
+          307,
+          30729
+        ]
+      }
+    },
+    "23/14": {
+      "counts": {
+        "7": 8,
+        "8": 8,
+        "9": 8
+      },
+      "duplicate_high_rows": [],
+      "duplicate_low_rows": [
+        [
+          16,
+          20
+        ],
+        [
+          17,
+          21
+        ],
+        [
+          18,
+          22
+        ],
+        [
+          19,
+          23
+        ]
+      ],
+      "dp": {
+        "max_steps_to_ceiling": 2,
+        "stop_returns": [
+          8,
+          12,
+          17
+        ],
+        "guaranteed_returns_at_slack_0.001": [
+          3,
+          304,
+          30434
+        ]
+      }
+    }
+  },
+  "cp270_role_dp": {
+    "max_steps_to_ceiling": 2,
+    "stop_returns": [
+      8,
+      12,
+      17
+    ],
+    "guaranteed_returns_at_slack_0.001": [
+      3,
+      300,
+      30000
+    ]
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "cp297",
+  "parent": "cp296",
+  "parent_sha256": "570fd3d4882555ba8f8b6ae25f7fab8fb0bcfe0b4fc4881849aeae350775cc8f",
+  "status": "open",
+  "summary": "Solo solver breakthrough upgrading cp291's prime-length Selberg Lambda^2 sieve to arbitrary odd composite lengths U_d(p) and growing divisor sets via Montgomery-Vaughan, Siegel-Walfisz, and effective Landau-Page, unconditionally extinguishing all growing exponents up to (log U)^{1/2 - delta} (zero divisibility condition), all composite lengths up to (log U)^{4/3 - delta}, and highly composite lengths on near-exponential slow bands (beating cp291's gain bound up to M = exp(c sqrt(log H log log H))).",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth. Cp293 and cp294 §§1–2 passed independent audit in cp295. Cp296 and the new cp297 claims below are solo solver results with exact computational verification pending independent audit.",
+    "Explicit Master Composite-Length Selberg Lambda^2 Sieve (Proposition 1 & Theorem 1): using Montgomery-Vaughan's unconditional Brun-Titchmarsh theorem and exact residue count omega(q) = 1 + sum_{h in H, h|(q-1)} phi(h) (equals gcd(d, q-1) for full divisor set), proves #{p <= X : P^-(U_d(p)) > Y} <= 17 X / ((log X) exp(Sigma(H; Y'))) with explicit constants for X >= 500, Y' = min(Y, X^{1/(264 k)}) >= 3, k <= log X / (264 log log(16 X)), and H_max <= exp(log Y' / log log(16 Y')). For fixed odd d >= 3, Mertens in APs gives (log Y')^{-(tau(d) - 1)} decay (upgrading cp291 Theorem 1 from (log Y')^{-1}).",
+    "Uniform Growing-Length Sieve via Siegel-Walfisz and Effective Landau-Page (Theorem 2): for any fixed A_0 > 0, eps in (0, 1/2), and H subseteq {h | d : 1 < h <= (log Y')^{A_0}} of size k, Siegel-Walfisz gives #{p <= X : P^-(U_d(p)) > Y} <= 17 X / ((log X)(c_1 log Y')^{(1-eps)k}) with zero exceptional modulus; for any odd d_0 | d with d_0 <= exp(c_1 (log Y')^{1/4}) and tau^*(d_0) = min_{p|d_0} tau(d_0/p^{v_p(d_0)}) - 1 >= k >= 1 (equals 2^{omega(d_0)-1} - 1 for sqf d_0), effective Landau-Page avoids the single exceptional real conductor r_1(Q) and yields 17 X / ((log X)(c_2 log Y')^{k/2}) with effective absolute constants.",
+    "Unconditional Growing-Exponent & Composite-Length Extinction on Unrestricted Slow Bands (Theorem 3): on every nonempty dyadic slow band [s(H), s(2H)) (N = M H, U = min(M, H)), (i) fixed odd divisor d_0 >= 3 yields mean mass <<_{d_0} D Psi / (log U)^{tau(d_0)-1} + (log M)^{-2} and an exponential-growth criterion whenever D(u)Psi(u) = o((log u)^{tau(d_0)-1}); (ii) Siegel-Walfisz extinguishes ALL exponents e_p <= (log U)^{1/2 - delta} on p <= L_t (zero divisibility condition) and ALL composite lengths e_p + 1 <= (log U)^{4/3 - delta} (including prime squares), plus all e_p <= (log U)^A with a divisor d_0 <= (log U)^{A_0} having tau(d_0) >= floor(A+A_0)+2; (iii) effective Landau-Page extinguishes smooth/highly composite lengths with d_0 <= Q_* = exp(c_1 (log Y_*)^{1/4}) and tau^*(d_0) >= k, beating cp291 Theorem 2's gain saving M/log H across 1 << M <= exp(c_3 sqrt(log H log log H)) and extinguishing D Psi <= (log H)^A on cp291 §3's critical bands M = (log H)^B whenever omega(d_0) >= (1+o(1)) log_2 log log H."
+  ],
+  "obstacle": "Unconditional exponential growth (liminf L_T / T > 0) for every fixed seed and full Erdős #410 (L_T / T -> infinity) remain open. Theorem 3 forces any surviving sub-linear diffuse cloud on p <= L_t onto growing prime (or small-divisor-poor almost-prime) lengths e_p + 1 > (log U)^{1/2 - delta}; unrestricted super-linear primes p > L_t above cp291/cp293's repulsion cutoffs also remain open.",
+  "next": [
+    "Audit cp296 and cp297 independently.",
+    "Attack the residual growing prime-length diffuse cloud on p <= L_t (e_p + 1 = ell > (log U)^{1/2 - delta} prime) using target congruence/multiplicity obstructions (all q | U_ell(p) obey q == 1 mod ell, and each q - 1 has at most omega(q - 1) <= log q / log log q distinct prime divisors), and explore external repo insights requested by the operator."
+  ],
+  "evidence": [
+    "research/notes/cp297/COMPOSITE_SIEVE_DIFFUSE_EXTINCTION.md",
+    "research/experiments/cp297/verify_composite_sieve.py",
+    "research/experiments/cp297/CP297_RECEIPT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp297-master-composite-sieve",
+      "source": "research/notes/cp297/COMPOSITE_SIEVE_DIFFUSE_EXTINCTION.md",
+      "source_sha256": "379680159d7ee9bf9be07c277ffb49aefc2d8ac9a399aa47672faeb4dea5ffd2",
+      "location": "Proposition 1, Theorem 1, §2.1",
+      "premises": "Exact cyclotomic residue count omega(q) = 1 + sum_{h in H, h|(q-1)} phi(h) <= q - 1, Selberg Lambda^2 diagonalization, Montgomery-Vaughan (1973) Theorem 2 Brun-Titchmarsh bound, Jensen dyadic harmonic/log-harmonic bounds (Lemma 2.1), Rankin tail bound, exact product cancellation log((q-1)/(q-omega)) > (omega-1)/q, and Mertens in APs (Williams 1974).",
+      "conclusion": "For odd d >= 3, nonempty H subseteq {h | d : h > 1} (k = |H|, H_max = max H), X >= 500, Y >= 3, Y' = min(Y, X^{1/(264 k)}) >= 3, k <= log X / (264 log log(16 X)), and H_max <= exp(log Y' / log log(16 Y')), #{p <= X : P^-(U_d(p)) > Y} <= 17 X / ((log X) exp(Sigma(H; Y'))). For fixed odd d >= 3, this yields C_d X / ((log X) max(1, log min(Y, X^{1/(264(tau(d)-1))}))^{tau(d)-1}) for all X, Y >= 2.",
+      "mathematical_verdict": "Gemini solo solver paper proof with exact computational verification of residue counts (4,128 pairs), exact Fraction Selberg diagonalization (d=9,15,21), dyadic constants, and empirical prime counts up to 300,000. Independent audit pending.",
+      "formal_level": "Paper proof with exact rational and numerical verification. No formal submission.",
+      "evidence": [
+        "research/notes/cp297/COMPOSITE_SIEVE_DIFFUSE_EXTINCTION.md",
+        "research/experiments/cp297/verify_composite_sieve.py",
+        "research/experiments/cp297/CP297_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp297-uniform-sw-page-sieve",
+      "source": "research/notes/cp297/COMPOSITE_SIEVE_DIFFUSE_EXTINCTION.md",
+      "source_sha256": "379680159d7ee9bf9be07c277ffb49aefc2d8ac9a399aa47672faeb4dea5ffd2",
+      "location": "Theorem 2, §2.2",
+      "premises": "Proposition 1 (E410-cp297-master-composite-sieve), Stieltjes partial summation, Siegel-Walfisz theorem (Davenport Ch. 22; Iwaniec-Kowalski Cor. 5.29), Page's theorem on at most one exceptional real conductor r_1(Q) (Davenport Ch. 14 & 20; Montgomery-Vaughan Ch. 11; Iwaniec-Kowalski Thms. 5.26-5.27), and exceptional-avoidance count tau^*(d_0).",
+      "conclusion": "Uniformly in growing odd d >= 3: (1) for fixed A_0 > 0, eps in (0, 1/2), and |H| = k divisors <= (log Y')^{A_0}, #{p <= X : P^-(U_d(p)) > Y} <= 17 X / ((log X)(c_1(A_0,eps) log Y')^{(1-eps)k}); (2) with effective absolute constants c_1, c_2, Y_0, for any odd d_0 | d with d_0 <= exp(c_1 (log Y')^{1/4}) and 1 <= k <= min(tau^*(d_0), log X / (264 log log(16 X))), #{p <= X : P^-(U_d(p)) > Y} <= 17 X / ((log X)(c_2 log Y')^{k/2}).",
+      "mathematical_verdict": "Gemini solo solver paper proof with brute-force verification of tau^*(d_0) avoidance across 62,001 pairs. Independent audit pending.",
+      "formal_level": "Paper proof with exact combinatorial verification. No formal submission.",
+      "evidence": [
+        "research/notes/cp297/COMPOSITE_SIEVE_DIFFUSE_EXTINCTION.md",
+        "research/experiments/cp297/verify_composite_sieve.py",
+        "research/experiments/cp297/CP297_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp297-growing-exponent-extinction",
+      "source": "research/notes/cp297/COMPOSITE_SIEVE_DIFFUSE_EXTINCTION.md",
+      "source_sha256": "379680159d7ee9bf9be07c277ffb49aefc2d8ac9a399aa47672faeb4dea5ffd2",
+      "location": "Theorem 3, §2.3",
+      "premises": "Theorem 1 (E410-cp297-master-composite-sieve), Theorem 2 (E410-cp297-uniform-sw-page-sieve), and audited bad-date bounds on dyadic bands (cp291 eqs. (15)-(16), cp292, cp293).",
+      "conclusion": "On every nonempty dyadic slow band [s(H), s(2H)) (N = M H, U = min(M, H)): (1) fixed odd d_0 | (e_p+1) has mean mass <<_{d_0} D Psi / (log U)^{tau(d_0)-1} + (log M)^{-2} on p <= L_t Psi, giving an exponential-growth criterion whenever D(u)Psi(u) = o((log u)^{tau(d_0)-1}); (2) unconditionally with no divisibility hypothesis, all e_p <= (log U)^{1/2 - delta} and all odd composite e_p + 1 <= (log U)^{4/3 - delta} on p <= L_t vanish in mean; (3) effective Landau-Page yields mean mass <= 9 D Psi exp(c_1 (log Y_*)^{1/4}) / (c_2 log Y_*)^{k/2} + 5/(log M)^2 for smooth/highly composite lengths with d_0 <= Q_* and tau^*(d_0) >= k, beating cp291's gain bound M/log H across 1 << M <= exp(c_3 sqrt(log H log log H)) and extinguishing D Psi <= (log H)^A on M = (log H)^B whenever omega(d_0) >= (1+o(1)) log_2 log log H.",
+      "mathematical_verdict": "Gemini solo solver paper proof with threshold checks (M >= 100, X >= 500). Independent audit pending.",
+      "formal_level": "Paper proof with threshold verification. No formal submission.",
+      "evidence": [
+        "research/notes/cp297/COMPOSITE_SIEVE_DIFFUSE_EXTINCTION.md",
+        "research/experiments/cp297/verify_composite_sieve.py",
+        "research/experiments/cp297/CP297_RECEIPT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp297-master-composite-sieve",
+      "relation": "uses",
+      "to": "E410-cp291-selberg-sublinear"
+    },
+    {
+      "from": "E410-cp297-master-composite-sieve",
+      "relation": "uses",
+      "to": "E410-cp292-audit-sieve"
+    },
+    {
+      "from": "E410-cp297-uniform-sw-page-sieve",
+      "relation": "uses",
+      "to": "E410-cp297-master-composite-sieve"
+    },
+    {
+      "from": "E410-cp297-growing-exponent-extinction",
+      "relation": "uses",
+      "to": "E410-cp297-master-composite-sieve"
+    },
+    {
+      "from": "E410-cp297-growing-exponent-extinction",
+      "relation": "uses",
+      "to": "E410-cp297-uniform-sw-page-sieve"
+    },
+    {
+      "from": "E410-cp297-growing-exponent-extinction",
+      "relation": "uses",
+      "to": "E410-cp295-audit-cp293-dyadic"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp297": "c90ad9219b947a63026c856d898a11193febdc92c4d3c29e8e34b5fb000a85bd",
+    "research/notes/cp297": "6d3cec2c6d0e872c5d02195a9bf3ae22831372598c99b5a94c1d592852dfba24"
+  }
+}

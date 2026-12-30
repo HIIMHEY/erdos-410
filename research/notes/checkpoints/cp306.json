@@ -1,0 +1,123 @@
+{
+  "id": "cp306",
+  "parent": "cp305",
+  "parent_sha256": "3a7b352f1d9ac0a7d1698dd0566d68b1feff370bafacbfa2438355262d55ff3a",
+  "status": "open",
+  "summary": "A Fourier average over pairs of target primes extends the all-length transfer estimate through sqrt(L log L)/loglog L on slow prefixes. There is a further order-dependent power improvement. Unconditional solo paper work pending review. Both growth targets remain open.",
+  "established": [
+    "Cp238 retains protected acceptance. Cp301 preserves the pre-repair verdict and cp302 and cp305 §8 give the subsequent repairs. Cp303–306 are solo paper arguments with exact controls.",
+    "For every fixed C, p<=C L sends o(L) mass to q<=sqrt(L log L)/loglog L whenever the reciprocal sum on the actual output tends to zero. This gives the corresponding vanishing mean on all zero-slope prefixes and slow bands. Every length and valuation is included.",
+    "The same conclusion includes q<=sqrt(L) h^(1/20) for exact order h>=log^512 L and h<=q^(2/3). The new estimate averages the two-prime CRT discrepancy using the fourth Fourier moment of exact-order classes. Cp305 still supplies the larger input cutoff with fixed power slack."
+  ],
+  "obstacle": "Positive mean transfer to q nearer L, including small orders and very high single-row valuations at large orders, remains possible under these estimates. Superlinear inputs and mixed clouds are also open. No unrestricted exponential or full-growth proof.",
+  "next": [
+    "Use the necessity of large merged exponents and their next-step order conditions to constrain the remaining upper annulus. Check if the pair discrepancy has a stronger mean estimate or a sparse exceptional set.",
+    "Investigate the superlinear quadratic regime and global finite-width arithmetic if further analytic bounds do not resolve the surviving transfers."
+  ],
+  "evidence": [
+    "research/notes/cp306/PAIR_ENERGY.md",
+    "research/experiments/cp306/pair_energy.py",
+    "research/experiments/cp306/OUTPUT.txt",
+    "research/notes/cp305/TARGET_SIEVE.md",
+    "research/notes/cp303/POWER_TAILS.md",
+    "research/notes/cp302/REPAIRS.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp306-fourier-pair",
+      "source": "research/notes/cp306/PAIR_ENERGY.md",
+      "source_sha256": "9190aa9d0d043882225144225f8eb407aedbb4260801456ee965c849940efe2c",
+      "location": "§3 (3)",
+      "premises": "Fixed h>1, prime pairs q<r<=Q<=L with h|gcd(q-1,r-1), h<=q^(2/3), fixed progression step coprime to the pair.",
+      "conclusion": "Summed absolute discrepancy for simultaneous exact-order h conditions on integers in a progression up to CL is O_C(Q^2 (1+log L) h^(-1/8)).",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp306/PAIR_ENERGY.md",
+        "research/experiments/cp306/pair_energy.py",
+        "research/experiments/cp306/OUTPUT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp306-root-endpoint",
+      "source": "research/notes/cp306/PAIR_ENERGY.md",
+      "source_sha256": "9190aa9d0d043882225144225f8eb407aedbb4260801456ee965c849940efe2c",
+      "location": "§§1–5 (1)(i)",
+      "premises": "G=sum 1/q on sigma(a) tends to zero, L=log a tends to infinity, p<=C L with fixed C.",
+      "conclusion": "All lengths and valuations give o(L) transfer to q<=sqrt(L log L)/loglog L, also for any cutoff o(sqrt(L log L/loglog L)). This yields vanishing normalized means on slow bands and zero-slope prefixes.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp306/PAIR_ENERGY.md",
+        "research/experiments/cp306/pair_energy.py",
+        "research/experiments/cp306/OUTPUT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp306-order-extension",
+      "source": "research/notes/cp306/PAIR_ENERGY.md",
+      "source_sha256": "9190aa9d0d043882225144225f8eb407aedbb4260801456ee965c849940efe2c",
+      "location": "§§1–5 (1)(ii)",
+      "premises": "Same G,L,C as the endpoint, h=ord_q(p)>=log^512 L and h<=q^(2/3).",
+      "conclusion": "The vanishing transfer conclusion extends to q<=sqrt(L) h^(1/20) on these incidences, including high valuations.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp306/PAIR_ENERGY.md",
+        "research/experiments/cp306/pair_energy.py",
+        "research/experiments/cp306/OUTPUT.txt"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp306-fourier-pair",
+      "relation": "uses",
+      "to": "E410-cp305-all-length-transfer"
+    },
+    {
+      "from": "E410-cp306-root-endpoint",
+      "relation": "uses",
+      "to": "E410-cp306-fourier-pair"
+    },
+    {
+      "from": "E410-cp306-root-endpoint",
+      "relation": "uses",
+      "to": "E410-cp305-omitted-primes"
+    },
+    {
+      "from": "E410-cp306-root-endpoint",
+      "relation": "uses",
+      "to": "E410-cp305-shifted-divisors"
+    },
+    {
+      "from": "E410-cp306-root-endpoint",
+      "relation": "uses",
+      "to": "E410-cp305-all-length-transfer"
+    },
+    {
+      "from": "E410-cp306-root-endpoint",
+      "relation": "uses",
+      "to": "E410-cp303-repeat-tail"
+    },
+    {
+      "from": "E410-cp306-root-endpoint",
+      "relation": "uses",
+      "to": "E410-cp293-output"
+    },
+    {
+      "from": "E410-cp306-order-extension",
+      "relation": "uses",
+      "to": "E410-cp306-root-endpoint"
+    },
+    {
+      "from": "E410-cp306-order-extension",
+      "relation": "uses",
+      "to": "E410-cp303-column-products"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp306": "6de6d09120ce9e2390db128633151b205af811638767c8dad9a08ee3c2b05251",
+    "research/notes/cp306": "fbd3b92d2f20e50ab4ef7cef6eff68d08f413e0bdcf42a02653d7d36a76e540f"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "cp320",
+  "parent": "cp319",
+  "parent_sha256": "daae9027f027517c258454061864b07511fd7db3b30d5c9a99cba8888fc3b7f7",
+  "status": "open",
+  "summary": "Removes all local exponent caps from cp319, proving a 100% unconditional structural theorem for completely unrestricted sigma-orbits — including exponentially growing counterexamples to full Erdos #410 (L_T = O(T), where G_t does not tend to 0): for every fixed E >= 2, bounded-exponent mass mu_t^(<=E)((L_t/(2 log^2 L_t))^(1/e_*(E))) MUST vanish in mean along every counterexample to full Erdos #410, and on every unrestricted slow band N=MH 100% of bounded-exponent mass vanishes up to o(min(H sqrt(log(2M))/(log H)^(5/2), (HM/log H)^(1/e_*(E)), (H^3 M/(log H)^5)^(1/(e_*(E)+2)))).",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth; cp309 audited cp301-cp308; cp310-cp319 are Phase 2 solo solver checkpoints. Cp320 is a solo Phase 2 solver checkpoint pending independent audit.",
+    "Separated-LHS localized cubic bound for unrestricted orbits (Lemma 1 & Theorem 1): restricting cp312's short-copy bound to S_t^(E)(P)={P_0(E)<=p<=P, e_p<=E} uses only bounded-exponent deficits D_t^(-,<=E)(P^+) on the LHS, while splitting D_t^-(2P)=D_t^(-,<=E)(2P)+D_t^(-,>E)(2P) bounds the bounded-exponent part by cp319 Lemma 1 (sum <= (5/4) C_1(E) P^(e_*(E)) H even when large exponents coexist) and the high-exponent part by sum D_t^(-,>E)(2P) <= 24 NH / log(2M) via P^-(a_t) >= U_0 = M/log(2M). This yields #{t<=N : mu_t^(<=E)(P) >= rho} <<_E 1 + P^(e_*(E)) log(2P)/rho + P^(e_*(E)+2) (log(2P))^5/(rho^3 H^2) + P^2 (log(2P))^5 N/(rho^3 H^2 log(2M)) with zero assumptions anywhere.",
+    "Global structural theorem on EVERY counterexample to full Erdos #410 without G->0 (Theorem 2): summing Theorem 1 over dyadic height bands proves for EVERY seed n >= 2, EVERY E >= 2, and EVERY rho > 0 that #{t<=T : mu_t^(<=E)((L_t/(2 log^2 L_t))^(1/e_*(E))) >= rho} = O_E(L_T/(rho log L_T)) + o_{n,E,rho}(T). Along EVERY subsequence with L_{T_j} = O(T_j) (including exponentially growing counterexamples to full Erdos #410 where all cp304-cp318 transfer theorems are vacuous), mean mu_t^(<=E)((L_t/(2 log^2 L_t))^(1/e_*(E))) -> 0 (e.g. zero mean e_p<=3 mass below sqrt(L_t)/(sqrt(2) log L_t)).",
+    "100% bounded-exponent annihilation on unrestricted slow bands (Corollary 3): on every unrestricted slow band N=MH (M -> infinity), mean mu_t^(<=E)(P) -> 0 up to (4), e.g. mu_t^(<=3)(sqrt(H)) -> 0 on N=H(log H)^2, mu_t^(<=3)(H^(1/2+gamma/2-eps)) -> 0 on N=H^(1+gamma) (0<gamma<1), and mu_t^(<=3)(o(H/(log H)^2)) -> 0 on N=H^2."
+  ],
+  "obstacle": "Four core obstacles remain: (1) controlling unbounded-exponent mass (e_p -> infinity) below L_t^(2/3) on exponentially growing counterexamples L_T = O(T) (where G_t does not tend to 0); (2) unconditional arithmetic elimination of super-Wieferich locked cycles in H_Q^* (cp310, cp316-cp317) without abc; (3) closing the superlinear mass share above H^max(1/2+gamma/2, 3/5+3*gamma/5) on slow bands and the zero-rate G >> 1/log L crossing of sqrt(L log L); and (4) unconditional exponential growth and full Erdős #410.",
+  "next": [
+    "Combine cp310 Theorem 1 (universal zero-slowdown transfer outside G_{L^alpha} for alpha < 2/3, which ALSO requires zero G->0!) with cp310 Theorem 2 (Heavy-Light, needing only N >> log H) and cp320 on exponentially growing counterexamples L_T = O(T) to full Erdos #410!",
+    "Test whether cp310's zero-slowdown Heavy-Light locking + cp320 yields a new unconditional polynomial-abc collapse or high-exponent rigidity theorem for full Erdos #410 (not just slow bands!)."
+  ],
+  "evidence": [
+    "research/notes/cp320/UNRESTRICTED_BOUNDED_EXPONENT_ESCAPE.md",
+    "research/experiments/cp320/verify_unrestricted_escape.py",
+    "research/experiments/cp320/OUTPUT.txt",
+    "research/experiments/cp320/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp320-unrestricted-band-bound",
+      "source": "research/notes/cp320/UNRESTRICTED_BOUNDED_EXPONENT_ESCAPE.md",
+      "source_sha256": "f2514872e45d916ea9fc347deaebfbf4117a495c7e0c9d16e541daaaabbef646",
+      "location": "§§0, 1 (Lemma 1, Theorem 1)",
+      "premises": "Any band H <= L_t <= 2H (0 <= t <= N, N >= 2) of any unrestricted sigma-orbit; fixed E >= 2, P >= 2, rho in (0, 1]; cp312 Lemma 1 & Theorem 2, cp319 Lemma 1.",
+      "conclusion": "sum_{t<=N-2} D_t^(-,>E)(2P) <= 24 NH / log(2M) and #{t <= N : mu_t^(<=E)(P) >= rho} <<_E 1 + P^(e_*(E)) log(2P)/rho + P^(e_*(E)+2) (log(2P))^5/(rho^3 H^2) + P^2 (log(2P))^5 N/(rho^3 H^2 log(2M)), unconditionally with zero exponent, deficit, or slowdown assumptions.",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact computational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp320/UNRESTRICTED_BOUNDED_EXPONENT_ESCAPE.md",
+        "research/experiments/cp320/verify_unrestricted_escape.py",
+        "research/experiments/cp320/OUTPUT.txt",
+        "research/experiments/cp320/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp320-counterexample-bounded-exp-vanishing",
+      "source": "research/notes/cp320/UNRESTRICTED_BOUNDED_EXPONENT_ESCAPE.md",
+      "source_sha256": "f2514872e45d916ea9fc347deaebfbf4117a495c7e0c9d16e541daaaabbef646",
+      "location": "§§0, 2 (Theorem 2, Corollary 3)",
+      "premises": "Theorem 1; any fixed seed n >= 2 and unrestricted orbit a_t = sigma^t(n).",
+      "conclusion": "#{t <= T : mu_t^(<=E)((L_t/(2 log^2 L_t))^(1/e_*(E))) >= rho} = O_E(L_T/(rho log L_T)) + o_{n,E,rho}(T). Along every bounded-slope subsequence L_{T_j} = O(T_j) (including exponentially growing counterexamples to full Erdos #410 without G -> 0), mean mu_t^(<=E)((L_t/(2 log^2 L_t))^(1/e_*(E))) -> 0 for every fixed E >= 2; and on every unrestricted slow band N=MH, 100% of bounded-exponent mass vanishes up to (4).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp320/UNRESTRICTED_BOUNDED_EXPONENT_ESCAPE.md",
+        "research/experiments/cp320/verify_unrestricted_escape.py",
+        "research/experiments/cp320/OUTPUT.txt",
+        "research/experiments/cp320/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp320-unrestricted-band-bound",
+      "relation": "uses",
+      "to": "E410-cp312-localized-quadratic-deficit"
+    },
+    {
+      "from": "E410-cp320-unrestricted-band-bound",
+      "relation": "uses",
+      "to": "E410-cp319-deficit-telescoping"
+    },
+    {
+      "from": "E410-cp320-counterexample-bounded-exp-vanishing",
+      "relation": "uses",
+      "to": "E410-cp320-unrestricted-band-bound"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp320": "52ebeac98c6e7bac982d479cd3b199386b803b9f92cf6d4a619ca76469517eb3",
+    "research/notes/cp320": "60b9a55bd4102af934bccb49f282193893193724869a6fab568aebc243adebf4"
+  }
+}

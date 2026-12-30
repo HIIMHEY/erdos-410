@@ -1,0 +1,11 @@
+cp318 exact verification PASSED (exit 0).
+Dyadic L^2 lcm sum max ratio / log(2H): 1.362545 (confirms C_2 = 1).
+Geometric box sum max: 3.288962 (exact limit 3.288962).
+s=2 crossing threshold U/A > (log A)^(13/3).
+Exponent comparison vs cp314 on alpha in (1, 2]:
+  alpha=21/20: theta_cp318=83/160 vs theta_cp314=2/5 (gain +19/160, above 1/2 by +3/160)
+  alpha=11/10: theta_cp318=43/80 vs theta_cp314=17/40 (gain +9/80, above 1/2 by +3/80)
+  alpha=5/4: theta_cp318=19/32 vs theta_cp314=1/2 (gain +3/32, above 1/2 by +3/32)
+  alpha=3/2: theta_cp318=11/16 vs theta_cp314=5/8 (gain +1/16, above 1/2 by +3/16)
+  alpha=7/4: theta_cp318=25/32 vs theta_cp314=3/4 (gain +1/32, above 1/2 by +9/32)
+  alpha=2: theta_cp318=7/8 vs theta_cp314=7/8 (gain +0, above 1/2 by +3/8)

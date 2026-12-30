@@ -1,0 +1,12 @@
+{
+  "parameter_grid": 1530,
+  "bad_old_choices": [
+    "-97/832",
+    "-25/104"
+  ],
+  "packets": 272,
+  "intrinsic_pairs": 942,
+  "intrinsic_with_lift": 31,
+  "binary": 135,
+  "odd_order_one": 51
+}

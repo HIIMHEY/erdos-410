@@ -1,0 +1,32 @@
+{
+  "fejer_majorant_controls": {
+    "max_K_sum_le_6": 3.973958,
+    "max_Kbar_sum_le_12": 7.937197,
+    "max_singular_times_q_le_6": 3.162619,
+    "direct_fourier_identity_error": 0.0,
+    "exact_box_count": 0,
+    "fejer_weighted_count": 2.0
+  },
+  "truncated_divisor_and_phi7": {
+    "lcm_euler_checks": [
+      {
+        "s": 2,
+        "H_lim": 16,
+        "exact_sum": 33.794444,
+        "euler_upper": 263.963742
+      },
+      {
+        "s": 3,
+        "H_lim": 10,
+        "exact_sum": 114.583333,
+        "euler_upper": 7147.745666
+      }
+    ],
+    "euler_phi7_constant_approx": 1208.0337,
+    "max_H6_sum_phi_neg7": 194.793531
+  },
+  "exact_exponents": {
+    "B_polylog_beating_cp306_sqrt_L_log_L": "5/4",
+    "all_exponent_identities_verified": true
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "id": "cp285",
+  "parent": "cp284",
+  "parent_sha256": "f42dfb2052da84c22eab626d9f75a97ed2a4446dd5aa2ab704ef82d31c113762",
+  "status": "open",
+  "summary": "Post-audit repairs recover cp281 (3b) with its signed term and cp283’s growth coefficient with strict slack. The real cascade has a per-call connection bound and coordinate-pair spacing on every nontrivial component.",
+  "established": [
+    "Cp238 remains separately Comparator accepted for uniform superpolynomial growth. Cp284 is the preserved pre-repair audit.",
+    "The positive-moment telescope holds with unit cost on gains and surplus. The prime-cutoff integral can use Phi(x)+1/2, giving a stronger lower-limit coefficient when polynomial primes carry positive mean mass.",
+    "The cp280 real example retains its numerical spread on every interval component with at least one step. Consecutive all-eight steps already fail modulo 3 for genuine rough prime orbits. Mixed alphabets remain open."
+  ],
+  "obstacle": "Exponential growth for every fixed seed and the full limit remain open. The symbolic 96/59 wiring fails injectivity but different wirings and covers may evade this test.",
+  "next": [
+    "Seek cover-independent arithmetic restrictions on clean double chains and test whether they move the beta threshold."
+  ],
+  "evidence": [
+    "research/notes/cp285/REPAIRS.md",
+    "research/notes/cp284/AUDIT_CP280_283.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp285-positive-moment",
+      "source": "research/notes/cp285/REPAIRS.md",
+      "source_sha256": "3b797dd2c50a3a443cdb549ea646988243680232e36c5de00cca5ca33142b3c6",
+      "location": "§1",
+      "premises": "Clean nonempty two-step chain, alpha >= 1, cp281 (1b) and row AM–GM.",
+      "conclusion": "The positive-moment residence inequality (3b) holds with coefficient one on the signed endpoint, total gain and weighted surplus inside the bracket.",
+      "mathematical_verdict": "Solo solver paper argument, independent review pending.",
+      "formal_level": "Paper only. No formal verification.",
+      "evidence": [
+        "research/notes/cp285/REPAIRS.md"
+      ]
+    },
+    {
+      "id": "E410-cp285-cutoff-integral",
+      "source": "research/notes/cp285/REPAIRS.md",
+      "source_sha256": "3b797dd2c50a3a443cdb549ea646988243680232e36c5de00cca5ca33142b3c6",
+      "location": "§2",
+      "premises": "Inclusive divisor sum iterates from n>1 and a nondecreasing positive function Phi.",
+      "conclusion": "Integral gain uses integrand 1/log(1+1/Phi) <= Phi+1/2. Mean mass liminf >= delta at L^B gives liminf L_T/T^(1/(B+1)) >= ((B+1)delta)^(1/(B+1)), recovering the older smaller coefficient eventually.",
+      "mathematical_verdict": "Solo solver paper argument, independent review pending.",
+      "formal_level": "Paper only. No formal verification.",
+      "evidence": [
+        "research/notes/cp285/REPAIRS.md"
+      ]
+    },
+    {
+      "id": "E410-cp285-cascade",
+      "source": "research/notes/cp285/REPAIRS.md",
+      "source_sha256": "3b797dd2c50a3a443cdb549ea646988243680232e36c5de00cca5ca33142b3c6",
+      "location": "§3",
+      "premises": "The cp280 schedule and linear gap estimates, with intervals of positive length.",
+      "conclusion": "Each maximal run through level j excluding higher levels has at most m occurrences of j. All nontrivial components have the claimed spacing from a single-bit pair. Prime realizations avoiding 3 cannot sustain two consecutive all-eight steps.",
+      "mathematical_verdict": "Solo solver paper argument, independent review pending.",
+      "formal_level": "Paper only. No formal verification.",
+      "evidence": [
+        "research/notes/cp285/REPAIRS.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp285-positive-moment",
+      "relation": "corrects",
+      "to": "E410-cp281-dual-surplus"
+    },
+    {
+      "from": "E410-cp285-positive-moment",
+      "relation": "uses",
+      "to": "E410-cp284-audit-281-dual-surplus"
+    },
+    {
+      "from": "E410-cp285-cutoff-integral",
+      "relation": "corrects",
+      "to": "E410-cp283-integral-gain-bound"
+    },
+    {
+      "from": "E410-cp285-cutoff-integral",
+      "relation": "uses",
+      "to": "E410-cp284-audit-283-integral-gain-bound"
+    },
+    {
+      "from": "E410-cp285-cascade",
+      "relation": "corrects",
+      "to": "E410-cp280-cascade-barrier"
+    },
+    {
+      "from": "E410-cp285-cascade",
+      "relation": "uses",
+      "to": "E410-cp284-audit-280-cascade-barrier"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/notes/cp285": "e0cfaa23f3a46dc80a6b2dad30d64ed6c6f3500e28425bb0c19ee8afeec5b095"
+  }
+}

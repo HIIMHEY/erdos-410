@@ -1,0 +1,340 @@
+{
+  "id": "cp284",
+  "parent": "cp283",
+  "parent_sha256": "0cef367d5d5cc47c6f5aecd8c809744b2ec2f7d4981b4f15e8a5bebbf7c711b6",
+  "status": "open",
+  "summary": "Independent pre-repair audit of all 13 Gemini claims in cp280–cp283 and cross-check of cp279. Confirms both cp278 proof gaps and the cp280 repairs, the clean {2,4} residence estimate below 96/59, and the main Stewart, scale-duality and gain bounds. Records qualifications for the cascade, the positive-moment telescope and the exact growth coefficient.",
+  "established": [
+    "Cp238 remains separately Comparator accepted for uniform superpolynomial growth. The two cp279 findings in cp278 §5 are confirmed. The cp280 separation repair and finite real palette theorem pass on paper.",
+    "The cp280 exact real cascade retains length Theta(H^(k+1)), the global connection bound and numerical spread barrier. A fixed subtree can have more than m connections across the full word, and some level-2 bridge components have no base pair.",
+    "Cp281 proves linear residence for the specified clean {2,4} intervals below beta = 96/59. The two moment estimates and localization corollaries pass. For the general positive-moment telescope keep the proven coefficients on gains and surplus beside the signed endpoint term. Both graphs pass the listed symbolic constraints and zero-slack DP on the full graph. Duplicate outgoing rows forbid either submitted exact wiring over distinct primes even with span slack.",
+    "Cp282–cp283's uniform Stewart valuation, joint transfer, fractional moment, scale-duality and mesoscopic bounds pass in their stated parameter ranges. For polynomial primes above L the large-exponent o(L) statement requires uniform divergence or the iterated cutoff. The integral gain inequalities and qualitative stretched-exponential consequences pass. A fixed bounded additive error at the exact leading growth coefficient is unsupported by the submitted deduction."
+  ],
+  "obstacle": "Unconditional exponential growth for each fixed seed and full Erdős #410 remain open. Failure of stretched-exponential growth confines polynomial-prime mean mass along the same slow subsequence. Ordinary zero slope does not impose that stronger condition or reduce to clean {2,4} intervals.",
+  "next": [
+    "Operator paused after the independent audit for a model switch. On an authorized solver turn, begin from cp284's verdicts and the ranked research handoff in research/handover/CODEX_AFTER_CP283.md."
+  ],
+  "evidence": [
+    "research/notes/cp284/AUDIT_CP280_283.md",
+    "research/notes/cp284/REPRODUCTION.md",
+    "research/experiments/cp284_audit/INDEPENDENT_CONTROLS.json",
+    "research/experiments/cp284_audit/CP232_REPLAY.json",
+    "research/experiments/cp284_audit/CP281_INDEPENDENT.json",
+    "research/experiments/cp284_audit/CP281_WITNESSES.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp284-audit-280-separation-repair",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "cp280 · Theorems 1–2, first verdict",
+      "premises": "Closed component orbits, cp278 connection count, cp232 rough-window exclusion and cp238 uniform growth.",
+      "conclusion": "The fixed prefix height and fixed floor from the group-count stopping rule resolve both gaps in cp278 §5. The constant and general real-weight residence bounds pass.",
+      "mathematical_verdict": "Independent paper pass with replay of the finite cp232 dependency.",
+      "formal_level": "Independent paper audit or exact finite computation, as scoped in report; no formal submission.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md",
+        "research/experiments/cp284_audit/CP232_REPLAY.json"
+      ]
+    },
+    {
+      "id": "E410-cp284-audit-280-finite-palette",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "cp280 · Theorems 1–2, palette paragraph",
+      "premises": "Positive floor and a finite original real palette, together with cp280 Theorem 1 and cp278 Theorem 1.",
+      "conclusion": "Finitely many possible sub-half masses and normalized palettes justify the halving induction with bounded constants, including irrational palettes.",
+      "mathematical_verdict": "Independent paper pass.",
+      "formal_level": "Independent paper audit or exact finite computation, as scoped in report; no formal submission.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md",
+        "research/experiments/cp284_audit/INDEPENDENT_CONTROLS.json"
+      ]
+    },
+    {
+      "id": "E410-cp284-audit-280-cascade-barrier",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "cp280 · Theorem 3",
+      "premises": "The stated bit-block matrices, recursive schedule and positive real Euler recursion.",
+      "conclusion": "The exact real cascade of length Theta(H^(k+1)), at most m global connections and the numerical spread lower bound pass. The whole-horizon per-subtree O(H) assertion is false (k=1, m=4 gives six base connections and four global bridges). A level-2 bridge can contain no base pair. The slot lower bound survives on intervals of at least one step.",
+      "mathematical_verdict": "Qualified paper pass. Exact finite verification of matrices and schedule, with two local counterexamples. High-precision Euler replay.",
+      "formal_level": "Independent paper audit or exact finite computation, as scoped in report; no formal submission.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md",
+        "research/experiments/cp284_audit/INDEPENDENT_CONTROLS.json",
+        "research/experiments/cp284_audit/CP280_REPLAY.json"
+      ]
+    },
+    {
+      "id": "E410-cp284-audit-281-dual-surplus",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "cp281 · Theorem 1 and corollaries",
+      "premises": "Clean full-column two-step graph and cp276 reciprocal arithmetic.",
+      "conclusion": "The uniform alpha step bounds, deficit and surplus localization, and surplus-free linear residence pass. General (3b) does not follow by the printed common-constant step with a signed log maximum ratio. The exact telescope with coefficients retained is justified.",
+      "mathematical_verdict": "Qualified paper pass. The local displayed deduction is incomplete as received.",
+      "formal_level": "Independent paper audit or exact finite computation, as scoped in report; no formal submission.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md",
+        "research/experiments/cp284_audit/INDEPENDENT_CONTROLS.json"
+      ]
+    },
+    {
+      "id": "E410-cp284-audit-281-span-96-59",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "cp281 · Theorem 2",
+      "premises": "Clean tagged parity chain, Q1 rising injection, exact grandchild columns and cp276 residence.",
+      "conclusion": "The budget handles five-factor quartics and repeated copies. The expanding count-eight chain proves linear residence at fixed beta < 96/59 in the stated range; below 13/8 the implied constant is absolute for P >= P_0(beta).",
+      "mathematical_verdict": "Independent paper pass with rational parameter checks.",
+      "formal_level": "Independent paper audit or exact finite computation, as scoped in report; no formal submission.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md",
+        "research/experiments/cp284_audit/INDEPENDENT_CONTROLS.json"
+      ]
+    },
+    {
+      "id": "E410-cp284-audit-281-controls-96-59",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "cp281 · Theorem 3",
+      "premises": "Submitted unlifted stationary bipartite controls and rational witnesses, with cp274 canonical ceiling.",
+      "conclusion": "The 96/59 and 23/14 controls pass all listed symbolic constraints and exact full-graph zero-slack DP. The relaxed DP persists for order 1/delta_0 at fixed span slack. The explicit wirings have duplicate outgoing rows (high 16/24 and low 16/20 respectively), which rule out exact prime packets even with slack.",
+      "mathematical_verdict": "Independent exact rational and graph certification, with a paper obstruction for the explicit wirings.",
+      "formal_level": "Independent paper audit or exact finite computation, as scoped in report; no formal submission.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md",
+        "research/experiments/cp284_audit/extract_cp281_witnesses.py",
+        "research/experiments/cp284_audit/CP281_WITNESSES.json",
+        "research/experiments/cp284_audit/check_cp281.py",
+        "research/experiments/cp284_audit/CP281_INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp284-audit-282-stewart-ceiling",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "cp282 · Theorem 1",
+      "premises": "Stewart (2013) Theorem 2 (9), LTE and positive log mass transfer.",
+      "conclusion": "The uniform base-prime threshold follows from omega(p)=1. The intrinsic order threshold, cancellation and inversion with the 1/53 constant pass.",
+      "mathematical_verdict": "Independent paper pass with original journal source and exact finite valuation checks.",
+      "formal_level": "Independent paper audit or exact finite computation, as scoped in report; no formal submission.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md",
+        "research/experiments/cp284_audit/CP282_REPLAY.json",
+        "research/experiments/cp284_audit/INDEPENDENT_CONTROLS.json"
+      ]
+    },
+    {
+      "id": "E410-cp284-audit-282-subcritical-exclusion",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "cp282 · Theorems 2–3",
+      "premises": "Stewart ceiling and cp277 bounded-exponent and order caps.",
+      "conclusion": "The subcritical exclusion at p <= L, tolerance bounds at large exponents on p <= L^B, growing-K cap, and polynomial-target concentration window pass. An o(L) bound for high exponents when B>1 here requires uniform divergence or the iterated cutoff; the window constants depend on the error tolerance.",
+      "mathematical_verdict": "Paper pass with quantifier and scope qualifications.",
+      "formal_level": "Independent paper audit or exact finite computation, as scoped in report; no formal submission.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md",
+        "research/experiments/cp284_audit/CP282_REPLAY.json"
+      ]
+    },
+    {
+      "id": "E410-cp284-audit-282-type2-atom-caps",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "cp282 · Theorem 4",
+      "premises": "cp208 fractional moment, cp282 subcritical exclusion, cp277 excess cap and the odd-square frequency estimate.",
+      "conclusion": "Both pointwise estimates and the 1/2 time-average cap pass on every fixed seed. The 1/3 limit uses the specified zero-slope subsequence and mean polynomial-prime tightness.",
+      "mathematical_verdict": "Independent paper pass with exact identity checks.",
+      "formal_level": "Independent paper audit or exact finite computation, as scoped in report; no formal submission.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md",
+        "research/experiments/cp284_audit/INDEPENDENT_CONTROLS.json"
+      ]
+    },
+    {
+      "id": "E410-cp284-audit-283-fractional-moment",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "cp283 · Theorem 1 and Corollaries 1.1–1.2",
+      "premises": "Stewart (9), LTE, per-order bounds and the divisor-sum envelope.",
+      "conclusion": "The uniform fractional moment and log-mass exclusion in the open c < 1/104 range survive. The light-row argument yields unbounded light primes. No optimality beyond the stated parameter ranges is proved.",
+      "mathematical_verdict": "Independent paper pass with separately checked finite valuation cases.",
+      "formal_level": "Independent paper audit or exact finite computation, as scoped in report; no formal submission.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md",
+        "research/experiments/cp284_audit/INDEPENDENT_CONTROLS.json",
+        "research/experiments/cp284_audit/replay_cp283/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp284-audit-283-scale-duality",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "cp283 · Theorem 2",
+      "premises": "Verified cp283 Corollary 1.1 and elementary Chebyshev and harmonic bounds.",
+      "conclusion": "The pointwise moving-scale bounds and unconditional super-square-root repulsion with gamma < 1/416 pass, including diffuse distributions.",
+      "mathematical_verdict": "Independent paper pass.",
+      "formal_level": "Independent paper audit or exact finite computation, as scoped in report; no formal submission.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md"
+      ]
+    },
+    {
+      "id": "E410-cp284-audit-283-mesoscopic-and-upgrades",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "cp283 · Theorem 3",
+      "premises": "Verified finite-integer scale duality, cp282 large-exponent estimates and cp277 joint bounded-exponent cap.",
+      "conclusion": "The mesoscopic 1/2 cap without a rank cutoff and the 1/52 fixed-list and conditional 1/3 upgrades pass. The B=1 boundary has no intermediate source class.",
+      "mathematical_verdict": "Independent paper pass.",
+      "formal_level": "Independent paper audit or exact finite computation, as scoped in report; no formal submission.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md"
+      ]
+    },
+    {
+      "id": "E410-cp284-audit-283-integral-gain-bound",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "cp283 · Theorem 4",
+      "premises": "Monotone prime-scale comparison with c_gain and exact Euler gains.",
+      "conclusion": "Inequalities (10)–(12), the qualitative growth bounds and the common stretched-exponential failure subsequence pass. The exact leading coefficient with O(1) additive loss at line 104 does not follow from the displayed lower-limit implication.",
+      "mathematical_verdict": "Qualified paper pass with an abstract counterexample to the claimed deduction, not a divisor-sum counterexample.",
+      "formal_level": "Independent paper audit or exact finite computation, as scoped in report; no formal submission.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md",
+        "research/experiments/cp284_audit/INDEPENDENT_CONTROLS.json",
+        "research/experiments/cp284_audit/replay_cp283/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp284-audit-cp279",
+      "source": "research/notes/cp284/AUDIT_CP280_283.md",
+      "source_sha256": "6852c669bdfd3a7577859ad9a622c651de14cbfbc92de368e5843f303ffae068",
+      "location": "Cross-check of cp279",
+      "premises": "The seven cp276–cp278 submissions, their original computations and cp279 audit.",
+      "conclusion": "Cross-check agrees with all seven cp279 verdicts, including both first unsupported inferences in cp278 §5, the cp277 simple-root remark qualification and the narrower scope of the cp276 digit witness.",
+      "mathematical_verdict": "Independent paper cross-check with exact replay of the original and independent earlier computations.",
+      "formal_level": "Independent paper audit and finite computations.",
+      "evidence": [
+        "research/notes/cp284/AUDIT_CP280_283.md",
+        "research/notes/cp284/REPRODUCTION.md",
+        "research/experiments/cp284_audit/CP276_TIED_REPLAY.json",
+        "research/experiments/cp284_audit/CP279_REPLAY.json",
+        "research/experiments/cp284_audit/INDEPENDENT_CONTROLS.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp284-audit-280-separation-repair",
+      "relation": "uses",
+      "to": "E410-cp280-separation-repair"
+    },
+    {
+      "from": "E410-cp284-audit-280-finite-palette",
+      "relation": "uses",
+      "to": "E410-cp280-finite-palette"
+    },
+    {
+      "from": "E410-cp284-audit-280-cascade-barrier",
+      "relation": "limits",
+      "to": "E410-cp280-cascade-barrier"
+    },
+    {
+      "from": "E410-cp284-audit-281-dual-surplus",
+      "relation": "limits",
+      "to": "E410-cp281-dual-surplus"
+    },
+    {
+      "from": "E410-cp284-audit-281-span-96-59",
+      "relation": "uses",
+      "to": "E410-cp281-span-96-59"
+    },
+    {
+      "from": "E410-cp284-audit-281-controls-96-59",
+      "relation": "limits",
+      "to": "E410-cp281-controls-96-59"
+    },
+    {
+      "from": "E410-cp284-audit-282-stewart-ceiling",
+      "relation": "uses",
+      "to": "E410-cp282-stewart-ceiling"
+    },
+    {
+      "from": "E410-cp284-audit-282-subcritical-exclusion",
+      "relation": "limits",
+      "to": "E410-cp282-subcritical-exclusion"
+    },
+    {
+      "from": "E410-cp284-audit-282-type2-atom-caps",
+      "relation": "uses",
+      "to": "E410-cp282-type2-atom-caps"
+    },
+    {
+      "from": "E410-cp284-audit-283-fractional-moment",
+      "relation": "uses",
+      "to": "E410-cp283-fractional-moment"
+    },
+    {
+      "from": "E410-cp284-audit-283-scale-duality",
+      "relation": "uses",
+      "to": "E410-cp283-scale-duality"
+    },
+    {
+      "from": "E410-cp284-audit-283-mesoscopic-and-upgrades",
+      "relation": "uses",
+      "to": "E410-cp283-mesoscopic-and-upgrades"
+    },
+    {
+      "from": "E410-cp284-audit-283-integral-gain-bound",
+      "relation": "limits",
+      "to": "E410-cp283-integral-gain-bound"
+    },
+    {
+      "from": "E410-cp284-audit-cp279",
+      "relation": "uses",
+      "to": "E410-cp279-audit-276-tied"
+    },
+    {
+      "from": "E410-cp284-audit-cp279",
+      "relation": "uses",
+      "to": "E410-cp279-audit-276-reciprocal"
+    },
+    {
+      "from": "E410-cp284-audit-cp279",
+      "relation": "uses",
+      "to": "E410-cp279-audit-277"
+    },
+    {
+      "from": "E410-cp284-audit-cp279",
+      "relation": "uses",
+      "to": "E410-cp279-audit-278-connections"
+    },
+    {
+      "from": "E410-cp284-audit-cp279",
+      "relation": "uses",
+      "to": "E410-cp279-audit-278-separation"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp284_audit": "44cd66ff6f666414e32771cb82d82986e457f10f4a1a0c968f3f0f5fcfa4149e",
+    "research/notes/cp284": "04ae9d8435b59aa70971cc42d8f8fd6cd9f398dc575d40544cfff4b8745f6c0c"
+  }
+}

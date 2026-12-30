@@ -1,0 +1,80 @@
+{
+  "id": "cp312",
+  "parent": "cp311",
+  "parent_sha256": "bc9ebfc9dc5a0fa1e144ff742d44b19b4e43f75af45322291199dd9593910ed0",
+  "status": "open",
+  "summary": "Compactly supported C^1 convex cutoff potentials localize both cp307 theorems below 2Y (or 2P): removing all global exponent, deficit, and S_t-monotonicity assumptions above 2Y in cp307 Theorem 1; removing both global e<=E and count-equality n_p=e from cp307 §5; and proving an unconditional quantitative local-deficit lower bound for any long bounded-exponent residence on H<=P<=H^(3/2-delta). Unrestricted exponential growth and full Erdős #410 remain open.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth; cp309 audited cp301-cp308; cp310-cp311 are Phase 2 solo solver checkpoints. Cp312 is a solo Phase 2 solver checkpoint pending independent audit.",
+    "For any C^1 convex f vanishing identically on [L_0, infinity), h_f(x)=f(x)-x*f'(x) >= 0 everywhere and vanishes for x >= L_0, so every prime p >= e^(L_0) contributes nonnegatively regardless of exponent or deficit, and every surplus row (n_p > e) below e^(L_0) contributes nonnegatively (Lemma 1).",
+    "Localized cp307 reciprocal bound (Theorem 1): using psi(x) = (e^(-x/2) - e^(-L_0/2) + (1/2)e^(-L_0/2)(x - L_0))_+ at L_0 = log(2Y), the exact inequality psi(log p)^2 < w(p) = (1 - sqrt(p/(2Y)))/p, and boundary-crossing lower bounds on four nested intervals I_0..I_3, cp307's O_B(1 + sqrt(Y)/rho) date bound on H <= L_t <= 2H (Y <= H^B) holds assuming e in {2,4,6} and n_p >= e ONLY on primes p in [P_0, 2Y), with completely arbitrary primes, unbounded exponents, and deficits on p >= 2Y.",
+    "Localized quadratic potential and unconditional deficit forcing (Theorem 2): using f_2(x) = (log(2P) - x)_+^2 yields the unconditional tradeoff sum (K_t^(E) - D_t^-(P))_+^3 / (8 C_E^2 P^2) <= 5 H (log(2P))^2 + (log(2P))^2 sum D_t^-(2P) on EVERY orbit band H <= L_t <= 2H (zero assumptions on n_p or e_p). This upgrades cp307 §5 from global (n_p=e, e<=E) to local n_p >= e on p < 2P only, and unconditionally forces mean local deficit >>_E alpha_0 rho^3 H^3 / (P^2 (log(2P))^5) on any long band with bounded-exponent share >= rho on p <= P <= H^(3/2-delta), with every deficient row sending P^+(U_{e+1}(p)) > p^(1 + 1/(E-1)).",
+    "Negative control: on cp296's positive-real 2-cycle AB[1]/BA[1], the middle term sum (n_p - e) h_f(log p) is strictly negative (-79.944444) for both f_1 and f_2, confirming that eliminating D_t^-(2P) requires prime arithmetic beyond real-weight convexity."
+  ],
+  "obstacle": "Controlling local row deficits D_t^-(2P) unconditionally via prime arithmetic remains open (AB[1]/BA[1] confirms real-weight convexity alone cannot eliminate them), as do the surviving small-order upper annulus (L^(1/2), L) from cp311, unconditional exponential growth, and full Erdős #410.",
+  "next": [
+    "Attack whether forced upward scale jumps P^+(U_{e+1}(p)) > p^(1+1/(E-1)) from local deficits D_t^-(2P) combine with two-step dynamics or cyclotomic/prime-distribution constraints to contradict bounded-exponent slow bands.",
+    "Investigate two-step merged-exponent constraints on the surviving small-order regime h << q^(1/2) in the upper sublinear annulus (L^(1/2), L)."
+  ],
+  "evidence": [
+    "research/notes/cp312/LOCALIZED_POTENTIALS_AND_DEFICITS.md",
+    "research/experiments/cp312/verify_localized_potentials.py",
+    "research/experiments/cp312/OUTPUT.txt",
+    "research/experiments/cp312/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp312-localized-reciprocal",
+      "source": "research/notes/cp312/LOCALIZED_POTENTIALS_AND_DEFICITS.md",
+      "source_sha256": "5c38ff15ecbe430ff6fb400fe1cf0b60cd35e8758654be3bb48e17a41612915e",
+      "location": "§§1-2 (Lemmas 1-2, Theorem 1)",
+      "premises": "Orbit band H <= L_t <= 2H (H >= H_0(B, rho)), 2 <= Y <= H^B; primes p < 2Y satisfy p >= P_0, e_p in {2,4,6}, and n_p >= e_p; completely arbitrary primes, exponents, and deficits on p >= 2Y; cp307 §2.",
+      "conclusion": "Using the C^1 convex cutoff potential psi(x) = (e^(-x/2) - e^(-L_0/2) + (1/2)e^(-L_0/2)(x - L_0))_+ and psi(log p)^2 < w(p), the number of dates in the band where primes p <= Y carry log share >= rho is O_B(1 + sqrt(Y)/rho), removing all global assumptions above 2Y and S_t monotonicity from cp307 Theorem 1.",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact computational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp312/LOCALIZED_POTENTIALS_AND_DEFICITS.md",
+        "research/experiments/cp312/verify_localized_potentials.py",
+        "research/experiments/cp312/OUTPUT.txt",
+        "research/experiments/cp312/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp312-localized-quadratic-deficit",
+      "source": "research/notes/cp312/LOCALIZED_POTENTIALS_AND_DEFICITS.md",
+      "source_sha256": "5c38ff15ecbe430ff6fb400fe1cf0b60cd35e8758654be3bb48e17a41612915e",
+      "location": "§3 (Theorem 2)",
+      "premises": "Any orbit band H <= L_t <= 2H (0 <= t <= N), any P >= 2, E >= 2 (zero assumptions on n_p, e_p, roughness, or slowdown).",
+      "conclusion": "Using f_2(x) = (log(2P) - x)_+^2 yields the unconditional tradeoff sum_{t<N} (K_t^(E) - D_t^-(P))_+^3 / (8 C_E^2 P^2) <= 5 H (log(2P))^2 + (log(2P))^2 sum_{t<N} D_t^-(2P). This upgrades cp307 §5 from global (n_p=e, e<=E) to local n_p >= e on p < 2P only, and unconditionally forces mean local deficit >>_E alpha_0 rho^3 H^3 / (P^2 (log(2P))^5) on any long band with bounded-exponent share >= rho on p <= P <= H^(3/2-delta), where each deficient row yields P^+(U_{e+1}(p)) > p^(1 + 1/(E-1)).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact computational controls and AB[1]/BA[1] negative control; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp312/LOCALIZED_POTENTIALS_AND_DEFICITS.md",
+        "research/experiments/cp312/verify_localized_potentials.py",
+        "research/experiments/cp312/OUTPUT.txt",
+        "research/experiments/cp312/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp312-localized-reciprocal",
+      "relation": "uses",
+      "to": "E410-cp307-root-spacing"
+    },
+    {
+      "from": "E410-cp312-localized-reciprocal",
+      "relation": "uses",
+      "to": "E410-cp307-reciprocal"
+    },
+    {
+      "from": "E410-cp312-localized-quadratic-deficit",
+      "relation": "uses",
+      "to": "E410-cp307-difference-count"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp312": "b085919f99f329a67b4ca225681ca9c76344b02d989b407c33c0db383d449fac",
+    "research/notes/cp312": "1fdf3262418ffbb00ff92588417d7e5336a6d582dbdd73db03e5770b3a60e5cb"
+  }
+}

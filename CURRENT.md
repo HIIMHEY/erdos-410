@@ -1,0 +1,9 @@
+# Erdős #410 public research status · CP323
+
+Let $a_0=n>1$, $a_{t+1}=\sigma(a_t)$, and $L_t=\log a_t$, with $\sigma$ the sum of all positive divisors. The immediate goal is $\liminf_{T\to\infty}L_T/T>0$ for each fixed seed. Erdős #410 asks for $L_T/T\to\infty$ for each fixed seed. Both remain open here. [Frozen source](reference/410.lean) · [Lean target types](research/Research410/Targets.lean)
+
+- **CP238** establishes uniform superpolynomial growth. The protected Lean Comparator accepted `Audit238.uniformSuperpolynomial`. [Paper and verification](README.md#proof-and-verification)
+- **CP322** independently audits all 34 CP310–CP321 claims and reproduces all 12 submitted controls. The localized reciprocal argument in CP312 has an unproved substitution. CP318's Fejér discrepancy estimate (9) has an exact counterexample. CP319's example does not establish its claimed residence sharpness, and the CP320–CP321 prefix arguments need endpoint corrections. [Claim verdicts](research/notes/cp322/AUDIT_CP310_321.md#claim-dispositions) · [Replay receipt](research/experiments/cp322_audit/REPLAY.json)
+- **CP323** completes the CP321 prefix proof with the observed part of the last dyadic band. Its growth criterion requires a fixed polynomial abc bound and the stated eventual small upper mass. Its separate proof for CP320 counts primes directly and gives pointwise vanishing of fixed bounded exponent mass at CP320's global cutoff. [Proof](research/notes/cp323/PREFIX_BANDS.md) · [Sealed CP323 record](research/notes/checkpoints/cp323.json)
+
+The unrestricted transfer estimates at zero lower growth rate, locked cycles with high valuations, and unbounded exponent mass remain open. [Research directions](research/notes/EXPONENTIAL.md) · [Continuation and replay](HANDOVER.md) · [GitHub checkpoint index](research/notes/GITHUB_CHECKPOINT_INDEX.md)

@@ -1,0 +1,743 @@
+{
+  "default_4": {
+    "S": 4,
+    "mode": "default",
+    "shapes": 1,
+    "initial_edges": 0,
+    "stages": [
+      0
+    ],
+    "tests": [],
+    "final_edges": 0,
+    "elapsed_sec": 0.0
+  },
+  "default_6": {
+    "S": 6,
+    "mode": "default",
+    "shapes": 3,
+    "initial_edges": 0,
+    "stages": [
+      0
+    ],
+    "tests": [],
+    "final_edges": 0,
+    "elapsed_sec": 0.0
+  },
+  "default_8": {
+    "S": 8,
+    "mode": "default",
+    "shapes": 8,
+    "initial_edges": 3,
+    "stages": [
+      3,
+      0
+    ],
+    "tests": [],
+    "final_edges": 0,
+    "elapsed_sec": 0.01
+  },
+  "default_10": {
+    "S": 10,
+    "mode": "default",
+    "shapes": 15,
+    "initial_edges": 17,
+    "stages": [
+      17,
+      4
+    ],
+    "tests": [
+      [
+        3,
+        [
+          [
+            4,
+            4
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "final_edges": 0,
+    "elapsed_sec": 0.04
+  },
+  "default_12": {
+    "S": 12,
+    "mode": "default",
+    "shapes": 30,
+    "initial_edges": 93,
+    "stages": [
+      93,
+      21,
+      9,
+      3,
+      2
+    ],
+    "tests": [
+      [
+        3,
+        [
+          [
+            2,
+            2
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            2,
+            15
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "final_edges": 0,
+    "elapsed_sec": 0.2
+  },
+  "default_14": {
+    "S": 14,
+    "mode": "default",
+    "shapes": 50,
+    "initial_edges": 355,
+    "stages": [
+      355,
+      188
+    ],
+    "tests": [
+      [
+        3,
+        [
+          [
+            188,
+            256
+          ],
+          [
+            103,
+            123
+          ],
+          [
+            71,
+            79
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            71,
+            2103
+          ],
+          [
+            32,
+            138
+          ],
+          [
+            9,
+            22
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      ],
+      [
+        3,
+        [
+          [
+            2,
+            4
+          ]
+        ]
+      ],
+      [
+        7,
+        [
+          [
+            2,
+            25
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "final_edges": 0,
+    "elapsed_sec": 1.26
+  },
+  "default_16": {
+    "S": 16,
+    "mode": "default",
+    "shapes": 90,
+    "initial_edges": 2245,
+    "stages": [
+      2245,
+      1272,
+      972,
+      939
+    ],
+    "tests": [
+      [
+        3,
+        [
+          [
+            939,
+            1465
+          ],
+          [
+            397,
+            671
+          ],
+          [
+            295,
+            526
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            295,
+            9162
+          ],
+          [
+            141,
+            1587
+          ],
+          [
+            81,
+            670
+          ],
+          [
+            69,
+            436
+          ],
+          [
+            63,
+            317
+          ],
+          [
+            63,
+            310
+          ]
+        ]
+      ],
+      [
+        3,
+        [
+          [
+            63,
+            132
+          ],
+          [
+            52,
+            74
+          ],
+          [
+            52,
+            73
+          ]
+        ]
+      ],
+      [
+        7,
+        [
+          [
+            52,
+            9924
+          ],
+          [
+            8,
+            22
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ]
+        ]
+      ]
+    ],
+    "final_edges": 0,
+    "elapsed_sec": 7.11
+  },
+  "strict_16": {
+    "S": 16,
+    "mode": "strict",
+    "shapes": 90,
+    "initial_edges": 2747,
+    "stages": [
+      2747,
+      2352
+    ],
+    "tests": [
+      [
+        3,
+        [
+          [
+            2352,
+            3836
+          ],
+          [
+            1505,
+            2427
+          ],
+          [
+            1351,
+            2155
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            1351,
+            68912
+          ],
+          [
+            637,
+            18562
+          ],
+          [
+            492,
+            4447
+          ],
+          [
+            318,
+            2100
+          ],
+          [
+            272,
+            1304
+          ],
+          [
+            219,
+            989
+          ]
+        ]
+      ],
+      [
+        3,
+        [
+          [
+            219,
+            392
+          ],
+          [
+            199,
+            275
+          ],
+          [
+            167,
+            230
+          ]
+        ]
+      ],
+      [
+        7,
+        [
+          [
+            167,
+            33512
+          ],
+          [
+            96,
+            5992
+          ],
+          [
+            67,
+            365
+          ],
+          [
+            66,
+            350
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            66,
+            4193
+          ],
+          [
+            66,
+            252
+          ],
+          [
+            66,
+            182
+          ]
+        ]
+      ],
+      [
+        3,
+        [
+          [
+            66,
+            88
+          ],
+          [
+            63,
+            65
+          ],
+          [
+            63,
+            64
+          ]
+        ]
+      ]
+    ],
+    "final_edges": 63,
+    "elapsed_sec": 38.74
+  },
+  "bare_16": {
+    "S": 16,
+    "mode": "bare",
+    "shapes": 90,
+    "initial_edges": 2828,
+    "stages": [
+      2828,
+      2431
+    ],
+    "tests": [
+      [
+        3,
+        [
+          [
+            2431,
+            3959
+          ],
+          [
+            1571,
+            2530
+          ],
+          [
+            1417,
+            2258
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            1417,
+            69972
+          ],
+          [
+            648,
+            18727
+          ],
+          [
+            502,
+            4597
+          ],
+          [
+            329,
+            2226
+          ],
+          [
+            281,
+            1391
+          ],
+          [
+            228,
+            1076
+          ]
+        ]
+      ],
+      [
+        3,
+        [
+          [
+            228,
+            411
+          ],
+          [
+            205,
+            286
+          ],
+          [
+            173,
+            241
+          ]
+        ]
+      ],
+      [
+        7,
+        [
+          [
+            173,
+            34767
+          ],
+          [
+            103,
+            6405
+          ],
+          [
+            67,
+            365
+          ],
+          [
+            66,
+            350
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            66,
+            4193
+          ],
+          [
+            66,
+            252
+          ],
+          [
+            66,
+            182
+          ]
+        ]
+      ],
+      [
+        3,
+        [
+          [
+            66,
+            88
+          ],
+          [
+            63,
+            65
+          ],
+          [
+            63,
+            64
+          ]
+        ]
+      ]
+    ],
+    "final_edges": 63,
+    "elapsed_sec": 40.53
+  },
+  "bare_16_orbit_comparison": {
+    "submitted_count": 88,
+    "unique_orbits": 63,
+    "duplicate_isomorphic_reps_in_submitted": 25,
+    "exact_orbit_set_equality": true,
+    "all_canon_reps_present_in_submitted": true
+  },
+  "two_way_initial_orbit_checks": {
+    "default_8": {
+      "submitted_initial": 3,
+      "independent_unique_orbits": 3,
+      "exact_orbit_equality": true,
+      "all_canon_reps_in_submitted": true
+    },
+    "default_10": {
+      "submitted_initial": 17,
+      "independent_unique_orbits": 17,
+      "exact_orbit_equality": true,
+      "all_canon_reps_in_submitted": true
+    },
+    "default_12": {
+      "submitted_initial": 97,
+      "independent_unique_orbits": 93,
+      "exact_orbit_equality": true,
+      "all_canon_reps_in_submitted": true
+    },
+    "default_14": {
+      "submitted_initial": 374,
+      "independent_unique_orbits": 355,
+      "exact_orbit_equality": true,
+      "all_canon_reps_in_submitted": true
+    },
+    "default_16": {
+      "submitted_initial": 2471,
+      "independent_unique_orbits": 2245,
+      "exact_orbit_equality": true,
+      "all_canon_reps_in_submitted": true
+    },
+    "strict_16": {
+      "submitted_initial": 3437,
+      "independent_unique_orbits": 2747,
+      "exact_orbit_equality": true,
+      "all_canon_reps_in_submitted": true
+    },
+    "bare_16": {
+      "submitted_initial": 3548,
+      "independent_unique_orbits": 2828,
+      "exact_orbit_equality": true,
+      "all_canon_reps_in_submitted": true
+    }
+  },
+  "default_18": {
+    "S": 18,
+    "mode": "default",
+    "shapes": 142,
+    "initial_edges": 10468,
+    "stages": [
+      10468,
+      6299,
+      5670
+    ],
+    "tests": [
+      [
+        3,
+        [
+          [
+            5670,
+            9980
+          ],
+          [
+            1691,
+            3566
+          ],
+          [
+            1454,
+            2724
+          ],
+          [
+            1421,
+            2650
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            1421,
+            80201
+          ],
+          [
+            847,
+            18659
+          ],
+          [
+            651,
+            9631
+          ],
+          [
+            643,
+            9503
+          ],
+          [
+            642,
+            9471
+          ]
+        ]
+      ],
+      [
+        3,
+        [
+          [
+            642,
+            1926
+          ],
+          [
+            625,
+            1333
+          ],
+          [
+            617,
+            1191
+          ]
+        ]
+      ],
+      [
+        7,
+        [
+          [
+            617,
+            34002
+          ],
+          [
+            383,
+            9706
+          ],
+          [
+            261,
+            5579
+          ],
+          [
+            255,
+            4629
+          ],
+          [
+            255,
+            3844
+          ],
+          [
+            255,
+            3822
+          ]
+        ]
+      ],
+      [
+        5,
+        [
+          [
+            255,
+            11422
+          ],
+          [
+            241,
+            2806
+          ],
+          [
+            235,
+            2149
+          ],
+          [
+            232,
+            2132
+          ]
+        ]
+      ],
+      [
+        3,
+        [
+          [
+            232,
+            587
+          ],
+          [
+            232,
+            441
+          ],
+          [
+            232,
+            384
+          ]
+        ]
+      ]
+    ],
+    "final_edges": 232,
+    "elapsed_sec": 45.92
+  }
+}

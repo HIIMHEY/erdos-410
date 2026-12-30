@@ -1,0 +1,283 @@
+{
+  "python": "3.12.13 (main, Jun  2 2026, 22:47:20) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "sympy": "1.14.0",
+  "working_directory": "<checkout-root>",
+  "invocation_from_project_root": ".\\computation\\.venv\\Scripts\\python.exe -I -B -u research/experiments/cp322_audit/replay.py",
+  "replays": [
+    {
+      "checkpoint": "cp310",
+      "sealed_record_sha256": "860610d487e5297e50fb96bd755c370d04440a6a7f8afc73ba987dcb9823f851",
+      "claims": [
+        "E410-cp310-static-graph-transfer",
+        "E410-cp310-heavy-light-rigidity",
+        "E410-cp310-static-exponent-locking",
+        "E410-cp310-conditional-collapse"
+      ],
+      "original_evidence_sha256": {
+        "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md": "88c8bc0f370e2824117ebb521f088c7d4e5583f9de76b3d5db3ccb666341c6af",
+        "research/experiments/cp310/verify_static_graph.py": "72f206779f121c7724785864e3cf68c27fc5684c8c0da457548865d01ed9cd39",
+        "research/experiments/cp310/OUTPUT.txt": "94144dccea16fb17d64c3749f8f4c64ea53eeafc8a40cf00f872830a22f5e69e",
+        "research/experiments/cp310/RESULT.json": "28bd130ce8f12946db24279fbb1b0a0e258d550135eea8f58fb8573059818453"
+      },
+      "replay": {
+        "exit_code": 0,
+        "stdout": "{\n  \"lemmas_1_2\": {\n    \"lemma1_odd_primes_checked\": 9591,\n    \"lemma2_worst_q\": 5003,\n    \"lemma2_worst_sum_M_over_sqrt_q\": 6.885155,\n    \"lemma2_worst_sum_Mp1_over_sqrt_q\": 8.270669,\n    \"lemma2_sample_extrema\": {\n      \"11\": {\n        \"max_r\": 3,\n        \"max_sum_M\": 9,\n        \"max_sum_Mp1\": 12,\n        \"ratio_Mp1_over_sqrt_q\": 3.618136\n      },\n      \"101\": {\n        \"max_r\": 12,\n        \"max_sum_M\": 54,\n        \"max_sum_Mp1\": 66,\n        \"ratio_Mp1_over_sqrt_q\": 6.567245\n      },\n      \"1009\": {\n        \"max_r\": 43,\n        \"max_sum_M\": 215,\n        \"max_sum_Mp1\": 258,\n        \"ratio_Mp1_over_sqrt_q\": 8.122208\n      },\n      \"10007\": {\n        \"max_r\": 139,\n        \"max_sum_M\": 683,\n        \"max_sum_Mp1\": 822,\n        \"ratio_Mp1_over_sqrt_q\": 8.217125\n      },\n      \"99991\": {\n        \"max_r\": 445,\n        \"max_sum_M\": 2083,\n        \"max_sum_Mp1\": 2528,\n        \"ratio_Mp1_over_sqrt_q\": 7.994598\n      }\n    },\n    \"real_prime_checks\": [\n      {\n        \"Y\": 50,\n        \"X\": 50,\n        \"G_edges\": 0,\n        \"non_edge_gt_Y2\": 0,\n        \"max_col_ratio\": 0.0\n      },\n      {\n        \"Y\": 200,\n        \"X\": 200,\n        \"G_edges\": 0,\n        \"non_edge_gt_Y2\": 0,\n        \"max_col_ratio\": 0.0\n      },\n      {\n        \"Y\": 600,\n        \"X\": 600,\n        \"G_edges\": 0,\n        \"non_edge_gt_Y2\": 0,\n        \"max_col_ratio\": 0.0\n      },\n      {\n        \"Y\": 1500,\n        \"X\": 1500,\n        \"G_edges\": 0,\n        \"non_edge_gt_Y2\": 0,\n        \"max_col_ratio\": 0.0\n      }\n    ]\n  },\n  \"theorem_2_heavy_light\": {\n    \"random_in_deg_le_1_trials\": 40,\n    \"all_exact_fraction_bounds_passed\": true,\n    \"max_random_ratio_observed\": 0.17378528327200385,\n    \"binary_tree_sharpness\": [\n      {\n        \"K\": 1,\n        \"vertices\": 3,\n        \"eta_bar\": \"1\",\n        \"min_light_fraction_any_phi\": \"1/2\",\n        \"light_over_outloss\": \"1/2\",\n        \"hl_upper_factor\": 1\n      },\n      {\n        \"K\": 2,\n        \"vertices\": 7,\n        \"eta_bar\": \"1/2\",\n        \"min_light_fraction_any_phi\": \"1/2\",\n        \"light_over_outloss\": \"1\",\n        \"hl_upper_factor\": 2\n      },\n      {\n        \"K\": 3,\n        \"vertices\": 15,\n        \"eta_bar\": \"1/3\",\n        \"min_light_fraction_any_phi\": \"1/2\",\n        \"light_over_outloss\": \"3/2\",\n        \"hl_upper_factor\": 3\n      },\n      {\n        \"K\": 4,\n        \"vertices\": 31,\n        \"eta_bar\": \"1/4\",\n        \"min_light_fraction_any_phi\": \"1/2\",\n        \"light_over_outloss\": \"2\",\n        \"hl_upper_factor\": 4\n      },\n      {\n        \"K\": 5,\n        \"vertices\": 63,\n        \"eta_bar\": \"1/5\",\n        \"min_light_fraction_any_phi\": \"1/2\",\n        \"light_over_outloss\": \"5/2\",\n        \"hl_upper_factor\": 5\n      },\n      {\n        \"K\": 6,\n        \"vertices\": 127,\n        \"eta_bar\": \"1/6\",\n        \"min_light_fraction_any_phi\": \"1/2\",\n        \"light_over_outloss\": \"3\",\n        \"hl_upper_factor\": 6\n      },\n      {\n        \"K\": 7,\n        \"vertices\": 255,\n        \"eta_bar\": \"1/7\",\n        \"min_light_fraction_any_phi\": \"1/2\",\n        \"light_over_outloss\": \"7/2\",\n        \"hl_upper_factor\": 7\n      },\n      {\n        \"K\": 8,\n        \"vertices\": 511,\n        \"eta_bar\": \"1/8\",\n        \"min_light_fraction_any_phi\": \"1/2\",\n        \"light_over_outloss\": \"4\",\n        \"hl_upper_factor\": 8\n      },\n      {\n        \"K\": 9,\n        \"vertices\": 1023,\n        \"eta_bar\": \"1/9\",\n        \"min_light_fraction_any_phi\": \"1/2\",\n        \"light_over_outloss\": \"9/2\",\n        \"hl_upper_factor\": 9\n      },\n      {\n        \"K\": 10,\n        \"vertices\": 2047,\n        \"eta_bar\": \"1/10\",\n        \"min_light_fraction_any_phi\": \"1/2\",\n        \"light_over_outloss\": \"5\",\n        \"hl_upper_factor\": 10\n      }\n    ]\n  },\n  \"theorem_3_and_holder\": {\n    \"locking_threshold_checked_through_e\": 198,\n    \"exact_holder_tau_constants\": {\n      \"1/2\": 1.732051,\n      \"1/3\": 3.527289,\n      \"1/4\": 8.446962,\n      \"1/6\": 138.31259\n    },\n    \"actual_packet_shallow_checks\": 196\n  }\n}\n",
+        "stderr": "",
+        "recorded_stdout_matches": true,
+        "generated_output_matches": null,
+        "generated_json_matches": true
+      }
+    },
+    {
+      "checkpoint": "cp311",
+      "sealed_record_sha256": "bc9ebfc9dc5a0fa1e144ff742d44b19b4e43f75af45322291199dd9593910ed0",
+      "claims": [
+        "E410-cp311-order-and-highval",
+        "E410-cp311-pair-discrepancy",
+        "E410-cp311-upper-annulus-transfer",
+        "E410-cp311-slowband-G-boost"
+      ],
+      "original_evidence_sha256": {
+        "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md": "8c37eaa988a2cac0ca57e4b8cc8bb7cfe8a13cc7700987bab0c637639f020013",
+        "research/experiments/cp311/verify_upper_annulus.py": "9e5688c5799bd323a909050fdd8d29a1e8d16dca87bb29b2bc87c73be382958f",
+        "research/experiments/cp311/OUTPUT.txt": "aa1d97a31953be4cf3ccff1b50e321a711178552d7f5233f11c73dd077507927",
+        "research/experiments/cp311/RESULT.json": "4da13596ab82866b1d9bfe53214409af0ed93d485cd9396c7a6eba908fec0db0"
+      },
+      "replay": {
+        "exit_code": 0,
+        "stdout": "{\n  \"pieces_a_and_b\": {\n    \"piece_a_order_checks\": 318,\n    \"piece_b_J_q_checks\": [\n      {\n        \"R\": 1000,\n        \"eps\": 0.05,\n        \"sum_J_q\": 4064,\n        \"upper_R_3_2_plus_eps\": 44668.36,\n        \"ratio\": 0.090982\n      },\n      {\n        \"R\": 1000,\n        \"eps\": 0.1,\n        \"sum_J_q\": 5712,\n        \"upper_R_3_2_plus_eps\": 63095.73,\n        \"ratio\": 0.090529\n      },\n      {\n        \"R\": 6000,\n        \"eps\": 0.05,\n        \"sum_J_q\": 54529,\n        \"upper_R_3_2_plus_eps\": 718016.52,\n        \"ratio\": 0.075944\n      },\n      {\n        \"R\": 6000,\n        \"eps\": 0.1,\n        \"sum_J_q\": 80863,\n        \"upper_R_3_2_plus_eps\": 1109282.09,\n        \"ratio\": 0.072897\n      }\n    ]\n  },\n  \"crt_and_fourier_moments\": {\n    \"crt_injectivity_cases_passed\": 38,\n    \"subgroups_checked_up_to_q_800\": 801,\n    \"mobius_parseval_L4_exact_checks\": 801,\n    \"max_sv_E2_over_h_5_2\": 1.316298,\n    \"max_shkredov_H_ratio\": 0.853726,\n    \"worst_shkredov_H_case\": {\n      \"q\": 79,\n      \"h\": 6,\n      \"max_nz\": 5.0414,\n      \"ratio\": 0.853726\n    },\n    \"max_shkredov_D_ratio\": 0.399748,\n    \"two_variable_CS_L4_direct_checks\": 33\n  },\n  \"exact_exponents\": {\n    \"crossover_eta\": \"4/17\",\n    \"crossover_beta\": \"9/17\",\n    \"max_beta_at_h_q_half\": {\n      \"cp306\": \"20/39\",\n      \"cp311_L4\": \"8/15\",\n      \"cp311_Linf\": \"6/11\"\n    },\n    \"max_beta_at_h_q_2_3\": {\n      \"cp306\": \"15/29\",\n      \"cp311_L4\": \"6/11\",\n      \"cp311_Linf\": \"3/5\"\n    },\n    \"slow_band_gamma_reaching_2_3_at_h_q_half\": \"2/9\",\n    \"exact_4_omega_constants\": {\n      \"1/3\": 1403.8742,\n      \"1/4\": 20381852.5409,\n      \"1/5\": 1.2318845354808868e+18\n    }\n  }\n}\n",
+        "stderr": "",
+        "recorded_stdout_matches": true,
+        "generated_output_matches": null,
+        "generated_json_matches": true
+      }
+    },
+    {
+      "checkpoint": "cp312",
+      "sealed_record_sha256": "c9ed8de56f32ce54f35ab57b7aada14107c1d11556dd151909346700dc4a0442",
+      "claims": [
+        "E410-cp312-localized-reciprocal",
+        "E410-cp312-localized-quadratic-deficit"
+      ],
+      "original_evidence_sha256": {
+        "research/notes/cp312/LOCALIZED_POTENTIALS_AND_DEFICITS.md": "5c38ff15ecbe430ff6fb400fe1cf0b60cd35e8758654be3bb48e17a41612915e",
+        "research/experiments/cp312/verify_localized_potentials.py": "fd2d312832b0824a9989f6459807d0a23b0b1782cd132a683b75a98d54d9db63",
+        "research/experiments/cp312/OUTPUT.txt": "99549952155c1b66427e40dcd4d11b17bd266ba67c49443034acdd1a6ba237a9",
+        "research/experiments/cp312/RESULT.json": "c46cae047146d0ceea0a6628a59caf77bbe42bfb209a5a38f60722333c246941"
+      },
+      "replay": {
+        "exit_code": 0,
+        "stdout": "{\n  \"theorem_1_truncated_psi\": {\n    \"max_psi2_over_w\": 0.999043,\n    \"min_M_over_min_v_1\": 0.5,\n    \"min_N_over_min_v_1\": 0.418037,\n    \"min_exit_crossing_ratio_at_C2400\": 106.921037,\n    \"min_enter_crossing_ratio_at_C2400\": 106.813199,\n    \"real_prime_psi_identity_checks\": 150\n  },\n  \"theorem_2_truncated_f2_and_deficits\": {\n    \"short_copy_checks\": [\n      {\n        \"P\": 2000,\n        \"E\": 6,\n        \"P0_E\": 9,\n        \"u\": 0.02,\n        \"actual_short_copies\": 1,\n        \"analytic_bound\": 34560.0\n      },\n      {\n        \"P\": 2000,\n        \"E\": 6,\n        \"P0_E\": 9,\n        \"u\": 0.05,\n        \"actual_short_copies\": 9,\n        \"analytic_bound\": 86400.0\n      },\n      {\n        \"P\": 2000,\n        \"E\": 6,\n        \"P0_E\": 9,\n        \"u\": 0.09,\n        \"actual_short_copies\": 19,\n        \"analytic_bound\": 155520.0\n      }\n    ],\n    \"real_orbit_tradeoff_checks\": [\n      {\n        \"seed\": 35,\n        \"steps_run\": 8,\n        \"tot_cube_lhs\": 0.0,\n        \"tot_R\": 138.3292,\n        \"rhs_bound\": 2366.9432,\n        \"tot_D_minus_2P\": 16\n      },\n      {\n        \"seed\": 77,\n        \"steps_run\": 8,\n        \"tot_cube_lhs\": 0.0,\n        \"tot_R\": 245.0459,\n        \"rhs_bound\": 2852.1234,\n        \"tot_D_minus_2P\": 21\n      },\n      {\n        \"seed\": 143,\n        \"steps_run\": 8,\n        \"tot_cube_lhs\": 0.0,\n        \"tot_R\": 1182.1367,\n        \"rhs_bound\": 3528.5606,\n        \"tot_D_minus_2P\": 23\n      },\n      {\n        \"seed\": 221,\n        \"steps_run\": 8,\n        \"tot_cube_lhs\": 0.0,\n        \"tot_R\": 267.6812,\n        \"rhs_bound\": 2955.6397,\n        \"tot_D_minus_2P\": 24\n      },\n      {\n        \"seed\": 323,\n        \"steps_run\": 8,\n        \"tot_cube_lhs\": 0.0,\n        \"tot_R\": 1085.51,\n        \"rhs_bound\": 3427.0745,\n        \"tot_D_minus_2P\": 20\n      }\n    ],\n    \"multi_prime_positive_cube_check\": {\n      \"num_primes\": 42,\n      \"K_0\": 84,\n      \"D_P\": 9,\n      \"cube_lhs\": 1.77e-06,\n      \"step_R\": 583.521,\n      \"rhs_bound\": 1002.0211\n    },\n    \"ab1_negative_control_middle_terms\": {\n      \"mid_f1\": -79.944444,\n      \"mid_f2\": -79.944444,\n      \"both_strictly_negative\": true\n    }\n  }\n}\n",
+        "stderr": "",
+        "recorded_stdout_matches": true,
+        "generated_output_matches": null,
+        "generated_json_matches": true
+      }
+    },
+    {
+      "checkpoint": "cp313",
+      "sealed_record_sha256": "c051d8e231d940b7f0b77388acff6dedee1df91d1f503c6e016a936a7b1083b0",
+      "claims": [
+        "E410-cp313-small-order-universal",
+        "E410-cp313-small-order-G0",
+        "E410-cp313-slowband-gap-closure"
+      ],
+      "original_evidence_sha256": {
+        "research/notes/cp313/SMALL_ORDER_UPPER_ANNULUS.md": "50ce6e8570b53d29db4fb9f075612670f155d07371d34096506553224f79a487",
+        "research/experiments/cp313/verify_small_orders.py": "f022711298b0e8c15a28c73e5dbc613fbd995d79b10a82b11836eeef4c729d7a",
+        "research/experiments/cp313/OUTPUT.txt": "092db6cead4d313e6f32e6117bdd36417159dc474b750947c081ba47d9c14f2a",
+        "research/experiments/cp313/RESULT.json": "f025d724e3afddd4134a67b99a43a605217ea41bea9b66bcd113ea40836688c5"
+      },
+      "replay": {
+        "exit_code": 0,
+        "stdout": "{\n  \"hensel_and_sieve_controls\": {\n    \"hensel_J_q_checks\": [\n      {\n        \"R\": 2000,\n        \"H0\": 10,\n        \"sum_J_q\": 2596,\n        \"upper_R_H0\": 20000,\n        \"ratio\": 0.1298\n      },\n      {\n        \"R\": 2000,\n        \"H0\": 30,\n        \"sum_J_q\": 8216,\n        \"upper_R_H0\": 60000,\n        \"ratio\": 0.136933\n      },\n      {\n        \"R\": 2000,\n        \"H0\": 100,\n        \"sum_J_q\": 27064,\n        \"upper_R_H0\": 200000,\n        \"ratio\": 0.13532\n      },\n      {\n        \"R\": 10000,\n        \"H0\": 10,\n        \"sum_J_q\": 10954,\n        \"upper_R_H0\": 100000,\n        \"ratio\": 0.10954\n      },\n      {\n        \"R\": 10000,\n        \"H0\": 30,\n        \"sum_J_q\": 35156,\n        \"upper_R_H0\": 300000,\n        \"ratio\": 0.117187\n      },\n      {\n        \"R\": 10000,\n        \"H0\": 100,\n        \"sum_J_q\": 120028,\n        \"upper_R_H0\": 1000000,\n        \"ratio\": 0.120028\n      }\n    ],\n    \"forbidden_class_even_odd_checks\": 191,\n    \"A_ell_Z50000_G01\": {\n      \"2\": {\n        \"ell_minus_1_sum_all\": 1.4671,\n        \"ell_minus_1_sum_out\": 1.3671,\n        \"A_ell\": 0.254855\n      },\n      \"3\": {\n        \"ell_minus_1_sum_all\": 1.1236,\n        \"ell_minus_1_sum_out\": 0.9236,\n        \"A_ell\": 0.397081\n      },\n      \"5\": {\n        \"ell_minus_1_sum_all\": 0.7948,\n        \"ell_minus_1_sum_out\": 0.7948,\n        \"A_ell\": 0.451668\n      },\n      \"7\": {\n        \"ell_minus_1_sum_all\": 0.605,\n        \"ell_minus_1_sum_out\": 0.5988,\n        \"A_ell\": 0.549469\n      },\n      \"11\": {\n        \"ell_minus_1_sum_all\": 0.3971,\n        \"ell_minus_1_sum_out\": 0.3971,\n        \"A_ell\": 0.672269\n      },\n      \"13\": {\n        \"ell_minus_1_sum_all\": 0.3282,\n        \"ell_minus_1_sum_out\": 0.3282,\n        \"A_ell\": 0.720196\n      }\n    }\n  },\n  \"exact_slowband_exponents\": {\n    \"gamma_beats_cp305\": \"1/5\",\n    \"beta_at_crossover\": \"3/5\",\n    \"gamma_hitting_2_3_cp313\": \"5/18\",\n    \"gamma_hitting_2_3_cp305\": \"1/3\",\n    \"comparison_table\": [\n      {\n        \"gamma\": \"1/5\",\n        \"cp305_beta\": \"3/5\",\n        \"cp313_beta\": \"3/5\",\n        \"gain\": \"0\"\n      },\n      {\n        \"gamma\": \"2/9\",\n        \"cp305_beta\": \"11/18\",\n        \"cp313_beta\": \"13/21\",\n        \"gain\": \"1/126\"\n      },\n      {\n        \"gamma\": \"1/4\",\n        \"cp305_beta\": \"5/8\",\n        \"cp313_beta\": \"9/14\",\n        \"gain\": \"1/56\"\n      },\n      {\n        \"gamma\": \"5/18\",\n        \"cp305_beta\": \"23/36\",\n        \"cp313_beta\": \"2/3\",\n        \"gain\": \"1/36\"\n      },\n      {\n        \"gamma\": \"1/3\",\n        \"cp305_beta\": \"2/3\",\n        \"cp313_beta\": \"2/3\",\n        \"gain\": \"0\"\n      }\n    ]\n  }\n}\n",
+        "stderr": "",
+        "recorded_stdout_matches": true,
+        "generated_output_matches": null,
+        "generated_json_matches": true
+      }
+    },
+    {
+      "checkpoint": "cp314",
+      "sealed_record_sha256": "b6a06b76f02ddf65c54476b98a5ff55da9e10945e0f341e8c051cf11f3eb9653",
+      "claims": [
+        "E410-cp314-fejer-majorant",
+        "E410-cp314-subpoly-transfer"
+      ],
+      "original_evidence_sha256": {
+        "research/notes/cp314/FEJER_SUBPOLY_TRANSFER.md": "b7d3befae1d56854bfd7d6882420049610ef9692cc72dd6ef5f9cf9927b55eb4",
+        "research/experiments/cp314/verify_fejer_subpoly.py": "e6e17d84044c449589e4507887fa700c5684218dc0dafd4d6f4df3014cebc153",
+        "research/experiments/cp314/OUTPUT.txt": "48e060c1f1015015b74c7332b53f6ce1a0f33e6706c4e43900eae480d3a63bfb",
+        "research/experiments/cp314/RESULT.json": "58bc69daee4580bef6457fb112ce3e98b10a046a9fae1acd16456fe2bae5e9d7"
+      },
+      "replay": {
+        "exit_code": 0,
+        "stdout": "{\n  \"fejer_majorant_controls\": {\n    \"max_K_sum_le_6\": 3.973958,\n    \"max_Kbar_sum_le_12\": 7.937197,\n    \"max_singular_times_q_le_6\": 3.162619,\n    \"direct_fourier_identity_error\": 0.0,\n    \"exact_box_count\": 0,\n    \"fejer_weighted_count\": 2.0\n  },\n  \"truncated_divisor_and_phi7\": {\n    \"lcm_euler_checks\": [\n      {\n        \"s\": 2,\n        \"H_lim\": 16,\n        \"exact_sum\": 33.794444,\n        \"euler_upper\": 263.963742\n      },\n      {\n        \"s\": 3,\n        \"H_lim\": 10,\n        \"exact_sum\": 114.583333,\n        \"euler_upper\": 7147.745666\n      }\n    ],\n    \"euler_phi7_constant_approx\": 1208.0337,\n    \"max_H6_sum_phi_neg7\": 194.793531\n  },\n  \"exact_exponents\": {\n    \"B_polylog_beating_cp306_sqrt_L_log_L\": \"5/4\",\n    \"all_exponent_identities_verified\": true\n  }\n}\n",
+        "stderr": "",
+        "recorded_stdout_matches": true,
+        "generated_output_matches": null,
+        "generated_json_matches": true
+      }
+    },
+    {
+      "checkpoint": "cp315",
+      "sealed_record_sha256": "23e069c6c932610657d213e4d8550cdb0d2459607bce4e052807fa32cf98fc8a",
+      "claims": [
+        "E410-cp315-all-order-Rplus",
+        "E410-cp315-unified-two-thirds-bridge"
+      ],
+      "original_evidence_sha256": {
+        "research/notes/cp315/UNIFIED_SLOWDOWN_BRIDGE.md": "b1113d660e84d3c21e8da6fb1b221485e60299e8c643779995a0e76ebf31cdce",
+        "research/experiments/cp315/verify_unified_bridge.py": "20ef2cd9d821e9de039e87488af1a91415e9556dd11f6b592bc71a32c55691aa",
+        "research/experiments/cp315/OUTPUT.txt": "d6bcf3929646a111e668d2aca2bae59f157ab57738996af241d9e504a10a08de",
+        "research/experiments/cp315/RESULT.json": "5353c58decff4ef6d420d5a4c8e8d49062b8d17d0603780b43305c5c6cf2d461"
+      },
+      "replay": {
+        "exit_code": 0,
+        "stdout": "{\n  \"branch1_L4_checks\": [\n    {\n      \"xi\": \"1/5\",\n      \"s\": 20,\n      \"h_exp\": \"-23/100\",\n      \"net_u_exp\": \"-553/2000\",\n      \"ratio_over_xi\": -1.3825\n    },\n    {\n      \"xi\": \"1/10\",\n      \"s\": 40,\n      \"h_exp\": \"-6/25\",\n      \"net_u_exp\": \"-549/4000\",\n      \"ratio_over_xi\": -1.3725\n    },\n    {\n      \"xi\": \"1/20\",\n      \"s\": 80,\n      \"h_exp\": \"-49/200\",\n      \"net_u_exp\": \"-547/8000\",\n      \"ratio_over_xi\": -1.3675\n    },\n    {\n      \"xi\": \"1/50\",\n      \"s\": 200,\n      \"h_exp\": \"-31/125\",\n      \"net_u_exp\": \"-2729/100000\",\n      \"ratio_over_xi\": -1.3645\n    },\n    {\n      \"xi\": \"1/100\",\n      \"s\": 400,\n      \"h_exp\": \"-249/1000\",\n      \"net_u_exp\": \"-2727/200000\",\n      \"ratio_over_xi\": -1.3635\n    }\n  ],\n  \"branch2_Linf_checks\": [\n    {\n      \"xi\": \"1/5\",\n      \"s\": 20,\n      \"h_exp\": \"-19/20\",\n      \"net_u_exp\": \"-47/300\",\n      \"ratio_over_xi\": -0.783333\n    },\n    {\n      \"xi\": \"1/10\",\n      \"s\": 40,\n      \"h_exp\": \"-39/40\",\n      \"net_u_exp\": \"-91/1200\",\n      \"ratio_over_xi\": -0.758333\n    },\n    {\n      \"xi\": \"1/20\",\n      \"s\": 80,\n      \"h_exp\": \"-79/80\",\n      \"net_u_exp\": \"-179/4800\",\n      \"ratio_over_xi\": -0.745833\n    },\n    {\n      \"xi\": \"1/50\",\n      \"s\": 200,\n      \"h_exp\": \"-199/200\",\n      \"net_u_exp\": \"-443/30000\",\n      \"ratio_over_xi\": -0.738333\n    },\n    {\n      \"xi\": \"1/100\",\n      \"s\": 400,\n      \"h_exp\": \"-399/400\",\n      \"net_u_exp\": \"-883/120000\",\n      \"ratio_over_xi\": -0.735833\n    }\n  ],\n  \"R_plus_b_coeff\": \"1/10380\",\n  \"U_for_R_plus_b_coeff\": \"1/5190\",\n  \"cp314_cp315_glue_exponent_margin\": \"1/12\",\n  \"branch_crossover_gamma\": \"1/5\",\n  \"gamma_hitting_2_3\": \"5/18\"\n}\n",
+        "stderr": "",
+        "recorded_stdout_matches": true,
+        "generated_output_matches": null,
+        "generated_json_matches": true
+      }
+    },
+    {
+      "checkpoint": "cp316",
+      "sealed_record_sha256": "60af9fedca9c48f79134d8f02d53a5fc9b8b1ed78a32aff2135f86fb7b6fec8f",
+      "claims": [
+        "E410-cp316-highval-and-shallow",
+        "E410-cp316-beyond-two-thirds",
+        "E410-cp316-locking-to-linear"
+      ],
+      "original_evidence_sha256": {
+        "research/notes/cp316/BEYOND_TWO_THIRDS_TO_LINEAR.md": "63f02a74ed13fba7563141464cee7142089ef4d1944e915460f04db28408bd76",
+        "research/experiments/cp316/verify_beyond_two_thirds.py": "1d60e4ad48655ae0e050465d158f950651380dd45f40c64efcfea582bd1276eb",
+        "research/experiments/cp316/OUTPUT.txt": "b0880b0b04a8faf5fa04c97c15e0cb11bd47dcd1342ef2b7c6ed044d5f577a80",
+        "research/experiments/cp316/RESULT.json": "487ee11aed63afc99332d60fa3bfb2395a7f86b5f90fd8647518b01c3352a9dc"
+      },
+      "replay": {
+        "exit_code": 0,
+        "stdout": "{\n  \"shallow_valuation_caps\": {\n    \"shallow_nu_caps\": [\n      {\n        \"C\": 1,\n        \"L\": 1000000,\n        \"nu_cap_above_R0\": 3,\n        \"nu_cap_above_CL_2_3\": 2,\n        \"nu_cap_above_L_1_2\": 3\n      },\n      {\n        \"C\": 10,\n        \"L\": 1000010,\n        \"nu_cap_above_R0\": 3,\n        \"nu_cap_above_CL_2_3\": 2,\n        \"nu_cap_above_L_1_2\": 4\n      },\n      {\n        \"C\": 100,\n        \"L\": 1000000000010,\n        \"nu_cap_above_R0\": 3,\n        \"nu_cap_above_CL_2_3\": 2,\n        \"nu_cap_above_L_1_2\": 4\n      }\n    ]\n  },\n  \"exact_exponents\": {\n    \"phase_table\": [\n      {\n        \"gamma\": \"1/5\",\n        \"cp305_beta\": \"3/5\",\n        \"cp316_beta\": \"3/5\",\n        \"highval_2_3_ceiling\": \"18/25\",\n        \"range2_all_h_ceiling\": \"4/5\",\n        \"gain_over_cp305\": \"0\"\n      },\n      {\n        \"gamma\": \"1/4\",\n        \"cp305_beta\": \"5/8\",\n        \"cp316_beta\": \"9/14\",\n        \"highval_2_3_ceiling\": \"3/4\",\n        \"range2_all_h_ceiling\": \"5/6\",\n        \"gain_over_cp305\": \"1/56\"\n      },\n      {\n        \"gamma\": \"5/18\",\n        \"cp305_beta\": \"23/36\",\n        \"cp316_beta\": \"2/3\",\n        \"highval_2_3_ceiling\": \"23/30\",\n        \"range2_all_h_ceiling\": \"23/27\",\n        \"gain_over_cp305\": \"1/36\"\n      },\n      {\n        \"gamma\": \"1/3\",\n        \"cp305_beta\": \"2/3\",\n        \"cp316_beta\": \"5/7\",\n        \"highval_2_3_ceiling\": \"4/5\",\n        \"range2_all_h_ceiling\": \"8/9\",\n        \"gain_over_cp305\": \"1/21\"\n      },\n      {\n        \"gamma\": \"2/5\",\n        \"cp305_beta\": \"7/10\",\n        \"cp316_beta\": \"27/35\",\n        \"highval_2_3_ceiling\": \"21/25\",\n        \"range2_all_h_ceiling\": \"14/15\",\n        \"gain_over_cp305\": \"1/14\"\n      },\n      {\n        \"gamma\": \"1/2\",\n        \"cp305_beta\": \"3/4\",\n        \"cp316_beta\": \"6/7\",\n        \"highval_2_3_ceiling\": \"9/10\",\n        \"range2_all_h_ceiling\": \"1\",\n        \"gain_over_cp305\": \"3/28\"\n      },\n      {\n        \"gamma\": \"3/5\",\n        \"cp305_beta\": \"4/5\",\n        \"cp316_beta\": \"33/35\",\n        \"highval_2_3_ceiling\": \"24/25\",\n        \"range2_all_h_ceiling\": \"1\",\n        \"gain_over_cp305\": \"1/7\"\n      },\n      {\n        \"gamma\": \"2/3\",\n        \"cp305_beta\": \"5/6\",\n        \"cp316_beta\": \"1\",\n        \"highval_2_3_ceiling\": \"1\",\n        \"range2_all_h_ceiling\": \"1\",\n        \"gain_over_cp305\": \"1/6\"\n      },\n      {\n        \"gamma\": \"3/4\",\n        \"cp305_beta\": \"7/8\",\n        \"cp316_beta\": \"1\",\n        \"highval_2_3_ceiling\": \"1\",\n        \"range2_all_h_ceiling\": \"1\",\n        \"gain_over_cp305\": \"1/8\"\n      }\n    ],\n    \"gamma_hitting_1_cp316\": \"2/3\",\n    \"gamma_hitting_1_cp305\": \"1\",\n    \"range2_L_exponent_at_U_L_2_3\": \"5/6\",\n    \"all_margins_verified\": true\n  }\n}\n",
+        "stderr": "",
+        "recorded_stdout_matches": true,
+        "generated_output_matches": null,
+        "generated_json_matches": true
+      }
+    },
+    {
+      "checkpoint": "cp317",
+      "sealed_record_sha256": "c8e0916d01a8b767c6d103dc2c5abdb2310e801b18c4a7a755562a13e29bc24b",
+      "claims": [
+        "E410-cp317-zero-exception-past-Rplus",
+        "E410-cp317-superlinear-transfer",
+        "E410-cp317-superlinear-escape-and-locking"
+      ],
+      "original_evidence_sha256": {
+        "research/notes/cp317/SUPERLINEAR_TRANSFER_AND_LOCKING.md": "42461a1465e4909e00b65309d60a4a95399d048b85410f2f3006f42ba6430f5b",
+        "research/experiments/cp317/verify_superlinear.py": "c3e112972fd2edfa552b25f3e8d4d94bc41e0a7cc8387e62afb64850b676d8a6",
+        "research/experiments/cp317/OUTPUT.txt": "823b276a2a39c6331191335122d862874ede3e437b4db113cce1ad930d7cc0b1",
+        "research/experiments/cp317/RESULT.json": "4f98cd5831e660a37346a7c11a5b9c0ad7c66b81bbb2d662612900a14a2c2971"
+      },
+      "replay": {
+        "exit_code": 0,
+        "stdout": "cp317 exact verification PASSED (exit 0).\nFull-period zero discrepancy checked: 3 cases.\nMod q^2 exact-order count checked: 32 (q, h) pairs.\nSuperlinear phase table (gamma in (2/3, 3/2)):\n  gamma=3/4: beta*=21/20 vs baseline=1 (gain +1/20), max_err_exp=-63071/10276000 (s=367)\n  gamma=5/6: beta*=11/10 vs baseline=1 (gain +1/10), max_err_exp=-10519/1713600 (s=408)\n  gamma=1: beta*=6/5 vs baseline=1 (gain +1/5), max_err_exp=-28003/4564000 (s=489)\n  gamma=5/4: beta*=27/20 vs baseline=5/4 (gain +1/10), max_err_exp=-104947/17108000 (s=611)\n  gamma=7/5: beta*=36/25 vs baseline=7/5 (gain +1/25), max_err_exp=-117693/19180000 (s=685)\n",
+        "stderr": "",
+        "recorded_stdout_matches": true,
+        "generated_output_matches": true,
+        "generated_json_matches": true
+      }
+    },
+    {
+      "checkpoint": "cp318",
+      "sealed_record_sha256": "5bbd6e5cced1e32bebd3e7ce868fbf6b41c074b893e307f33e4ca931e90c9378",
+      "claims": [
+        "E410-cp318-bad-prime-narrow-strip",
+        "E410-cp318-fejer-and-dyadic-l2",
+        "E410-cp318-crossing-root-logL"
+      ],
+      "original_evidence_sha256": {
+        "research/notes/cp318/NARROW_STRIP_BAD_PRIMES.md": "fbc5cd0867c91494317eeb463720a5506185dc248a0b670d022cf1a9fc567f01",
+        "research/experiments/cp318/verify_narrow_strip.py": "29750bfde48b2850fc7d83157dbe7957046605a76a41112b10a9b7198b90a73d",
+        "research/experiments/cp318/OUTPUT.txt": "27f058c23a9284df143c00e334d2c9578b0881ffbba7e3157b3e169b50aef091",
+        "research/experiments/cp318/RESULT.json": "e54861482e5989f2531caeabd5acb753b6e33587191eb4279a87fc7739eda8dc"
+      },
+      "replay": {
+        "exit_code": 0,
+        "stdout": "cp318 exact verification PASSED (exit 0).\nDyadic L^2 lcm sum max ratio / log(2H): 1.362545 (confirms C_2 = 1).\nGeometric box sum max: 3.288962 (exact limit 3.288962).\ns=2 crossing threshold U/A > (log A)^(13/3).\nExponent comparison vs cp314 on alpha in (1, 2]:\n  alpha=21/20: theta_cp318=83/160 vs theta_cp314=2/5 (gain +19/160, above 1/2 by +3/160)\n  alpha=11/10: theta_cp318=43/80 vs theta_cp314=17/40 (gain +9/80, above 1/2 by +3/80)\n  alpha=5/4: theta_cp318=19/32 vs theta_cp314=1/2 (gain +3/32, above 1/2 by +3/32)\n  alpha=3/2: theta_cp318=11/16 vs theta_cp314=5/8 (gain +1/16, above 1/2 by +3/16)\n  alpha=7/4: theta_cp318=25/32 vs theta_cp314=3/4 (gain +1/32, above 1/2 by +9/32)\n  alpha=2: theta_cp318=7/8 vs theta_cp314=7/8 (gain +0, above 1/2 by +3/8)\n",
+        "stderr": "",
+        "recorded_stdout_matches": true,
+        "generated_output_matches": true,
+        "generated_json_matches": true
+      }
+    },
+    {
+      "checkpoint": "cp319",
+      "sealed_record_sha256": "daae9027f027517c258454061864b07511fd7db3b30d5c9a99cba8888fc3b7f7",
+      "claims": [
+        "E410-cp319-deficit-telescoping",
+        "E410-cp319-superexp-and-full-escape",
+        "E410-cp319-exp-potential-and-sharpness"
+      ],
+      "original_evidence_sha256": {
+        "research/notes/cp319/UNCONDITIONAL_DEFICIT_ELIMINATION.md": "813f743ff39734853ee03c5a3716b34b4730c405be23db74e42782cdbb2c0651",
+        "research/experiments/cp319/verify_deficit_telescoping.py": "7830ba122091f7cd7598e0221bcda6d1094772ce41cba57cec216b83e1b6a03d",
+        "research/experiments/cp319/OUTPUT.txt": "eaa94d6f15cd9e7d17ef4c39b31cb1d5c91067cdd2e8af8cae1e6cfaa744b130",
+        "research/experiments/cp319/RESULT.json": "f3b1e2c2914046e1c58d6a5eaf24618734d8ba0aaf8cfb4b494899b92c691757"
+      },
+      "replay": {
+        "exit_code": 0,
+        "stdout": "cp319 exact verification PASSED (exit 0).\ne_*(2..9) = {2: '2', 3: '2', 4: '4', 5: '4', 6: '6', 7: '6', 8: '6', 9: '6'}; composite U_{e+1} verified over 95 primes.\nQuadratic spacing |p-q| >= sqrt(q)-1 verified over 754 edges (min margin 2.354249).\nDeficit bound ratios: E=2 ratio=0.000227 (D^-=14), E=4 ratio=1e-09 (D^-=75).\nWidth-2 real-weight 2-cycle: mid_even_f2=-8, R_even=4, R_odd=4, 2-step net=0.\n",
+        "stderr": "",
+        "recorded_stdout_matches": true,
+        "generated_output_matches": true,
+        "generated_json_matches": true
+      }
+    },
+    {
+      "checkpoint": "cp320",
+      "sealed_record_sha256": "aa8154e51352d06bc634afd017f0e216832fe31e69b421bec9c62bb1bd1ed78b",
+      "claims": [
+        "E410-cp320-unrestricted-band-bound",
+        "E410-cp320-counterexample-bounded-exp-vanishing"
+      ],
+      "original_evidence_sha256": {
+        "research/notes/cp320/UNRESTRICTED_BOUNDED_EXPONENT_ESCAPE.md": "f2514872e45d916ea9fc347deaebfbf4117a495c7e0c9d16e541daaaabbef646",
+        "research/experiments/cp320/verify_unrestricted_escape.py": "350f19f001152302e5b45d01694293cb151c8cf5b386cf248643602d9f5dc501",
+        "research/experiments/cp320/OUTPUT.txt": "eb006dc846d7b7410097d189c468f0d0bc6a8568a3cb903635704afcc66f41a6",
+        "research/experiments/cp320/RESULT.json": "f00a5485ae3b6901b6f3c305d4645a79b820fd32b8e0fce9e4fee4080a150716"
+      },
+      "replay": {
+        "exit_code": 0,
+        "stdout": "cp320 exact verification PASSED (exit 0).\nMixed-exponent test (P=120, K_E=52, D_le_P=7, D_gt_2P=68):\n  cube_lhs=0.000772 <= sum_R_bounded=256.405471 <= sum_R_all=974.534326;\n  D_le_2P/(6 P^2 G_next) = 6.2e-05 <= 1.\nUnrestricted slow-band bounded-exponent escape exponents theta (N=H^(1+gamma)):\n  E=2 (e_*=2), gamma=1/2: theta=3/4\n  E=2 (e_*=2), gamma=1: theta=1\n  E=3 (e_*=2), gamma=1/2: theta=3/4\n  E=3 (e_*=2), gamma=1: theta=1\n  E=4 (e_*=4), gamma=1/2: theta=3/8\n  E=4 (e_*=4), gamma=1: theta=1/2\n  E=5 (e_*=4), gamma=1/2: theta=3/8\n  E=5 (e_*=4), gamma=1: theta=1/2\n  E=6 (e_*=6), gamma=1/2: theta=1/4\n  E=6 (e_*=6), gamma=1: theta=1/3\n",
+        "stderr": "",
+        "recorded_stdout_matches": true,
+        "generated_output_matches": true,
+        "generated_json_matches": true
+      }
+    },
+    {
+      "checkpoint": "cp321",
+      "sealed_record_sha256": "e604a1be8e0e2386004aa4f52ba318b74fc5502dc91b977e87166cc7b9fa6b00",
+      "claims": [
+        "E410-cp321-cyclotomic-order-rigidity",
+        "E410-cp321-zero-slowdown-locking",
+        "E410-cp321-conditional-double-exp-and-410"
+      ],
+      "original_evidence_sha256": {
+        "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md": "b4acd888ac7f360b5c32125521182ceaaddf50c3c201961d430b527489999e82",
+        "research/experiments/cp321/verify_zero_slowdown_locking.py": "8befcc9a20534b3371f57014b09d9ab98db1808466cf452f35f19daae2ebcf0a",
+        "research/experiments/cp321/OUTPUT.txt": "2fdbfa9d381d11bb45850ea9cb18c26e60310c59c8b1f1ad28feb392843d33bc",
+        "research/experiments/cp321/RESULT.json": "3405c0c5b631ba4401dc793beb0787b3b24d3e51fc42bcc4f6d68ff7730d53a7"
+      },
+      "replay": {
+        "exit_code": 0,
+        "stdout": "cp321 exact verification PASSED (exit 0).\nUniversal cyclotomic bound: 1/phi(1/2) = 3.4627466 < 4; series = 1.2420621 < 4/3 < log(4) = 1.3862944.\nMax Phi_h(p)/p^phi(h) over h=1..60, p in {2,3,5,7,11}: 2.0 at (h, p)=[59, 2].\nEven-quotient elimination (6/11 < 7/12), Lemma 1 (10) margins, and Theorem 2 abc budgets all verified.\n",
+        "stderr": "",
+        "recorded_stdout_matches": true,
+        "generated_output_matches": true,
+        "generated_json_matches": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "cp287",
+  "parent": "cp286",
+  "parent_sha256": "48aaaba405abb26245533fbc1f08bd46266115c94aa320132c6525cd13f8ede1",
+  "status": "open",
+  "summary": "Linear residence now includes the critical exponent 96/59 and a fixed factor above P^(96/59), uniformly in width and wiring for actual {2,4} intervals. The proof combines a stronger supplier inequality with one charge per zero-budget run.",
+  "established": [
+    "Cp238 remains separately Comparator accepted. Cp284 preserves the independent audit and cp285 the repairs. Cp286 excludes long realizations of both cp281 tables at arbitrary span.",
+    "For all sufficiently large P and all primes in [P,16^(24/59)P^(96/59)] with exponents in {2,4}, N <= C(1+log a_N) with an absolute constant. There is no role assumption. In a run of zero count budget, sevens can occur only in its final O(log P) returns."
+  ],
+  "obstacle": "The critical exponent is included, but for a larger fixed exponent the initial excess over X^(2/3) may be negative. Unconditional exponential growth for every seed and full #410 remain open.",
+  "next": [
+    "Seek constraints on subcritical count-eight chains and separated scales. Examine the minimal separated slot obstruction and variable weights if these do not extend."
+  ],
+  "evidence": [
+    "research/notes/cp287/ENDPOINT.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp287-critical-span",
+      "source": "research/notes/cp287/ENDPOINT.md",
+      "source_sha256": "b007ea0f1aabf8f053cf19d0d828f557419d8e00f39ae60f9a43e48b8a94cf9f",
+      "location": "§§1–4",
+      "premises": "Actual inclusive divisor sum iterates, exponents 2 or 4 throughout, P sufficiently large and every prime in [P,16^(24/59) P^(96/59)].",
+      "conclusion": "N <= C(1+log a_N) with an absolute constant without a role table or width bound. Sevens are confined to the last O(log P) steps of each zero-budget run.",
+      "mathematical_verdict": "Solo solver paper argument, independent review pending.",
+      "formal_level": "Paper only. No formal verification.",
+      "evidence": [
+        "research/notes/cp287/ENDPOINT.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp287-critical-span",
+      "relation": "supersedes",
+      "to": "E410-cp281-span-96-59"
+    },
+    {
+      "from": "E410-cp287-critical-span",
+      "relation": "uses",
+      "to": "E410-cp284-audit-281-span-96-59"
+    },
+    {
+      "from": "E410-cp287-critical-span",
+      "relation": "uses",
+      "to": "E410-cp286-competing"
+    },
+    {
+      "from": "E410-cp287-critical-span",
+      "relation": "uses",
+      "to": "E410-cp276-reciprocal"
+    },
+    {
+      "from": "E410-cp287-critical-span",
+      "relation": "uses",
+      "to": "E410-cp269-flat-count"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/notes/cp287": "0e6fb8d20a0d2b273db52aa94248f6cfa1a6d56e495a3e74e093df11c7404592"
+  }
+}

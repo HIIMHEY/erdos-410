@@ -1,0 +1,206 @@
+{
+  "id": "cp302",
+  "parent": "cp301",
+  "parent_sha256": "c4d160e23bf9b421fd4824369d808aacc1e9e102a9fe2cf9e11f3b6856c7ccc9",
+  "status": "open",
+  "summary": "Codex solver repairs following cp301. Simultaneous labelled congruences eliminate long pure AB[1]/BA[1] runs. The height endpoint is excluded under rational SharpHigherABC. The cp297 Page corollary and cp300 sparse-length estimate are repaired. Both unrestricted growth targets remain open.",
+  "established": [
+    "Cp238 retains protected acceptance for uniform superpolynomial growth. Cp301 preserves the independent verdict on Gemini cp296–300. The cp302 deductions are separate paper work, with two exact enumerations for the labelled obstruction.",
+    "At height 50/3, 59 consecutive BA[1], AB[1] blocks are impossible even with changing alignments. Under rational SharpHigherABC, the stronger radical test forces all AB[2] coordinates onto fixed curves and cp242 excludes sufficiently deep realizations.",
+    "Cp297 (11) can count divisors up to min(Q_*,D+1), proving the printed polylogarithmic corollary for every M at least (log H)^B. The prefix criterion keeps its dependence on the slowdown. For an unbounded multiplier based only on L_t, the stated mass assumption yields L_T at least T^(1-o(1)).",
+    "Iwaniec's large sieve with prime moduli and a separate equality case give o(L) squarefree row mass in one dyadic output block for K prime lengths with K Q^2/L = O(min length), under cp302 §4. Cp300's unconditional one-third cutoff remains available."
+  ],
+  "obstacle": "For arbitrary slowdowns, high exponents on sublinear inputs can still feed the Regime II annulus. Joint control over growing lengths and high prime powers is missing. Mixed relative words, the superlinear quadratic regime and both unrestricted growth targets remain open.",
+  "next": [
+    "Start with the Regime II annulus. Seek a uniform bound on all transfers into the half-power cutoff. Separate repeated valuations from the sum over lengths and use the actual input log mass.",
+    "Use two-step target multiplicities and order constraints to address transfers above the cutoff."
+  ],
+  "evidence": [
+    "research/notes/cp302/REPAIRS.md",
+    "research/experiments/cp302/OUTPUT.txt",
+    "research/experiments/cp302/joint.py",
+    "research/experiments/cp302/check.py",
+    "research/notes/cp301/AUDIT_CP296_300.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp302-labelled-59",
+      "source": "research/notes/cp302/REPAIRS.md",
+      "source_sha256": "33abec2d590edcc97ae3d6c6c9f10be5780cdfb53d165e9539cfd4f7227d0da3",
+      "location": "§1",
+      "premises": "Rough relative windows of limiting height 50/3 with a spare date, restricted to consecutive N1,M1 blocks.",
+      "conclusion": "No 59 consecutive such blocks even with freely changing permitted alignments, by a simultaneous four-modulus graph calculation.",
+      "mathematical_verdict": "Unconditional paper argument with two exact finite checks, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp302/REPAIRS.md",
+        "research/experiments/cp302/OUTPUT.txt",
+        "research/experiments/cp302/joint.py",
+        "research/experiments/cp302/labels.py",
+        "research/experiments/cp302/check.py"
+      ]
+    },
+    {
+      "id": "E410-cp302-radical-star",
+      "source": "research/notes/cp302/REPAIRS.md",
+      "source_sha256": "33abec2d590edcc97ae3d6c6c9f10be5780cdfb53d165e9539cfd4f7227d0da3",
+      "location": "§2",
+      "premises": "Rational SharpHigherABC as in cp244, rough relative window, bounded exponent sums and sufficiently many preceding steps.",
+      "conclusion": "AB[2] forces three simultaneous exceptional pairs spanning all input labels. Terminal stopping excludes height 50/3 with some slack in a sufficiently long fixed window.",
+      "mathematical_verdict": "Conditional on rational SharpHigherABC. Solo paper proof pending independent review.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp302/REPAIRS.md",
+        "research/experiments/cp302/OUTPUT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp302-page-union",
+      "source": "research/notes/cp302/REPAIRS.md",
+      "source_sha256": "33abec2d590edcc97ae3d6c6c9f10be5780cdfb53d165e9539cfd4f7227d0da3",
+      "location": "§3 first two paragraphs",
+      "premises": "Cp297 (11), with D Psi <= (log H)^A and M >= (log H)^B for the stated corollary.",
+      "conclusion": "Use min(Q_*,D+1) in the numerator to obtain uniform extinction on the entire printed range.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp302/REPAIRS.md"
+      ]
+    },
+    {
+      "id": "E410-cp302-prefix-scope",
+      "source": "research/notes/cp302/REPAIRS.md",
+      "source_sha256": "33abec2d590edcc97ae3d6c6c9f10be5780cdfb53d165e9539cfd4f7227d0da3",
+      "location": "§3 (1) and following",
+      "premises": "Fixed d0, fixed E, positive lower average as specified.",
+      "conclusion": "Positive lower slope with the slowdown comparison (1). With F(x)=o((log x)^h) alone one obtains L_T >= T^(1-o(1)) under the mass assumption.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp302/REPAIRS.md"
+      ]
+    },
+    {
+      "id": "E410-cp302-sparse-endpoint",
+      "source": "research/notes/cp302/REPAIRS.md",
+      "source_sha256": "33abec2d590edcc97ae3d6c6c9f10be5780cdfb53d165e9539cfd4f7227d0da3",
+      "location": "§4 (2)",
+      "premises": "Q=L^alpha, 1/2 <= alpha < 1 fixed, K prime lengths at most Q^(1-delta), K Q^2/L <= C min length, sqrt L < p <= L.",
+      "conclusion": "All incidences counted once per row and output prime in (Q,2Q] have o(L) log mass, including the constant-factor threshold.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp302/REPAIRS.md"
+      ]
+    },
+    {
+      "id": "E410-cp302-weighted-count",
+      "source": "research/notes/cp302/REPAIRS.md",
+      "source_sha256": "33abec2d590edcc97ae3d6c6c9f10be5780cdfb53d165e9539cfd4f7227d0da3",
+      "location": "§5",
+      "premises": "Actual transfer and positive recipient log weights.",
+      "conclusion": "Count edges by log mass. In a complete block |P| times the sum of the recipient logs is at most L prime.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp302/REPAIRS.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp302-labelled-59",
+      "relation": "uses",
+      "to": "E410-cp296-relative-below-50-3"
+    },
+    {
+      "from": "E410-cp302-labelled-59",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp296-sharpness-barrier-50-3"
+    },
+    {
+      "from": "E410-cp302-labelled-59",
+      "relation": "corrects",
+      "to": "E410-cp296-sharpness-barrier-50-3"
+    },
+    {
+      "from": "E410-cp302-radical-star",
+      "relation": "uses",
+      "to": "E410-cp244-expansion"
+    },
+    {
+      "from": "E410-cp302-radical-star",
+      "relation": "uses",
+      "to": "E410-cp242-terminal"
+    },
+    {
+      "from": "E410-cp302-radical-star",
+      "relation": "uses",
+      "to": "E410-cp245-audit-240-244"
+    },
+    {
+      "from": "E410-cp302-radical-star",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp298-abc-barrier-50-3"
+    },
+    {
+      "from": "E410-cp302-radical-star",
+      "relation": "corrects",
+      "to": "E410-cp298-abc-barrier-50-3"
+    },
+    {
+      "from": "E410-cp302-page-union",
+      "relation": "uses",
+      "to": "E410-cp297-uniform-sw-page-sieve"
+    },
+    {
+      "from": "E410-cp302-page-union",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp297-growing-exponent-extinction"
+    },
+    {
+      "from": "E410-cp302-page-union",
+      "relation": "corrects",
+      "to": "E410-cp297-growing-exponent-extinction"
+    },
+    {
+      "from": "E410-cp302-prefix-scope",
+      "relation": "uses",
+      "to": "E410-cp297-master-composite-sieve"
+    },
+    {
+      "from": "E410-cp302-prefix-scope",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp297-growing-exponent-extinction"
+    },
+    {
+      "from": "E410-cp302-prefix-scope",
+      "relation": "limits",
+      "to": "E410-cp297-growing-exponent-extinction"
+    },
+    {
+      "from": "E410-cp302-sparse-endpoint",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp300-dyadic-large-sieve-barrier"
+    },
+    {
+      "from": "E410-cp302-sparse-endpoint",
+      "relation": "corrects",
+      "to": "E410-cp300-dyadic-large-sieve-barrier"
+    },
+    {
+      "from": "E410-cp302-weighted-count",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp298-unconditional-legendre"
+    },
+    {
+      "from": "E410-cp302-weighted-count",
+      "relation": "corrects",
+      "to": "E410-cp298-unconditional-legendre"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp302": "56d92c33c637efdeec2d6a7961423d0e24976bb8a4d70d6808590f097334e997",
+    "research/notes/cp302": "3d8474b276d45f11b83068cf6d15f5d3a9db37aa79829d9b71c700b1e7aa4078"
+  }
+}

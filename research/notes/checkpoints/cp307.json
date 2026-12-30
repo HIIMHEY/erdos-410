@@ -1,0 +1,101 @@
+{
+  "id": "cp307",
+  "parent": "cp306",
+  "parent_sha256": "8985434a08cc5988516814ace9579156ce16e7c14fce4898172852ae6ffaed26",
+  "status": "open",
+  "summary": "A cyclotomic determinant bounds the distance forced by three nearby quartic suppliers. A reciprocal potential gives O(sqrt(Y)) occupation on rough intervals of types 2,4,6 without row deficits, including the near triple from cp243. Solo paper results pending review. Both unrestricted growth targets remain open.",
+  "established": [
+    "Cp238 retains protected acceptance. Cp301 is the audit and cp302 and cp305 §8 the repairs. Cp305–306 give all-length transfer control through a cutoff just above sqrt(L) with the stated restrictions.",
+    "At a prime q receiving three distinct nearby quartic suppliers, one supplier is at distance at least q^(3/4)/8. Thus even the all-near six pattern of cp243 contributes a definite multiple of 1/q to the squared displacement of p^(-1/4).",
+    "On a sufficiently rough interval with all exponents 2,4,6 and n_p >= e_p in every row, Z=sum e/sqrt(p) increases over three steps by at least c sum e/p. In a log-height band H to 2H, positive fixed share below Y<=H^B can occur on only O_B(sqrt(Y)) dates with constants depending on the share. At Y=H^2 this is linear.",
+    "With arbitrary bounded exponents and n_p=e_p on all rows the separate difference count gives O(1+(Y/H)^2 log^4 H) such dates in a band."
+  ],
+  "obstacle": "Rows with fewer output copies than their exponent can lower the reciprocal potential. Exceptional exponents, restarting intervals, larger prime scales and the remaining upper part of Regime II are uncontrolled. Neither exponential growth nor full Erdős #410 is proved.",
+  "next": [
+    "Explore whether the count deficits in the quadratic, quartic and sextic regime can be controlled or made to force another arithmetic contradiction. Compare cp243 and the two-step counts in cp269–287.",
+    "Return to simultaneous arithmetic beyond the relative threshold and the remaining large-prime order classes as warranted."
+  ],
+  "evidence": [
+    "research/notes/cp307/FIFTH_ROOT_SPACING.md",
+    "research/experiments/cp307/spacing.py",
+    "research/experiments/cp307/OUTPUT.txt",
+    "research/notes/cp306/PAIR_ENERGY.md",
+    "research/notes/cp305/TARGET_SIEVE.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp307-root-spacing",
+      "source": "research/notes/cp307/FIFTH_ROOT_SPACING.md",
+      "source_sha256": "fa258768ee4c125aa429e3642ce06194cfc28b672862eb43607a7114b0ee3913",
+      "location": "§§1–2",
+      "premises": "Three distinct odd prime suppliers within q/100, with exact order five modulo a prime q>100.",
+      "conclusion": "At least one supplier has distance >=q^(3/4)/8. In cp243's fully near six this forces a squared inverse fourth-root displacement at least 1/(1600q).",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp307/FIFTH_ROOT_SPACING.md",
+        "research/experiments/cp307/spacing.py",
+        "research/experiments/cp307/OUTPUT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp307-reciprocal",
+      "source": "research/notes/cp307/FIFTH_ROOT_SPACING.md",
+      "source_sha256": "fa258768ee4c125aa429e3642ce06194cfc28b672862eb43607a7114b0ee3913",
+      "location": "§§2–4",
+      "premises": "Sufficiently rough actual interval, exponents in {2,4,6}, every row sends at least e copies.",
+      "conclusion": "Z=sum e/sqrt(p) increases every three steps by at least c Z^2/S_N through the spare date. O_B(1+sqrt(Y)/rho) dates in a band H..2H have log share >=rho at p<=Y<=H^B.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp307/FIFTH_ROOT_SPACING.md",
+        "research/experiments/cp307/spacing.py",
+        "research/experiments/cp307/OUTPUT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp307-difference-count",
+      "source": "research/notes/cp307/FIFTH_ROOT_SPACING.md",
+      "source_sha256": "fa258768ee4c125aa429e3642ce06194cfc28b672862eb43607a7114b0ee3913",
+      "location": "§5 (4)",
+      "premises": "Actual band H..2H with bounded exponents and n_p=e_p in every row.",
+      "conclusion": "The sum of cubes of the counts of input copies at p<=P is O_E(P^2 H log(2P)), giving sublinear residence at P<=H^(3/2-delta) for fixed positive share.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp307/FIFTH_ROOT_SPACING.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp307-root-spacing",
+      "relation": "uses",
+      "to": "E410-cp243-capacity"
+    },
+    {
+      "from": "E410-cp307-root-spacing",
+      "relation": "uses",
+      "to": "E410-cp245-audit-240-244"
+    },
+    {
+      "from": "E410-cp307-reciprocal",
+      "relation": "uses",
+      "to": "E410-cp307-root-spacing"
+    },
+    {
+      "from": "E410-cp307-reciprocal",
+      "relation": "uses",
+      "to": "E410-cp243-capacity"
+    },
+    {
+      "from": "E410-cp307-difference-count",
+      "relation": "uses",
+      "to": "E410-cp243-spread"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp307": "1e7d96bdc279472040516d2f1f54d0668ad343ee02ca5e603088ec35b2fdfe7a",
+    "research/notes/cp307": "51214fc0f98331bface42b03d61de4022e58fba136ae3537cf1257b7bbb7647d"
+  }
+}

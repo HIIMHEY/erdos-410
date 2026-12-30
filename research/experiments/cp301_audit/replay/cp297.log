@@ -1,0 +1,13 @@
+1. Exact omega_d(q) = gcd(d, q-1) verified on 4128 (d, q) pairs (0.7s)
+2. Exact Fraction Selberg Lambda^2 diagonalization passed for d = 9, 15, 21 (0.7s)
+3. Exact Montgomery-Vaughan dyadic constants verified: {'max_jensen_ratio_over_loglogY': 0.990207, 'max_harm_ratio_over_6loglog16Y': 0.951082, 'max_log_ratio_over_rhs': 0.946888, 'rankin_pos_coeff': 30.929073, 'rankin_net_per_k': -2.070927, 'master_rem_ratio_at_500': 0.977957, 'exceptional_avoidance_pairs_checked': 62001} (0.8s)
+4. Empirical composite-length counts up to X=300000 (1.4s):
+   d= 3 (tau-1=1): Y=10:8687(0.8409)  Y=30:6458(0.9234)  Y=100:4789(0.9271)  Y=300:3914(0.9385)  Y=1000:3273(0.9505)
+   d= 9 (tau-1=2): Y=10:8687(1.9362)  Y=30:4047(1.9681)  Y=100:2243(1.9997)  Y=300:1465(2.0036)  Y=1000:1063(2.1323)
+   d=15 (tau-1=3): Y=10:6524(3.3482)  Y=30:2918(4.8264)  Y=100:832(3.4159)  Y=300:434(3.3855)  Y=1000:266(3.6859)
+   d=21 (tau-1=3): Y=10:6510(3.341)  Y=30:3831(6.3366)  Y=100:1425(5.8506)  Y=300:817(6.3732)  Y=1000:460(6.374)
+   d=25 (tau-1=2): Y=10:19519(4.3505)  Y=30:11709(5.6942)  Y=100:7982(7.1162)  Y=300:4024(5.5034)  Y=1000:2947(5.9115)
+   d=27 (tau-1=3): Y=10:8687(4.4582)  Y=30:4047(6.6938)  Y=100:2243(9.209)  Y=300:974(7.5979)  Y=1000:576(7.9814)
+   d=45 (tau-1=5): Y=10:6524(17.7517)  Y=30:1839(35.1874)  Y=100:383(33.3483)  Y=300:123(31.2152)  Y=1000:52(34.3823)
+CP297 VERIFICATION PASSED
+EXIT 0

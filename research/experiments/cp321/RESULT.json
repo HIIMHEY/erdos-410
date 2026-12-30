@@ -1,0 +1,27 @@
+{
+  "cyclotomic_bound": {
+    "euler_inv": 3.4627466,
+    "series_sum": 1.2420621,
+    "four_thirds": 1.3333333,
+    "log_4": 1.3862944,
+    "max_phi_ratio": 2.0,
+    "argmax_h_p": [
+      59,
+      2
+    ]
+  },
+  "even_quotient_and_rigidity": {
+    "checked_e_range": [
+      11,
+      499
+    ]
+  },
+  "theorem2_abc_budget": {
+    "Q_tested": [
+      "1",
+      "2",
+      "10",
+      "100"
+    ]
+  }
+}

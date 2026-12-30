@@ -1,0 +1,18 @@
+Symbolic checks passed: {'taylor_odd_checks': 792, 'resultant_nonzero_checks': 200}
+ULTRA-TIGHT S=16 (bare): ALL m_min -> FINAL=0 (m=1 stages=[356, 56, 39, 32], mods=[3, 5])
+ULTRA-TIGHT S=18 (bare): ALL m_min -> FINAL=0 (m=1 stages=[884, 135, 128], mods=[3, 5, 4, 3, 7, 5])
+ULTRA-TIGHT S=20 (bare): ALL m_min -> FINAL=0 (m=1 stages=[6258, 667, 639, 638], mods=[3, 5, 4, 3, 7])
+ULTRA-TIGHT S=20 (default): ALL m_min -> FINAL=0 (m=1 stages=[4905, 345, 253, 187, 160, 159], mods=[3, 5, 4, 3, 7])
+ULTRA-TIGHT S=22 (default): ALL m_min -> FINAL=0 (m=1 stages=[17435, 707, 540, 299, 288], mods=[3, 5])
+source_sha256=f7bbd5c5582cb536080e5d28e66e9b266966b4fe6f731a297c7dcb1fc37871b0 receipt_sha256=bba6e0db9d2411dd040fd700c079c761633b979814551e2604d49c1aac0ec5f5
+replay_sha256=280cdff7398e869891875645257ec98e94ce29eec9acd6cf7ca5deab1564fb27 normalized_receipts_equal=False
+--- submitted
+
++++ replay
+
+@@ -645,3 +645,3 @@
+
+   },
+-  "total_elapsed_sec": 69.82
++  "total_elapsed_sec": 112.8
+ }

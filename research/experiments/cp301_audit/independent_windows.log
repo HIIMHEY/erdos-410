@@ -1,0 +1,35 @@
+all even shapes 13310 rounds None digest c718b7ba1370cf9fa78fad6d7a8e318511acd2bd0840ac2d479fa6b0a451273d
+enumeration seconds 12.6
+46 shapes 10677 rounds None digest ffa3ff785982e583b4a514251fce627ac6b1dbbe28714a2525707a94b2c11422
+shape trim 9608 rounds 1 digest 222369e96cd6e68b3ae61256bc3e721af3ba1f095128938e3cd62a8104a19861
+modulus 3 6110 rounds 3 digest 7a5814268c342ca44744bc8d0fc76e16dc6649a518bf16d3cb6473fd5146f77a
+modulus 5 4234 rounds 3 digest 236f4151bcac316572791ba2b40f9e3d0b4610949f611f02d1c5fe56b030d027
+modulus 7 3746 rounds 3 digest 5a168ff85a1cda29d1be6ee88fd920567dbe41051df94922aa5ab6037f911367
+modulus 3 3561 rounds 1 digest cda2399479c5d960a06f88e0aa2025480e43551116a2af5a08ccf760d4360b7a
+modulus 5 3142 rounds 3 digest d12e18f1f2e2818490a69d4adb1de48d77bffce4380347b14289c1c82093c379
+modulus 7 3107 rounds 3 digest 39d1d161621cd96f8e8188ffb72d0b4380a60584f99c9a51e5939c473410b55a
+joint 1808 rounds 6 digest 3376516c7678c6c5ff645ebff4662b4f8591cbebd5778de5a2824e15d7f0d722
+modulus 4 1798 rounds 1 digest 9407e07f17fd742679e633eda7be11ce9834f7f02dfb445cb4c50fc8dfdbe0fd
+modulus 8 1798 rounds 3 digest 9407e07f17fd742679e633eda7be11ce9834f7f02dfb445cb4c50fc8dfdbe0fd
+modulus 9 360 rounds 4 digest 56d4ecd06a1fd87fd0f78b0d3ecf81484c8bfe06da8541f3080672b265256c0b
+modulus 11 313 rounds 3 digest 9182aa7ebe43cde902e71f88f43f07c0c4625c62dc1805daa6f91cd31d916a95
+modulus 13 286 rounds 3 digest 176de8a4a73a1e7fb505833cf3aec1bc67503efc1486bbe03e51a1712dddb355
+modulus 3 286 rounds 1 digest 176de8a4a73a1e7fb505833cf3aec1bc67503efc1486bbe03e51a1712dddb355
+modulus 5 272 rounds 3 digest 41395aec708cd9463479295fcfa6223ee01af4723b8be8462c5a7b3950a8f1a2
+modulus 7 261 rounds 3 digest 7cdb6becb081e0f7522d0e3a70d92295e7bcb1a37e84fd99867c3f8e89acc2d8
+modulus 11 261 rounds 3 digest 7cdb6becb081e0f7522d0e3a70d92295e7bcb1a37e84fd99867c3f8e89acc2d8
+modulus 13 261 rounds 3 digest 7cdb6becb081e0f7522d0e3a70d92295e7bcb1a37e84fd99867c3f8e89acc2d8
+joint 6 rounds 11 digest db4c3dbaa982f1c78f3369f9ebe0f66770ccfd0e90284de7665479dab0682219
+cp296 survivors [((2, 2, 2, 2), (4, 4, 6), ((0, 1, 1), (0, 3, 2), (1, 0, 1), (3, 0, 2))), ((2, 2, 2, 2), (4, 4, 6), ((0, 1, 1), (1, 0, 1), (1, 2, 0), (2, 1, 4))), ((2, 2, 2, 2), (4, 4, 6), ((0, 1, 1), (1, 0, 1), (1, 2, 2), (2, 1, 2))), ((4, 4, 6), (2, 2, 2, 2), ((0, 0, 0, 1), (1, 2, 2, 0), (1, 0, 0, 1))), ((4, 4, 6), (2, 2, 2, 2), ((0, 0, 1, 2), (1, 2, 0, 0), (1, 0, 1, 0))), ((4, 4, 6), (2, 2, 2, 2), ((0, 1, 1, 1), (1, 0, 1, 1), (1, 1, 0, 0)))] radii 44 17
+BAB feasible at exact H 7
+ABC filter 1734 rounds None digest 5f8f39fd58892d1e9af2a472f43495ed5645613c2f5e66931cb36cf4947d3a84
+ABC reachability 1575 rounds 1 digest d50e9a37d2100f53fc36d3a2e27acc91ab3add0c1f377ed0de742368b4a0b765
+ABC modulus 3 1073 rounds 1 digest 384fa7fe548507683df6d46ca359b73e1155949932a2f13d53b11c06c0c85322
+ABC modulus 5 13 rounds 3 digest fdfe6884200783fc4ef1d5a8cb3fbcbd7646f88b20ae4bfcad5f707daabaf320
+ABC modulus 7 11 rounds 4 digest 9510a5492f2f9a8f347c156fd1d485d316e46c1800cabaae3104fa1123db6950
+ABC modulus 11 11 rounds 3 digest 9510a5492f2f9a8f347c156fd1d485d316e46c1800cabaae3104fa1123db6950
+ABC modulus 13 11 rounds 4 digest 9510a5492f2f9a8f347c156fd1d485d316e46c1800cabaae3104fa1123db6950
+ABC joint 3 rounds 1 digest 09f66848db27fab38808adaa9a787ff672f6b4cbed8fbd2f38572c58127b6003
+cp298 survivors [((2, 2, 2, 2), (4, 4, 6), ((0, 1, 1), (1, 0, 1), (1, 2, 2), (2, 1, 2))), ((4, 4, 6), (2, 2, 2, 2), ((0, 0, 1, 2), (1, 2, 0, 0), (1, 0, 1, 0))), ((4, 4, 6), (2, 2, 2, 2), ((0, 1, 1, 1), (1, 0, 1, 1), (1, 1, 0, 0)))] adjacent pairs 4
+total seconds 369.2
+EXIT 0

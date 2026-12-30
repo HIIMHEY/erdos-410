@@ -1,0 +1,111 @@
+{
+  "id": "cp283",
+  "parent": "cp282",
+  "parent_sha256": "6321291905ed99c1073ac0b06e2a65483f12d188d2e0e4468c28fa70cadbb779",
+  "status": "open",
+  "summary": "Unconditional optimal-exponent uniform fractional moment S_theta(p, d) << d^{1-theta} (log p) exp(-theta*c*b(d)) for all theta in (0,1) and c < 1/104 (improving cp208 §1 by 4.8x and §2 light-row cutoff by 96x), universal sub-critical log-mass exclusion for every U_d(p), unconditional pointwise continuous scale duality and super-square-root repulsion mu_t(L_t^{1/2} exp(gamma*b(L_t))) + mu_{t+1}(L_{t+1}^{1/2} exp(gamma*b(L_{t+1}))) <= 1 + o(1) (gamma < 1/416, all-diffuse allowed, no zero-slope hypothesis), mesoscopic 1/2 caps without any K-cutoff plus 1/52-sharp upgrades of cp282 Theorems 2 and 4, and an exact integral prime-scale gain bound isolating failure of stretched-exponential growth to u = infinity.",
+  "established": [
+    "Cp238 remains separately Comparator accepted for uniform superpolynomial growth. Cp279–cp282 audited cp276–cp278, repaired and tightened cp278 separation to the exact cascade barrier H^{d(s)}, proved uniform-in-alpha dual surplus localization and the exact clean {2,4} zero-gain span threshold beta* = 96/59, and proved unconditional Stewart ceilings and sub-critical Type-II atom caps.",
+    "Cp283 Theorem 1 & Corollaries 1.1–1.2 prove unconditionally for every theta in (0,1) and c < 1/104 that S_theta(p, d) = sum_{q|U_d(p)} v_q(U_d(p)) (log q)/q^theta <<_{theta,c} d^{1-theta} (log p) exp(-theta*c*b(d)) uniformly over all primes p >= 2 and d >= 16, upgrading Stewart (2013) Theorem 1 to 1 - O(exp(-(1/104 - c - eta) b(d))) log-mass concentration above d exp(c*b(d)) for every prime power and sharpening cp208 §1 by 4.8x and cp208 §2 by 96x.",
+    "Cp283 Theorem 2 establishes finite-integer scale duality and pointwise continuous scale duality on every orbit a_t = sigma^t(n) (no zero-slope hypothesis, arbitrary diffuse/atomic distribution): mu_t(L_t^alpha exp(u*b(L_t))) + mu_{t+1}(L_{t+1}^{1-alpha} exp(((1-alpha)*c - u)*b(L_{t+1}))) <= 1 + O(exp(-delta*b(L_t))), yielding super-square-root repulsion for all gamma < 1/416 and liminf (1/T) sum_{t<T} (1 - mu_t(L_t^{1/2} exp(gamma*b(L_t)))) >= 1/2 unconditionally.",
+    "Cp283 Theorem 3 removes the fixed K-cutoff from cp282 Theorem 4 Part 1, proving pointwise mesoscopic repulsion B_t(c_0, eta) + mu_{t+1}(L_{t+1} exp(c_0*b(L_{t+1}))) <= 1 + O(exp(-delta*b(L_t))) and limsup (1/T) sum B_t(c_0, eta) <= 1/2 for all c_0 + eta < 1/104 (allowing up to exp(eta*b(L_t)) simultaneous prime powers), and sharpens cp282 Theorem 2 Part 1 and Theorem 4 Part 2 (the zero-slope polynomial-prime 1/3 cap) up to L_t exp(c_0*b(L_t)) for every c_0 < 1/52.",
+    "Cp283 Theorem 4 proves the exact integral gain bound sum_{t<T} mu_t(Phi(L_t)) <= c_gain * int_{L_0}^{L_T} Phi(x) dx (c_gain = 1/(2 log(3/2)) < 5/4) and sum rho_t(M) <= c_gain * L_T^M log L_T, showing that positive lower density on polynomial primes p <= L_t^B already yields stretched-exponential growth L_T >> T^{1/(B+1)} (and L_T >> T/log T on the tight boundary p*e_p <= L_t), so failure of stretched-exponential growth forces liminf (1/T) sum mu_t(L_t^B) = 0 for every fixed B > 0."
+  ],
+  "obstacle": "Unconditional exponential growth (L_T >> T) and full Erdős #410 (L_T / T -> infinity) remain open. In the polynomial-prime regime, closing the gap from stretched-exponential growth to linear L_T >> T is blocked by diffuse oscillating laws (e.g. cp210 (1/3, 2/3) <-> (2/3, 1/3)) and super-critical Type-II atoms q in [L^{1+eps}, L^B]. In the super-polynomial / macroscopic regime (u = infinity), clean {2,4} deficits past beta* = 96/59 and cp280's H^{d(s)} separation/variable-minimum barriers remain open.",
+  "next": [
+    "Independent audit of solo checkpoints cp280–cp283 (and cross-check of cp279 audit verdict) by Codex as documented in research/handover/CODEX_AFTER_CP283.md, followed by the ranked solver priorities there."
+  ],
+  "evidence": [
+    "research/notes/cp283/FRACTIONAL_MOMENT_AND_REPULSION.md",
+    "research/experiments/cp283/verify_cp283.py",
+    "research/experiments/cp283/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp283-fractional-moment",
+      "source": "research/notes/cp283/FRACTIONAL_MOMENT_AND_REPULSION.md",
+      "source_sha256": "dca4dcfe83e9907e491456e251255d3b8b4f16d99d9d3d63d82f2bad638306ca",
+      "location": "§§1, 2.1 (Theorem 1, Corollaries 1.1–1.2)",
+      "premises": "Stewart (2013) Acta Math. 211 Theorem 2 (9), LTE, divisor-sum Euler product over primes <= 3 log d, and cp208 SEPARATION.md §1–§2.",
+      "conclusion": "For every theta in (0,1) and c in (0, 1/104), uniformly over all primes p >= 2 and integers d >= 16, S_theta(p, d) <<_{theta,c} d^{1-theta} (log p) exp(-theta*c*b(d)). Consequently, for every c < 1/104 and eta in (0, 1/104 - c), primes q <= d exp(c*b(d)) carry at most O_{c,eta}(exp(-(1/104 - c - eta) b(d))) of log U_d(p), and cp208 §2 light rows e + 1 < p exp(-c*b(p)) occur at unbounded primes on every orbit.",
+      "mathematical_verdict": "Solo solver unconditional paper theorem; independent audit pending.",
+      "formal_level": "Paper proof with analytic constant and empirical prime-power verification.",
+      "evidence": [
+        "research/notes/cp283/FRACTIONAL_MOMENT_AND_REPULSION.md",
+        "research/experiments/cp283/verify_cp283.py",
+        "research/experiments/cp283/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp283-scale-duality",
+      "source": "research/notes/cp283/FRACTIONAL_MOMENT_AND_REPULSION.md",
+      "source_sha256": "dca4dcfe83e9907e491456e251255d3b8b4f16d99d9d3d63d82f2bad638306ca",
+      "location": "§§1, 2.2 (Theorem 2)",
+      "premises": "Cp283 Corollary 1.1, elementary Chebyshev bound theta(Y) < 2Y, and elementary harmonic gain bound g_t <= log(1 + L_t).",
+      "conclusion": "For every integer a > 1, D >= 16, Y >= 2, and c + eta < 1/104, exact finite-integer duality bounds mu_a(Y) + mu_{sigma(a)}(D exp(c*b(D))) <= 1 + 2YD/L + O(exp(-(1/104-c-eta)b(D))) + (L'-L)/L'. On every orbit a_t = sigma^t(n) (no zero-slope hypothesis, all-diffuse allowed), pointwise mu_t(L_t^alpha e^{u*b(L_t)}) + mu_{t+1}(L_{t+1}^{1-alpha} e^{((1-alpha)c-u)*b(L_{t+1})}) <= 1 + O(exp(-delta*b(L_t))), giving super-square-root repulsion for all gamma < 1/416 and liminf (1/T) sum (1 - mu_t(L_t^{1/2} e^{gamma*b(L_t)})) >= 1/2.",
+      "mathematical_verdict": "Solo solver unconditional paper theorem; independent audit pending.",
+      "formal_level": "Paper proof with analytic constant verification.",
+      "evidence": [
+        "research/notes/cp283/FRACTIONAL_MOMENT_AND_REPULSION.md",
+        "research/experiments/cp283/verify_cp283.py",
+        "research/experiments/cp283/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp283-mesoscopic-and-upgrades",
+      "source": "research/notes/cp283/FRACTIONAL_MOMENT_AND_REPULSION.md",
+      "source_sha256": "dca4dcfe83e9907e491456e251255d3b8b4f16d99d9d3d63d82f2bad638306ca",
+      "location": "§§1, 2.3 (Theorem 3)",
+      "premises": "Cp283 Theorem 2 Part 1, cp282 Theorems 2 and 4, and cp277 CONDENSATION.md (2).",
+      "conclusion": "For all c_0 >= 0, eta > 0 with c_0 + eta < 1/104, the mesoscopic mass share B_t(c_0, eta) (no K-cutoff, allowing up to exp(eta*b(L_t)) prime powers) obeys B_t(c_0, eta) + mu_{t+1}(L_{t+1} e^{c_0*b(L_{t+1})}) <= 1 + O(exp(-delta*b(L_t))) and limsup (1/T) sum B_t(c_0, eta) <= 1/2 on every orbit. Moreover, cp282 Theorem 2 Part 1 and Theorem 4 Part 2 (1/3 zero-slope polynomial-prime cap) both extend up to L_t exp(c_0*b(L_t)) for every c_0 < 1/52.",
+      "mathematical_verdict": "Solo solver unconditional paper theorem; independent audit pending.",
+      "formal_level": "Paper proof with analytic constant verification.",
+      "evidence": [
+        "research/notes/cp283/FRACTIONAL_MOMENT_AND_REPULSION.md",
+        "research/experiments/cp283/verify_cp283.py",
+        "research/experiments/cp283/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp283-integral-gain-bound",
+      "source": "research/notes/cp283/FRACTIONAL_MOMENT_AND_REPULSION.md",
+      "source_sha256": "dca4dcfe83e9907e491456e251255d3b8b4f16d99d9d3d63d82f2bad638306ca",
+      "location": "§§1, 2.4 (Theorem 4)",
+      "premises": "Elementary inequality 1/p <= (1/(2 log(3/2))) log(1 + 1/p) for all primes p >= 2 and monotonicity of L_t.",
+      "conclusion": "For every orbit a_t = sigma^t(n) (n > 1) and every nondecreasing Phi > 0, sum_{t<T} mu_t(Phi(L_t)) <= c_gain * int_{L_0}^{L_T} Phi(x) dx (c_gain = 1/(2 log(3/2)) < 5/4), and sum_{t<T, L_t>=1} rho_t(M) <= c_gain * L_T^M log L_T for M >= 1. Consequently, positive lower time-average mass on p <= L_t^B yields stretched-exponential growth L_T >> T^{1/(B+1)} (and L_T >> T/log T on p*e_p <= L_t), while failure of stretched-exponential growth forces liminf (1/T) sum mu_t(L_t^B) = 0 for every fixed B > 0.",
+      "mathematical_verdict": "Solo solver unconditional paper theorem; independent audit pending.",
+      "formal_level": "Paper proof with exact trajectory and sharpness checks across 10 seeds (394 steps).",
+      "evidence": [
+        "research/notes/cp283/FRACTIONAL_MOMENT_AND_REPULSION.md",
+        "research/experiments/cp283/verify_cp283.py",
+        "research/experiments/cp283/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp283-scale-duality",
+      "relation": "uses",
+      "to": "E410-cp283-fractional-moment"
+    },
+    {
+      "from": "E410-cp283-mesoscopic-and-upgrades",
+      "relation": "uses",
+      "to": "E410-cp283-scale-duality"
+    },
+    {
+      "from": "E410-cp283-mesoscopic-and-upgrades",
+      "relation": "uses",
+      "to": "E410-cp282-subcritical-exclusion"
+    },
+    {
+      "from": "E410-cp283-mesoscopic-and-upgrades",
+      "relation": "uses",
+      "to": "E410-cp282-type2-atom-caps"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp283": "f87f407625359cd8c452a56acb03fa7fea0d46d57456050100ae505f1518948f",
+    "research/notes/cp283": "6eba49e9d3ec0c71de56a75be2c2db1d22b6362c9c0c0fe33776a82e44b55a6e"
+  }
+}

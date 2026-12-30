@@ -1,0 +1,315 @@
+{
+  "analytical_inequalities": {
+    "beta_star": "96/59",
+    "beta_star_float": 1.6271186440677967,
+    "beta_13_8": "13/8",
+    "ordering_chain_verified": true,
+    "all_exact_identities_verified": true,
+    "dual_surplus_min_Jh_at_h7": {
+      "1": 102942.875,
+      "2": 85.75,
+      "3": 9.605677,
+      "4": 3.5,
+      "5": 2.00881,
+      "6": 1.434698,
+      "7": 1.155411
+    }
+  },
+  "control_23_14": {
+    "span_beta": "23/14",
+    "span_float": 1.6428571428571428,
+    "high_count": 24,
+    "low_count": 36,
+    "deficit_count": 8,
+    "regular_count": 8,
+    "surplus_count": 8,
+    "simple_bipartite_verified": true,
+    "mod3_mod4_mod5_verified_on_1x_graph": true,
+    "Q1_and_near_double_capacity_verified": true,
+    "exact_weights_over_A": {
+      "A": "1",
+      "B": "15/14",
+      "C": "17/14",
+      "D": "16/14",
+      "E": "22/14",
+      "H": "23/14"
+    }
+  },
+  "control_96_59_4weight": {
+    "allowed_highs": [
+      59,
+      61,
+      64,
+      72
+    ],
+    "status": "optimal",
+    "beta": "96/59",
+    "max_deficit_share": "2/7",
+    "dual_opt": true,
+    "total_high_primes": 56,
+    "total_low_primes": 84,
+    "active_high": {
+      "(59,2)": 4,
+      "(59,3)": 11,
+      "(59,4)": 1,
+      "(61,3)": 8,
+      "(61,4)": 8,
+      "(64,2)": 4,
+      "(64,4)": 4,
+      "(72,2)": 8,
+      "(72,4)": 8
+    },
+    "active_high_rows": [
+      {
+        "h": 59,
+        "c_h": 7,
+        "qs": [
+          [
+            68,
+            2
+          ],
+          [
+            72,
+            2
+          ],
+          [
+            96,
+            3
+          ]
+        ],
+        "count": 16
+      },
+      {
+        "h": 61,
+        "c_h": 8,
+        "qs": [
+          [
+            60,
+            2
+          ],
+          [
+            91,
+            3
+          ],
+          [
+            93,
+            3
+          ]
+        ],
+        "count": 16
+      },
+      {
+        "h": 64,
+        "c_h": 8,
+        "qs": [
+          [
+            64,
+            2
+          ],
+          [
+            96,
+            3
+          ],
+          [
+            96,
+            3
+          ]
+        ],
+        "count": 8
+      },
+      {
+        "h": 72,
+        "c_h": 9,
+        "qs": [
+          [
+            96,
+            3
+          ],
+          [
+            96,
+            3
+          ],
+          [
+            96,
+            3
+          ]
+        ],
+        "count": 16
+      }
+    ],
+    "active_low": [
+      {
+        "q": 60,
+        "outs": [
+          [
+            59,
+            2
+          ],
+          [
+            61,
+            4
+          ]
+        ],
+        "count": 8
+      },
+      {
+        "q": 64,
+        "outs": [
+          [
+            64,
+            2
+          ],
+          [
+            64,
+            4
+          ]
+        ],
+        "count": 4
+      },
+      {
+        "q": 68,
+        "outs": [
+          [
+            64,
+            2
+          ],
+          [
+            72,
+            4
+          ]
+        ],
+        "count": 8
+      },
+      {
+        "q": 72,
+        "outs": [
+          [
+            72,
+            2
+          ],
+          [
+            72,
+            4
+          ]
+        ],
+        "count": 8
+      },
+      {
+        "q": 91,
+        "outs": [
+          [
+            59,
+            2
+          ],
+          [
+            59,
+            2
+          ],
+          [
+            64,
+            2
+          ]
+        ],
+        "count": 4
+      },
+      {
+        "q": 91,
+        "outs": [
+          [
+            59,
+            3
+          ],
+          [
+            59,
+            4
+          ],
+          [
+            64,
+            4
+          ]
+        ],
+        "count": 4
+      },
+      {
+        "q": 93,
+        "outs": [
+          [
+            61,
+            3
+          ],
+          [
+            61,
+            4
+          ],
+          [
+            64,
+            4
+          ]
+        ],
+        "count": 8
+      },
+      {
+        "q": 96,
+        "outs": [
+          [
+            59,
+            3
+          ],
+          [
+            61,
+            3
+          ],
+          [
+            72,
+            2
+          ]
+        ],
+        "count": 24
+      },
+      {
+        "q": 96,
+        "outs": [
+          [
+            59,
+            3
+          ],
+          [
+            61,
+            4
+          ],
+          [
+            72,
+            4
+          ]
+        ],
+        "count": 16
+      }
+    ],
+    "independent_integer_verification": true
+  },
+  "control_96_59_explicit_graph": {
+    "total_high": 56,
+    "total_low": 84,
+    "simple_01_bipartite_verified": true,
+    "mod3_mod4_mod5_1x_verified": true,
+    "per_vertex_Q1_and_near_double_capacity_verified": true
+  },
+  "dp_ceiling_23_14": {
+    "name": "control_23_14",
+    "beta": 1.6428571428571428,
+    "dp_stop_returns": {
+      "delta_1e-4": 8,
+      "delta_1e-6": 12,
+      "delta_1e-8": 17
+    }
+  },
+  "dp_ceiling_96_59": {
+    "name": "control_96_59_4weight",
+    "beta": 1.6271186440677967,
+    "dp_stop_returns": {
+      "delta_1e-4": 6,
+      "delta_1e-6": 9,
+      "delta_1e-8": 12
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "cp302": {
+    "stages": [
+      {
+        "mod": 7,
+        "raw": 40,
+        "side": 2,
+        "r1": 1,
+        "prod": 2,
+        "r2": 0,
+        "radius": 1
+      },
+      {
+        "mod": 11,
+        "raw": 578,
+        "side": 5,
+        "r1": 4,
+        "prod": 5,
+        "r2": 0,
+        "radius": 5
+      },
+      {
+        "mod": 19,
+        "raw": 14808,
+        "side": 4,
+        "r1": 6,
+        "prod": 2,
+        "r2": 1,
+        "radius": 12
+      },
+      {
+        "mod": 29,
+        "raw": 54542,
+        "side": 284,
+        "r1": 11,
+        "prod": 0,
+        "r2": 6,
+        "radius": 29
+      }
+    ],
+    "final_empty": true,
+    "radius": 29,
+    "ab2_min_diff": "1/6",
+    "ab2_min_eta_margin": "9/100"
+  },
+  "cp303_307": {
+    "cp303_primes_checked": 45,
+    "cp304_geom_checked": true,
+    "cp305_submult_checked": true,
+    "cp306_subgroups_checked": 234,
+    "cp306_max_EH_over_h2p5": 1.3081,
+    "cp307_quartic_triples_checked": 632,
+    "cp307_min_D_over_q0p75": 0.702155
+  },
+  "cp308_angle": {
+    "total_signings_verified": 1792,
+    "all_cofactors_odd": true,
+    "height_gap_verified": true
+  },
+  "cp308_quartic": {
+    "shapes": 142,
+    "initial_edges": 9338,
+    "after_shape_trim": 7092,
+    "stage1_edges": 223,
+    "stage1_sha256": "b33c5cb3f81c0986866e424670071b2e565e21a7c850952831f1a0bd79ede4f6",
+    "stage2_edges": 5,
+    "stage2_sha256": "bb596959d1ea2c7f8e4be513b3bbf03ab1d048edd3fd462ead47a2db323d9c41",
+    "radius": 104,
+    "matches_s18_1_json": true,
+    "mod7_solution_counts": {
+      "0": 1,
+      "1": 2,
+      "2": 2
+    },
+    "gaussian_unit_elimination_all_256_checked": true,
+    "f7_phi5_diff3": [
+      6,
+      5,
+      4,
+      1
+    ],
+    "cramer_bound": 20958980082005481020114071720789278720,
+    "elapsed_sec": 143.77
+  },
+  "total_elapsed_sec": 170.74
+}

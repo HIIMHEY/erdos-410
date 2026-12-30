@@ -1,0 +1,30 @@
+{
+  "e_star_and_composite_U": {
+    "e_star_table": {
+      "2": "2",
+      "3": "2",
+      "4": "4",
+      "5": "4",
+      "6": "6",
+      "7": "6",
+      "8": "6",
+      "9": "6"
+    },
+    "composite_checks_primes": 95
+  },
+  "quadratic_spacing_and_deficit_bound": {
+    "checked_quadratic_edges": 754,
+    "min_spacing_margin": 2.354249,
+    "E2_test_D_minus": 14,
+    "E2_ratio_over_6P2G": 0.000227,
+    "E4_test_D_minus": 75,
+    "E4_ratio_over_bound": 1e-09
+  },
+  "exponents_and_real_weight_cycle": {
+    "cycle_mass": 8,
+    "mid_even_f2": -8,
+    "R_even": 4,
+    "R_odd": 4,
+    "two_step_net_phi": 0
+  }
+}

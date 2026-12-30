@@ -1,0 +1,140 @@
+{
+  "id": "cp303",
+  "parent": "cp302",
+  "parent_sha256": "a7cd64bf35b4a337f672f72282fb94a51f2b3b7ec17797ec573dcbec80c16434",
+  "status": "open",
+  "summary": "A product count and integer second moments remove repeated row factors slightly beyond the square-root output scale. All rows up to L/(log L)^6 send negligible mass up to sqrt(L)/(log L)^3. This narrows Regime II. Unrestricted exponential growth and the full target remain open.",
+  "established": [
+    "Cp238 retains protected acceptance. Cp301 is the pre-repair audit and cp302 the separate repairs. All new claims are solo paper deductions with exact controls, awaiting independent review.",
+    "With V=exp((5/51900) log L/loglog L), the full log cost of valuations at least two within individual rows from p <= LV to V^4 < q <= sqrt(L)V is O(L/sqrt(V)). This allows simple copies from many different bases to merge at one output.",
+    "At any date the input and output shares below L/(log L)^6 and sqrt(L)/(log L)^3 sum to at most 1+o(1). Lengths d > L^(1/4+epsilon) contribute o(L) to q <= sqrt(L)V from p <= LV."
+  ],
+  "obstacle": "Large transfers can still arise from many different lengths d <= L^(1/4+epsilon) on primes near L, each sending single copies that merge into high exponents. The unrestricted zero-slope and full-growth questions are open.",
+  "next": [
+    "Insert rough-packet sifting in the CRT second moment. Average over all prime factors of lengths by Bombieri–Vinogradov and test the cutoff d <= U^o(1).",
+    "Exploit the large merged exponents forced by substantial flow to small output primes on consecutive dates."
+  ],
+  "evidence": [
+    "research/notes/cp303/POWER_TAILS.md",
+    "research/experiments/cp303/powers.py",
+    "research/experiments/cp303/OUTPUT.txt",
+    "research/notes/cp302/REPAIRS.md",
+    "research/notes/cp301/AUDIT_CP296_300.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp303-column-products",
+      "source": "research/notes/cp303/POWER_TAILS.md",
+      "source_sha256": "bc0621155224e5003102b0298ef3b67cf0fc7588fd9b1ad2dba41458446160f5",
+      "location": "§1 (3)–(4)",
+      "premises": "Primes p <= X with nontrivial order h <= D modulo q and q^v > X, v = v_q(p^h-1).",
+      "conclusion": "Aggregate intrinsic log cost per q is O((J_q + q^(5/6) + D) log X), with sum of J_q up to R bounded by RD.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp303/POWER_TAILS.md",
+        "research/experiments/cp303/OUTPUT.txt",
+        "research/experiments/cp303/powers.py"
+      ]
+    },
+    {
+      "id": "E410-cp303-repeat-tail",
+      "source": "research/notes/cp303/POWER_TAILS.md",
+      "source_sha256": "bc0621155224e5003102b0298ef3b67cf0fc7588fd9b1ad2dba41458446160f5",
+      "location": "§§1–3 (1)",
+      "premises": "Any a with L=log a large, V as defined in cp303.",
+      "conclusion": "For p <= LV and V^4 < q <= sqrt(L)V the log mass where individual valuations are >=2 is O(L/sqrt(V)).",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp303/POWER_TAILS.md",
+        "research/experiments/cp303/powers.py",
+        "research/experiments/cp303/OUTPUT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp303-universal-near-root",
+      "source": "research/notes/cp303/POWER_TAILS.md",
+      "source_sha256": "bc0621155224e5003102b0298ef3b67cf0fc7588fd9b1ad2dba41458446160f5",
+      "location": "§§1–3 (2)",
+      "premises": "Any integer a with L=log a tending to infinity.",
+      "conclusion": "All transfers from p <= L/log^6 L to q <= sqrt(L)/log^3 L cost O(L(1+loglog L)/sqrt(log L)).",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp303/POWER_TAILS.md",
+        "research/experiments/cp303/powers.py",
+        "research/experiments/cp303/OUTPUT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp303-quarter-length",
+      "source": "research/notes/cp303/POWER_TAILS.md",
+      "source_sha256": "bc0621155224e5003102b0298ef3b67cf0fc7588fd9b1ad2dba41458446160f5",
+      "location": "§4",
+      "premises": "Fixed epsilon>0, p <= LV, q <= sqrt(L)V.",
+      "conclusion": "Lengths d > L^(1/4+epsilon) contribute o(L) total log transfer, including arbitrary row valuations.",
+      "mathematical_verdict": "Unconditional solo paper deduction, independent review pending.",
+      "formal_level": "Paper mathematics and exact controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp303/POWER_TAILS.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp303-column-products",
+      "relation": "uses",
+      "to": "S16-cp209-product"
+    },
+    {
+      "from": "E410-cp303-column-products",
+      "relation": "uses",
+      "to": "E410-cp293-output"
+    },
+    {
+      "from": "E410-cp303-column-products",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp300-moment-teichmuller-repulsion"
+    },
+    {
+      "from": "E410-cp303-repeat-tail",
+      "relation": "uses",
+      "to": "E410-cp303-column-products"
+    },
+    {
+      "from": "E410-cp303-repeat-tail",
+      "relation": "uses",
+      "to": "E410-cp300-moment-teichmuller-repulsion"
+    },
+    {
+      "from": "E410-cp303-universal-near-root",
+      "relation": "uses",
+      "to": "E410-cp303-column-products"
+    },
+    {
+      "from": "E410-cp303-universal-near-root",
+      "relation": "uses",
+      "to": "E410-cp300-moment-teichmuller-repulsion"
+    },
+    {
+      "from": "E410-cp303-quarter-length",
+      "relation": "uses",
+      "to": "E410-cp303-repeat-tail"
+    },
+    {
+      "from": "E410-cp303-quarter-length",
+      "relation": "uses",
+      "to": "E410-cp293-output"
+    },
+    {
+      "from": "E410-cp303-quarter-length",
+      "relation": "uses",
+      "to": "E410-cp300-slowband-superlinear-fusion"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp303": "f29871cc7a300ae5cbef201999833c32e2c909c4ddaf81931fbee4e989cd3921",
+    "research/notes/cp303": "668502a6d2a0736af6a1b93d7d0e0f7320d4b7c30a69bcd2bb11c83add453f0c"
+  }
+}

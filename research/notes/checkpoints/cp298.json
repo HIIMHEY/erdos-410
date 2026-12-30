@@ -1,0 +1,161 @@
+{
+  "id": "cp298",
+  "parent": "cp297",
+  "parent_sha256": "b92cff45163ebb8a1d4ed1ea5ff556bda56a9e10f951bb7339db7c7a40c50a8d",
+  "status": "open",
+  "summary": "Thorough selective audit of constantterm/gln (129,503 Lean 4 files, cross-checked against Andrew Sutherland's MIT check) and four mathematical consequences for Erdős #410: (1) Universal plain-abc Radical-Transfer Flux Law, Dual Exponent Ceiling, and Bounded-Width Exponent Collapse (width-free/exponent-free, plus an unrestricted-exponent bounded-width exponential growth criterion); (2) Effective GRH-upgraded composite-length Selberg Lambda^2 sieve reaching Q_* = exp(log Y_* / log log(16 Y_*)) with zero exceptional modulus; (3) Exact plain-abc collapse of cp296's H* = 50/3 barrier (killing AB[1] <-> BA[1] and reducing 13,310 edges to 3 with unique A->B edge AB[2], killed by cp244 k=2 expansion under SharpHigherABC); (4) Unconditional Universal Odd-Square Quadratic Reciprocity Law (p/q) = +1 with negative control on Heath-Brown's quadratic large sieve.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth. Cp293 and cp294 §§1–2 passed independent audit in cp295. Cp296, cp297, and the new cp298 claims below are solo solver results with exact computational verification pending independent audit.",
+    "Selective verification taxonomy of constantterm/gln (2026-12-29): distinguishes (A) kernel-checked Results.All (con-leche, con-leche --compare, nanoda PASSED on Sutherland's MIT run; comparator & Lean paranoid running; human semantic review of custom defs open; native Mathlib _root_.RiemannHypothesis at Challenge.lean L37640; Dedekind zeta NumberField.riemannHypothesis via CastelnuovoSeveri/FiltrationCone/CatZeroCone; Results.grandRiemann); (B) library s17_L0 proofs separate from Results.All (AbcConjecture/NumberFields/Main.lean uniform, Effective/Main.lean abcQTower/uniformTower/abcQEff, ZilberPink/ModularCurves/Main.lean); (C) conditional _of scaffolding modules (SharpBound, TripleExponential, Vojta/TripleExponential, Roth/SubspaceTheorem, Consequences/NumberFields, ZilberPink/Tori); and (D) ForMathlib classical tools (LargeSieve/Quadratic, Nagell, SixExponentials, Chebotarev, Entropy, SmallKernel).",
+    "Universal abc Radical-Transfer Flux Law, Dual Exponent Ceiling, and Bounded-Width Exponent Collapse (Theorem 1, conditional on plain classical integer abc, effective via abcQTower): for every large odd square a_t (zero width/weight/exponent/slow-band assumptions), sum_{q|a_{t+1}} (f_q - c_t(q)) log q <= log rad(a_t) + 2*eps*L_t, giving E_{t+1}(K) <= (K/(K - omega(a_t)))(r_t + 2*eps) for all K > omega(a_t). Whenever omega(a_t) <= W (no bound on omega(a_{t+1}) or exponents), r_{t+1} >= (1 - 4*eps)/(2W), mu_{t+1}^{<= 4W-2}(a_{t+1}) >= (1 - 8*eps)/(2W), and positive lower density of dates with omega(a_t) <= W and mu_{t+1}(L_{t+1}) >= 1 - 1/(2W) + delta forces exponential growth liminf L_T / T > 0 (fusing with unconditional cp291 Corollary 1.1).",
+    "Effective GRH-Upgraded Composite-Length Selberg Lambda^2 Sieve (Theorem 2, conditional on Dirichlet/Dedekind GRH from NumberField.riemannHypothesis / Results.grandRiemann): plugs GRH into unconditional cp297 Proposition 1 via Stieltjes partial summation at t_0 = H_max^2 (log(3 H_max))^8, proving #{p <= X : P^-(U_d(p)) > Y} <= 17 X / ((log X) (c_0 log Y' / log(3 H_max))^k) with effective absolute c_0 and zero exceptional modulus up to H_max <= exp(log Y' / log log(16 Y')) (Y' >= e^43), replacing cp297 Landau-Page's (log Y_*)^{1/4} cap and divisor halving with arbitrary Q = exp((log Y_*)^theta) (0 < theta < 1) and full tau(d_0) - 1 divisors (including prime powers).",
+    "Exact abc Collapse and SharpHigherABC Resolution of cp296's H* = 50/3 Barrier (Theorem 3): plain classical abc (ABC-EXCESS) eliminates 11,576 of 13,310 initial edges (87.0%) at H = 50/3 across all 66 even shapes, destroying cp296's pairwise-distinct barrier AB[1] <-> BA[1] outright (AB[1] row 4 quality 37/35; BA[1] row 1 factor-4 violation) and leaving exactly 3 edges (unique A->B edge AB[2] with BA[1], BA[2]), which contract at rates 3/8 and 1/8 to y = (4/3, 4/3, 1), x = (7/6, 7/6, 3, 3) and survive prime-power congruences mod 4..32, 9, 27, 25, 49. Under rational SharpHigherABC (cp244 k=2 expansion), AB[2] fails strictly for all y > 0 (24 > 50/3 at the fixed point), forcing (p_3^3, p_4^3) onto a fixed exceptional curve.",
+    "Unconditional Odd-Square Quadratic Reciprocity Law (Proposition 4.1): for every odd square a_t, every prime p | a_t, and every prime q | sigma(p^{e_p}) (zero exceptions, including q | (e_p + 1)), (p/q) = +1 (verified on 760 triples including 70 q|d cases); Heath-Brown's quadratic large sieve biclique bound is recorded as an explicit negative control dominated by elementary energy on [1, L_t]."
+  ],
+  "obstacle": "Both unconditional exponential growth (liminf L_T / T > 0) and full Erdős #410 (L_T / T -> infinity) remain open — and even combining Dirichlet/Dedekind GRH with plain classical abc does not yet resolve: (1) sub-linear growing prime-length diffuse clouds on p <= L_t with e_p + 1 = ell > (log U)^{1/2 - delta} prime (where true prime counts exceed required density once ell > log Y); (2) super-linear diffuse clouds p ~ L_t^B (B > 1) with e_p = 2 (squarefree U_3(p) = q_1 q_2 obeys plain abc with zero excess); and (3) exceptional-curve resolution of AB[2] and higher-H real-weight barriers without SharpHigherABC.",
+  "next": [
+    "Audit cp296, cp297, and cp298 independently.",
+    "Investigate whether multi-step / global Diophantine constraints (beyond single-step abc + GRH) can attack the surviving growing prime-length diffuse cloud (Regime II) or super-linear e_p = 2 cloud (Regime III), and monitor completion of Andrew Sutherland's comparator/Lean paranoid runs and human semantic review of constantterm/gln."
+  ],
+  "evidence": [
+    "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+    "research/experiments/cp298/verify_gln_erdos410.py",
+    "research/experiments/cp298/CP298_RECEIPT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp298-gln-verification-map",
+      "source": "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+      "source_sha256": "e4b54ec3825d100b06761a52a8d9638236e287259560bef2c4efe2a43a7b6733",
+      "location": "§1",
+      "premises": "Direct selective inspection of constantterm/gln (129,503 files via blobless tree index and targeted raw file reads) cross-referenced against Andrew V. Sutherland's MIT verification record (2026-12-29 06:34 UTC).",
+      "conclusion": "Classifies constantterm/gln into (A) kernel-checked Results.All (Mathlib native _root_.RiemannHypothesis, NumberField.riemannHypothesis, Results.grandRiemann, StrongArtin, Ramanujan-Selberg, Sato-Tate; semantic peer review of custom definitions pending), (B) s17_L0 proofs outside Results.All (uniform number-field abc, effective abcQTower/uniformTower, ZilberPink/ModularCurves), (C) conditional _of scaffolding (SharpBound, Vojta/TripleExponential, Roth/SubspaceTheorem, Consequences, ZilberPink/Tori), and (D) ForMathlib classical tools.",
+      "mathematical_verdict": "Direct factual audit of repository structure, exact Lean declarations, and Sutherland verification logs as of 2026-12-29. Independent audit pending.",
+      "formal_level": "Repository audit and provenance record. No formal submission.",
+      "evidence": [
+        "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md"
+      ]
+    },
+    {
+      "id": "E410-cp298-abc-flux-width-collapse",
+      "source": "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+      "source_sha256": "e4b54ec3825d100b06761a52a8d9638236e287259560bef2c4efe2a43a7b6733",
+      "location": "Theorem 1, §2",
+      "premises": "Plain classical integer abc (proved in constantterm/gln AbcConjecture/NumberFields/Effective/Main.lean with effective abcQTower; separately checked in abc-lean per cp179), elementary bounds g_t <= log(1 + L_t) and omega(a_t) < 2 L_t / log L_t (L_t >= 200), and unconditional cp291 Corollary 1.1.",
+      "conclusion": "For every large odd square a_t (zero width/weight/exponent/slow-band hypotheses), sum_{q|a_{t+1}} (f_q - c_t(q)) log q <= log rad(a_t) + 2*eps*L_t, giving E_{t+1}(K) <= (K/(K - omega(a_t)))(r_t + 2*eps) for K > omega(a_t). For any fixed width W >= 2 with omega(a_t) <= W (unrestricted exponents, unbounded omega(a_{t+1})), r_{t+1} >= (1-4*eps)/(2W), mu_{t+1}^{<= 4W-2}(a_{t+1}) >= (1-8*eps)/(2W), and positive lower density of dates with omega(a_t) <= W and mu_{t+1}(L_{t+1}) >= 1 - 1/(2W) + delta forces exponential growth liminf L_T / T > 0.",
+      "mathematical_verdict": "Gemini solo solver paper proof conditional ONLY on plain classical integer abc (effective under abcQTower), with exact helper/identity checks in CP298_RECEIPT.json. Independent audit pending.",
+      "formal_level": "Conditional paper proof with exact computational checks. No formal submission.",
+      "evidence": [
+        "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+        "research/experiments/cp298/verify_gln_erdos410.py",
+        "research/experiments/cp298/CP298_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp298-grh-composite-sieve",
+      "source": "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+      "source_sha256": "e4b54ec3825d100b06761a52a8d9638236e287259560bef2c4efe2a43a7b6733",
+      "location": "Theorem 2, §2",
+      "premises": "Unconditional cp297 Proposition 1 (E410-cp297-master-composite-sieve), Stieltjes partial summation at t_0 = H_max^2 (log(3 H_max))^8, and effective Dirichlet/Dedekind GRH (implied by NumberField.riemannHypothesis and Results.grandRiemann in constantterm/gln).",
+      "conclusion": "Under Dirichlet GRH, with effective absolute c_0 > 0 and zero exceptional modulus, #{p <= X : P^-(U_d(p)) > Y} <= 17 X / ((log X) (c_0 log Y' / log(3 H_max))^k) for all X >= 500, Y' = min(Y, X^{1/(264 k)}) >= e^43, k <= log X / (264 log log(16 X)), and H_max <= exp(log Y' / log log(16 Y')). On dyadic slow bands, this extinguishes smooth/composite/prime-power divisor sets up to Q = exp((log Y_*)^theta) for any theta in (0, 1) (and up to exp(log Y_* / log log(16 Y_*))) with full tau(d_0) - 1 exponent.",
+      "mathematical_verdict": "Gemini solo solver paper proof conditional ONLY on Dirichlet/Dedekind GRH, with exact Stieltjes constant checks in CP298_RECEIPT.json. Independent audit pending.",
+      "formal_level": "Conditional paper proof with numerical threshold verification. No formal submission.",
+      "evidence": [
+        "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+        "research/experiments/cp298/verify_gln_erdos410.py",
+        "research/experiments/cp298/CP298_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp298-abc-barrier-50-3",
+      "source": "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+      "source_sha256": "e4b54ec3825d100b06761a52a8d9638236e287259560bef2c4efe2a43a7b6733",
+      "location": "Theorem 3, §2",
+      "premises": "Theorem 1 (E410-cp298-abc-flux-width-collapse), cp296 relative-window exact enumeration and modular peel/stitch at H = 50/3 (E410-cp296-relative-below-50-3, E410-cp296-sharpness-barrier-50-3), and cp244 k=2 expansion (E410-cp244-expansion, conditional on rational SharpHigherABC).",
+      "conclusion": "Under plain classical abc, (ABC-EXCESS) eliminates 11,576 of 13,310 edges (87.0%) at H = 50/3 across all 66 shapes, kills cp296's AB[1] <-> BA[1] barrier outright (quality 37/35 on row 4), and reduces the entire graph to 3 edges with unique A->B edge AB[2] (with BA[1], BA[2]), which contract at rates 3/8 and 1/8 to y = (4/3, 4/3, 1), x = (7/6, 7/6, 3, 3) and survive congruences mod 4..32, 9, 27, 25, 49. Under rational SharpHigherABC (cp244 k=2 expansion), AB[2] fails strictly for all y > 0 (24 > 50/3 at the fixed point), forcing (p_3^3, p_4^3) onto a fixed exceptional curve.",
+      "mathematical_verdict": "Gemini solo solver paper proof with exact Fraction LP and prime-power modular verification in CP298_RECEIPT.json (Part 1 conditional on plain classical abc; Part 2 conditional on rational SharpHigherABC). Independent audit pending.",
+      "formal_level": "Conditional paper proof with exact finite computation. No formal submission.",
+      "evidence": [
+        "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+        "research/experiments/cp298/verify_gln_erdos410.py",
+        "research/experiments/cp298/CP298_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp298-unconditional-legendre",
+      "source": "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+      "source_sha256": "e4b54ec3825d100b06761a52a8d9638236e287259560bef2c4efe2a43a7b6733",
+      "location": "Proposition 4.1, §3",
+      "premises": "Elementary multiplicative order and Euler's criterion; negative control compares against Heath-Brown (1995) quadratic large sieve (ForMathlib/NumberTheory/LargeSieve/Quadratic/).",
+      "conclusion": "Unconditionally, for every odd square a_t, every prime p | a_t, and every prime q | sigma(p^{e_p}) (including q | (e_p + 1), zero exceptions), (p/q) = +1. Heath-Brown's quadratic large sieve biclique bound is dominated on [1, L_t] by the elementary energy bound |P||Q| <= sum e_p.",
+      "mathematical_verdict": "Unconditional elementary paper proof verified on 760 triples (70 q|d cases) in CP298_RECEIPT.json, with explicit negative control. Independent audit pending.",
+      "formal_level": "Unconditional paper proof with finite sanity check. No formal submission.",
+      "evidence": [
+        "research/notes/cp298/GLN_EXPLORATION_AND_APPLICATIONS.md",
+        "research/experiments/cp298/verify_gln_erdos410.py",
+        "research/experiments/cp298/CP298_RECEIPT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp298-abc-flux-width-collapse",
+      "relation": "uses",
+      "to": "E410-cp291-selberg-sublinear"
+    },
+    {
+      "from": "E410-cp298-abc-flux-width-collapse",
+      "relation": "uses",
+      "to": "E410-cp298-gln-verification-map"
+    },
+    {
+      "from": "E410-cp298-grh-composite-sieve",
+      "relation": "uses",
+      "to": "E410-cp297-master-composite-sieve"
+    },
+    {
+      "from": "E410-cp298-grh-composite-sieve",
+      "relation": "uses",
+      "to": "E410-cp297-growing-exponent-extinction"
+    },
+    {
+      "from": "E410-cp298-grh-composite-sieve",
+      "relation": "uses",
+      "to": "E410-cp298-gln-verification-map"
+    },
+    {
+      "from": "E410-cp298-abc-barrier-50-3",
+      "relation": "uses",
+      "to": "E410-cp298-abc-flux-width-collapse"
+    },
+    {
+      "from": "E410-cp298-abc-barrier-50-3",
+      "relation": "uses",
+      "to": "E410-cp296-relative-below-50-3"
+    },
+    {
+      "from": "E410-cp298-abc-barrier-50-3",
+      "relation": "uses",
+      "to": "E410-cp296-sharpness-barrier-50-3"
+    },
+    {
+      "from": "E410-cp298-abc-barrier-50-3",
+      "relation": "uses",
+      "to": "E410-cp244-expansion"
+    },
+    {
+      "from": "E410-cp298-abc-barrier-50-3",
+      "relation": "uses",
+      "to": "E410-cp245-audit-240-244"
+    },
+    {
+      "from": "E410-cp298-unconditional-legendre",
+      "relation": "uses",
+      "to": "E410-cp298-gln-verification-map"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp298": "03ea49f6e14a05af2a7cae8aa84602c1964022627e810f86f3c7fb57a9aadfa4",
+    "research/notes/cp298": "ad8b99e0fa6b07c968b20ddba438fad05419bfb6207deaa8f27005377d3c3b88"
+  }
+}

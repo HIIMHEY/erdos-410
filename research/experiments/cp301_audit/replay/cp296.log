@@ -1,0 +1,9 @@
+Column-first H=50/3: shapes=46, init=10677, digest=ffa3ff785982e583b4a514251fce627ac6b1dbbe28714a2525707a94b2c11422 (9.8s)
+Row-first    H=50/3: shapes=46, init=10677, digest=ffa3ff785982e583b4a514251fce627ac6b1dbbe28714a2525707a94b2c11422 (99.7s)
+After shape (1 active rds): 9608
+After peel(3,5,7)^2: 3107 (128.1s)
+After stitch[3,5,7]: 1808 edges, 17630 pairs (6 active rds, 186.3s)
+After post-peel: 261 (240.0s)
+After stitch[3,5,7,11,13]: 6 edges, 15 pairs (11 active rds, 267.4s)
+CP296 VERIFICATION PASSED (radius=79, min_edges=159 <= 398, 267.6s)
+EXIT 0

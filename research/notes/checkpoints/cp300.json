@@ -1,0 +1,107 @@
+{
+  "id": "cp300",
+  "parent": "cp299",
+  "parent_sha256": "aec88075ab603095184708d5ebca96d65718baafaf379dd0b3b46927c0990cb4",
+  "status": "open",
+  "summary": "Unconditional k-th Moment & Teichmüller Power-Scale Smoothness Repulsion for U_d(p) (Option A): (1) universal zero-slow-band repulsion mu_a(L Psi) + mu_{sigma(a)}(L'^{1/k - eps}) <= 1 + mu_a^{<= D}(L Psi) + O((Psi (2+log D)^{2^k} / D^{k-2})^{1/(k+1)} + exp(-c b(L))) + 2 g_a/L' for all k >= 3, Psi <= exp(b(L)/12), with zero (log log L)^k factor via Regime A/B split at H_0(R); (2) slow-band fusion with cp297 giving mu_t(L_t) + mu_{t+1}(L_{t+1}^{1/3 - eps}) <= 1 + O((log U)^{-1/10} + (log M)^{-2}) (and an unconditional unrestricted-exponent exponential-growth criterion) plus super-linear input cutoff L_t (log U)^{1 - delta} against L_{t+1}^{1/(2k)}; (3) dyadic prime-length k=2 repulsion up to L'^{1/2 - eps} and Multiplicative Large Sieve super-root-scale bound on (L^{1/2}, L] with explicit negative control pinning the surviving Regime II cloud to the annulus (L_t^{1/3 - eps}, L_t].",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth. Cp293 and cp294 §§1–2 passed independent audit in cp295. Solo solver checkpoints cp296, cp297, cp298, cp299, and cp300 below await independent audit.",
+    "Cp296 proves exact 50/3 relative-window threshold (constant real residence for lambda > 3/50, linear for lambda > 3/100) and Odd-Slot Parity Collapse. Cp297 unconditionally extinguishes all slow-band exponents up to (log U)^{1/2 - delta} on p <= L_t, all composite lengths up to (log U)^{4/3 - delta}, and smooth/highly composite lengths up to Q_*. Cp298 establishes conditional abc/GRH/SharpHigherABC consequences of constantterm/gln plus unconditional odd-square quadratic reciprocity (p/q) = +1. Cp299 establishes an architectural negative control showing gln's internal FiltrationCone/WittVanishing/CastelnuovoSeveri engine cannot yield an elementary unconditional shortcut or touch Regimes II–III.",
+    "Universal k-th Moment & Teichmüller Power-Scale Smoothness Repulsion (cp300 Theorem 1, unconditional, zero slow-band or odd-square hypothesis): for every fixed integer k >= 3 and eps in (0, 1/(8k)), uniformly for every integer a > 1 with L = log a >= L_0(k, eps), every D >= 3, and every Psi in [1, exp(b(L)/12)], mu_a(L Psi) + mu_{sigma(a)}(L'^{1/k - eps}) <= 1 + mu_a^{<= D}(L Psi) + C_{k, eps}((Psi (2 + log D)^{2^k} / D^{k - 2})^{1/(k + 1)} + exp(-c_{k, eps} b(L))) + 2 g_a / L'. At k = 3, Psi = 1 this gives mu_a(L) + mu_{sigma(a)}(L'^{1/3 - eps}) <= 1 + mu_a^{<= D}(L) + O_eps((2 + log D)^2 D^{-1/4} + exp(-c b(L))) + 2 g_a / L'.",
+    "Unconditional Slow-Band Fusion with cp297 and Super-Linear Input Repulsion (cp300 Theorem 2): on every nonempty dyadic band [l, r) = [s(H), s(2H)) (N = M H, U = min(M, H)), (1) average of mu_t(L_t) + mu_{t+1}(L_{t+1}^{1/3 - eps}) <= 1 + O_eps(max(1, log U)^{-1/10} + max(1, log M)^{-2}), forcing unconditional exponential growth liminf L_T / T > 0 whenever liminf T^{-1} sum_{t < T}(mu_t(L_t) + mu_{t+1}(L_{t+1}^{1/3 - eps})) > 1 (unrestricted exponents/widths/divisibility), and upgrading cp291 eq. (13) and cp293 at Y = L_t across all 0 <= gamma < 1/3; (2) for every delta in (0, 1/2) and k = ceil(5/delta) + 2, average of mu_t(L_t (log U)^{1 - delta}) + mu_{t+1}(L_{t+1}^{1/(2k)}) <= 1 + O_delta(max(1, log U)^{-1/(5(k+1))} + max(1, log M)^{-2}).",
+    "Dyadic Prime-Length L'^{1/2 - eps} Repulsion & Multiplicative Large Sieve Barrier (cp300 Theorem 3, unconditional): for any dyadic prime-length block ell in [D, 2D] with D <= L^{1/4 - eps}, the k = 2 moment bounds the L'^{1/2 - eps}-smooth output mass of p in (L^{1/2}, L] by O_eps((log D)^{-1/3} + (log L)^{-1/3} log log L) L; above L^{1/2}, the Multiplicative Large Sieve bounds squarefree (Q, 2Q]-smooth mass of any single prime length ell on (L^{1/2}, L] by 1920 Q^2 (log(2Q))^2 / (theta^2 ell (log L) log(2Q/ell)), beating Stewart across Q^2 / L << ell <= Q^{1 - delta}, with an explicit negative control explaining why summing over all ell loses the ell-saving above L^{1/2}."
+  ],
+  "obstacle": "Unconditional exponential growth (liminf L_T / T > 0) and full Erdős #410 (L_T / T -> infinity) remain open. Cp300 pins any surviving sub-linear Regime II cloud unconditionally inside the annulus p in (L_t^{1/3 - eps}, L_t] with growing prime (or small-divisor-poor) lengths e_p + 1 > (log U)^{1/2 - delta} sending mass into q in (L_{t+1}^{1/3 - eps}, L_{t+1}], alongside the super-linear Regime III quadratic cloud (p ~ L_t^B, B > 1, e_p = 2, squarefree U_3(p) = q_1 q_2 colliding into an odd square) and fixed-width Regime I barriers above H* = 50/3.",
+  "next": [
+    "Independently audit solo solver checkpoints cp296, cp297, cp298, cp299, and cp300 (see research/handover/CODEX_AFTER_CP300.md).",
+    "Attack the surviving Regime II annulus (L_t^{1/3 - eps}, L_t] -> (L_{t+1}^{1/3 - eps}, L_{t+1}] (e.g., via multi-step exponent pileup, odd-square parity/QR constraints from cp298 Prop. 4.1, or higher-moment/sieve fusions above L_t^{1/3}) and/or attack Regime III (super-linear e_p = 2 quadratic cloud) and Regime I (unconditional bounds past H* = 50/3)."
+  ],
+  "evidence": [
+    "research/notes/cp300/MOMENT_TEICHMULLER_SMOOTHNESS_REPULSION.md",
+    "research/experiments/cp300/verify_moment_repulsion.py",
+    "research/experiments/cp300/CP300_RECEIPT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp300-moment-teichmuller-repulsion",
+      "source": "research/notes/cp300/MOMENT_TEICHMULLER_SMOOTHNESS_REPULSION.md",
+      "source_sha256": "449b2b005bd938c4b234e7d969a2432af6103c60cb7cd8a4f65f0f8667ca867a",
+      "location": "Lemmas 1–2, Theorem 1, §§1–2.2",
+      "premises": "Elementary LTE/Hensel/Teichmüller decomposition (Lemma 1), Montgomery-Vaughan Brun-Titchmarsh theorem, idempotent-function k-th moment bound and Dirichlet-series binomial bound (Lemma 2), and cp293 eq. (2) Stewart uniform cutoff lemma. Zero slow-band, odd-square, width, weight, or conditional hypotheses.",
+      "conclusion": "For every fixed integer k >= 3 and eps in (0, 1/(8k)), uniformly for every integer a > 1 with L = log a >= L_0(k, eps), every D >= 3, and every Psi in [1, exp(b(L)/12)], mu_a(L Psi) + mu_{sigma(a)}(L'^{1/k - eps}) <= 1 + mu_a^{<= D}(L Psi) + C_{k, eps}((Psi (2 + log D)^{2^k} / D^{k - 2})^{1/(k + 1)} + exp(-c_{k, eps} b(L))) + 2 g_a / L'. At k = 3, Psi = 1 this gives mu_a(L) + mu_{sigma(a)}(L'^{1/3 - eps}) <= 1 + mu_a^{<= D}(L) + O_eps((2 + log D)^2 D^{-1/4} + exp(-c b(L))) + 2 g_a / L'.",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact verification of LTE/Hensel/Teichmüller counts, idempotent partition counts, Dirichlet binomial inequalities, and 3rd-moment prime sums in CP300_RECEIPT.json. Independent audit pending.",
+      "formal_level": "Unconditional paper proof with exact finite verification. No formal submission.",
+      "evidence": [
+        "research/notes/cp300/MOMENT_TEICHMULLER_SMOOTHNESS_REPULSION.md",
+        "research/experiments/cp300/verify_moment_repulsion.py",
+        "research/experiments/cp300/CP300_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp300-slowband-superlinear-fusion",
+      "source": "research/notes/cp300/MOMENT_TEICHMULLER_SMOOTHNESS_REPULSION.md",
+      "source_sha256": "449b2b005bd938c4b234e7d969a2432af6103c60cb7cd8a4f65f0f8667ca867a",
+      "location": "Theorem 2, §2.3",
+      "premises": "Theorem 1 (E410-cp300-moment-teichmuller-repulsion), cp297 Theorem 2(1) and Theorem 3 eq. (8) (unconditional Siegel-Walfisz composite-length Selberg sieve), and cp291/cp297 elementary bad-date counts on dyadic bands and zero-slope subsequences.",
+      "conclusion": "On every nonempty dyadic band [l, r) = [s(H), s(2H)) (N = M H, U = min(M, H)): (1) for every eps in (0, 1/24), N^{-1} sum_{t=l}^{r-1} (mu_t(L_t) + mu_{t+1}(L_{t+1}^{1/3 - eps})) <= 1 + O_eps(max(1, log U)^{-1/10} + max(1, log M)^{-2}), yielding the unconditional unrestricted-exponent exponential-growth criterion liminf T^{-1} sum_{t<T} (mu_t(L_t) + mu_{t+1}(L_{t+1}^{1/3 - eps})) > 1 => liminf L_T / T > 0; (2) for every delta in (0, 1/2) and k = ceil(5/delta) + 2, N^{-1} sum_{t=l}^{r-1} (mu_t(L_t (log U)^{1 - delta}) + mu_{t+1}(L_{t+1}^{1/(2k)})) <= 1 + O_delta(max(1, log U)^{-1/(5(k+1))} + max(1, log M)^{-2}).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact Fraction exponent verification in CP300_RECEIPT.json. Independent audit pending.",
+      "formal_level": "Unconditional paper proof with exact finite verification. No formal submission.",
+      "evidence": [
+        "research/notes/cp300/MOMENT_TEICHMULLER_SMOOTHNESS_REPULSION.md",
+        "research/experiments/cp300/verify_moment_repulsion.py",
+        "research/experiments/cp300/CP300_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp300-dyadic-large-sieve-barrier",
+      "source": "research/notes/cp300/MOMENT_TEICHMULLER_SMOOTHNESS_REPULSION.md",
+      "source_sha256": "449b2b005bd938c4b234e7d969a2432af6103c60cb7cd8a4f65f0f8667ca867a",
+      "location": "Theorem 3, §§2.4 & 3",
+      "premises": "Lemmas 1–2, Mertens' bound sum_{D <= ell <= 2D} 1/ell << 1/log D, and Montgomery-Vaughan Multiplicative Large Sieve applied to character-subgroup indicators 1_{p^ell == 1 mod q}.",
+      "conclusion": "(1) For any dyadic prime-length block ell in [D, 2D] (3 <= D <= L^{1/4 - eps}), the L'^{1/2 - eps}-smooth output mass of p in (L^{1/2}, L] is O_eps((log D)^{-1/3} + (log L)^{-1/3} log log L) L; (2) for any single prime length ell and dyadic output scale Q in [X^{1/2}, X] with ell >= 48 log(2Q) / (theta (log X) log(2Q/ell)), the squarefree (Q, 2Q]-smooth exceptional set S subset (X^{1/2}, X] satisfies |S| ell log X <= 1920 Q^2 (log(2Q))^2 / (theta^2 ell (log X) log(2Q/ell)); (3) explicit negative control records why summing over all ell loses the ell-saving above L^{1/2} and why both k=3 moment and Teichmüller bounds lock unrestricted repulsion at L^{1/3 - eps}.",
+      "mathematical_verdict": "Unconditional solo solver paper proof with empirical B(p, d, R) and Large Sieve controls in CP300_RECEIPT.json. Independent audit pending.",
+      "formal_level": "Unconditional paper proof with empirical verification and negative control. No formal submission.",
+      "evidence": [
+        "research/notes/cp300/MOMENT_TEICHMULLER_SMOOTHNESS_REPULSION.md",
+        "research/experiments/cp300/verify_moment_repulsion.py",
+        "research/experiments/cp300/CP300_RECEIPT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp300-moment-teichmuller-repulsion",
+      "relation": "uses",
+      "to": "E410-cp293-output"
+    },
+    {
+      "from": "E410-cp300-moment-teichmuller-repulsion",
+      "relation": "uses",
+      "to": "E410-cp297-master-composite-sieve"
+    },
+    {
+      "from": "E410-cp300-slowband-superlinear-fusion",
+      "relation": "uses",
+      "to": "E410-cp300-moment-teichmuller-repulsion"
+    },
+    {
+      "from": "E410-cp300-slowband-superlinear-fusion",
+      "relation": "uses",
+      "to": "E410-cp297-growing-exponent-extinction"
+    },
+    {
+      "from": "E410-cp300-slowband-superlinear-fusion",
+      "relation": "uses",
+      "to": "E410-cp291-selberg-sublinear"
+    },
+    {
+      "from": "E410-cp300-dyadic-large-sieve-barrier",
+      "relation": "uses",
+      "to": "E410-cp300-moment-teichmuller-repulsion"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp300": "2b4904cd5668fcaaa23b03aa72280ccb6d575bd55ca76291958eae3baa2bf63d",
+    "research/notes/cp300": "036799f4c226f6123d5174963704abe5b6809d32591986dbe43d10bc6aefd37f"
+  }
+}

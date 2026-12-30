@@ -1,0 +1,120 @@
+{
+  "id": "cp321",
+  "parent": "cp320",
+  "parent_sha256": "aa8154e51352d06bc634afd017f0e216832fe31e69b421bec9c62bb1bd1ed78b",
+  "status": "open",
+  "summary": "Removes both odd-square and slow-band (N/H -> infinity) assumptions from cp310 Theorem 3 and Corollary 4A: establishes zero-slowdown Heavy-Light exact static locking below L^(2/3) for arbitrary windows N >> log H, proves universal cyclotomic order rigidity P^-(h) > 2/(3*eps) and phi(h)/h > 1 - 3*eps/2 (forcing h odd and e_p(t) even automatically), and proves under any fixed polynomial abc bound that bar_eta((2H)^alpha) >= c_1/(log H) on every band N >= C_1 log H — yielding double-exponential growth a_T >= exp(exp(c sqrt(T))) when bar_eta = o(1/log H) and liminf (log L_{T_j}/T_j) sum eta_t(L_t^alpha) > 0 on every counterexample to full Erdos #410.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth; cp309 audited cp301-cp308; cp310-cp320 are Phase 2 solo solver checkpoints. Cp321 is a solo Phase 2 solver checkpoint pending independent audit.",
+    "Universal cyclotomic upper bound and prime-factor rigidity (Lemma 1 & Proposition 3): for every integer p >= 2 and h >= 1, Phi_h(p) < 4 p^(phi(h)) (via 1/phi(1/2) = 3.4627... < 4). Whenever q^(nu_q(p)) > p^((1-eps)(h-1)) with h = ord_q(p) >= 6/eps and eps in (0, 1/4), cyclotomic divisibility q^(nu_q(p)) | Phi_h(p) and U_ell(p^(h/ell)) force P^-(h) > 2/(3*eps) (automatically odd h and even e_p(t)) and phi(h)/h > 1 - 3*eps/2 — holding verbatim on cp310, cp316, cp317, and cp321 locked sets.",
+    "Zero-slowdown static exponent locking below L^(2/3) (Theorem 1): tightening eps < 1/4 eliminates even quotients d_p(t)/h >= 2 since (e_p+1)/(2 e_p) <= 6/11 < 7/12 (e_p >= 11), removing the odd-square requirement and eliminating the 1/M term from cp310 (18). For any orbit window H <= L_t < 2H of any length N >> log H with bar_eta((2H)^alpha) log H -> 0 (alpha < 2/3), L_t^*(eps) carries (1-o(1)) mean mass with exact static locking e_p(t) = ord_{phi_X(p)}(p) - 1 (even), v_q(d_p)=0, P^-(h) > 2/(3*eps), and q = phi_X(p) >= 2h+1 > (2/alpha) H^((1-alpha)/2).",
+    "Conditional double-exponential growth and global full-#410 upper-mass lower bound under any polynomial abc bound (Theorem 2): assuming p^h <= C_Q rad(p(p^h-1))^Q, every large band H <= L_t < 2H of length N >= C_1(Q,alpha) log H must satisfy bar_eta((2H)^alpha) >= c_1(Q,alpha)/log H. Consequently, bar_eta_k < c_1/(k log 2) forces L_T >= exp(c sqrt(T)), and along every subsequence with (log L_{T_j})^2/T_j -> 0 (including every bounded-slope counterexample L_{T_j}=O(T_j) to full Erdos #410, even with exponential growth), liminf (log L_{T_j}/T_j) sum_{t<T_j} eta_t(L_t^alpha) >= c_1(Q,alpha) > 0."
+  ],
+  "obstacle": "Four core obstacles remain: (1) unconditional arithmetic elimination of super-Wieferich locked cycles in H_X / H_Q^* without abc; (2) controlling unbounded-exponent mass e_p > E below L^(2/3) on exponentially growing counterexamples L_T = O(T) without abc, and controlling upper mass above L^(2/3) (without G -> 0) or above (2H)^(3/5 + 3*gamma/5) (on slow bands); (3) zero-rate crossing of sqrt(L log L) (G >> 1/log L); and (4) unconditional exponential growth and full Erdős #410.",
+  "next": [
+    "Test whether zero-slowdown output-cutoff bounds (cp293 (2)) or two-step dynamics can control unbounded-exponent rows (e_p > E) below L^(1/2) on exponentially growing counterexamples L_T = O(T) without G -> 0 or abc.",
+    "Investigate whether Z[omega] signed factorization (cp308/ANGLE.md) or second-supplier odd-square arithmetic breaks the P^2 log P positive-real barrier on pure-quadratic (e=2) bands above sqrt(H)."
+  ],
+  "evidence": [
+    "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+    "research/experiments/cp321/verify_zero_slowdown_locking.py",
+    "research/experiments/cp321/OUTPUT.txt",
+    "research/experiments/cp321/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp321-cyclotomic-order-rigidity",
+      "source": "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+      "source_sha256": "b4acd888ac7f360b5c32125521182ceaaddf50c3c201961d430b527489999e82",
+      "location": "§§0, 1 (Lemma 1, Proposition 3)",
+      "premises": "Any integer p >= 2, odd prime q != p, h = ord_q(p) >= 6/eps, eps in (0, 1/4), nu_q(p) log q > (1-eps)(h-1) log p; Euler product 1/phi(1/2) < 4.",
+      "conclusion": "Phi_h(p) < 4 p^(phi(h)) universally, and cyclotomic divisibility forces P^-(h) > 2/(3*eps) (automatically odd h and even e_p(t)) and phi(h)/h > 1 - 3*eps/2 on all locked sets of cp310, cp316, cp317, and cp321.",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact computational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+        "research/experiments/cp321/verify_zero_slowdown_locking.py",
+        "research/experiments/cp321/OUTPUT.txt",
+        "research/experiments/cp321/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp321-zero-slowdown-locking",
+      "source": "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+      "source_sha256": "b4acd888ac7f360b5c32125521182ceaaddf50c3c201961d430b527489999e82",
+      "location": "§§0, 1 (Theorem 1)",
+      "premises": "Fixed alpha in (0, 2/3), eps in (0, 1/4); any orbit window H <= L_t < 2H (0 <= t <= N, N >= 1) with no odd-square or slow-band assumption; Lemma 1, cp310 Theorems 1-2.",
+      "conclusion": "Removing the odd-square assumption eliminates the 1/M term from cp310 (18): whenever N/log H -> infinity and bar_eta((2H)^alpha) log H -> 0, L_t^*(eps) carries (1-o(1)) mean mass with exact static locking e_p(t)=ord_{phi_X(p)}(p)-1 (even), v_q(d_p)=0, P^-(h) > 2/(3*eps), and q = phi_X(p) >= 2h+1 > (2/alpha) H^((1-alpha)/2).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact computational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+        "research/experiments/cp321/verify_zero_slowdown_locking.py",
+        "research/experiments/cp321/OUTPUT.txt",
+        "research/experiments/cp321/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp321-conditional-double-exp-and-410",
+      "source": "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+      "source_sha256": "b4acd888ac7f360b5c32125521182ceaaddf50c3c201961d430b527489999e82",
+      "location": "§§0, 2 (Theorem 2)",
+      "premises": "Theorem 1 plus an arbitrary fixed polynomial abc bound p^h <= C_Q rad(p(p^h-1))^Q; fixed alpha in (0, 2/3).",
+      "conclusion": "Every large band H <= L_t < 2H of length N >= C_1(Q,alpha) log H satisfies bar_eta((2H)^alpha) >= c_1(Q,alpha)/log H. Thus bar_eta_k < c_1/(k log 2) implies double-exponential growth L_T >= exp(c sqrt(T)), and along every subsequence with (log L_{T_j})^2/T_j -> 0 (including every bounded-slope counterexample L_{T_j} = O(T_j) to full Erdos #410), liminf (log L_{T_j}/T_j) sum_{t<T_j} eta_t(L_t^alpha) >= c_1(Q,alpha) > 0.",
+      "mathematical_verdict": "Conditional solo solver theorem (under arbitrary fixed polynomial abc bound) with exact controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+        "research/experiments/cp321/verify_zero_slowdown_locking.py",
+        "research/experiments/cp321/OUTPUT.txt",
+        "research/experiments/cp321/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp321-cyclotomic-order-rigidity",
+      "relation": "uses",
+      "to": "E410-cp310-static-exponent-locking"
+    },
+    {
+      "from": "E410-cp321-cyclotomic-order-rigidity",
+      "relation": "uses",
+      "to": "E410-cp316-locking-to-linear"
+    },
+    {
+      "from": "E410-cp321-cyclotomic-order-rigidity",
+      "relation": "uses",
+      "to": "E410-cp317-superlinear-escape-and-locking"
+    },
+    {
+      "from": "E410-cp321-zero-slowdown-locking",
+      "relation": "uses",
+      "to": "E410-cp321-cyclotomic-order-rigidity"
+    },
+    {
+      "from": "E410-cp321-zero-slowdown-locking",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp321-zero-slowdown-locking",
+      "relation": "uses",
+      "to": "E410-cp310-heavy-light-rigidity"
+    },
+    {
+      "from": "E410-cp321-conditional-double-exp-and-410",
+      "relation": "uses",
+      "to": "E410-cp321-zero-slowdown-locking"
+    },
+    {
+      "from": "E410-cp321-conditional-double-exp-and-410",
+      "relation": "uses",
+      "to": "E410-cp310-conditional-collapse"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp321": "d2cbd84954738682f6271b0abe88509becc6bb4ddfb4dc3167b640caf76bdd27",
+    "research/notes/cp321": "99715eae7b5059be6d08003a68fad29b1a07f017c22ab8da6365d4747fcb293e"
+  }
+}

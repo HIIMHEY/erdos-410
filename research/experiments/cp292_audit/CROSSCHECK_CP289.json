@@ -1,0 +1,20 @@
+{
+  "strict_16": {
+    "initial_orbits": 2747,
+    "final_orbits": 63,
+    "initial_orbit_sha256": "82af79546ae793cc2629d194deace5d203cf52099192a5bc8f40041312fcbfd1",
+    "final_orbit_sha256": "01bef30fef715a04526cbe6251113ce8188c742febf04a1bc1beb7f445e54c2e"
+  },
+  "bare_16": {
+    "initial_orbits": 2828,
+    "final_orbits": 63,
+    "initial_orbit_sha256": "f048c9304e632ccb803d3c4ff0630a978c3f4be841a929c42562da1b29bb6ec0",
+    "final_orbit_sha256": "01bef30fef715a04526cbe6251113ce8188c742febf04a1bc1beb7f445e54c2e"
+  },
+  "default_18": {
+    "initial_orbits": 10468,
+    "final_orbits": 232,
+    "initial_orbit_sha256": "ae4d0b3f7625c18aae33e1c3878fd508bc1a9cb8ee125fd47b77d7486451f223",
+    "final_orbit_sha256": "9bcbb2139e0c504cd4bbde2763d72784ebb3fb99b25aa444e9182a2511ab1b9f"
+  }
+}

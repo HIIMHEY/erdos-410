@@ -1,0 +1,107 @@
+{
+  "shallow_valuation_caps": {
+    "shallow_nu_caps": [
+      {
+        "C": 1,
+        "L": 1000000,
+        "nu_cap_above_R0": 3,
+        "nu_cap_above_CL_2_3": 2,
+        "nu_cap_above_L_1_2": 3
+      },
+      {
+        "C": 10,
+        "L": 1000010,
+        "nu_cap_above_R0": 3,
+        "nu_cap_above_CL_2_3": 2,
+        "nu_cap_above_L_1_2": 4
+      },
+      {
+        "C": 100,
+        "L": 1000000000010,
+        "nu_cap_above_R0": 3,
+        "nu_cap_above_CL_2_3": 2,
+        "nu_cap_above_L_1_2": 4
+      }
+    ]
+  },
+  "exact_exponents": {
+    "phase_table": [
+      {
+        "gamma": "1/5",
+        "cp305_beta": "3/5",
+        "cp316_beta": "3/5",
+        "highval_2_3_ceiling": "18/25",
+        "range2_all_h_ceiling": "4/5",
+        "gain_over_cp305": "0"
+      },
+      {
+        "gamma": "1/4",
+        "cp305_beta": "5/8",
+        "cp316_beta": "9/14",
+        "highval_2_3_ceiling": "3/4",
+        "range2_all_h_ceiling": "5/6",
+        "gain_over_cp305": "1/56"
+      },
+      {
+        "gamma": "5/18",
+        "cp305_beta": "23/36",
+        "cp316_beta": "2/3",
+        "highval_2_3_ceiling": "23/30",
+        "range2_all_h_ceiling": "23/27",
+        "gain_over_cp305": "1/36"
+      },
+      {
+        "gamma": "1/3",
+        "cp305_beta": "2/3",
+        "cp316_beta": "5/7",
+        "highval_2_3_ceiling": "4/5",
+        "range2_all_h_ceiling": "8/9",
+        "gain_over_cp305": "1/21"
+      },
+      {
+        "gamma": "2/5",
+        "cp305_beta": "7/10",
+        "cp316_beta": "27/35",
+        "highval_2_3_ceiling": "21/25",
+        "range2_all_h_ceiling": "14/15",
+        "gain_over_cp305": "1/14"
+      },
+      {
+        "gamma": "1/2",
+        "cp305_beta": "3/4",
+        "cp316_beta": "6/7",
+        "highval_2_3_ceiling": "9/10",
+        "range2_all_h_ceiling": "1",
+        "gain_over_cp305": "3/28"
+      },
+      {
+        "gamma": "3/5",
+        "cp305_beta": "4/5",
+        "cp316_beta": "33/35",
+        "highval_2_3_ceiling": "24/25",
+        "range2_all_h_ceiling": "1",
+        "gain_over_cp305": "1/7"
+      },
+      {
+        "gamma": "2/3",
+        "cp305_beta": "5/6",
+        "cp316_beta": "1",
+        "highval_2_3_ceiling": "1",
+        "range2_all_h_ceiling": "1",
+        "gain_over_cp305": "1/6"
+      },
+      {
+        "gamma": "3/4",
+        "cp305_beta": "7/8",
+        "cp316_beta": "1",
+        "highval_2_3_ceiling": "1",
+        "range2_all_h_ceiling": "1",
+        "gain_over_cp305": "1/8"
+      }
+    ],
+    "gamma_hitting_1_cp316": "2/3",
+    "gamma_hitting_1_cp305": "1",
+    "range2_L_exponent_at_U_L_2_3": "5/6",
+    "all_margins_verified": true
+  }
+}

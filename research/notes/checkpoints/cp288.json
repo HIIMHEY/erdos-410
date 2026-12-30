@@ -1,0 +1,101 @@
+{
+  "id": "cp288",
+  "parent": "cp287",
+  "parent_sha256": "8acb602d3ff619c037d33e354c02e210b944c1ebd7c32bfe1d1cab34a4aba6ee",
+  "status": "open",
+  "summary": "Stopped for Gemini review. Cp285–288 are provisional solver work after the cp284 audit. The latest calculation excludes close scaled logarithms at 16 integer slots and yields a proposed linear residence bound through 35 integer slots.",
+  "established": [
+    "Cp238 remains separately Comparator accepted for uniform superpolynomial growth. Cp284 is the preserved independent audit of cp280–283. Cp285 repairs the signed telescope, gain coefficient and cascade qualifications.",
+    "Cp286 gives a joint supplier test, excluding long realizations of both cp281 role tables with arbitrary span. Cp287 includes the critical 96/59 endpoint with a fixed prime-size multiplier, for exponents 2 and 4.",
+    "Cp288 gives a single-implementation finite exclusion at 16 integer slots under close scaled logs. Subject to audit, N is O(log(2+H)) for totals 16 and 17, and O(1+H) for totals through 35, with H=log a_N. There is no restriction to a fixed incidence graph."
+  ],
+  "obstacle": "The integer total bound is a real hypothesis. Arbitrary real weights, changing prime scales and unrestricted alphabets remain open. No unconditional exponential or full #410 candidate.",
+  "next": [
+    "Independent pre-repair audit of all eight cp285–288 claims and cross-check cp284. Read research/handover/GEMINI_AFTER_CP288.md. Stop status was requested by the operator."
+  ],
+  "evidence": [
+    "research/notes/cp288/INTEGER_SLOTS.md",
+    "research/experiments/cp288/weight_graph.py",
+    "research/experiments/cp288/experimental_core.json",
+    "research/notes/cp285/REPAIRS.md",
+    "research/notes/cp286/COMPETING_SUPPLIERS.md",
+    "research/notes/cp287/ENDPOINT.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp288-close16",
+      "source": "research/notes/cp288/INTEGER_SLOTS.md",
+      "source_sha256": "2823d727195fb205e2f618cc01a73b477a331d21ee22fc2d3006a1b3a01cd4c7",
+      "location": "§§2,4",
+      "premises": "Exact integer slot balance, total 16, actual prime interval with scaled logarithms within 10^-5 of a common sufficiently large number.",
+      "conclusion": "No 100-step interval under these hypotheses. The 2471 initial matrices prune to zero. The strict and bare exploratory variants leave 88 matrices each.",
+      "mathematical_verdict": "Solo solver paper argument, independent review pending.",
+      "formal_level": "Paper only. No formal verification.",
+      "evidence": [
+        "research/notes/cp288/INTEGER_SLOTS.md",
+        "research/experiments/cp288/weight_graph.py",
+        "research/experiments/cp288/experimental_core.json"
+      ]
+    },
+    {
+      "id": "E410-cp288-integer35",
+      "source": "research/notes/cp288/INTEGER_SLOTS.md",
+      "source_sha256": "2823d727195fb205e2f618cc01a73b477a331d21ee22fc2d3006a1b3a01cd4c7",
+      "location": "§§1,3",
+      "premises": "Actual inclusive divisor sum iterates with positive integer weights of constant total s<=35, cp278 connected interval estimates, cp280 constant bound and the finite exclusion here.",
+      "conclusion": "Proposed N=O(log(2+H)) at 16 and 17, and N=O(1+H) through 35. In particular the 32-slot real cascade cannot persist at superlinear lengths with these actual prime conditions.",
+      "mathematical_verdict": "Solo solver paper argument, independent review pending.",
+      "formal_level": "Paper only. No formal verification.",
+      "evidence": [
+        "research/notes/cp288/INTEGER_SLOTS.md",
+        "research/experiments/cp288/weight_graph.py"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp288-close16",
+      "relation": "uses",
+      "to": "E410-cp243-powers"
+    },
+    {
+      "from": "E410-cp288-close16",
+      "relation": "uses",
+      "to": "E410-cp243-capacity"
+    },
+    {
+      "from": "E410-cp288-close16",
+      "relation": "uses",
+      "to": "E410-cp286-competing"
+    },
+    {
+      "from": "E410-cp288-integer35",
+      "relation": "uses",
+      "to": "E410-cp288-close16"
+    },
+    {
+      "from": "E410-cp288-integer35",
+      "relation": "uses",
+      "to": "E410-cp278-connections"
+    },
+    {
+      "from": "E410-cp288-integer35",
+      "relation": "uses",
+      "to": "E410-cp280-separation-repair"
+    },
+    {
+      "from": "E410-cp288-integer35",
+      "relation": "uses",
+      "to": "E410-cp284-audit-280-separation-repair"
+    },
+    {
+      "from": "E410-cp288-integer35",
+      "relation": "limits",
+      "to": "E410-cp280-cascade-barrier"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp288": "180f528de494fe81bfcc3cebc8729423848d82729532de5f9249ed3ba6998604",
+    "research/notes/cp288": "957bf20836ad236f1ab7b272c09081310afb97c0147f2d3f2d9a8570135a9af7"
+  }
+}

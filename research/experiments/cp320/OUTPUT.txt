@@ -1,0 +1,15 @@
+cp320 exact verification PASSED (exit 0).
+Mixed-exponent test (P=120, K_E=52, D_le_P=7, D_gt_2P=68):
+  cube_lhs=0.000772 <= sum_R_bounded=256.405471 <= sum_R_all=974.534326;
+  D_le_2P/(6 P^2 G_next) = 6.2e-05 <= 1.
+Unrestricted slow-band bounded-exponent escape exponents theta (N=H^(1+gamma)):
+  E=2 (e_*=2), gamma=1/2: theta=3/4
+  E=2 (e_*=2), gamma=1: theta=1
+  E=3 (e_*=2), gamma=1/2: theta=3/4
+  E=3 (e_*=2), gamma=1: theta=1
+  E=4 (e_*=4), gamma=1/2: theta=3/8
+  E=4 (e_*=4), gamma=1: theta=1/2
+  E=5 (e_*=4), gamma=1/2: theta=3/8
+  E=5 (e_*=4), gamma=1: theta=1/2
+  E=6 (e_*=6), gamma=1/2: theta=1/4
+  E=6 (e_*=6), gamma=1: theta=1/3

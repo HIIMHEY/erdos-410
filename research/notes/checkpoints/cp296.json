@@ -1,0 +1,140 @@
+{
+  "id": "cp296",
+  "parent": "cp295",
+  "parent_sha256": "353e965c2faa6845044ca8cdc10ed3e95cce0c3b75ced1409df6ca5a33b8d42a",
+  "status": "open",
+  "summary": "Solo solver breakthrough extending cp294's relative-window constant residence strictly below lambda = 1/16 to the exact sharp threshold H* = 50/3 (lambda* = 3/50 = 0.06), constructing a matching exact real + p-adic local barrier at 50/3, and proving a pure-paper Odd-Slot Parity Collapse Theorem yielding N = O(1) for all odd integer slot totals s <= 35 and linear residence N = O(1+H) for all odd s <= 87.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth. Cp293 and cp294 §§1–2 passed independent audit in cp295. The new cp296 claims below are solo solver results with two-way exact computational verification pending independent audit.",
+    "Relative-window exclusion strictly below H* = 50/3 (Theorem 1): composite lengths e = 8 and e = 14 are proved impossible on paper for all H < 17; two-way independent exact enumeration (column-first and row-first, matching all 10,677 initial canonical orbits) plus exact rational LP and modular peel/stitch at H = 50/3 reduces all orbits to exactly 6 edges between A = (2,2,2,2) and B = (4,4,6) (radius 78 <= 199), on which every B -> A -> B step obeys 12 y'_3 + y_3/2 <= (3/4)H, forcing H >= 50/3.",
+    "Constant real-weight residence beyond 1/16 (Theorem 2): every actual orbit interval with real balanced weights w_{ti} >= lambda for any fixed lambda > 3/50 has length N <= L(lambda) with no finite minimum restriction M. For 0 < lambda <= 3/50 with finite M, N << (1+H)^{floor(3/(50*lambda))} (extending linear residence strictly below 1/32 to every lambda > 3/100, e.g. 1/33); for any finite real palette W in [lambda_0, 1], exponent 1 + floor(log_2(3/(50*lambda_0))).",
+    "Exact sharpness barrier at H* = 50/3, lambda* = 3/50 (Theorem 3): the explicit 2-cycle AB[1] <-> BA[1] on (2,2,2,2) <-> (4,4,6) with pairwise-distinct weights (19,23,34,74)/300 and (28,20,18)/300 has zero unary rows, zero equal-weight collisions, zero quadSquareRatio violations, exact positive-real sigma-orbits of arbitrary length N (verified to 60 digits, residual 7.97e-59), and local congruence solutions (mod 64 fixed point lifting to 100 solutions mod 1024, mod 7 fixed point, survival through prime powers <= 31).",
+    "Odd-Slot Parity Collapse (Theorem 4, pure paper): every integer-slot orbit of odd total s >= 3 with N >= N_0(s) has at most s + 1 disjoint connected intervals (else cp238 + cp278 §3 support propagation forces a_0, a_1 odd, making a_0 an odd square and s even), yielding L_int(s; H) <= max(N_0(s), (s+1) + (s+2) max_{m <= (s-1)/2} L_int(m; H)). Consequently L_int(s; H) = O_s(1) for every odd s <= 35 (17, 19, ..., 35) and L_int(s; H) = O_s(1+H) for every odd 37 <= s <= 87."
+  ],
+  "obstacle": "Unconditional exponential growth (liminf L_T / T > 0) for every fixed seed and full Erdős #410 (L_T / T -> infinity) remain open. Theorem 3 proves that H* = 50/3 (lambda* = 3/50) is an exact local barrier for relative-window + modular + CP230 + cp290 collision methods. Unrestricted orbits can also evade all uniform weight floors via growing-exponent diffuse prime clouds (cp291/cp293).",
+  "next": [
+    "Audit cp296 independently, then investigate whether global arithmetic (beyond local congruences/heights) or ultra-tight / multi-date constraints can break even integer slots above s = 20 or attack the unrestricted slow-band diffuse cloud.",
+    "Explore genuinely new unconditional obstructions on the unrestricted slow band (cp291/cp293's residual growing-exponent diffuse cloud on sqrt(M L_t) < p <= L_t) or macroscopic super-polynomial prime distributions beyond the weight-floor framework."
+  ],
+  "evidence": [
+    "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md",
+    "research/experiments/cp296/verify_relative_50_3.py",
+    "research/experiments/cp296/CP296_RECEIPT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp296-relative-below-50-3",
+      "source": "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md",
+      "source_sha256": "d1c135ee1030f492bbefb2b18467ddce54c10ed53f57593fe3e8cd5ef4415831",
+      "location": "Theorem 1, §2",
+      "premises": "Cp232 §§11 and 13 finite power exclusions, CP230.quadSquareRatio, paper exclusion of e in {8,14} for all H < 17, two-way exact enumeration and rational LP + modular peel/stitch at H = 50/3, and 4-line algebraic height floor on the 6 surviving edges.",
+      "conclusion": "For every fixed H_* < 50/3, there is no sequence of windows a_0,...,a_400 and scales X -> infinity with all primes >= X^{1-o(1)} and all a_t <= X^{H_*+o(1)}. Two-way exact enumeration agrees on all 10,677 orbits (ffa3ff78...) and reduces to exactly 6 edges between (2,2,2,2) and (4,4,6) in radius 78 (needing 159 <= 398 eligible edges), on which every B -> A -> B transition forces H >= 50/3.",
+      "mathematical_verdict": "Gemini solo solver paper proof with two-way exact finite verification. Independent audit pending.",
+      "formal_level": "Paper proof with two-way exact finite computation. No formal submission.",
+      "evidence": [
+        "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md",
+        "research/experiments/cp296/verify_relative_50_3.py",
+        "research/experiments/cp296/CP296_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp296-real-residence-3-50",
+      "source": "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md",
+      "source_sha256": "d1c135ee1030f492bbefb2b18467ddce54c10ed53f57593fe3e8cd5ef4415831",
+      "location": "Theorem 2, §3",
+      "premises": "Theorem 1 (E410-cp296-relative-below-50-3), audited cp294 §2 (or cp280 Theorem 1 Part 1), cp238 uniform superpolynomial growth, cp278 §§2–3 support propagation and contraction, and cp280 Theorems 1–2.",
+      "conclusion": "Every actual orbit interval with real balanced weights w_{ti} >= lambda for fixed lambda > 3/50 has length N <= L(lambda) with no finite minimum restriction M. For 0 < lambda <= 3/50 with finite M, N <<_{lambda,M} (1+H)^{floor(3/(50*lambda))} (linear for all lambda > 3/100); for any finite real palette W in [lambda_0, 1], N <<_{lambda_0,W} (1+H)^{d_{50/3}(lambda_0)}.",
+      "mathematical_verdict": "Gemini solo solver paper deduction from Theorem 1. Independent audit pending.",
+      "formal_level": "Paper proof using Theorem 1's finite verification. No formal submission.",
+      "evidence": [
+        "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md",
+        "research/experiments/cp296/CP296_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp296-sharpness-barrier-50-3",
+      "source": "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md",
+      "source_sha256": "d1c135ee1030f492bbefb2b18467ddce54c10ed53f57593fe3e8cd5ef4415831",
+      "location": "Theorem 3, §4",
+      "premises": "Explicit 2-cycle AB[1] <-> BA[1] on (2,2,2,2) <-> (4,4,6) with weights (19,23,34,74)/300 and (28,20,18)/300, backward nonlinear Euler integration, and modular fixed-point / lifting checks.",
+      "conclusion": "H* = 50/3 (lambda* = 3/50) is exact against relative height polytopes, CP230.quadSquareRatio, cp232 power exclusions, cp290 equal-weight collisions and unary chains, and local congruence pruning: AB[1] <-> BA[1] has pairwise-distinct weights, zero unary rows, exact strictly-distinct positive-real sigma-orbits of arbitrary length N at H = 50/3 (60-digit residual 7.97e-59 for N=200), and verified mod 64 (lifting to mod 1024) and mod 7 fixed points.",
+      "mathematical_verdict": "Gemini solo solver paper barrier theorem with 60-digit and exact modular verification (real + local p-adic model, not prime integers). Independent audit pending.",
+      "formal_level": "Paper proof with exact modular and high-precision Euler controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md",
+        "research/experiments/cp296/verify_relative_50_3.py",
+        "research/experiments/cp296/CP296_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp296-odd-slot-collapse",
+      "source": "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md",
+      "source_sha256": "d1c135ee1030f492bbefb2b18467ddce54c10ed53f57593fe3e8cd5ef4415831",
+      "location": "Theorem 4, §5",
+      "premises": "Protected cp238 uniform superpolynomial growth, audited cp278 §3 support propagation, parity of sigma(p^e) for odd primes, audited cp294 §2 (s <= 16 constant), and audited cp290 Theorem 3 (s <= 43 linear).",
+      "conclusion": "Every actual integer-slot orbit of odd total s >= 3 and sufficiently large length N >= N_0(s) has at most s + 1 disjoint connected intervals, giving L_int(s; H) <= max(N_0(s), (s+1) + (s+2) max_{1 <= m <= (s-1)/2} L_int(m; H)). Consequently L_int(s; H) = O_s(1) for every odd 1 <= s <= 35 and L_int(s; H) = O_s(1+H) for every odd 37 <= s <= 87.",
+      "mathematical_verdict": "Gemini solo solver pure paper theorem. Independent audit pending.",
+      "formal_level": "Paper only (uses protected cp238 and audited finite bases cp290/cp294). No formal submission.",
+      "evidence": [
+        "research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md",
+        "research/experiments/cp296/CP296_RECEIPT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp296-relative-below-50-3",
+      "relation": "uses",
+      "to": "E410-cp295-audit-cp294-relative16"
+    },
+    {
+      "from": "E410-cp296-real-residence-3-50",
+      "relation": "uses",
+      "to": "E410-cp296-relative-below-50-3"
+    },
+    {
+      "from": "E410-cp296-real-residence-3-50",
+      "relation": "uses",
+      "to": "E410-cp295-audit-cp294-constant16"
+    },
+    {
+      "from": "E410-cp296-real-residence-3-50",
+      "relation": "uses",
+      "to": "E410-cp280-separation-repair"
+    },
+    {
+      "from": "E410-cp296-real-residence-3-50",
+      "relation": "uses",
+      "to": "E410-cp280-finite-palette"
+    },
+    {
+      "from": "E410-cp296-sharpness-barrier-50-3",
+      "relation": "limits",
+      "to": "E410-cp296-relative-below-50-3"
+    },
+    {
+      "from": "E410-cp296-sharpness-barrier-50-3",
+      "relation": "limits",
+      "to": "E410-cp296-real-residence-3-50"
+    },
+    {
+      "from": "E410-cp296-odd-slot-collapse",
+      "relation": "uses",
+      "to": "E410-cp279-audit-278-connections"
+    },
+    {
+      "from": "E410-cp296-odd-slot-collapse",
+      "relation": "uses",
+      "to": "E410-cp295-audit-cp294-constant16"
+    },
+    {
+      "from": "E410-cp296-odd-slot-collapse",
+      "relation": "uses",
+      "to": "E410-cp292-audit-integer43"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp296": "ef6b6f2e9e6f92367e45810ab6f3a2f2bcf74f9362270a5c5d7a34b18db7f75d",
+    "research/notes/cp296": "ac7cc989e8fc3f1de925585943bf0370f0d76d1eefc2e66742f70e03f5f64c64"
+  }
+}

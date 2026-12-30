@@ -1,0 +1,104 @@
+{
+  "id": "cp280",
+  "parent": "cp279",
+  "parent_sha256": "cc73906f2783910e0786727598f1999c2f4d5668066143288133b3e73132f101",
+  "status": "open",
+  "summary": "Separate solver repair of cp278 Theorem 2 (§5), logarithmic separation exponent for arbitrary finite real weight palettes, and an exact real-valued nested cascade proving cp278's exponent d(s) = 1 + floor(log_2(s/16)) is tight at every dyadic slot count s = 16*2^k against abstract averaging, exact Euler gains, and scaled-Y spacing bounds.",
+  "established": [
+    "Cp238 remains separately Comparator accepted for uniform superpolynomial growth. Cp279 audited cp276–cp278.",
+    "Cp280 Theorem 1 repairs both local §5 defects of cp278 Theorem 2 under separate credit: constant bound L(lambda) for lambda > 1/16 via H' = log a_{W_0} on [0,599], and uniform real-weight bound N <<_{lambda,M} (1+H)^{floor(1/(16*lambda))} via halting only when parallel group count g >= floor(1/(16*lambda)) + 1.",
+    "Cp280 Theorem 2 establishes the logarithmic separation exponent N <<_{lambda_0,W} (1+H)^{d(lambda_0)} (d(lambda_0) = 0 for lambda_0 > 1/16, 1 + floor(log_2(1/(16*lambda_0))) for lambda_0 <= 1/16) for arbitrary finite real (including irrational) weight palettes W in [lambda_0, 1], strictly generalizing cp278 (3) via finiteness of sub-half component masses.",
+    "Cp280 Theorem 3 constructs an exact real-valued nested 2^k-group cascade with conserved integer slot total s = 16*2^k, exact Euler equations U_8(p_{t,sigma}) = prod p_{t+1,tau}^{m}, at most m = O_k(H) disjoint global connections, length N = Theta_k(H^{k+1}) = Theta_k(H^{d(s)}), and exponentially large scaled Y-spread ||Y_t^(G)||_* >>_k exp(eps*w*H) >> N^C everywhere—verified to < 1e-50 residual in 60-digit arithmetic for k = 0,1,2."
+  ],
+  "obstacle": "The cp280 cascade barrier shows abstract averaging + exact Euler gains + prime spacing cannot beat H^{d(s)} (not even H^2 at s=32). Unconditional linear residence and exponential growth require arithmetic obstructions blocking either long 16-slot runs / repeated spread resets (Route 2), persistent clean {2,4} deficits across changing scales (Route 1), or diffuse/Type-II mass condensation (Route 3). Full Erdős #410 remains open.",
+  "next": [
+    "Cp281 (Route 1): prove the span-free Dual Surplus Reciprocal Theorem (W = sum h), construct and verify the new minimal stationary clean {2,4} control at beta = 23/14 < 5/3 (with both-endpoint near-double capacity), and investigate continuous dual potentials and arithmetic obstructions against persistent deficits.",
+    "Cp282 (Route 3): prove unconditional unrestricted-exponent exclusion of p <= L feeding sublinear targets q <= L^{1-eps}, sharpen the diffuse diverging-exponent mass floor for polynomial targets q <= L^A to L log log L / log L, and analyze multi-step condensation / Type-II atom transfers."
+  ],
+  "evidence": [
+    "research/notes/cp280/SEPARATION_REPAIR.md",
+    "research/experiments/cp280/verify_cascade.py",
+    "research/experiments/cp280/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp280-separation-repair",
+      "source": "research/notes/cp280/SEPARATION_REPAIR.md",
+      "source_sha256": "7a7d062ce96f3d82af1a43cd4943cfb68d393ea63452382b1922e9541191af9a",
+      "location": "§§1–2 (Theorem 1)",
+      "premises": "Cp278 CONNECTIONS.md §§1–4 (audited in cp279), cp238 uniform superpolynomial growth, and cp232 §13.",
+      "conclusion": "Repairs both local §5 defects of cp278 Theorem 2: proves the constant length bound N <= L(lambda) for lambda > 1/16 using H' = log a_{W_0} and X = exp(H'/16) on [0,599], and proves the uniform real-weight bound N <<_{lambda,M} (1+H)^{floor(1/(16*lambda))} by halting recursion only at parallel group count g >= floor(1/(16*lambda)) + 1 on a minimum-mass group.",
+      "mathematical_verdict": "Solo solver paper repair; independent audit pending.",
+      "formal_level": "Paper proof.",
+      "evidence": [
+        "research/notes/cp280/SEPARATION_REPAIR.md"
+      ]
+    },
+    {
+      "id": "E410-cp280-finite-palette",
+      "source": "research/notes/cp280/SEPARATION_REPAIR.md",
+      "source_sha256": "7a7d062ce96f3d82af1a43cd4943cfb68d393ea63452382b1922e9541191af9a",
+      "location": "§§1, 3 (Theorem 2)",
+      "premises": "Cp278 Theorem 1 and cp280 Theorem 1.",
+      "conclusion": "For any lambda_0 > 0 and any finite subset W of [lambda_0, 1] (including irrational real weights with no common denominator), any orbit with all weights in W satisfies N <<_{lambda_0,W} (1+H)^{d(lambda_0)}, where d(lambda_0) = 0 for lambda_0 > 1/16 and 1 + floor(log_2(1/(16*lambda_0))) for lambda_0 <= 1/16, strictly generalizing cp278 (3).",
+      "mathematical_verdict": "Solo solver paper result; independent audit pending.",
+      "formal_level": "Paper proof with exact rational boundary verification through s <= 200.",
+      "evidence": [
+        "research/notes/cp280/SEPARATION_REPAIR.md",
+        "research/experiments/cp280/verify_cascade.py",
+        "research/experiments/cp280/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp280-cascade-barrier",
+      "source": "research/notes/cp280/SEPARATION_REPAIR.md",
+      "source_sha256": "7a7d062ce96f3d82af1a43cd4943cfb68d393ea63452382b1922e9541191af9a",
+      "location": "§§1, 4–5 (Theorem 3)",
+      "premises": "Explicit doubly-stochastic odd-entry integer multiplicity matrices M^(0)..M^(k) on 2^{k+1} vertices (slot total s = 16*2^k) and recursive backward schedule S(k,m).",
+      "conclusion": "Constructs an exact positive real solution to U_8(p_{t,sigma}) = prod p_{t+1,tau}^{m} of length N = T(k,m) = Theta_{k,eps}(H^{k+1}) = Theta_{k,eps}(H^{d(s)}) with at most m = O_k(H) disjoint global connections, slot mass >= 16 on every component, and exponentially large scaled Y-spread ||Y_t^(G)||_* >>_k exp(eps*w*H) >> N^C everywhere. Proves cp278's exponent d(s) is tight at s = 16*2^k for abstract averaging + exact Euler gains + spacing lower bounds.",
+      "mathematical_verdict": "Solo solver paper theorem and 60-digit exact-residual verification (real-valued barrier model, not prime realizations); independent audit pending.",
+      "formal_level": "Paper proof with exact Fraction subspace verification and 60-digit mpmath backward integration (residual < 1e-50).",
+      "evidence": [
+        "research/notes/cp280/SEPARATION_REPAIR.md",
+        "research/experiments/cp280/verify_cascade.py",
+        "research/experiments/cp280/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp280-separation-repair",
+      "relation": "supersedes",
+      "to": "E410-cp278-separation"
+    },
+    {
+      "from": "E410-cp280-separation-repair",
+      "relation": "uses",
+      "to": "E410-cp278-connections"
+    },
+    {
+      "from": "E410-cp280-separation-repair",
+      "relation": "uses",
+      "to": "E410-cp279-audit-278-separation"
+    },
+    {
+      "from": "E410-cp280-finite-palette",
+      "relation": "uses",
+      "to": "E410-cp280-separation-repair"
+    },
+    {
+      "from": "E410-cp280-finite-palette",
+      "relation": "uses",
+      "to": "E410-cp278-connections"
+    },
+    {
+      "from": "E410-cp280-cascade-barrier",
+      "relation": "uses",
+      "to": "E410-cp280-finite-palette"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp280": "35fe25ae848a43bdd28fe7b6d6637e4f04088fb6370c32f8356c8c895ac8d8d4",
+    "research/notes/cp280": "6f0e641e1b14a20d3284191e12a0e245743bb42e6b58604bc63e444c6b8a6cb1"
+  }
+}

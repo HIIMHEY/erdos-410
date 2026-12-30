@@ -1,0 +1,85 @@
+{
+  "id": "cp278",
+  "parent": "cp277",
+  "parent_sha256": "1c36bf7525abbce7e4f01c02a1e28169ba4739823886db0899830eea3ee91096",
+  "status": "open",
+  "summary": "The count of disjoint connected intervals is linear in log height with positive conserved real weights bounded below and finitely many possible date minima. The estimate allows arbitrary gaps, switching and continuously varying heavier weights. Solo paper results pending independent review.",
+  "established": [
+    "Cp238 remains separately Comparator accepted for uniform superpolynomial growth. Cp275 audits the cp273 and cp274 submissions.",
+    "Cp276 gives the reciprocal deficit bound for clean {2,4} segments, removing the eight-to-nine charge below span 29/18. Cp277 limits collective incoming mass to large prime powers.",
+    "Cp278 uses a running count of minimum-weight dates to charge disjoint connected intervals, including simultaneous connections in parallel groups. A positive density gives linear residence under the weight assumptions.",
+    "For a normalized weight floor above 1/16 the length is bounded by a constant. Above 1/32 with finitely many possible minima it is linear in final log height. The general fixed integer total bound has logarithmic degree in the total."
+  ],
+  "obstacle": "Continuously moving minima, repeated separation into long independent subintervals, and the absence of a weight floor on unrestricted orbits. Neither growth target is resolved.",
+  "next": [
+    "Investigate how variable minima can be approached using the arithmetic of the actual transfer matrices or a joint estimate on leading scales. Test the cp257 switching control.",
+    "For general exponents retain the cp277 collective estimates. The unindexed Gemini cp275 scripts remain separate intake."
+  ],
+  "evidence": [
+    "research/notes/cp278_draft/CONNECTIONS.md",
+    "research/notes/cp238_work/FINAL_VERIFICATION_AUDIT.md",
+    "research/notes/cp277_draft/CONDENSATION.md",
+    "research/notes/cp276_draft/RECIPROCAL.md",
+    "research/notes/cp276_draft/TIED.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp278-connections",
+      "source": "research/notes/cp278_draft/CONNECTIONS.md",
+      "source_sha256": "c74102d463c392df25cc9cfd3462e804da2fb28d8194f40ce5658de48e5a0581",
+      "location": "§§1–4",
+      "premises": "Full inclusive sigma interval, conserved positive weights of normalized total one bounded below by lambda, date minima in a fixed finite set. Any partition into parallel closed groups.",
+      "conclusion": "The number of disjoint intervals connected inside every group is O(1+final log height) with constants depending on the floor and the minimum set. No bound on lengths, gaps or the palette of other real weights.",
+      "mathematical_verdict": "Solo paper proof. Independent review pending.",
+      "formal_level": "Paper proof.",
+      "evidence": [
+        "research/notes/cp278_draft/CONNECTIONS.md",
+        "research/notes/cp238_work/FINAL_VERIFICATION_AUDIT.md"
+      ]
+    },
+    {
+      "id": "E410-cp278-separation",
+      "source": "research/notes/cp278_draft/CONNECTIONS.md",
+      "source_sha256": "c74102d463c392df25cc9cfd3462e804da2fb28d8194f40ce5658de48e5a0581",
+      "location": "§§1,5–6",
+      "premises": "Same real weight hypotheses, using the independently paper-checked cp232 local obstruction. For the constant bound only a weight floor above 1/16 is needed.",
+      "conclusion": "Length is O((1+H)^floor(1/(16 lambda))) with H final log height. For positive integer weights of bounded total s, the exponent can be zero below 16, and 1+floor(log2(s/16)) otherwise.",
+      "mathematical_verdict": "Solo paper proof. Independent review pending.",
+      "formal_level": "Paper proof.",
+      "evidence": [
+        "research/notes/cp278_draft/CONNECTIONS.md",
+        "research/notes/cp238_work/FINAL_VERIFICATION_AUDIT.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp278-connections",
+      "relation": "uses",
+      "to": "S20-cp235-spacing"
+    },
+    {
+      "from": "E410-cp278-connections",
+      "relation": "uses",
+      "to": "S20-cp235-shared"
+    },
+    {
+      "from": "E410-cp278-connections",
+      "relation": "uses",
+      "to": "E410-cp239-residence"
+    },
+    {
+      "from": "E410-cp278-separation",
+      "relation": "uses",
+      "to": "E410-cp278-connections"
+    },
+    {
+      "from": "E410-cp278-separation",
+      "relation": "uses",
+      "to": "S18-cp232-deg16"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/notes/cp278_draft": "fb39914018aa727e8b594e3d814979361116720acf93554b9808330796203bb8"
+  }
+}

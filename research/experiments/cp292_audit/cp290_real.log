@@ -1,0 +1,6 @@
+Real-16 shapes=58, init=11334, shape_stages=[11334, 8226] (12.9s)
+After (3,5,7,3,5,7): 2569 edges (40.0s)
+After stitch1: [[2569, 26883], [911, 7935], [623, 2989], [546, 2252], [475, 1853], [473, 1842]] (91.3s)
+REAL-WEIGHT LAMBDA=1/16 FINAL=0, active_pruning_rounds=72, safe_window_K0=154 (119.4s)
+source_sha256=192147970cc70c0069ca61bbf2316aa8c9a450bc268c089e0075b8b1c7783c6c receipt_sha256=5d51421ecaede97c863f50dbb0b09d307ef642aa7aeda1e3ca410cfebabe271e
+replay_sha256=70495e367f2d8d80d2ded29b2694ab6592dbe04ce977a83962341bf805a66bae normalized_receipts_equal=True

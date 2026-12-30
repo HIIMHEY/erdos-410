@@ -1,0 +1,140 @@
+{
+  "id": "cp318",
+  "parent": "cp317",
+  "parent_sha256": "c8e0916d01a8b767c6d103dc2c5abdb2310e801b18c4a7a755562a13e29bc24b",
+  "status": "open",
+  "summary": "Narrow-strip Bombieri-Vinogradov bad-prime decomposition + injectivity-free Fejer L^4 + sharp C_2=1 dyadic shifted-prime L^2 moment: kills small orders up to A^2/(log A)^5 on (Q_0, R_0] at U >= A/(log A)^2 (and up to min(A^(2-eps), A/sqrt(G)) at zero rate), improves cp306's sqrt(L log L/loglog L) to sqrt(L log L/logloglog L) below U=log L, and crosses sqrt(L log L) at U >= (log L)(loglog L)^(13/3+delta) (down from (log L)^(5/4+delta) in cp314), beating cp314 across [A(log A)^(13/3+delta), A^2].",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth; cp309 audited cp301-cp308; cp310-cp317 are Phase 2 solo solver checkpoints. Cp318 is a solo Phase 2 solver checkpoint pending independent audit.",
+    "Narrow-strip Bombieri-Vinogradov bad-prime decomposition (Theorem 1): combining cp305 (6) + narrow-strip Brun-Titchmarsh (saving (log A)/A) + cp305 §2 (3) (sum_{ell <= H_0} C_ell(Z_*)/ell << (log A)^2/A) + second-moment Cauchy-Schwarz bounds on bad primes B(lambda) (|B_X| << (G log A/lambda^2) X, m_B << G log A/lambda^2, bounding all B(lambda)-smooth h <= H_0) kills single-copy transfer on (Q_0, R_0] up to H_0=min(A^(2-eps), A/sqrt(G)) at zero rate G->0 (beating cp313 Theorem 2 by a factor of A on the narrow strip) and up to H_0=A^2/(log A)^5 once U >= A/(log A)^2.",
+    "Injectivity-free Fejer L^4 and sharp dyadic L^s shifted-prime moment (Lemmas 2-3): keeping exact frequency multiplicity m_1 <= 1 + Q_2/(Q_1 h) (with m_2=1 always) gives a second term Q_1^(3/4) Q_2^(5/4) h^(-1/2) whose dyadic box sum still converges geometrically (< 4 R^2), removing the Q_2 < Q_1 h injectivity requirement; and factoring h_1=g u, h_2=g v yields sum_{q in (Q_2/2, Q_2]} d_H(q-1)^2 << (Q_2/A) log(2H) (C_2=1, preserving 1/A).",
+    "Crossing sqrt(L log L) near U=log L (Theorem 2 & Corollary 3): for U >= (log L)/(loglog L)^2, zero-exception all-order all-valuation transfer vanishes up to o(sqrt(L log L / logloglog L)) (improving cp306 below U=log L); and for every fixed s >= 2, transfer vanishes up to sqrt(L log L) (U/A)^(3(1-1/s)/8) (log A)^(-(5/8 + 3 C_s/(8s) + eps)), crossing sqrt(L log L) at s=2 once U >= (log L)(loglog L)^(13/3+delta) and strictly beating cp314 across [(log L)(loglog L)^(13/3+delta), (log L)^2] (reaching sqrt(L) A^(1/8-eps) U^(3/8-eps) on [A^(1+delta), A^2])."
+  ],
+  "obstacle": "Four core obstacles remain: (1) crossing sqrt(L log L) at zero rate (G >> 1/log L); (2) unconditional arithmetic elimination of super-Wieferich locked cycles in H_Q^* (cp316-cp317) without abc; (3) prime-arithmetic obstructions to local row deficits D_t^-(2P) forced by cp312 in the superlinear bounded-exponent regime and unrestricted superlinear mass above (2H)^(3/5+3*gamma/5); and (4) unconditional exponential growth and full Erdős #410.",
+  "next": [
+    "Attack the superlinear bounded-exponent / two-step arithmetic regime (cp312 + cp308): investigate whether prime-sharing and quadratic/cyclotomic constraints on deficient rows D_t^-(2P) > 0 (starting with pure quadratic e=2, U_3(p)=p^2+p+1) yield a two-step arithmetic obstruction to superlinear bounded-exponent slow bands.",
+    "Check whether cp317's superlinear escape bar_mu((2H)^(beta_se(gamma)-eps)) <= 1/2 interacts with cp312's localized deficit potentials f_2(x)=(log(2P)-x)_+^2 or reciprocal sum growth on bounded-exponent orbits."
+  ],
+  "evidence": [
+    "research/notes/cp318/NARROW_STRIP_BAD_PRIMES.md",
+    "research/experiments/cp318/verify_narrow_strip.py",
+    "research/experiments/cp318/OUTPUT.txt",
+    "research/experiments/cp318/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp318-bad-prime-narrow-strip",
+      "source": "research/notes/cp318/NARROW_STRIP_BAD_PRIMES.md",
+      "source_sha256": "fbc5cd0867c91494317eeb463720a5506185dc248a0b670d022cf1a9fc567f01",
+      "location": "§§0, 1 (Theorem 1)",
+      "premises": "Fixed C >= 1, K_0 >= 10, theta in (0, 2]; G <= 1, Q_0=sqrt(L) A^(-K_0), R_0=sqrt(L) A^theta, 2 <= H_0 <= A^2, lambda >= sqrt(C_* G log A); cp305 (3) & (6).",
+      "conclusion": "Single-copy transfer on (Q_0, R_0] at 1 < h <= H_0 satisfies F_1/L << H_0 (e^lambda (log A)^3/A^2 + G (log A)^2/(lambda^2 A)), killing all 1 < h <= min(A^(2-eps), A/sqrt(G)) at zero rate G->0 and all 1 < h <= A^2/(log A)^5 once U >= A/(log A)^2.",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact rational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp318/NARROW_STRIP_BAD_PRIMES.md",
+        "research/experiments/cp318/verify_narrow_strip.py",
+        "research/experiments/cp318/OUTPUT.txt",
+        "research/experiments/cp318/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp318-fejer-and-dyadic-l2",
+      "source": "research/notes/cp318/NARROW_STRIP_BAD_PRIMES.md",
+      "source_sha256": "fbc5cd0867c91494317eeb463720a5506185dc248a0b670d022cf1a9fc567f01",
+      "location": "§2 (Lemmas 2-3)",
+      "premises": "cp314 Lemmas 1-2, cp311 Lemma 3, Brun-Titchmarsh on (Q_2/2, Q_2] with Q_2 >= L^(1/3) and H <= A^(K_0).",
+      "conclusion": "Injectivity-free Fejer L^4 discrepancy holds with factor 1 + (Q_2/(Q_1 h))^(1/4) (whose dyadic box sum converges geometrically < 4 R^2), and dyadic shifted-prime divisor L^s moments satisfy sum_{h in [H,2H)} N_2(h) << Q_2 G^(1-1/s) A^(-1/s) (log A)^(C_s/s) with sharp C_2=1.",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp318/NARROW_STRIP_BAD_PRIMES.md",
+        "research/experiments/cp318/verify_narrow_strip.py",
+        "research/experiments/cp318/OUTPUT.txt",
+        "research/experiments/cp318/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp318-crossing-root-logL",
+      "source": "research/notes/cp318/NARROW_STRIP_BAD_PRIMES.md",
+      "source_sha256": "fbc5cd0867c91494317eeb463720a5506185dc248a0b670d022cf1a9fc567f01",
+      "location": "§§0, 3 (Theorem 2, Corollary 3)",
+      "premises": "Theorem 1, Lemmas 2-3, cp303 (1), cp305 (1), cp306 §4-§5, cp311 Theorem 1 & Proposition 1; L -> infinity, G -> 0, U = G^(-1).",
+      "conclusion": "Zero-exception all-order all-valuation transfer F(CL, R) = o(L) holds up to o(sqrt(L log L / logloglog L)) for U >= A/(log A)^2 and up to sqrt(L log L) (U/A)^(3(1-1/s)/8) (log A)^(-(5/8 + 3 C_s/(8s) + eps)) on [A/(log A)^2, A^2], crossing sqrt(L log L) at U >= A(log A)^(13/3+delta) and strictly beating cp314 across [A(log A)^(13/3+delta), A^2], with matching slow-band and zero-slope prefix bounds.",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact rational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp318/NARROW_STRIP_BAD_PRIMES.md",
+        "research/experiments/cp318/verify_narrow_strip.py",
+        "research/experiments/cp318/OUTPUT.txt",
+        "research/experiments/cp318/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp318-bad-prime-narrow-strip",
+      "relation": "uses",
+      "to": "E410-cp305-omitted-primes"
+    },
+    {
+      "from": "E410-cp318-bad-prime-narrow-strip",
+      "relation": "uses",
+      "to": "E410-cp305-all-length-transfer"
+    },
+    {
+      "from": "E410-cp318-bad-prime-narrow-strip",
+      "relation": "uses",
+      "to": "E410-cp313-small-order-G0"
+    },
+    {
+      "from": "E410-cp318-fejer-and-dyadic-l2",
+      "relation": "uses",
+      "to": "E410-cp314-subpoly-transfer"
+    },
+    {
+      "from": "E410-cp318-fejer-and-dyadic-l2",
+      "relation": "uses",
+      "to": "E410-cp311-pair-discrepancy"
+    },
+    {
+      "from": "E410-cp318-crossing-root-logL",
+      "relation": "uses",
+      "to": "E410-cp318-bad-prime-narrow-strip"
+    },
+    {
+      "from": "E410-cp318-crossing-root-logL",
+      "relation": "uses",
+      "to": "E410-cp318-fejer-and-dyadic-l2"
+    },
+    {
+      "from": "E410-cp318-crossing-root-logL",
+      "relation": "uses",
+      "to": "E410-cp309-audit-cp303"
+    },
+    {
+      "from": "E410-cp318-crossing-root-logL",
+      "relation": "uses",
+      "to": "E410-cp306-root-endpoint"
+    },
+    {
+      "from": "E410-cp318-crossing-root-logL",
+      "relation": "uses",
+      "to": "E410-cp311-upper-annulus-transfer"
+    },
+    {
+      "from": "E410-cp318-crossing-root-logL",
+      "relation": "uses",
+      "to": "E410-cp311-order-and-highval"
+    },
+    {
+      "from": "E410-cp318-crossing-root-logL",
+      "relation": "uses",
+      "to": "E410-cp314-subpoly-transfer"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp318": "3d255c97cb8d48e63397a98db4b3c4d9fe5413b98123c2cbdbf6d8e134726392",
+    "research/notes/cp318": "c695ecfde3519ec4ffadf7a720dd55183a4eaee9370ca31512a8bbd85afb7b60"
+  }
+}

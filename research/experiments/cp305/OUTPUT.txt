@@ -1,0 +1,7 @@
+.\computation\.venv\Scripts\python.exe -I -B -u research/experiments/cp305/target.py
+incidences 5932 order one 1787 ramified 2006 above X 33
+masked prime subsets and lcm energy 4096
+block cap 256 shifted primes 48
+block cap 4096 shifted primes 546
+block cap 65536 shifted primes 6488
+exit 0

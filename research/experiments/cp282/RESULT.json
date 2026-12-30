@@ -1,0 +1,58 @@
+{
+  "identities": {
+    "stewart_margin_gt_1_220": "3/650",
+    "cp208_margin_exact": "1/6000",
+    "polynomial_atom_cap_identity_verified": true,
+    "binomial_K_bound_verified": true
+  },
+  "prime_packets": {
+    "smooth_targets": {
+      "2311": 5,
+      "4621": 5,
+      "120121": 6
+    },
+    "lte_tests_passed": 6,
+    "order1_tests_passed": 4,
+    "max_stewart_ratio_observed": 0.00012532,
+    "max_stewart_witness": {
+      "p": 41,
+      "q": 2311,
+      "h_p": 22,
+      "nu_p": 1
+    },
+    "wieferich_checks": [
+      {
+        "p": 2,
+        "q": 1093,
+        "h_p": 364,
+        "nu_p": 2,
+        "stewart_rhs": 706.9825,
+        "ratio": 0.002829
+      },
+      {
+        "p": 2,
+        "q": 3511,
+        "h_p": 1755,
+        "nu_p": 2,
+        "stewart_rhs": 2258.3134,
+        "ratio": 0.000886
+      },
+      {
+        "p": 3,
+        "q": 11,
+        "h_p": 5,
+        "nu_p": 2,
+        "stewart_rhs": 11.4641,
+        "ratio": 0.174458
+      },
+      {
+        "p": 5,
+        "q": 20771,
+        "h_p": 10385,
+        "nu_p": 2,
+        "stewart_rhs": 30759.5947,
+        "ratio": 6.5e-05
+      }
+    ]
+  }
+}

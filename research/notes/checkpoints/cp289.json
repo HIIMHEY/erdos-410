@@ -1,0 +1,235 @@
+{
+  "id": "cp289",
+  "parent": "cp288",
+  "parent_sha256": "0ac2815ae6c3060d0c044864284ff7869317e00744c9178186fd967476f538f4",
+  "status": "open",
+  "summary": "Independent pre-repair audit of all eight Codex solver claims in cp285–cp288 and cross-check of cp284. All eight claims pass on paper and exact computation, including an independent column-based, exact S_A x S_B canonical-orbit, forward discrete-log reimplementation of cp288 confirming final = 0 through S = 16 and exact two-way orbit-set equality with weight_graph.py and experimental_core.json.",
+  "established": [
+    "Cp238 remains separately Comparator accepted for uniform superpolynomial growth. Cp284's 13 verdicts on cp280–cp283, all three qualifications, the duplicate-row witnesses on unlifted cp281 graphs, and the cp279 cross-check are independently confirmed.",
+    "All three cp285 repairs pass on paper: the unit-coefficient positive-moment telescope (uniform in alpha >= 1 regardless of endpoint sign), the improved prime-cutoff integral bound Phi(x) + 1/2 recovering the old cp283 coefficient eventually with zero loss, and the maximal-run count, single-bit pair seminorm, and mod-3 exclusion of two consecutive all-eight steps.",
+    "Both cp286 claims pass on paper and replay: the joint quadratic-supplier dichotomy, substochastic maximum principle, O(1 + log p_max) exclusion of all finite covers of both cp281 graphs (blocks starting on a high layer), and the unnormalized ordered-dispersion O(1 + L_N) bound for arbitrary rewirings and populations of both tables.",
+    "Cp287's critical-span residence bound N <= C(1 + log a_N) with an absolute constant through X = 16^(24/59) P^(96/59) passes on paper, including boundary tagging, budget through 407/250, mod-30 double-endpoint gap u > 16r (k >= 17), exact critical identity X^(59/12) = 256 P^8, 4x amplification on eights, and single-charge run accounting.",
+    "Both cp288 claims pass on paper and independent exact computation: a column-based, exact S_A x S_B canonical-orbit, forward discrete-log reimplementation independently confirms final = 0 for S = 4..16 (and 232 unique orbits at S = 18), verifies exact two-way orbit equality across default/strict/bare modes and experimental_core.json (reconciling weight_graph.py's conservative pairwise-lex duplicates: 2471 -> 2245 initial orbits at S = 16; 88 -> 63 final orbits on bare/strict), and confirms the weak-contraction prefix deduction giving N = O(log(2+H)) for s = 16, 17 and N = O(1+H) for 18 <= s <= 35."
+  ],
+  "obstacle": "No consequential defect was found in cp285–cp288. Fixed-seed unconditional exponential growth and full Erdős #410 remain open: clean {2,4} residence still relies on the span ceiling 16^(24/59) P^(96/59), integer-slot residence stops at s = 35 with 232 close-log survivors at s = 18, and arbitrary real weights and unrestricted slow-band orbits remain open.",
+  "next": [
+    "Proceed immediately to Phase 2 solver work (cp290+): (1) investigate a conceptual close-scaled-log local obstruction on the 232 survivors at S = 18 and bare-16 core (aiming beyond fixed S = 16 toward all integer totals or variable weights), (2) analyze zero-budget double-endpoint forests past beta = 96/59 and span-free clean {2,4} obstructions against cp270/CONTROL and cp246/M5, and (3) search for global multi-step constraints on the unrestricted slow band."
+  ],
+  "evidence": [
+    "research/notes/cp289/AUDIT_CP285_288.md",
+    "research/experiments/cp289_audit/audit_cp285_288.py",
+    "research/experiments/cp289_audit/AUDIT_CHECKS.json",
+    "research/experiments/cp289_audit/independent_cp288.py",
+    "research/experiments/cp289_audit/INDEPENDENT_CP288.json",
+    "research/experiments/cp289_audit/CP286_REPLAY.json",
+    "research/experiments/cp289_audit/CP288_DEFAULT_REPLAY.txt",
+    "research/experiments/cp289_audit/CP288_STRICT_REPLAY.txt",
+    "research/experiments/cp289_audit/CP288_BARE_REPLAY.txt",
+    "research/experiments/cp289_audit/CP288_18_REPLAY.txt"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp289-audit-285-positive-moment",
+      "source": "research/notes/cp289/AUDIT_CP285_288.md",
+      "source_sha256": "0d0092f8a1396946159612fb95d4067eb9e484c12f63278cc1f2498de7cbd728",
+      "location": "§2.1",
+      "premises": "Clean nonempty two-step chain, alpha >= 1, cp281 (1b) as audited at cp284, and row AM–GM with h >= 7.",
+      "conclusion": "Paper pass. The log(9/8) AM–GM separation and split on U, alpha*eta give a uniform absolute c > 0 for all alpha >= 1 with coefficient one on the signed endpoint ratio, gain, and surplus inside the bracket of cp281 (3b).",
+      "mathematical_verdict": "Independent paper pass with exact AM–GM boundary checks.",
+      "formal_level": "Independent paper audit and exact arithmetic check; no formal submission.",
+      "evidence": [
+        "research/notes/cp289/AUDIT_CP285_288.md",
+        "research/experiments/cp289_audit/AUDIT_CHECKS.json"
+      ]
+    },
+    {
+      "id": "E410-cp289-audit-285-cutoff-integral",
+      "source": "research/notes/cp289/AUDIT_CP285_288.md",
+      "source_sha256": "0d0092f8a1396946159612fb95d4067eb9e484c12f63278cc1f2498de7cbd728",
+      "location": "§2.2",
+      "premises": "Inclusive divisor sum iterates from n > 1 and any nondecreasing positive Phi.",
+      "conclusion": "Paper pass. Prime-count comparison yields integrand 1/log(1 + 1/Phi(x)) <= Phi(x) + 1/2 and liminf L_T / T^(1/(B+1)) >= ((B+1)delta)^(1/(B+1)), strictly improving cp283's coefficient so the older printed lower bound holds eventually with zero additive loss.",
+      "mathematical_verdict": "Independent paper pass with high-precision elementary inequality check.",
+      "formal_level": "Independent paper audit and exact arithmetic check; no formal submission.",
+      "evidence": [
+        "research/notes/cp289/AUDIT_CP285_288.md",
+        "research/experiments/cp289_audit/AUDIT_CHECKS.json"
+      ]
+    },
+    {
+      "id": "E410-cp289-audit-285-cascade",
+      "source": "research/notes/cp289/AUDIT_CP285_288.md",
+      "source_sha256": "0d0092f8a1396946159612fb95d4067eb9e484c12f63278cc1f2498de7cbd728",
+      "location": "§2.3",
+      "premises": "cp280 recursive schedule S(k, m), positive-diagonal linear maps, and elementary order arithmetic modulo 3.",
+      "conclusion": "Paper pass. Exact level-j counts binomial(m, k - j + 1), maximal-run cap m, single-bit pair seminorm on every nontrivial component, and mod-3 impossibility of two consecutive all-eight steps avoiding 3 all hold.",
+      "mathematical_verdict": "Independent paper pass with exact schedule verification.",
+      "formal_level": "Independent paper audit and exact finite check; no formal submission.",
+      "evidence": [
+        "research/notes/cp289/AUDIT_CP285_288.md",
+        "research/experiments/cp289_audit/AUDIT_CHECKS.json"
+      ]
+    },
+    {
+      "id": "E410-cp289-audit-286-competing",
+      "source": "research/notes/cp289/AUDIT_CP285_288.md",
+      "source_sha256": "0d0092f8a1396946159612fb95d4067eb9e484c12f63278cc1f2498de7cbd728",
+      "location": "§3.1",
+      "premises": "Distinct odd clean quadratic suppliers to r > 5, substochastic superharmonic weights, and raw cp281 graphs and their covers.",
+      "conclusion": "Paper pass. Joint bound q_2 - q_1 >= 6r or q_1 + q_2 + 1 >= 5r, substochastic maximum principle, and O(1 + log p_max) cover exclusion hold (taking disjoint 4-step blocks starting at high dates; all collision indices verified directly from CP281_WITNESSES.json).",
+      "mathematical_verdict": "Independent paper pass with exhaustive small-prime and raw-graph verification.",
+      "formal_level": "Independent paper audit and exact finite check; no formal submission.",
+      "evidence": [
+        "research/notes/cp289/AUDIT_CP285_288.md",
+        "research/experiments/cp289_audit/AUDIT_CHECKS.json"
+      ]
+    },
+    {
+      "id": "E410-cp289-audit-286-rewiring",
+      "source": "research/notes/cp289/AUDIT_CP285_288.md",
+      "source_sha256": "0d0092f8a1396946159612fb95d4067eb9e484c12f63278cc1f2498de7cbd728",
+      "location": "§3.2",
+      "premises": "Full columns, positive bounded exact weights, cp286 §1, and either outgoing role table (or generalized count/reachability assumptions).",
+      "conclusion": "Paper pass. Unnormalized ordered dispersion yields J <<_{a,b} S L_N; three qualifying contacts per seven on both tables and exact shifted telescoping force N << 1 + L_N for arbitrary rewirings, populations, and span.",
+      "mathematical_verdict": "Independent paper pass with independent table reconstruction and script replay.",
+      "formal_level": "Independent paper audit and exact finite check; no formal submission.",
+      "evidence": [
+        "research/notes/cp289/AUDIT_CP285_288.md",
+        "research/experiments/cp289_audit/AUDIT_CHECKS.json",
+        "research/experiments/cp289_audit/CP286_REPLAY.json"
+      ]
+    },
+    {
+      "id": "E410-cp289-audit-287-critical-span",
+      "source": "research/notes/cp289/AUDIT_CP285_288.md",
+      "source_sha256": "0d0092f8a1396946159612fb95d4067eb9e484c12f63278cc1f2498de7cbd728",
+      "location": "§4",
+      "premises": "Actual inclusive divisor sum interval, exponents in {2, 4}, all primes in [P, 16^(24/59) P^(96/59)], P >= P_0.",
+      "conclusion": "Paper pass. Boundary tagging, budget through 407/250, mod-30 double-endpoint gap u > 16r (k >= 17, 16u <= s - 1 < H - 1 even for non-integer H), exact identity X^(59/12) = 256 P^8, 4x amplification on eights, and single-charge run accounting establish N <= C(1 + log a_N) with an absolute constant.",
+      "mathematical_verdict": "Independent paper pass with exact rational and congruence checks.",
+      "formal_level": "Independent paper audit and exact arithmetic check; no formal submission.",
+      "evidence": [
+        "research/notes/cp289/AUDIT_CP285_288.md",
+        "research/experiments/cp289_audit/AUDIT_CHECKS.json"
+      ]
+    },
+    {
+      "id": "E410-cp289-audit-288-close16",
+      "source": "research/notes/cp289/AUDIT_CP285_288.md",
+      "source_sha256": "0d0092f8a1396946159612fb95d4067eb9e484c12f63278cc1f2498de7cbd728",
+      "location": "§5.1",
+      "premises": "Exact integer weights of total 16, |x_{ti} - A| <= 10^-5 for large A, SymPy Laurent power test, column tests, and independent column-based forward-dlog enumeration.",
+      "conclusion": "Paper and independent computation pass. Every analytic filter holds, and an independent column-based, exact S_A x S_B canonical-orbit, forward discrete-log implementation confirms final = 0 for S = 4..16 (and 232 unique orbits at S = 18) plus exact two-way orbit equality with weight_graph.py and experimental_core.json (reconciling conservative pairwise-lex duplicates).",
+      "mathematical_verdict": "Independent paper pass and independent full reimplementation pass.",
+      "formal_level": "Independent paper audit and independent exact finite computation; no formal submission.",
+      "evidence": [
+        "research/notes/cp289/AUDIT_CP285_288.md",
+        "research/experiments/cp289_audit/independent_cp288.py",
+        "research/experiments/cp289_audit/INDEPENDENT_CP288.json",
+        "research/experiments/cp289_audit/AUDIT_CHECKS.json",
+        "research/experiments/cp289_audit/CP288_DEFAULT_REPLAY.txt",
+        "research/experiments/cp289_audit/CP288_STRICT_REPLAY.txt",
+        "research/experiments/cp289_audit/CP288_BARE_REPLAY.txt",
+        "research/experiments/cp289_audit/CP288_18_REPLAY.txt"
+      ]
+    },
+    {
+      "id": "E410-cp289-audit-288-integer35",
+      "source": "research/notes/cp289/AUDIT_CP285_288.md",
+      "source_sha256": "0d0092f8a1396946159612fb95d4067eb9e484c12f63278cc1f2498de7cbd728",
+      "location": "§5.2",
+      "premises": "Positive integer weights of constant total s <= 35, uniform cp238, cp278 Theorem 1, cp280 constant bound, and verified cp288 close-log exclusion.",
+      "conclusion": "Paper pass. Backward support propagation across the remainder and last 35 connected pieces, O(log(2+H)) weak contraction, absolute-closeness inheritance on prefix sub-half components, and cp278 Theorem 1 piece count establish N = O(log(2+H)) for s = 16, 17 and N = O(1+H) for 18 <= s <= 35.",
+      "mathematical_verdict": "Independent paper pass.",
+      "formal_level": "Independent paper audit; no formal submission.",
+      "evidence": [
+        "research/notes/cp289/AUDIT_CP285_288.md"
+      ]
+    },
+    {
+      "id": "E410-cp289-audit-cp284",
+      "source": "research/notes/cp289/AUDIT_CP285_288.md",
+      "source_sha256": "0d0092f8a1396946159612fb95d4067eb9e484c12f63278cc1f2498de7cbd728",
+      "location": "§1",
+      "premises": "cp284 audit report, cp280–cp283 sources, and CP281_WITNESSES.json.",
+      "conclusion": "Cross-check confirmed. All 13 cp284 verdicts on cp280–cp283, all three qualifications, the duplicate outgoing rows on both unlifted cp281 base graphs, and the cp279 cross-check stand cleanly.",
+      "mathematical_verdict": "Independent paper cross-check with raw witness verification.",
+      "formal_level": "Independent paper audit and exact finite check; no formal submission.",
+      "evidence": [
+        "research/notes/cp289/AUDIT_CP285_288.md",
+        "research/experiments/cp289_audit/AUDIT_CHECKS.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp289-audit-285-positive-moment",
+      "relation": "uses",
+      "to": "E410-cp285-positive-moment"
+    },
+    {
+      "from": "E410-cp289-audit-285-cutoff-integral",
+      "relation": "uses",
+      "to": "E410-cp285-cutoff-integral"
+    },
+    {
+      "from": "E410-cp289-audit-285-cascade",
+      "relation": "uses",
+      "to": "E410-cp285-cascade"
+    },
+    {
+      "from": "E410-cp289-audit-286-competing",
+      "relation": "uses",
+      "to": "E410-cp286-competing"
+    },
+    {
+      "from": "E410-cp289-audit-286-rewiring",
+      "relation": "uses",
+      "to": "E410-cp286-rewiring"
+    },
+    {
+      "from": "E410-cp289-audit-287-critical-span",
+      "relation": "uses",
+      "to": "E410-cp287-critical-span"
+    },
+    {
+      "from": "E410-cp289-audit-288-close16",
+      "relation": "uses",
+      "to": "E410-cp288-close16"
+    },
+    {
+      "from": "E410-cp289-audit-288-integer35",
+      "relation": "uses",
+      "to": "E410-cp288-integer35"
+    },
+    {
+      "from": "E410-cp289-audit-cp284",
+      "relation": "uses",
+      "to": "E410-cp284-audit-280-cascade-barrier"
+    },
+    {
+      "from": "E410-cp289-audit-cp284",
+      "relation": "uses",
+      "to": "E410-cp284-audit-281-dual-surplus"
+    },
+    {
+      "from": "E410-cp289-audit-cp284",
+      "relation": "uses",
+      "to": "E410-cp284-audit-281-controls-96-59"
+    },
+    {
+      "from": "E410-cp289-audit-cp284",
+      "relation": "uses",
+      "to": "E410-cp284-audit-283-integral-gain-bound"
+    },
+    {
+      "from": "E410-cp289-audit-cp284",
+      "relation": "uses",
+      "to": "E410-cp284-audit-cp279"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp289_audit": "2aa09e7c9038552077e763ca6de2dddda0183e8ba4b74f41690af14f126ff8b0",
+    "research/notes/cp289": "fc60abe123af9f8bfc50e6371dadd2b932aebc2e8b44a18955f69f3c108caec7"
+  }
+}

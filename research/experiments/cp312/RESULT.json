@@ -1,0 +1,93 @@
+{
+  "theorem_1_truncated_psi": {
+    "max_psi2_over_w": 0.999043,
+    "min_M_over_min_v_1": 0.5,
+    "min_N_over_min_v_1": 0.418037,
+    "min_exit_crossing_ratio_at_C2400": 106.921037,
+    "min_enter_crossing_ratio_at_C2400": 106.813199,
+    "real_prime_psi_identity_checks": 150
+  },
+  "theorem_2_truncated_f2_and_deficits": {
+    "short_copy_checks": [
+      {
+        "P": 2000,
+        "E": 6,
+        "P0_E": 9,
+        "u": 0.02,
+        "actual_short_copies": 1,
+        "analytic_bound": 34560.0
+      },
+      {
+        "P": 2000,
+        "E": 6,
+        "P0_E": 9,
+        "u": 0.05,
+        "actual_short_copies": 9,
+        "analytic_bound": 86400.0
+      },
+      {
+        "P": 2000,
+        "E": 6,
+        "P0_E": 9,
+        "u": 0.09,
+        "actual_short_copies": 19,
+        "analytic_bound": 155520.0
+      }
+    ],
+    "real_orbit_tradeoff_checks": [
+      {
+        "seed": 35,
+        "steps_run": 8,
+        "tot_cube_lhs": 0.0,
+        "tot_R": 138.3292,
+        "rhs_bound": 2366.9432,
+        "tot_D_minus_2P": 16
+      },
+      {
+        "seed": 77,
+        "steps_run": 8,
+        "tot_cube_lhs": 0.0,
+        "tot_R": 245.0459,
+        "rhs_bound": 2852.1234,
+        "tot_D_minus_2P": 21
+      },
+      {
+        "seed": 143,
+        "steps_run": 8,
+        "tot_cube_lhs": 0.0,
+        "tot_R": 1182.1367,
+        "rhs_bound": 3528.5606,
+        "tot_D_minus_2P": 23
+      },
+      {
+        "seed": 221,
+        "steps_run": 8,
+        "tot_cube_lhs": 0.0,
+        "tot_R": 267.6812,
+        "rhs_bound": 2955.6397,
+        "tot_D_minus_2P": 24
+      },
+      {
+        "seed": 323,
+        "steps_run": 8,
+        "tot_cube_lhs": 0.0,
+        "tot_R": 1085.51,
+        "rhs_bound": 3427.0745,
+        "tot_D_minus_2P": 20
+      }
+    ],
+    "multi_prime_positive_cube_check": {
+      "num_primes": 42,
+      "K_0": 84,
+      "D_P": 9,
+      "cube_lhs": 1.77e-06,
+      "step_R": 583.521,
+      "rhs_bound": 1002.0211
+    },
+    "ab1_negative_control_middle_terms": {
+      "mid_f1": -79.944444,
+      "mid_f2": -79.944444,
+      "both_strictly_negative": true
+    }
+  }
+}

@@ -1,0 +1,18 @@
+input 5 alignments 156
+mod 3 total 11
+mod 5 total 879
+mod 7 total 878
+mod 9 total 2187
+mod 11 total 21034
+mod 13 total 328431
+round 1 edges 5 pairs 72 states 34445
+round 2 edges 5 pairs 72 states 24793
+round 3 edges 5 pairs 72 states 23311
+round 4 edges 5 pairs 72 states 22986
+round 5 edges 5 pairs 72 states 22859
+round 6 edges 5 pairs 72 states 22823
+round 7 edges 5 pairs 72 states 22797
+round 8 edges 5 pairs 72 states 22778
+round 9 edges 5 pairs 72 states 22767
+round 10 edges 5 pairs 72 states 22767
+radius <= 20 count 5 digest bb596959d1ea2c7f8e4be513b3bbf03ab1d048edd3fd462ead47a2db323d9c41

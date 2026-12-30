@@ -1,0 +1,99 @@
+{
+  "id": "cp314",
+  "parent": "cp313",
+  "parent_sha256": "c051d8e231d940b7f0b77388acff6dedee1df91d1f503c6e016a936a7b1083b0",
+  "status": "open",
+  "summary": "Fejer-smoothed pair discrepancy and truncated-divisor L^s moments close the entire sub-polynomial slowdown order gap for full sublinear inputs p<=CL: for any U<=G^(-1) with log U = o((log L)^(1/3)), all transfers (all lengths, all orders, all valuations) to q <= sqrt(L) U^(1/2-xi) (log L)^(-1/8-eps) are o(L), strictly beating both cp305 §6 (8) and cp306 whenever M >= (log H)^(5/4 + delta). Unrestricted exponential growth and full Erdős #410 remain open.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth; cp309 audited cp301-cp308; cp310-cp313 are Phase 2 solo solver checkpoints. Cp314 is a solo Phase 2 solver checkpoint pending independent audit.",
+    "Exact Fejer triangle majorant (Lemma 1): replacing 1_{[1, CL]} by w(n) = M^(-1) (1_{[1,2M]} * 1_{[-M+1, M]})(n) eliminates both the O(1) zero-frequency rounding error and the entire log L loss in the Fourier pair sum (uniform dyadic kernel sum <= 12, singular sum <= 6/q), yielding an un-sieved pair count bound with error O(Q_2 + (N_1 N_2)^(3/4) (Q_1 Q_2)^(1/4) h^(5/4)).",
+    "Truncated-divisor L^s Euler majorant and phi^(-7) sum (Lemma 2): for (2H)^s <= Q^(1/2), sum_{Q/2<q<=Q} tau_{2H}(q-1)^s <<_s (Q/log Q) (log(2H))^(2^s - 1), and sum_{h in [H,2H)} phi(h)^(-7) << H^(-6).",
+    "All-order all-valuation transfer beyond sqrt(L log L) (Theorem 1 & Corollary 2): gluing cp313 Theorem 2 (1<h<=H_1), Fejer + G-weighted L^4 (H_1<h<=H_2), cp311 Theorem 1 (H_2<h<=q^(2/3)), cp311 Proposition 1 (single copies h>q^(2/3)), and cp303 (1) (all high valuations up to R_+) proves that for any 1 <= U <= G^(-1) with log U = o((log L)^(1/3)), the entire transfer (all lengths, all orders, all valuations) from p <= C L to q <= max(sqrt(L log L)/loglog L, sqrt(L) U^(1/2 - xi) (log L)^(-1/8 - eps)) is o(L). On slow bands and zero-slope prefixes with M = (log H)^B (B > 5/4) through M = exp(o((log H)^(1/3))), this strictly beats both cp305 §6 (8) and cp306."
+  ],
+  "obstacle": "Pushing the zero-rate (G -> 0 arbitrarily slowly, G >> 1/log L) all-order endpoint past sqrt(L log L)/loglog L remains open, as do pushing the stretched-log ceiling beyond exp(o((log L)^(1/3))), high valuations above R_+ at h > q^(1/2+eps), the top sublinear band (L^(2/3), L), superlinear suppliers p > L, unconditional exponential growth, and full Erdős #410.",
+  "next": [
+    "Check whether re-introducing a polylogarithmic Selberg sieve weight w_T(h) on the Fejer main term pushes the stretched-log ceiling exp(o((log L)^(1/3))) all the way to exp(c b(L)), bridging cp314 seamlessly into cp313 Theorem 3's power-slowdown regime.",
+    "Investigate whether any two-step or arithmetic-combinatorial obstruction can attack the surviving top sublinear band (L^(2/3), L) or local row deficits D_t^-(2P) from cp312."
+  ],
+  "evidence": [
+    "research/notes/cp314/FEJER_SUBPOLY_TRANSFER.md",
+    "research/experiments/cp314/verify_fejer_subpoly.py",
+    "research/experiments/cp314/OUTPUT.txt",
+    "research/experiments/cp314/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp314-fejer-majorant",
+      "source": "research/notes/cp314/FEJER_SUBPOLY_TRANSFER.md",
+      "source_sha256": "b7d3befae1d56854bfd7d6882420049610ef9692cc72dd6ef5f9cf9927b55eb4",
+      "location": "§1 (Lemma 1)",
+      "premises": "M = ceil(C L) >= 1, dyadic prime sets Q_1, Q_2 in (Q_i/2, Q_i] with q = 1 mod h, h <= q^(2/3), Q_2 < Q_1 h; Fejer triangle majorant w(n); cp311 Lemma 3 (6).",
+      "conclusion": "sum_{q<r} #(D_q(h) cap D_r(h) cap [1, M]) <= sum_{q<r} 4 M phi(h)^2 / (q r) + O(Q_2 + (N_1 N_2)^(3/4) (Q_1 Q_2)^(1/4) h^(5/4)), with zero log L factor and zero constant rounding error.",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact DFT/kernel controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp314/FEJER_SUBPOLY_TRANSFER.md",
+        "research/experiments/cp314/verify_fejer_subpoly.py",
+        "research/experiments/cp314/OUTPUT.txt",
+        "research/experiments/cp314/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp314-subpoly-transfer",
+      "source": "research/notes/cp314/FEJER_SUBPOLY_TRANSFER.md",
+      "source_sha256": "b7d3befae1d56854bfd7d6882420049610ef9692cc72dd6ef5f9cf9927b55eb4",
+      "location": "§2 (Lemma 2, Theorem 1, Corollary 2)",
+      "premises": "L = log a -> infinity, G -> 0, 1 <= U <= G^(-1) with log U = o((log L)^(1/3)); fixed C >= 1, xi in (0, 1/4), eps in (0, 1/72); Lemma 1, cp313 Theorem 2, cp311 Theorem 1 & Proposition 1, cp306 (1)(i), cp305 (6), cp303 (1).",
+      "conclusion": "Total transfer (all lengths, all orders, all valuations) from p <= C L to q <= max(sqrt(L log L)/loglog L, sqrt(L) U^(1/2 - xi) (log L)^(-1/8 - eps)) is o(L). Yields vanishing mean transfer on all slow bands and zero-slope prefixes across the entire sub-polynomial slowdown regime M >= (log H)^(5/4 + delta) up to exp(o((log H)^(1/3))).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp314/FEJER_SUBPOLY_TRANSFER.md",
+        "research/experiments/cp314/verify_fejer_subpoly.py",
+        "research/experiments/cp314/OUTPUT.txt",
+        "research/experiments/cp314/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp314-fejer-majorant",
+      "relation": "uses",
+      "to": "E410-cp311-pair-discrepancy"
+    },
+    {
+      "from": "E410-cp314-subpoly-transfer",
+      "relation": "uses",
+      "to": "E410-cp314-fejer-majorant"
+    },
+    {
+      "from": "E410-cp314-subpoly-transfer",
+      "relation": "uses",
+      "to": "E410-cp313-small-order-G0"
+    },
+    {
+      "from": "E410-cp314-subpoly-transfer",
+      "relation": "uses",
+      "to": "E410-cp311-upper-annulus-transfer"
+    },
+    {
+      "from": "E410-cp314-subpoly-transfer",
+      "relation": "uses",
+      "to": "E410-cp311-order-and-highval"
+    },
+    {
+      "from": "E410-cp314-subpoly-transfer",
+      "relation": "uses",
+      "to": "E410-cp306-root-endpoint"
+    },
+    {
+      "from": "E410-cp314-subpoly-transfer",
+      "relation": "uses",
+      "to": "E410-cp309-audit-cp303"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp314": "ab8e4dae18f68cbf8092333077ceb888709048d171a58f5e0a237f2708da340c",
+    "research/notes/cp314": "7f0557f71e26c7887856ddfd883d41ee0a463aa8b7eac9dd289420e2e82f1f35"
+  }
+}

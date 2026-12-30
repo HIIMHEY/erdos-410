@@ -1,0 +1,38 @@
+{
+  "cp293_check_py_sha256": "83a828f71d2492a334d1aaae8c0377614efa447321895b0fb5a1a4137e3e781c",
+  "cp293_check_json_sha256": "1fe78fd94c4604891b1c4fac5dedde0a73ff437c0be53167ccbcf8fb302c7282",
+  "replay_json_equal": true,
+  "replay_text_equal": true,
+  "replay_output": {
+    "parameter_grid": 1530,
+    "bad_old_choices": [
+      "-97/832",
+      "-25/104"
+    ],
+    "packets": 272,
+    "intrinsic_pairs": 942,
+    "intrinsic_with_lift": 31,
+    "binary": 135,
+    "odd_order_one": 51
+  },
+  "min_log_deriv_factor_q_ge_16": "0.995183044315992292",
+  "max_divisor_euler_ratio_d_le_5000": "1.560743638458216900",
+  "extended_packets_checked": 323,
+  "pointwise_z_crit": "0.001681031156656919",
+  "asymp_bY_checks": [
+    {
+      "logL": 10000,
+      "rel_err_over_jL": 0.02819866447771367
+    },
+    {
+      "logL": 1000000,
+      "rel_err_over_jL": 0.018311003008343586
+    },
+    {
+      "logL": 1000000000,
+      "rel_err_over_jL": 0.011999625207865513
+    }
+  ],
+  "dyadic_enlargement_checks_count": 36,
+  "verdict": "PASS"
+}

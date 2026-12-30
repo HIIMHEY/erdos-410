@@ -1,0 +1,140 @@
+{
+  "theorem1_helpers": {
+    "omega_threshold_L": 200,
+    "flux_identity_checks": [
+      {
+        "width": 3,
+        "lhs_excess": 0.0,
+        "log_rad_a_plus_g": 5.39574,
+        "ratio_excess_over_rad_plus_g": 0.0
+      },
+      {
+        "width": 3,
+        "lhs_excess": 0.0,
+        "log_rad_a_plus_g": 5.821369,
+        "ratio_excess_over_rad_plus_g": 0.0
+      },
+      {
+        "width": 4,
+        "lhs_excess": 0.0,
+        "log_rad_a_plus_g": 9.470753,
+        "ratio_excess_over_rad_plus_g": 0.0
+      },
+      {
+        "width": 3,
+        "lhs_excess": 0.0,
+        "log_rad_a_plus_g": 6.602637,
+        "ratio_excess_over_rad_plus_g": 0.0
+      },
+      {
+        "width": 4,
+        "lhs_excess": 0.0,
+        "log_rad_a_plus_g": 12.007287,
+        "ratio_excess_over_rad_plus_g": 0.0
+      }
+    ]
+  },
+  "theorem2_grh_constants": {
+    "max_log_t0_over_5log3H": 0.847126,
+    "max_bdry_factor_le_1": 0.364464,
+    "max_int_factor_lt_2": 0.900546,
+    "min_logY_for_t0_lt_Y": 43,
+    "min_logY_for_t0_lt_sqrtY": 228
+  },
+  "theorem3_abc_50_3": {
+    "H": "50/3",
+    "shapes": 66,
+    "raw_edges": 13310,
+    "after_abc1_edges": 1734,
+    "after_reach_edges": 1575,
+    "peel_trace": {
+      "3": {
+        "edges": 1073,
+        "rounds": 1
+      },
+      "5": {
+        "edges": 13,
+        "rounds": 3
+      },
+      "7": {
+        "edges": 11,
+        "rounds": 4
+      },
+      "11": {
+        "edges": 11,
+        "rounds": 3
+      },
+      "13": {
+        "edges": 11,
+        "rounds": 4
+      }
+    },
+    "stitch_rounds": 1,
+    "surviving_2step_edges": 3,
+    "two_step_compat": {
+      "AB2_to_BA1": true,
+      "AB2_to_BA2": true,
+      "BA1_to_AB2": true,
+      "BA2_to_AB2": true
+    },
+    "three_step_compat": {
+      "AB2_BA1_AB2": true,
+      "BA1_AB2_BA1": true,
+      "BA1_AB2_BA2": true,
+      "BA2_AB2_BA1": true,
+      "AB2_BA2_AB2": true,
+      "BA2_AB2_BA2": true
+    },
+    "AB1_row4_abc_quality": "37/35",
+    "AB2_BA2_fixed_point_y": [
+      "4/3",
+      "4/3",
+      "1"
+    ],
+    "AB2_BA2_fixed_point_x": [
+      "7/6",
+      "7/6",
+      "3",
+      "3"
+    ],
+    "AB2_BA2_mod_survival": {
+      "4": {
+        "recurrent_A": 4,
+        "recurrent_B": 4
+      },
+      "8": {
+        "recurrent_A": 16,
+        "recurrent_B": 16
+      },
+      "16": {
+        "recurrent_A": 64,
+        "recurrent_B": 64
+      },
+      "32": {
+        "recurrent_A": 512,
+        "recurrent_B": 512
+      },
+      "9": {
+        "recurrent_A": 27,
+        "recurrent_B": 27
+      },
+      "27": {
+        "recurrent_A": 729,
+        "recurrent_B": 729
+      },
+      "25": {
+        "recurrent_A": 4625,
+        "recurrent_B": 236
+      },
+      "49": {
+        "recurrent_A": 10290,
+        "recurrent_B": 1050
+      }
+    }
+  },
+  "unconditional_legendre_reciprocity": {
+    "pairs_checked": 760,
+    "q_divides_d_cases_all_passed": 70
+  },
+  "elapsed_sec": 19.29
+}

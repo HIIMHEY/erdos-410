@@ -1,0 +1,15 @@
+input 227 alignments 25559
+after height 9564
+mod 3 total 848
+mod 5 total 7998
+mod 7 total 51685
+mod 9 total 55566
+round 1 edges 216 pairs 6809 states 16538
+round 2 edges 191 pairs 3542 states 9256
+round 3 edges 189 pairs 3138 states 8425
+round 4 edges 188 pairs 3095 states 7856
+round 5 edges 188 pairs 3091 states 7853
+round 6 edges 188 pairs 3091 states 7853
+boundarym2p0 count 188 08de1fbb2ae984ee8970e9eb537b1890d5c37c6bf813d79e1e8e0fbc4169a4ba
+radius 12
+[(((4, 4, 4), (2, 2, 6, 6)), 69), (((2, 2, 2, 2), (4, 4, 6)), 26), (((4, 4, 4), (2, 2, 10)), 9), (((2, 2, 6), (4, 4, 6)), 7), (((4, 4, 4), (2, 2, 2, 2)), 7), (((4, 4, 6), (2, 2, 10)), 6), (((6, 6), (4, 4, 4, 4)), 6), (((2, 2, 10), (4, 4, 4)), 5), (((2, 2, 10), (4, 6, 6)), 4), (((4, 4, 6), (2, 2, 2, 2)), 4)]

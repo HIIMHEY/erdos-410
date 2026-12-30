@@ -1,0 +1,147 @@
+{
+  "id": "cp311",
+  "parent": "cp310",
+  "parent_sha256": "860610d487e5297e50fb96bd755c370d04440a6a7f8afc73ba987dcb9823f851",
+  "status": "open",
+  "summary": "Unconditional upper-annulus transfer upgrade to cp306: universal single-copy order ceiling h>=q^(1/2+eps) for all p, cp310-upgraded high-valuation kill up to L^(2/3-2eps) for h<=q^(1/2+eps), two-variable Cauchy-Schwarz + injective CRT + Shkredov arXiv:1311.5726 pair discrepancy pushing the G->0 all-valuation frontier from L^(1/2) h^(1/20) (max L^(15/29)) to max(L^(1/2) h^(1/8-eps), L^(3/7) h^(3/7-eps)) (max L^(3/5-eps/2)), plus G-weighted slow-band boost reaching L^(2/3-2eps) for G<=L^(-2/9-delta).",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth; cp309 audited cp301-cp308; cp310 established the L^(2/3) static graph and Heavy-Light locking framework. Cp311 is a solo Phase 2 solver checkpoint pending independent audit.",
+    "Universal single-copy order ceiling (Proposition 1): at every integer a >= 2 (no G -> 0 and no bound on p), single-copy transfers v_{p,q}=1 to q > L^delta with h_q(p) >= q^(1/2 + eps) total O_{eps}(L^(1 - eps*delta/2)).",
+    "Universal high-valuation kill (Proposition 2): replacing cp303 (3)'s q^(5/6) term with cp310 Lemmas 1-2 kills all intrinsic high valuations nu_q(p) >= 2 from p <= C L up to q <= L^(2/3 - 2*eps) on h <= q^(1/2 + eps), and up to q <= L^(3/5 - eps/2) on h <= q^(2/3), unconditionally at every date.",
+    "Upgraded Fourier pair discrepancy (Lemma 3 & Theorem 1): two-variable Cauchy-Schwarz with injective CRT frequency maps (m1=m2=1) improves Shkredov-Vyugin L^4 discrepancy from Q^2(log L)h^(-1/8) to Q^2(log L)h^(-1/4); combining via Mobius inversion with Shkredov arXiv:1311.5726 Theorem 1 (L^inf bound) yields o(L) all-valuation transfer from p <= C L as L -> infinity, G -> 0 on A^(ceil(4/eps)) <= h <= q^(2/3) and q <= max(L^(1/2) h^(1/8 - eps), L^(3/7) h^(3/7 - eps)), reaching L^(6/11 - O(eps)) at h = q^(1/2) and L^(3/5 - eps/2) at h = q^(2/3).",
+    "G-weighted slow-band boost (Theorem 2): retaining actual cardinalities N_i(h) and applying cp305 §3 shifted-prime divisor L^s moments extends vanishing transfer on L^(delta_0) <= h <= q^(1/2+eps) to q <= min(L^(2/3-2*eps), (L G^{-(1-xi)})^(3/7) h^(3/7-eps)), reaching the full L^(2/3-2*eps) ceiling at h ~ q^(1/2) once G <= L^(-2/9 - delta)."
+  ],
+  "obstacle": "Surviving transfers below L remain possible at small orders h below the curve (q^7/L^3)^(1/3) in (L^(1/2), L), at high valuations nu_q(p) >= 2 with h > q^(1/2+eps) above L^(3/5), in the top sublinear band (L^(2/3), L), and from superlinear suppliers p > L. Unconditional exponential growth and full Erdős #410 remain open.",
+  "next": [
+    "Attack two-step and merged-exponent dynamics for surviving small-order transfers h << q^(1/2) in (L^(1/2), L), where large merged exponents e'_q >> L/(q G log L) are forced on date t+1.",
+    "Investigate superlinear bounded-exponent clouds and deficient-row obstructions (cp307 + cp308/ANGLE.md + cp305 §8)."
+  ],
+  "evidence": [
+    "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+    "research/experiments/cp311/verify_upper_annulus.py",
+    "research/experiments/cp311/OUTPUT.txt",
+    "research/experiments/cp311/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp311-order-and-highval",
+      "source": "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+      "source_sha256": "8c37eaa988a2cac0ca57e4b8cc8bb7cfe8a13cc7700987bab0c637639f020013",
+      "location": "§1 (Propositions 1-2)",
+      "premises": "Any integer a >= 2 with L = log a; fixed C >= 1, eps in (0, 1/12), delta > 0; cp310 Lemmas 1-2.",
+      "conclusion": "Universally (no G -> 0): single-copy transfers v_{p,q}=1 to q > L^delta with h_q(p) >= q^(1/2+eps) total O_eps(L^(1 - eps*delta/2)) for all p (even p > L); intrinsic high valuations nu_q(p) >= 2 from p <= C L total O_{C,eps}(L^(1-2*eps) log L) on sqrt(CL) < q <= L^(2/3-2*eps), h <= q^(1/2+eps), and O_{C,eps}(L^(1-5*eps/6) log L) on sqrt(CL) < q <= L^(3/5-eps/2), h <= q^(2/3).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact computational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+        "research/experiments/cp311/verify_upper_annulus.py",
+        "research/experiments/cp311/OUTPUT.txt",
+        "research/experiments/cp311/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp311-pair-discrepancy",
+      "source": "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+      "source_sha256": "8c37eaa988a2cac0ca57e4b8cc8bb7cfe8a13cc7700987bab0c637639f020013",
+      "location": "§2 (Lemma 3)",
+      "premises": "Dyadic prime sets Q_1, Q_2 in (Q_i/2, Q_i] with q = 1 mod h, h <= q^(2/3), Shkredov-Vyugin arXiv:1102.1172 Statement 5.3, Shkredov arXiv:1311.5726 Theorem 1, and exact Mobius inversion on D_q(h).",
+      "conclusion": "Summed CRT pair discrepancy satisfies E_v(Q_1, Q_2; h) << 1 + Q_2 log L + (N_1 N_2)^(3/4)(Q_1 Q_2)^(1/4) h^(5/4) log L <= 1 + Q_2 log L + Q_1 Q_2 h^(-1/4) log L whenever Q_2 < Q_1 h (injective frequency maps), and E_v << 1 + Q_2 log L + 4^omega(h) N_1 N_2 h (Q_1 Q_2)^(1/6) (log h)^(1/3) log L <= 1 + Q_2 log L + 4^omega(h) (Q_1 Q_2)^(7/6) h^(-1) (log h)^(1/3) log L for all Q_1 <= Q_2.",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact DFT/subgroup controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+        "research/experiments/cp311/verify_upper_annulus.py",
+        "research/experiments/cp311/OUTPUT.txt",
+        "research/experiments/cp311/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp311-upper-annulus-transfer",
+      "source": "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+      "source_sha256": "8c37eaa988a2cac0ca57e4b8cc8bb7cfe8a13cc7700987bab0c637639f020013",
+      "location": "§3 (Theorem 1)",
+      "premises": "L = log a -> infinity, G = sum_{q in S} 1/q -> 0; fixed C >= 1, eps in (0, 1/20); Propositions 1-2, Lemma 3, cp306 §5, cp305, and cp293 (2).",
+      "conclusion": "Total transfer (all lengths, all valuations) from p <= C L on A^(ceil(4/eps)) <= h <= q^(2/3) and q <= max(L^(1/2) h^(1/8 - eps), L^(3/7) h^(3/7 - eps)) is o(L), reaching L^(6/11 - O(eps)) at h = q^(1/2) and L^(3/5 - eps/2) at h = q^(2/3), and yielding vanishing normalized means on all slow bands and zero-slope prefixes.",
+      "mathematical_verdict": "Unconditional solo solver paper proof; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+        "research/experiments/cp311/verify_upper_annulus.py",
+        "research/experiments/cp311/OUTPUT.txt",
+        "research/experiments/cp311/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp311-slowband-G-boost",
+      "source": "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+      "source_sha256": "8c37eaa988a2cac0ca57e4b8cc8bb7cfe8a13cc7700987bab0c637639f020013",
+      "location": "§4 (Theorem 2)",
+      "premises": "L -> infinity, G -> 0; fixed C >= 1, eps in (0, 1/20), delta_0 in (0, 1/2), xi in (0, 1/2); Lemma 3 (7), Proposition 2, cp305 §3 shifted-prime divisor moments, and cp306 (6).",
+      "conclusion": "Total transfer (all lengths, all valuations) from p <= C L on L^(delta_0) <= h <= q^(1/2+eps) and q <= min(L^(2/3-2*eps), (L G^{-(1-xi)})^(3/7) h^(3/7-eps)) is o(L); on slow bands with M = H^gamma (gamma > 2/9) this reaches the full L^(2/3 - 2*eps) ceiling at h ~ q^(1/2).",
+      "mathematical_verdict": "Unconditional solo solver paper proof; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+        "research/experiments/cp311/verify_upper_annulus.py",
+        "research/experiments/cp311/OUTPUT.txt",
+        "research/experiments/cp311/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp311-order-and-highval",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp311-pair-discrepancy",
+      "relation": "uses",
+      "to": "E410-cp306-fourier-pair"
+    },
+    {
+      "from": "E410-cp311-upper-annulus-transfer",
+      "relation": "uses",
+      "to": "E410-cp311-order-and-highval"
+    },
+    {
+      "from": "E410-cp311-upper-annulus-transfer",
+      "relation": "uses",
+      "to": "E410-cp311-pair-discrepancy"
+    },
+    {
+      "from": "E410-cp311-upper-annulus-transfer",
+      "relation": "uses",
+      "to": "E410-cp306-root-endpoint"
+    },
+    {
+      "from": "E410-cp311-upper-annulus-transfer",
+      "relation": "uses",
+      "to": "E410-cp305-all-length-transfer"
+    },
+    {
+      "from": "E410-cp311-upper-annulus-transfer",
+      "relation": "uses",
+      "to": "E410-cp293-output"
+    },
+    {
+      "from": "E410-cp311-slowband-G-boost",
+      "relation": "uses",
+      "to": "E410-cp311-order-and-highval"
+    },
+    {
+      "from": "E410-cp311-slowband-G-boost",
+      "relation": "uses",
+      "to": "E410-cp311-pair-discrepancy"
+    },
+    {
+      "from": "E410-cp311-slowband-G-boost",
+      "relation": "uses",
+      "to": "E410-cp305-shifted-divisors"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp311": "f0413b85c3e3be7e4d754f000e949d61ebb13546c7fe4ee06565eab86778db7d",
+    "research/notes/cp311": "543535cbd5f96089f6ac1aa1ba83bc12a490690f759a8b7c58bf9d5e42622e05"
+  }
+}

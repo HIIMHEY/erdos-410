@@ -1,0 +1,104 @@
+{
+  "id": "cp315",
+  "parent": "cp314",
+  "parent_sha256": "b6a06b76f02ddf65c54476b98a5ff55da9e10945e0f341e8c051cf11f3eb9653",
+  "status": "open",
+  "summary": "Unified slowdown transfer bridge for full sublinear inputs p<=CL across every slowdown scale from M=(log H)^(5/4+delta) through exp((c_*/50) b(H)) to H^(5/18): re-introducing the cp306 Selberg sieve above H_1=U^(1-xi) once U>=exp((log L)^(1/4)) kills all-order all-valuation transfer through R_+=sqrt(L) exp((c_*/100) b(L)) and kills all single-copy (every order) plus h<=q^(1/2+eps) high-valuation transfer through min(L^(2/3-2eps), max(sqrt(L) U^(1/2-xi), L^(3/7) U^(6/7-xi))).",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth; cp309 audited cp301-cp308; cp310-cp314 are Phase 2 solo solver checkpoints. Cp315 is a solo Phase 2 solver checkpoint pending independent audit.",
+    "Sieved G-weighted pair bound above H_1=U^(1-xi) (Lemma 1): once U=G^(-1) >= exp((log L)^(1/4)), H_1 exceeds every fixed power of log L and Q_B < sqrt(L)*h holds in both L^4 and L^inf branches, allowing the cp306 §4-§5 Selberg sieve (with global shifted-prime divisor L^s moments and A^(C_s)=U^(o(1))) to eliminate cp314's log U = o((log L)^(1/3)) ceiling.",
+    "All-order all-valuation transfer up to R_+ = sqrt(L) exp((c_*/100) b(L)) (Theorem 1): gluing cp314 (U < exp(A^(1/4))), Lemma 1, cp313, cp311 Proposition 1, and cp303 (1) proves o(L) transfer (all lengths, all orders, all valuations, zero exceptions) from p <= C L to Q_A(L, G), reaching the full cp303 cutoff R_+ once G <= exp(-(c_*/(50(1-2xi))) b(L)).",
+    "Unified bridge to L^(2/3 - 2*eps) (Theorem 2 & Corollary 3): for all U = G^(-1) >= exp(A^(1/4)), transfer from p <= C L to Q_B(L, G) = min(L^(2/3 - 2*eps), max(sqrt(L) U^(1/2 - xi), L^(3/7) U^(6/7 - xi))) is o(L) for all single copies (every order 1 < h < q), all lifting terms, and all high valuations with h <= q^(1/2 + eps) (plus h <= q^(2/3) up to L^(3/5 - eps/2)), yielding unified slow-band and zero-slope prefix bounds across the entire slowdown spectrum from (log H)^(5/4 + delta) through exp(c b(H)) to H^(5/18)."
+  ],
+  "obstacle": "The zero-rate (G >> 1/log L) all-order endpoint above sqrt(L log L)/loglog L, high valuations nu_q(p) >= 2 with h > q^(1/2+eps) above R_+ (especially above L^(3/5)), the top sublinear band (L^(2/3), L), superlinear suppliers p > L, unconditional exponential growth, and full Erdős #410 remain open.",
+  "next": [
+    "Attack the top sublinear band (L^(2/3), L) directly via two-step merged-exponent or divisor-structure obstructions, and test whether combining cp310 + cp315 yields a stronger unconditional slow-band dichotomy.",
+    "Investigate prime-arithmetic obstructions to local row deficits D_t^-(2P) forced by cp312 in the superlinear bounded-exponent regime."
+  ],
+  "evidence": [
+    "research/notes/cp315/UNIFIED_SLOWDOWN_BRIDGE.md",
+    "research/experiments/cp315/verify_unified_bridge.py",
+    "research/experiments/cp315/OUTPUT.txt",
+    "research/experiments/cp315/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp315-all-order-Rplus",
+      "source": "research/notes/cp315/UNIFIED_SLOWDOWN_BRIDGE.md",
+      "source_sha256": "b1113d660e84d3c21e8da6fb1b221485e60299e8c643779995a0e76ebf31cdce",
+      "location": "§§1-2 (Lemma 1, Theorem 1)",
+      "premises": "L = log a -> infinity, G -> 0, U = G^(-1); fixed C >= 1, xi in (0, 1/4), eps in (0, 1/72); cp314 Theorem 1, cp313, cp311, cp306, cp303 (1).",
+      "conclusion": "Total transfer (all lengths, all orders, all valuations, zero exceptions) from p <= C L to Q_A(L, G) (given by cp314 for U < exp(A^(1/4)) and min(R_+, sqrt(L) U^(1/2 - xi)) for U >= exp(A^(1/4))) is o(L), reaching R_+ = sqrt(L) exp((c_*/100) b(L)) once G <= exp(-(c_*/(50(1-2xi))) b(L)).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact rational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp315/UNIFIED_SLOWDOWN_BRIDGE.md",
+        "research/experiments/cp315/verify_unified_bridge.py",
+        "research/experiments/cp315/OUTPUT.txt",
+        "research/experiments/cp315/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp315-unified-two-thirds-bridge",
+      "source": "research/notes/cp315/UNIFIED_SLOWDOWN_BRIDGE.md",
+      "source_sha256": "b1113d660e84d3c21e8da6fb1b221485e60299e8c643779995a0e76ebf31cdce",
+      "location": "§§1-2 (Lemma 1, Theorem 2, Corollary 3)",
+      "premises": "L -> infinity, G -> 0, U = G^(-1) >= exp((log L)^(1/4)); fixed C >= 1, xi in (0, 1/4), eps in (0, 1/20); cp313 Lemma 1, cp311 Propositions 1-2 & Lemma 3, cp306 §5, cp305 §3 & (6).",
+      "conclusion": "Transfer from p <= C L to Q_B(L, G) = min(L^(2/3 - 2*eps), max(sqrt(L) U^(1/2 - xi), L^(3/7) U^(6/7 - xi))) is o(L) for all single copies (every order), all lifting terms, and all high valuations with h <= q^(1/2 + eps), yielding unified slow-band and zero-slope prefix bounds across the entire slowdown spectrum from (log H)^(5/4 + delta) to H^(5/18).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact rational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp315/UNIFIED_SLOWDOWN_BRIDGE.md",
+        "research/experiments/cp315/verify_unified_bridge.py",
+        "research/experiments/cp315/OUTPUT.txt",
+        "research/experiments/cp315/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp315-all-order-Rplus",
+      "relation": "uses",
+      "to": "E410-cp314-subpoly-transfer"
+    },
+    {
+      "from": "E410-cp315-all-order-Rplus",
+      "relation": "uses",
+      "to": "E410-cp315-unified-two-thirds-bridge"
+    },
+    {
+      "from": "E410-cp315-all-order-Rplus",
+      "relation": "uses",
+      "to": "E410-cp309-audit-cp303"
+    },
+    {
+      "from": "E410-cp315-unified-two-thirds-bridge",
+      "relation": "uses",
+      "to": "E410-cp313-small-order-G0"
+    },
+    {
+      "from": "E410-cp315-unified-two-thirds-bridge",
+      "relation": "uses",
+      "to": "E410-cp311-order-and-highval"
+    },
+    {
+      "from": "E410-cp315-unified-two-thirds-bridge",
+      "relation": "uses",
+      "to": "E410-cp311-pair-discrepancy"
+    },
+    {
+      "from": "E410-cp315-unified-two-thirds-bridge",
+      "relation": "uses",
+      "to": "E410-cp305-shifted-divisors"
+    },
+    {
+      "from": "E410-cp315-unified-two-thirds-bridge",
+      "relation": "uses",
+      "to": "E410-cp306-root-endpoint"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp315": "cd30c65c511c6d45834dcff1d42473a554332533d3742f1b7446a3e46a96af93",
+    "research/notes/cp315": "5e7ad7d02492da1a12335a43df2985d3667fb3008ec7d9b54b9bbd29dafcf652"
+  }
+}

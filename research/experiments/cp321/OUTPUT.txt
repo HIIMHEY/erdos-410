@@ -1,0 +1,4 @@
+cp321 exact verification PASSED (exit 0).
+Universal cyclotomic bound: 1/phi(1/2) = 3.4627466 < 4; series = 1.2420621 < 4/3 < log(4) = 1.3862944.
+Max Phi_h(p)/p^phi(h) over h=1..60, p in {2,3,5,7,11}: 2.0 at (h, p)=[59, 2].
+Even-quotient elimination (6/11 < 7/12), Lemma 1 (10) margins, and Theorem 2 abc budgets all verified.

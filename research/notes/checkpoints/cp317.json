@@ -1,0 +1,155 @@
+{
+  "id": "cp317",
+  "parent": "cp316",
+  "parent_sha256": "60af9fedca9c48f79134d8f02d53a5fc9b8b1ed78a32aff2135f86fb7b6fec8f",
+  "status": "open",
+  "summary": "Unconditionally eliminates all G_{CL,R} super-Wieferich edges up to min(L^(1-delta), sqrt(L) U^(1/2-xi)) via F^in <= R^2 G log(CL), shattering cp303's R_+ ceiling with zero exceptions across all U >= exp((log L)^(1/4)); and breaks the linear transfer and Heavy-Light locking wall X=L to superlinear Q=(2H)^(3/5 + 3*gamma/5 - eps) on slow bands N=H^(1+gamma) (gamma in (2/3, 3/2), e.g. H^(6/5-eps) at N=H^2), yielding unconditional small-exponent/bounded-exponent escape and superlinear polynomial-abc collapse.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth; cp309 audited cp301-cp308; cp310-cp316 are Phase 2 solo solver checkpoints. Cp317 is a solo Phase 2 solver checkpoint pending independent audit.",
+    "Zero-exception elimination of G_{CL,R} past R_+ (Theorem 1): by cp310 Lemma 1, each q in S cap (R_0, R] has at most one G_{CL,R} supplier p_q <= CL contributing < q log(CL), giving F^in(CL, R) <= R^2 G log(CL) = o(L) up to R_1(L,G)=min(L^(1-delta), sqrt(L) U^(1/2-xi)) for all U >= exp((log L)^(1/4)). Combining with cp316 Theorem 1 completely removes cp303 (1)'s R_+ ceiling from cp315 Theorem 1 with zero exceptions.",
+    "Superlinear transfer past X=L outside filtered static graph G_{X,Q}^* (Lemma 1, Theorem 2): because full periods of length qr contribute zero Fourier discrepancy (independent of X) and G-weighting singular frequencies gives Q G^(1-1/s) A^(C_s+1), cp316 extends to superlinear X=L^(1+lambda) and Q=L^beta for all beta < min(1+lambda, 3/5+3*gamma_0/5, 3/7+6*gamma_0/7-3*lambda/7) with explicit power saving L^(-c), where every surviving edge of G_{X,Q}^* satisfies q >= max(R_2, L^(gamma_0)), q < (2L)^(3/2), and h_q(p) > q^(2/3).",
+    "Superlinear slow-band escape and Heavy-Light locking past L (Theorem 3): on slow bands N=H^(1+gamma) for gamma in (2/3, 3/2) and superlinear Q=(2H)^beta (1 < beta < 3/5 + 3*gamma/5, strictly beating 1, cp305 §6, and P^-(a_{t+1}) >= H^gamma, peaking at +1/5 gain H^(6/5-eps) at N=H^2): (a) all small-exponent/bounded-exponent rows e_p <= H^(2/3 max(gamma, 1/2+gamma/2)-eps_1) have zero surviving G_Q^* edges, forcing unconditional escape bar_mu((2H)^(beta_se(gamma)-eps)) <= 1/2 + O(H^(-c)) with no abc and no deficit hypothesis; (b) Heavy-Light rigidity, exact static locking e_p(t)=ord_{phi_Q^*(p)}(p)-1, and polynomial-abc collapse extend above L to superlinear Q=(2H)^(3/5+3*gamma/5-eps) whenever eta_bar(Q) log H -> 0."
+  ],
+  "obstacle": "Four core obstacles remain: (1) unconditional arithmetic elimination of super-Wieferich locked cycles in H_Q^* (now with h_q(p) > q^(2/3) and nu_q(p) log q > (1-eps) h log p) without abc; (2) controlling superlinear mass share above Q=(2H)^(3/5+3*gamma/5); (3) closing the zero-rate (G >> 1/log L) logarithmic order gap above R_0 = sqrt(L log L)/loglog L; and (4) unconditional exponential growth and full Erdős #410.",
+  "next": [
+    "Investigate unconditional arithmetic obstructions (Ljunggren, q-adic linear forms in logarithms / Yu's theorem, cyclotomic norm/cycle products) on locked cycles of H_Q^* with h_q(p) > q^(2/3) and nu_q(p) log q > (1-eps) h log p.",
+    "Attack two-step prime-sharing obstructions on cp312 local row deficits D_t^-(2P) in the superlinear bounded-exponent regime (starting with pure quadratic e=2) and check whether the zero-rate all-order endpoint R_0 can cross sqrt(L log L)."
+  ],
+  "evidence": [
+    "research/notes/cp317/SUPERLINEAR_TRANSFER_AND_LOCKING.md",
+    "research/experiments/cp317/verify_superlinear.py",
+    "research/experiments/cp317/OUTPUT.txt",
+    "research/experiments/cp317/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp317-zero-exception-past-Rplus",
+      "source": "research/notes/cp317/SUPERLINEAR_TRANSFER_AND_LOCKING.md",
+      "source_sha256": "42461a1465e4909e00b65309d60a4a95399d048b85410f2f3006f42ba6430f5b",
+      "location": "§§0, 1 (Theorem 1)",
+      "premises": "Fixed C >= 1, delta in (0, 1/4), xi in (0, min(1/4, delta)); L -> infinity, G -> 0, U = G^(-1) >= exp((log L)^(1/4)); cp316 Theorem 1, cp310 Lemma 1, cp306 (1)(i).",
+      "conclusion": "F^in(CL, R_1) <= R_1^2 G log(CL) = o(L) eliminates all G_{CL, R_1} edges unconditionally up to R_1(L,G) = min(L^(1-delta), sqrt(L) U^(1/2-xi)), yielding zero-exception all-order all-valuation transfer F(CL, R_1(L,G)) = o(L) and completely removing cp303 (1)'s R_+ ceiling from cp315 Theorem 1.",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact rational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp317/SUPERLINEAR_TRANSFER_AND_LOCKING.md",
+        "research/experiments/cp317/verify_superlinear.py",
+        "research/experiments/cp317/OUTPUT.txt",
+        "research/experiments/cp317/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp317-superlinear-transfer",
+      "source": "research/notes/cp317/SUPERLINEAR_TRANSFER_AND_LOCKING.md",
+      "source_sha256": "42461a1465e4909e00b65309d60a4a95399d048b85410f2f3006f42ba6430f5b",
+      "location": "§§0, 2 (Lemma 1, Theorem 2)",
+      "premises": "Fixed gamma_0 > 0, 0 <= lambda < gamma_0, 1/2 + gamma_0/2 < beta < min(1+lambda, 3/5+3*gamma_0/5, 3/7+6*gamma_0/7-3*lambda/7); G <= L^(-gamma_0); cp305 (1),(5),(6), cp306 §4-§5, cp310 Lemmas 1-2, cp311 Proposition 1 & Lemma 3.",
+      "conclusion": "Full-period zero Fourier discrepancy (independent of X) and G-weighted singular frequencies push power-saving transfer F^(out,*)(X, Q) << L^(1-c) to superlinear X=L^(1+lambda) and Q=L^beta outside the filtered static in-degree<=1 graph G_{X,Q}^* (whose active edges satisfy q >= max(R_2, L^(gamma_0)), q < (2L)^(3/2), h_q(p) > q^(2/3)).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact rational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp317/SUPERLINEAR_TRANSFER_AND_LOCKING.md",
+        "research/experiments/cp317/verify_superlinear.py",
+        "research/experiments/cp317/OUTPUT.txt",
+        "research/experiments/cp317/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp317-superlinear-escape-and-locking",
+      "source": "research/notes/cp317/SUPERLINEAR_TRANSFER_AND_LOCKING.md",
+      "source_sha256": "42461a1465e4909e00b65309d60a4a95399d048b85410f2f3006f42ba6430f5b",
+      "location": "§§0, 3 (Theorem 3)",
+      "premises": "Theorem 2, cp316 Theorem 2, cp310 Theorems 2-3 & Corollary 4A; slow band H <= L_t < 2H of length N=H^(1+gamma) with gamma in (2/3, 3/2) and superlinear Q=(2H)^beta (1 < beta < 3/5 + 3*gamma/5).",
+      "conclusion": "On N=H^(1+gamma) (gamma in (2/3, 3/2)): (1) F_t^(out,*)(Q,Q)/L_t << H^(-c) in mean; (2) small-exponent/bounded-exponent rows (e_p <= H^(2/3 max(gamma, 1/2+gamma/2)-eps_1)) have zero active G_Q^* edges, forcing unconditional escape bar_mu((2H)^(beta_se(gamma)-eps)) <= 1/2 + O(H^(-c)) with no abc or deficit hypothesis; (3) Heavy-Light rigidity, exact static locking, and polynomial-abc collapse extend above L to superlinear Q=(2H)^(3/5+3*gamma/5-eps) whenever eta_bar(Q) log H -> 0.",
+      "mathematical_verdict": "Unconditional escape and locking theorems plus conditional polynomial-abc corollary; solo solver paper proof pending independent audit.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp317/SUPERLINEAR_TRANSFER_AND_LOCKING.md",
+        "research/experiments/cp317/verify_superlinear.py",
+        "research/experiments/cp317/OUTPUT.txt",
+        "research/experiments/cp317/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp317-zero-exception-past-Rplus",
+      "relation": "uses",
+      "to": "E410-cp316-beyond-two-thirds"
+    },
+    {
+      "from": "E410-cp317-zero-exception-past-Rplus",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp317-zero-exception-past-Rplus",
+      "relation": "uses",
+      "to": "E410-cp315-all-order-Rplus"
+    },
+    {
+      "from": "E410-cp317-zero-exception-past-Rplus",
+      "relation": "uses",
+      "to": "E410-cp306-root-endpoint"
+    },
+    {
+      "from": "E410-cp317-superlinear-transfer",
+      "relation": "uses",
+      "to": "E410-cp316-highval-and-shallow"
+    },
+    {
+      "from": "E410-cp317-superlinear-transfer",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp317-superlinear-transfer",
+      "relation": "uses",
+      "to": "E410-cp311-order-and-highval"
+    },
+    {
+      "from": "E410-cp317-superlinear-transfer",
+      "relation": "uses",
+      "to": "E410-cp311-pair-discrepancy"
+    },
+    {
+      "from": "E410-cp317-superlinear-transfer",
+      "relation": "uses",
+      "to": "E410-cp305-all-length-transfer"
+    },
+    {
+      "from": "E410-cp317-superlinear-transfer",
+      "relation": "uses",
+      "to": "E410-cp305-shifted-divisors"
+    },
+    {
+      "from": "E410-cp317-superlinear-escape-and-locking",
+      "relation": "uses",
+      "to": "E410-cp317-superlinear-transfer"
+    },
+    {
+      "from": "E410-cp317-superlinear-escape-and-locking",
+      "relation": "uses",
+      "to": "E410-cp316-beyond-two-thirds"
+    },
+    {
+      "from": "E410-cp317-superlinear-escape-and-locking",
+      "relation": "uses",
+      "to": "E410-cp310-heavy-light-rigidity"
+    },
+    {
+      "from": "E410-cp317-superlinear-escape-and-locking",
+      "relation": "uses",
+      "to": "E410-cp310-static-exponent-locking"
+    },
+    {
+      "from": "E410-cp317-superlinear-escape-and-locking",
+      "relation": "uses",
+      "to": "E410-cp310-conditional-collapse"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp317": "588503ffd385dc8b0b72c54094b509370b2580533b2b76bcf09e820a2d7e49f6",
+    "research/notes/cp317": "a0b6d476751065b0aad8c3ab565883d362eba1845fcaa2cc7196e961a12cda0e"
+  }
+}

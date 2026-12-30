@@ -1,0 +1,126 @@
+{
+  "id": "cp313",
+  "parent": "cp312",
+  "parent_sha256": "c9ed8de56f32ce54f35ab57b7aada14107c1d11556dd151909346700dc4a0442",
+  "status": "open",
+  "summary": "Direct single-modulus first-moment and Hensel/Teichmuller bounds kill small-order transfers from p<=CL all the way up to q<=L^(1-delta) (for all lengths and valuations): universally up to h<=(1/(2C_0))loglog L when G<=C_0 (no G->0 needed), and up to H_*(L,G)=min(L^(delta/3), max(G^(-(1-xi)), min(G^(-1), (log L)^(1-eps)))) as G->0. Combining with cp311 closes the entire single-copy order gap on slow bands N=H^(1+gamma), strictly beating cp305 §6 (8) on gamma in (1/5, 1/3) and reaching L^(2/3-2eps) at gamma=5/18.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth; cp309 audited cp301-cp308; cp310-cp312 are Phase 2 solo solver checkpoints. Cp313 is a solo Phase 2 solver checkpoint pending independent audit.",
+    "Single-modulus small-order transfer bound (Lemma 1 & Lemma 2): applying cp305 (6) directly at a single prime modulus q in (L^delta, L^(1-delta)] together with Hensel/Teichmuller high-valuation counting (O(H_0^2 L^(-delta) log L)) and uniform Siegel-Walfisz upper bounds on A_ell(Z_k; S) bounds small-order transfers for all lengths d_p and all valuations v_{p,q} >= 1.",
+    "Universal small-order kill for G <= C_0 (Theorem 1, no G -> 0): for every fixed H_0 >= 2, total transfer from p <= C L to q in (L^delta, L^(1-delta)] at orders 1 < h <= H_0 is O_{C,C_0,delta,H_0}(L / log L), and up to H_0 = (1/(2C_0))loglog L is O_{C,C_0,delta}(L (loglog L)^3 (log L)^(-1/2)) = o(L).",
+    "Extended small-order kill as G -> 0 (Theorem 2): total transfer from p <= C L to all q <= L^(1-delta) at orders 1 < h <= H_*(L, G) = min(L^(delta/3), max(G^(-(1-xi)), min(G^(-1), (log L)^(1-eps)))) is o(L) with no rate assumption on G -> 0.",
+    "Slow-band order-gap closure (Theorem 3): on any slow band H <= L_t < 2H of length N = H^(1+gamma) (0 < gamma < 1/3), all single-copy transfers of every order 1 < h < q (zero order gap), all lifting transfers, and all high valuations with h <= q^(1/2+eps) from p <= C H to q <= H^(min(2/3 - 2*eps, 3/7 + 6*gamma/7 - eps')) have vanishing mean o(H), strictly beating cp305 §6 (8) on gamma in (1/5, 1/3) and reaching H^(2/3 - 2*eps) at gamma = 5/18 (vs gamma = 1/3 in cp305)."
+  ],
+  "obstacle": "For slowly decaying M -> infinity (no power rate), the narrow logarithmic order band (log L)^(1-eps) < h < (log L)^(ceil(4/eps)) above R_0 = sqrt(L log L)/loglog L remains open, along with high valuations nu_q(p) >= 2 at h > q^(1/2+eps) above L^(3/5), primes in (L^(2/3), L), superlinear suppliers p > L, unconditional exponential growth, and full Erdős #410.",
+  "next": [
+    "Attack the remaining logarithmic order band (log L)^(1-eps) < h < (log L)^K above R_0 = sqrt(L log L)/loglog L for arbitrary zero-slope prefixes (zero rate on G -> 0) — check whether Bombieri-Vinogradov average decay on w(h) or a sharper second-moment cutoff pushes the universal all-length G->0 endpoint past R_0.",
+    "Test whether combining cp310, cp311, and cp313 yields an unconditional structural dichotomy on the upper annulus (L^(1/2), L^(2/3)) or new constraints on slow-band mass distributions."
+  ],
+  "evidence": [
+    "research/notes/cp313/SMALL_ORDER_UPPER_ANNULUS.md",
+    "research/experiments/cp313/verify_small_orders.py",
+    "research/experiments/cp313/OUTPUT.txt",
+    "research/experiments/cp313/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp313-small-order-universal",
+      "source": "research/notes/cp313/SMALL_ORDER_UPPER_ANNULUS.md",
+      "source_sha256": "50ce6e8570b53d29db4fb9f075612670f155d07371d34096506553224f79a487",
+      "location": "§§1-2 (Lemmas 1-2, Theorem 1)",
+      "premises": "Any integer a >= 2 with G = sum_{q|sigma(a)} 1/q <= C_0 (no G -> 0); fixed C >= 1, delta in (0, 1/4); cp305 (6) at single prime modulus q, cp303 (1), cp293 (2), Siegel-Walfisz, and Brun-Titchmarsh.",
+      "conclusion": "Total transfer (all lengths, all valuations) from p <= C L to q in (L^delta, L^(1-delta)] at orders 1 < h <= H_0 is O_{C,C_0,delta,H_0}(L/log L) for every fixed H_0 >= 2, and O_{C,C_0,delta}(L (loglog L)^3 (log L)^(-1/2)) = o(L) up to H_0 = (1/(2C_0))loglog L.",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact computational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp313/SMALL_ORDER_UPPER_ANNULUS.md",
+        "research/experiments/cp313/verify_small_orders.py",
+        "research/experiments/cp313/OUTPUT.txt",
+        "research/experiments/cp313/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp313-small-order-G0",
+      "source": "research/notes/cp313/SMALL_ORDER_UPPER_ANNULUS.md",
+      "source_sha256": "50ce6e8570b53d29db4fb9f075612670f155d07371d34096506553224f79a487",
+      "location": "§2 (Theorem 2)",
+      "premises": "L = log a -> infinity, G -> 0 (no rate assumption); fixed C >= 1, delta in (0, 1/4), eps in (0, 1/4), xi in (0, 1/2); Lemma 1, Lemma 2, cp305 (5), and cp306 (1)(i).",
+      "conclusion": "Total transfer (all lengths, all valuations) from p <= C L to all q <= L^(1-delta) at orders 1 < h <= H_*(L, G) = min(L^(delta/3), max(G^(-(1-xi)), min(G^(-1), (log L)^(1-eps)))) is o(L).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp313/SMALL_ORDER_UPPER_ANNULUS.md",
+        "research/experiments/cp313/verify_small_orders.py",
+        "research/experiments/cp313/OUTPUT.txt",
+        "research/experiments/cp313/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp313-slowband-gap-closure",
+      "source": "research/notes/cp313/SMALL_ORDER_UPPER_ANNULUS.md",
+      "source_sha256": "50ce6e8570b53d29db4fb9f075612670f155d07371d34096506553224f79a487",
+      "location": "§3 (Theorem 3)",
+      "premises": "Slow band H <= L_t < 2H of length N = H^(1+gamma) (0 < gamma < 1/3); Theorem 2, cp311 Propositions 1-2, and cp311 Theorem 2.",
+      "conclusion": "Mean normalized transfer from p <= C H to q <= H^(min(2/3 - 2*eps, 3/7 + 6*gamma/7 - eps')) vanishes for all single-copy transfers of every order 1 < h < q, all lifting terms, and all high valuations with h <= q^(1/2+eps), beating cp305 §6 (8) across gamma in (1/5, 1/3) and reaching H^(2/3-2*eps) at gamma = 5/18.",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact rational verification; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp313/SMALL_ORDER_UPPER_ANNULUS.md",
+        "research/experiments/cp313/verify_small_orders.py",
+        "research/experiments/cp313/OUTPUT.txt",
+        "research/experiments/cp313/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp313-small-order-universal",
+      "relation": "uses",
+      "to": "E410-cp305-all-length-transfer"
+    },
+    {
+      "from": "E410-cp313-small-order-universal",
+      "relation": "uses",
+      "to": "E410-cp309-audit-cp303"
+    },
+    {
+      "from": "E410-cp313-small-order-universal",
+      "relation": "uses",
+      "to": "E410-cp293-output"
+    },
+    {
+      "from": "E410-cp313-small-order-G0",
+      "relation": "uses",
+      "to": "E410-cp313-small-order-universal"
+    },
+    {
+      "from": "E410-cp313-small-order-G0",
+      "relation": "uses",
+      "to": "E410-cp305-shifted-divisors"
+    },
+    {
+      "from": "E410-cp313-small-order-G0",
+      "relation": "uses",
+      "to": "E410-cp306-root-endpoint"
+    },
+    {
+      "from": "E410-cp313-slowband-gap-closure",
+      "relation": "uses",
+      "to": "E410-cp313-small-order-G0"
+    },
+    {
+      "from": "E410-cp313-slowband-gap-closure",
+      "relation": "uses",
+      "to": "E410-cp311-order-and-highval"
+    },
+    {
+      "from": "E410-cp313-slowband-gap-closure",
+      "relation": "uses",
+      "to": "E410-cp311-slowband-G-boost"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp313": "64474c7259fda2450b018d128a83e5b960b60b6acacd417b692b3cd03d979181",
+    "research/notes/cp313": "bd3cad8bbf78171e7409fc41112ee6f0ae188124cda43285d9ed3572a803dbde"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": "cp319",
+  "parent": "cp318",
+  "parent_sha256": "5bbd6e5cced1e32bebd3e7ce868fbf6b41c074b893e307f33e4ca931e90c9378",
+  "status": "open",
+  "summary": "Unconditionally eliminates the local row deficit barrier D_t^-(2P) of cp307/cp312 via next-date G_{t+1}-telescoping (D_t^-(2P) <<_E P^(e_*(E)) G_{t+1}, sum_{t<=N-2} D_t^-(2P) <<_E P^(e_*(E)) H independent of N), proving zero-slowdown o(H) residence and global prefix full Erdos #410 (L_T/T >> log L_T) below (H/log^2 H)^(1/e_*(E)) (e.g. sqrt(H)/log H for E in {2,3}) and 100% escape up to sqrt(HM/log H) on slow bands N=MH for local e_p <= 3 with zero deficit or >2P assumptions.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth; cp309 audited cp301-cp308; cp310-cp318 are Phase 2 solo solver checkpoints. Cp319 is a solo Phase 2 solver checkpoint pending independent audit.",
+    "Universal G_{t+1}-bound on local deficits D_t^-(2P) (Lemma 1 & Theorem 1): charging each deficient row p^e || a_t (p < 2P, 2 <= e <= E, 1 <= n_p < e) to q = P^-(U_{e+1}(p)) in S_{t+1} (prime U_{e+1}(p) only when e+1 is prime, strict monotonicity; composite n_p >= 2 gives q <= sqrt(2)(2P)^(e/2) and <= e(2P/q+1) roots mod q) proves D_t^-(2P) <= C_1(E) P^(e_*(E)) G_{t+1} (explicitly 6 P^2 G_{t+1} for E=2), where e_*(E)=max({e<=E: e+1 prime} cup {E/2}). Telescoping sum_{t<=N-2} G_{t+1} < (5/4)H yields sum_{t<=N-2} D_t^-(2P) <<_E P^(e_*(E)) H independently of N, eliminating D_t^-(2P) in cp312 Theorem 2 (9) and bounding #{t <= N : mu_t(P) >= rho} <<_E 1 + P^(e_*(E)) log(2P)/rho + P^(e_*(E)+2) (log(2P))^5/(rho^3 H^2).",
+    "Zero-slowdown o(H) residence and global prefix Erdos #410 (Corollary 2): with zero deficit assumption (n_p >= e removed), zero >2P assumptions, and zero slowdown assumption, at most O_E(H/(rho log H)) = o(H) dates in [H, 2H] have log share >= rho below P_H=(H/log^2 H)^(1/e_*(E)) (e.g. sqrt(H)/log H for E in {2,3}). Globally, any orbit with local e_p(t) <= E below 2(2L_t/log^2(2L_t))^(1/e_*(E)) has at most O_{E,T_0}(L_T/(rho log L_T)) dates with share >= rho below (L_t/(2 log^2 L_t))^(1/e_*(E)), forcing L_T/T >> log L_T -> infinity whenever such dates have positive lower density.",
+    "100% slow-band escape for E in {2,3} and sharpness control (Corollary 3 & Proposition 4): on any slow band N=MH (M -> infinity) with local e_p <= 3 below 2P, 100% of mass escapes (mean mu_t(P) -> 0) below o(min(sqrt(HM/log H), H^(3/4) M^(1/4)/(log H)^(5/4))) — reaching H^(1/2+gamma/2-eps) on N=H^(1+gamma) (0 < gamma <= 1) and beating cp305's 50% barrier without Fourier or sieve tools. For E=2, the localized e^(-2x) potential + exact spacing |p-q| >= sqrt(q)-1 gives an independent O(Y^3 log^2(2Y)/rho) bound, and scaling the width-2 real-weight 2-cycle p_1(1), p_2(3) <-> q_1(2), q_2(2) confirms P^2 log P is sharp for positive-real dynamics."
+  ],
+  "obstacle": "Four core obstacles remain: (1) breaking the P^2 log P positive-real barrier on pure-quadratic (e=2) bands above sqrt(H) using prime arithmetic beyond convexity + G_{t+1}; (2) extending cp319's deficit elimination to mixed-exponent bands with unbounded exponents on a sparse prime subset below 2P; (3) zero-rate crossing of sqrt(L log L) (G >> 1/log L) and unconditional elimination of super-Wieferich locked cycles in H_Q^* (cp316-cp317) without abc; and (4) unconditional exponential growth and full Erdős #410.",
+  "next": [
+    "Investigate whether cp319's local deficit elimination extends to mixed-exponent orbits (separating bounded-exponent rows e_p <= E from large-exponent rows e_p > E below 2P using high-exponent mass/order bounds or cp310/cp316).",
+    "Attack the positive-real barrier on pure-quadratic / bounded-exponent bands above sqrt(H) via two-step prime arithmetic (e.g. Z[omega] signed factorization from cp308/ANGLE.md or second-supplier structure on odd-square dates)."
+  ],
+  "evidence": [
+    "research/notes/cp319/UNCONDITIONAL_DEFICIT_ELIMINATION.md",
+    "research/experiments/cp319/verify_deficit_telescoping.py",
+    "research/experiments/cp319/OUTPUT.txt",
+    "research/experiments/cp319/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp319-deficit-telescoping",
+      "source": "research/notes/cp319/UNCONDITIONAL_DEFICIT_ELIMINATION.md",
+      "source_sha256": "813f743ff39734853ee03c5a3716b34b4730c405be23db74e42782cdbb2c0651",
+      "location": "§§0, 1 (Lemma 1, Theorem 1)",
+      "premises": "Any band H <= L_t <= 2H (0 <= t <= N) of any sigma-orbit; fixed E >= 2, P >= 2; local exponent cap e_p(t) <= E on p < 2P (0 <= t <= N-2) with arbitrary primes/exponents on p >= 2P and no deficit or slowdown assumptions; cp312 Theorem 2 (9).",
+      "conclusion": "D_t^-(2P) <= C_1(E) P^(e_*(E)) G_{t+1} (with e_*(E)=max({e<=E: e+1 prime} cup {E/2}), explicitly 6 P^2 G_{t+1} for E=2), sum_{t<=N-2} D_t^-(2P) <= (5/4) C_1(E) P^(e_*(E)) H independently of N, and #{0 <= t <= N : mu_t(P) >= rho} <<_E 1 + P^(e_*(E)) log(2P)/rho + P^(e_*(E)+2) (log(2P))^5/(rho^3 H^2).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact computational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp319/UNCONDITIONAL_DEFICIT_ELIMINATION.md",
+        "research/experiments/cp319/verify_deficit_telescoping.py",
+        "research/experiments/cp319/OUTPUT.txt",
+        "research/experiments/cp319/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp319-superexp-and-full-escape",
+      "source": "research/notes/cp319/UNCONDITIONAL_DEFICIT_ELIMINATION.md",
+      "source_sha256": "813f743ff39734853ee03c5a3716b34b4730c405be23db74e42782cdbb2c0651",
+      "location": "§§0, 1 (Corollaries 2-3)",
+      "premises": "Theorem 1.",
+      "conclusion": "With zero deficit or slowdown assumptions, at most O_E(H/(rho log H)) = o(H) dates in [H, 2H] have mu_t((H/log^2 H)^(1/e_*(E))) >= rho (forcing L_T/T >> log L_T -> infinity globally whenever positive lower density of dates retain share >= rho below (L_t/(2 log^2 L_t))^(1/e_*(E))). On slow bands N=MH with local e_p <= 3 below 2P, 100% of mass escapes (mean mu_t(P) -> 0) below o(min(sqrt(HM/log H), H^(3/4) M^(1/4)/(log H)^(5/4))).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp319/UNCONDITIONAL_DEFICIT_ELIMINATION.md",
+        "research/experiments/cp319/verify_deficit_telescoping.py",
+        "research/experiments/cp319/OUTPUT.txt",
+        "research/experiments/cp319/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp319-exp-potential-and-sharpness",
+      "source": "research/notes/cp319/UNCONDITIONAL_DEFICIT_ELIMINATION.md",
+      "source_sha256": "813f743ff39734853ee03c5a3716b34b4730c405be23db74e42782cdbb2c0651",
+      "location": "§§0, 2 (Proposition 4)",
+      "premises": "cp312 Lemma 1, exact quadratic spacing |p-q| >= sqrt(q)-1 for q | (p^2+p+1), and width-2 real-weight 2-cycle p_1(1), p_2(3) <-> q_1(2), q_2(2).",
+      "conclusion": "For E=2 (local e_p <= 2 on p < 2Y), f_exp(x)=(e^(-2x) - e^(-2L_0) + 2 e^(-2L_0)(x - L_0))_+ yields an independent O(1 + Y^3 log^2(2Y)/rho) date count. Scaling the width-2 pure-quadratic real-weight 2-cycle to p_1 ~ P produces height doubling in ~ P^2 log P steps, proving the P^2 log P term in Theorem 1 is sharp for positive-real dynamics.",
+      "mathematical_verdict": "Unconditional solo solver paper proof and exact sharpness negative control; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp319/UNCONDITIONAL_DEFICIT_ELIMINATION.md",
+        "research/experiments/cp319/verify_deficit_telescoping.py",
+        "research/experiments/cp319/OUTPUT.txt",
+        "research/experiments/cp319/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp319-deficit-telescoping",
+      "relation": "uses",
+      "to": "E410-cp312-localized-quadratic-deficit"
+    },
+    {
+      "from": "E410-cp319-superexp-and-full-escape",
+      "relation": "uses",
+      "to": "E410-cp319-deficit-telescoping"
+    },
+    {
+      "from": "E410-cp319-superexp-and-full-escape",
+      "relation": "uses",
+      "to": "E410-cp305-slow-all-length"
+    },
+    {
+      "from": "E410-cp319-exp-potential-and-sharpness",
+      "relation": "uses",
+      "to": "E410-cp312-localized-quadratic-deficit"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp319": "d91b674de5a5f84195449638f7a21547c89d8647a4d9f54b3fea072e87283179",
+    "research/notes/cp319": "37fe284b373543193e31ac7ff98f902dff41a1eece167fbd682981130b4b5a69"
+  }
+}

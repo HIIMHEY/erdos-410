@@ -1,0 +1,139 @@
+{
+  "id": "cp279",
+  "parent": "cp278",
+  "parent_sha256": "c06e1a5dcdb64d1b58fc51d140388380fcd050f828614e43bc743e3b4d5ede42",
+  "status": "open",
+  "summary": "Independent pre-repair audit of Codex cp276–cp278. Six of seven claim records pass as paper mathematics (with minor wording/remark qualifications and from-scratch reproduction of the TIED control). Cp278 Theorem 2 (separation) has two local proof defects in §5: contraction on [0,599] uses final log height H instead of log a_{W_0}, and the real-weight recursion loses uniformity as group mass s approaches 16*lambda. Both defects admit labelled repairs.",
+  "established": [
+    "Cp238 remains separately Comparator accepted for uniform superpolynomial growth. Cp275 audited cp273–cp274.",
+    "Cp276 TIED (algebraic tests, shift invariance, disjoint-window digit count, and shifted cp275 control) and RECIPROCAL (unbounded-count near-equality contraction, mod-5 obstruction, Jensen summation, and span < 29/18 reset corollary) pass independent paper audit.",
+    "Cp277 CONDENSATION (joint bounded-exponent cap and pairwise-coprime large-order bounds) passes independent paper audit, noting that the parenthetical simple-root remark for q_j > E+1 is not equivalent (witness q_j=7, d=21, p=68581) and unneeded given the primary cyclic-group proof.",
+    "Cp278 Theorem 1 (counting disjoint connected intervals with real weights and finite minimum set) and §6 three-label control pass independent paper audit.",
+    "Cp278 Theorem 2 (§5 separation bounds) is incomplete as written due to two repairable gaps: using H=log a_N instead of H'=log a_{W_0} on [0,599], and halting whenever any group has mass s < 16*lambda (non-uniform as s approaches 16*lambda)."
+  ],
+  "obstacle": "Repairing the two local §5 gaps in cp278 Theorem 2 under separate credit; controlling persistent two-step deficits across changing scales (cp276 RECIPROCAL); bridging repeated separations or continuously varying minima to linear residence (cp278); and constraining diffuse/Type-II mass transfers on unrestricted orbits (cp277). Unconditional exponential growth and full Erdős #410 remain open.",
+  "next": [
+    "Begin Phase 2 (Solver): first publish the clean separate repair of cp278 Theorem 2 (§5) using H'=log a_{W_0} and the group-count stopping rule g >= floor(1/(16*lambda))+1.",
+    "Attack persistent deficits across scales on clean {2,4} chains (cp276 RECIPROCAL, testing cp270 CONTROL and cp246 M5), separation-restoration cost and variable minima in cp278, and multi-step condensation constraints in cp277."
+  ],
+  "evidence": [
+    "research/notes/cp279/AUDIT_CP276_278.md",
+    "research/experiments/cp279_audit/audit_cp276_278.py",
+    "research/experiments/cp279_audit/AUDIT_RESULT.json",
+    "research/experiments/cp279_audit/TIED_REPLAY.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp279-audit-276-tied",
+      "source": "research/notes/cp279/AUDIT_CP276_278.md",
+      "source_sha256": "5ceab83d83840909cabbdc8721b9bf2ac32565ff4017aef8a85627f7f6b3e6ea",
+      "location": "Detailed audit findings §1",
+      "premises": "Sealed cp276 TIED.md, tied.py, TIED.json, and cp256 incidence lists at seed 27304.",
+      "conclusion": "All algebraic expansions (including negative exponents and both {1,omega}-coordinates at l=3,5), shift invariance modulo W_role via KB=0, and disjoint-window digit counts pass. Independent from-scratch reconstruction matches TIED.json identically (nullities [6,6,5], survivors [3,1,1], 1-return collapse [0,0,0], and mod-5 negative control 3/4 inactive).",
+      "mathematical_verdict": "Independent paper and computational audit accepts E410-cp276-tied at its stated scope.",
+      "formal_level": "Paper audit and independent from-scratch exact computation.",
+      "evidence": [
+        "research/notes/cp279/AUDIT_CP276_278.md",
+        "research/experiments/cp279_audit/audit_cp276_278.py",
+        "research/experiments/cp279_audit/AUDIT_RESULT.json",
+        "research/experiments/cp279_audit/TIED_REPLAY.json"
+      ]
+    },
+    {
+      "id": "E410-cp279-audit-276-reciprocal",
+      "source": "research/notes/cp279/AUDIT_CP276_278.md",
+      "source_sha256": "5ceab83d83840909cabbdc8721b9bf2ac32565ff4017aef8a85627f7f6b3e6ea",
+      "location": "Detailed audit findings §2",
+      "premises": "Sealed cp276 RECIPROCAL.md §§1–4, cp270 DISPERSION.md §2 (3), and cp243 POWERS/MOD5.",
+      "conclusion": "Near-equality forces o(Z) discarded mass on both source and endpoint sides even for unbounded row counts c_h; repeated suppliers, six-product test, small-row capacity, odd partitions of 8, residue-4 contradiction, Jensen lower bound, Chebyshev bound C_i <= M_i/B_i, and the 8/5 < beta < 29/18 reset corollary all pass. Line 92 phrasing P=P(interval) should be read as any interval-dependent P >= P_0(beta).",
+      "mathematical_verdict": "Independent paper audit accepts E410-cp276-reciprocal and E410-cp276-reset (minor wording note on line 92).",
+      "formal_level": "Paper audit with exhaustive combinatorial checks.",
+      "evidence": [
+        "research/notes/cp279/AUDIT_CP276_278.md",
+        "research/experiments/cp279_audit/AUDIT_RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp279-audit-277",
+      "source": "research/notes/cp279/AUDIT_CP276_278.md",
+      "source_sha256": "5ceab83d83840909cabbdc8721b9bf2ac32565ff4017aef8a85627f7f6b3e6ea",
+      "location": "Detailed audit findings §3",
+      "premises": "Sealed cp277 CONDENSATION.md §§1–3 and cp265 realization sequences.",
+      "conclusion": "Both the joint bounded-exponent bounds (1)–(2) and the large-exponent pairwise-coprime order bounds (4)–(7) and atomic-tail passage pass. The parenthetical simple-root remark for q_j > E+1 on line 25 is not equivalent (witness E=20, d=21, q=7, p=68581 giving v_7=6) but unneeded given the primary cyclic-group proof. Note D>1 in (6) and uniformly diverging exponents in the cp277.json summary.",
+      "mathematical_verdict": "Independent paper audit accepts E410-cp277-joint-cap and E410-cp277-orders with localized remark/summary qualifications.",
+      "formal_level": "Paper audit and explicit arithmetic witness.",
+      "evidence": [
+        "research/notes/cp279/AUDIT_CP276_278.md",
+        "research/experiments/cp279_audit/AUDIT_RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp279-audit-278-connections",
+      "source": "research/notes/cp279/AUDIT_CP276_278.md",
+      "source_sha256": "5ceab83d83840909cabbdc8721b9bf2ac32565ff4017aef8a85627f7f6b3e6ea",
+      "location": "Detailed audit findings §4 (Theorem 1)",
+      "premises": "Sealed cp278 CONNECTIONS.md §§1–4 and Comparator-accepted Audit238.uniformSuperpolynomial.",
+      "conclusion": "Within-group contraction rho_lambda, real-mass spacing induction on floor(s/lambda), edge-sum potential G(Y), uniform cp238 scale across parallel groups, double contraction suffix (6), running mark bound V_t > K(t), harmonic log-sum bound, and noncircular outer induction on |M| all pass.",
+      "mathematical_verdict": "Independent paper audit accepts E410-cp278-connections.",
+      "formal_level": "Paper audit.",
+      "evidence": [
+        "research/notes/cp279/AUDIT_CP276_278.md"
+      ]
+    },
+    {
+      "id": "E410-cp279-audit-278-separation",
+      "source": "research/notes/cp279/AUDIT_CP276_278.md",
+      "source_sha256": "5ceab83d83840909cabbdc8721b9bf2ac32565ff4017aef8a85627f7f6b3e6ea",
+      "location": "Detailed audit findings §4 (Theorem 2 & §6)",
+      "premises": "Sealed cp278 CONNECTIONS.md §§1, 5–6 and cp232 §13.",
+      "conclusion": "Two local defects found in §5: (1) lines 132–133 claim x_i = H + o(H) and p_i > exp(H/16) on [0,599] with final H=log a_N despite possible Theta(H) growth inside the last ceil(1/lambda)+1 reserved connected intervals; (2) lines 142–145 halt whenever any group has mass s < 16*lambda, losing uniformity as s approaches 16*lambda under continuously varying real weights. Both admit labelled repairs (using H'=log a_{W_0} and halting only when group count g >= floor(1/(16*lambda))+1). The §6 three-label symbolic control passes.",
+      "mathematical_verdict": "Incomplete as written in §5 (two repairable proof defects); §6 symbolic control passes.",
+      "formal_level": "Paper audit and symbolic check.",
+      "evidence": [
+        "research/notes/cp279/AUDIT_CP276_278.md",
+        "research/experiments/cp279_audit/AUDIT_RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp279-audit-276-tied",
+      "relation": "uses",
+      "to": "E410-cp276-tied"
+    },
+    {
+      "from": "E410-cp279-audit-276-reciprocal",
+      "relation": "uses",
+      "to": "E410-cp276-reciprocal"
+    },
+    {
+      "from": "E410-cp279-audit-276-reciprocal",
+      "relation": "uses",
+      "to": "E410-cp276-reset"
+    },
+    {
+      "from": "E410-cp279-audit-277",
+      "relation": "uses",
+      "to": "E410-cp277-joint-cap"
+    },
+    {
+      "from": "E410-cp279-audit-277",
+      "relation": "uses",
+      "to": "E410-cp277-orders"
+    },
+    {
+      "from": "E410-cp279-audit-278-connections",
+      "relation": "uses",
+      "to": "E410-cp278-connections"
+    },
+    {
+      "from": "E410-cp279-audit-278-separation",
+      "relation": "corrects",
+      "to": "E410-cp278-separation"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp279_audit": "460ac224f745599b92c783a593564713f63a0e898e37db117044c355450f7127",
+    "research/notes/cp279": "f81a0588201e4d730a624f6f0c8d0b40141ce4301b2791a3c11107f2b5b25d91"
+  }
+}

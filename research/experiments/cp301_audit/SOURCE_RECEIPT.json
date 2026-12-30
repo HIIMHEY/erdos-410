@@ -1,0 +1,155 @@
+{
+  "kind": "Selected read-only primary-source checks for cp301 (no build or independent kernel replay)",
+  "gln_commit": "9924a353b78b2920c20fdf585ae0e302d6206451",
+  "gln_files": [
+    {
+      "path": "GaussianModel/AbcAndZeta/WittVanishing/VanishingRange.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/AbcAndZeta/WittVanishing/VanishingRange.lean",
+      "blob_sha": "dc636551a96926ac46034cb80205847e4db9f4cd",
+      "scope": "Vanishing range including auxiliary bounded-width hypotheses"
+    },
+    {
+      "path": "GaussianModel/AbcAndZeta/WittVanishing/ForcedRelation.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/AbcAndZeta/WittVanishing/ForcedRelation.lean",
+      "blob_sha": "db24d0327bf119720b442e43e1000d0bbe25a88b",
+      "scope": "Forced relation and its typed inputs"
+    },
+    {
+      "path": "GaussianModel/AbcAndZeta/Model/Gaussian/Spreading/Main.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/AbcAndZeta/Model/Gaussian/Spreading/Main.lean",
+      "blob_sha": "e42fc544f00c1311929929e647b159dee602a61e",
+      "scope": "Spreading fixed point"
+    },
+    {
+      "path": "GaussianModel/AbcAndZeta/Model/Gaussian/ProductFormula/Rank.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/AbcAndZeta/Model/Gaussian/ProductFormula/Rank.lean",
+      "blob_sha": "428a3b6de4cd26c5868fb5bc65daee299cfd1237",
+      "scope": "Gaussian rank product formula and stage ultrafilter"
+    },
+    {
+      "path": "GaussianModel/AbcAndZeta/Model/Adelic/Main.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/AbcAndZeta/Model/Adelic/Main.lean",
+      "blob_sha": "e1985637f27e73260609aab481afacc32a6b0350",
+      "scope": "Adelic model construction"
+    },
+    {
+      "path": "GaussianModel/AbcAndZeta/Vojta/AuxiliaryPolynomial/Main.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/AbcAndZeta/Vojta/AuxiliaryPolynomial/Main.lean",
+      "blob_sha": "491ff84e1dcf48eb4e3ca1b62601f44faf0cc650",
+      "scope": "Witt jet auxiliary polynomial"
+    },
+    {
+      "path": "GaussianModel/AbcAndZeta/WittVanishing/FiltrationLiouville/LiouvilleModPrimes.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/AbcAndZeta/WittVanishing/FiltrationLiouville/LiouvilleModPrimes.lean",
+      "blob_sha": "1572bfcfff14673052254ff4bca8bf17bc52c1eb",
+      "scope": "Liouville transfer and prime stage ultrafilter"
+    },
+    {
+      "path": "GaussianModel/AbcAndZeta/Zeta/RiemannHypothesis/Main.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/AbcAndZeta/Zeta/RiemannHypothesis/Main.lean",
+      "blob_sha": "8d06631c7cb2d081ad671639612a4d7d7311de49",
+      "scope": "Number field RH source"
+    },
+    {
+      "path": "AbcConjecture/NumberFields/Main.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/NumberFields/Main.lean",
+      "blob_sha": "3e6ffeebd6af176c1f92604e877bc985b20ceed4",
+      "scope": "Uniform abc declaration"
+    },
+    {
+      "path": "AbcConjecture/NumberFields/LiouvilleRule/Model.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/NumberFields/LiouvilleRule/Model.lean",
+      "blob_sha": "6b27ba73af2ec5a2cf4f280a094085bd16f6c108",
+      "scope": "Separate abc model source"
+    },
+    {
+      "path": "AbcConjecture/NumberFields/Effective/TowerBound.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/NumberFields/Effective/TowerBound.lean",
+      "blob_sha": "b8700e5ae9c5531efc5585a003ecb9b09962791c",
+      "scope": "Effective tower comparison"
+    },
+    {
+      "path": "Results/All.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Results/All.lean",
+      "blob_sha": "045bd272daf70bcd20cc291c62c420de16fd23b3",
+      "scope": "Results library imports"
+    },
+    {
+      "path": "lean-toolchain",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/lean-toolchain",
+      "blob_sha": "ba8ebf2dbaf6a668cd2a0e086186d6d569b69ff5",
+      "scope": "Lean toolchain text"
+    },
+    {
+      "path": "GaussianModel/AbcAndZeta/Lift/FiltrationCone/Defs.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/AbcAndZeta/Lift/FiltrationCone/Defs.lean",
+      "blob_sha": "72058981be057b4b2a629e107ce5f95ebc46baf2",
+      "scope": "Dyadic scale and hyperfilter"
+    },
+    {
+      "path": "GaussianModel/AbcAndZeta/Zeta/CastelnuovoSeveri.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/AbcAndZeta/Zeta/CastelnuovoSeveri.lean",
+      "blob_sha": "4232246ffbd225c77885b05a6ac7d194163e934b",
+      "scope": "Zeta branch height comparison"
+    },
+    {
+      "path": "AbcConjecture/NumberFields/Effective/Main.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/AbcConjecture/NumberFields/Effective/Main.lean",
+      "blob_sha": "ddff47d95c129032d3b614cc5f00de955047c7d9",
+      "scope": "Effective abc endpoints"
+    },
+    {
+      "path": "GaussianModel/AbcAndZeta/NonTreeFunctional/Main.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/AbcAndZeta/NonTreeFunctional/Main.lean",
+      "blob_sha": "2aa87ded089fd43c9d8ab0b34d1300232413a450",
+      "scope": "Non-tree functional diagonalization"
+    },
+    {
+      "path": "lakefile.toml",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/lakefile.toml",
+      "blob_sha": "76701c8846072e0f474add4c295debfcf9da9422",
+      "scope": "ABC and Results are distinct libraries"
+    },
+    {
+      "path": "GaussianModel/AbcAndZeta/Model/Adelic/Defs.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/GaussianModel/AbcAndZeta/Model/Adelic/Defs.lean",
+      "blob_sha": "d7e923bc289a6cbc14a922b14fd0cc205e33d510",
+      "scope": "Definition of AdelicModel"
+    },
+    {
+      "path": "Challenge.lean",
+      "url": "https://github.com/constantterm/gln/blob/9924a353b78b2920c20fdf585ae0e302d6206451/Challenge.lean",
+      "blob_sha": "5fce885445240d6c0f0cdb621c71ea8cbc56a400",
+      "scope": "Native RH conjunct located at pinned revision; 34147 lines in raw file"
+    }
+  ],
+  "public_verification_receipt": {
+    "url": "https://math.mit.edu/~drew/gln/",
+    "displayed_commit": "2e2c0bfdd88e",
+    "updated_utc": "2026-12-29 15:31",
+    "challenge_lines": 37779,
+    "scope": "Public report for its own challenge and export, not a verification receipt for the cp299 pin or the s17_L0 effective abc endpoints"
+  },
+  "mathematics_sources": [
+    {
+      "url": "https://math.dartmouth.edu/~carlp/iterate.pdf#page=5",
+      "scope": "Erdos, Granville, Pomerance and Spiro (1990), printed p. 169 item (iii)"
+    },
+    {
+      "url": "https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf",
+      "scope": "Montgomery and Vaughan (1973), Theorems 1 and 2 and the large sieve setup"
+    },
+    {
+      "url": "https://ndl.ethernet.edu.et/bitstream/123456789/23715/1/Hugh%20L.%20Montgomery.pdf#page=398",
+      "scope": "Montgomery and Vaughan, Multiplicative Number Theory I, §11.3 and Corollaries 11.17–11.20"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1008.1274v1#page=10",
+      "scope": "Stewart, Lemma 8 divisor valuation hypotheses and constant"
+    },
+    {
+      "url": "https://personal.math.ubc.ca/~bennett/BeLe-Mona-2015.pdf#page=2",
+      "scope": "Bennett and Levin, Nagell–Ljunggren cases and fixed input context"
+    }
+  ]
+}

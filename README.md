@@ -16,11 +16,13 @@ The paper starts with the reduction to orbit segments that avoid small primes. S
 
 ## Work toward exponential growth
 
-[Research index](research/notes/EXPONENTIAL.md) · [Independent audit of cp273–cp274](research/notes/cp275/AUDIT_CP273_274.md)
+[GitHub checkpoint index](research/notes/GITHUB_CHECKPOINT_INDEX.md) · [Current research status](CURRENT.md) · [Research by direction](research/notes/EXPONENTIAL.md) · [Handover and replay](HANDOVER.md)
 
 For a fixed seed $n>1$, the next goal is a positive lower limit of $\log(\sigma^{[T]}(n))/T$. Erdős Problem #410 asks for this ratio to tend to infinity. Both questions remain open in this project.
 
-The ideas and proof drafts in this archive were generated with AI assistance. Separate runs using different models, including Gemini and OpenAI models, independently audited selected arguments on paper. These audits and finite computations can miss errors. The index identifies the assumptions, verification status, and known gaps for each route. Cp238 and six cp239 auxiliary theorems have protected Lean Comparator acceptance. Cp240–cp275 cover paper mathematics and computational checks.
+The public archive now covers CP323. [CP322](research/notes/cp322/AUDIT_CP310_321.md) audits all 34 claims from CP310–CP321 and reproduces 12 submitted computations. It identifies an unproved step in CP312 and an exact counterexample to the stated CP318 Fejér bound. [CP323](research/notes/cp323/PREFIX_BANDS.md) completes the CP321 prefix argument under its polynomial abc premise and gives a separate unconditional counting result at CP320's stated cutoff.
+
+The ideas and proof drafts were developed with AI assistance. Separate runs using models including Gemini and OpenAI models independently audited selected arguments on paper. The index records the scope, gaps, and follow-up corrections. CP238, the stated CP104 recurrence theorem, and six CP239 auxiliary theorems have protected Lean Comparator acceptance. The CP240–CP323 archive contains paper mathematics and computational evidence. [All public checkpoint entries](research/notes/GITHUB_CHECKPOINT_INDEX.md)
 
 ## Proof and verification
 

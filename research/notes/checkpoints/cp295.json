@@ -1,0 +1,187 @@
+{
+  "id": "cp295",
+  "parent": "cp293",
+  "parent_sha256": "79d7b49c6d30c4d682253d0be45c8c6eabdf146b3de2741c7937e4e353a68d77",
+  "status": "open",
+  "summary": "Independent pre-repair audit of Codex cp293 (output-prime cutoff and repair of cp291) and unindexed Codex cp294 (height-16 relative-window exclusion and constant residence at real floor lambda = 1/16). All three cp293 claims and cp294 §§1–2 pass independent paper review, byte-exact replay, and standalone column-first reimplementation; cp294 §3 (independent.py at height 16.25) is confirmed inconclusive.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth. All cp293 and cp294 originals are preserved byte-identical.",
+    "All three cp293 claims pass independent audit: Stewart arXiv:1008.1274v1 Lemma 8 (51.9, log h) gives the output-cutoff bound B(p,d,R) and (1)–(3), fully repairs cp291 (9)–(10) across all parameters including endpoints, establishes the pointwise beta = 1/2, gamma = 5/2076 boundary with positive second-order term, and justifies the dyadic b(sqrt(M L_t)) cutoff for every 0 < kappa <= 1.",
+    "Unindexed cp294 §1 passes independent audit: no sequence of windows a_0,...,a_400 has all primes >= X^{1-o(1)} and all a_t <= X^{16+o(1)} as X -> infinity. Isolated replay of relative.py matches relative.log and all four stage JSONs byte-for-byte; a standalone column-first reimplementation independently matches all 13,092 initial orbits and stage sets 3299 -> 1738 -> 206 -> 0 (exact active radius 85 <= 199), and also empties at exact H = 16, EPS = 0 (12,619 -> 0) and without hardcoding the e = 8 exclusion (13,133 -> 0).",
+    "Unindexed cp294 §2 passes independent audit: any actual orbit interval with real balanced weights w_{ti} >= 1/16 has length N = O(1) with no finite layer-minimum restriction M, repairing cp290 Theorem 2 (5) at equality.",
+    "Unindexed cp294 §3 (independent.py at D = 4, height 16.25, independent_partial.log) was interrupted during its first joint pass at 8,687 matrices and is confirmed inconclusive."
+  ],
+  "obstacle": "Unrestricted exponential growth (liminf L_T / T > 0) for every fixed seed and full Erdős #410 (L_T / T -> infinity) remain open. The verified constant residence bound at lambda = 1/16 still requires a uniform real weight floor, and the two-date output-cutoff inequalities still allow growing-exponent diffuse prime clouds above both cutoffs.",
+  "next": [
+    "In solver mode, test whether cp294's relative-window finite elimination extends strictly above height 16 (e.g. 16.25, 16.5, 17, or higher), which would immediately push the unconditional constant residence floor strictly below lambda = 1/16 and upgrade both real-weight and integer-slot separation exponents.",
+    "Examine immediate consequences of the audited lambda = 1/16 constant bound without M for general real-weight residence exponents (upgrading cp290 Theorem 2 (5) cleanly across all lambda <= 1/16).",
+    "Investigate unconditional multi-base incoming-multiplicity bounds on growing-exponent diffuse clouds at p <= L_t to attack the remaining slow-band obstruction."
+  ],
+  "evidence": [
+    "research/notes/cp295/AUDIT_CP293_294.md",
+    "research/experiments/cp295_audit/audit_cp293.py",
+    "research/experiments/cp295_audit/AUDIT_CP293_RECEIPT.json",
+    "research/experiments/cp295_audit/replay_cp294_relative.py",
+    "research/experiments/cp295_audit/REPLAY_CP294_RECEIPT.json",
+    "research/experiments/cp295_audit/replay_cp294_relative.log",
+    "research/experiments/cp295_audit/independent_relative16.py",
+    "research/experiments/cp295_audit/INDEPENDENT_RELATIVE16_RECEIPT.json",
+    "research/notes/cp293/OUTPUT_CUTOFF.md",
+    "research/notes/cp294/RELATIVE_BOUNDARY.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp295-audit-cp293-output",
+      "source": "research/notes/cp295/AUDIT_CP293_294.md",
+      "source_sha256": "618ab603aa9f6c2aa74a35cd3759f40c8d56fa4d49f95d18260a75ebf94e102b",
+      "location": "§1.1",
+      "premises": "Stewart arXiv:1008.1274v1 Lemma 8 primary-source check, LTE lifting and binary-prime bounds, derivative check on q*exp(-2*c_* * b(q)), cp291 (5), and audit_cp293.py replay.",
+      "conclusion": "E410-cp293-output passes independent paper and computational audit. Equations (1)–(3) hold uniformly with c_* = 5/519; the proof delivers (log R)^{1/2} in (1), stronger than the printed log R.",
+      "mathematical_verdict": "Independent paper and exact finite replay pass.",
+      "formal_level": "Independent paper review with exact replay and extended finite controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp295/AUDIT_CP293_294.md",
+        "research/experiments/cp295_audit/audit_cp293.py",
+        "research/experiments/cp295_audit/AUDIT_CP293_RECEIPT.json",
+        "research/notes/cp293/OUTPUT_CUTOFF.md"
+      ]
+    },
+    {
+      "id": "E410-cp295-audit-cp293-prefix",
+      "source": "research/notes/cp295/AUDIT_CP293_294.md",
+      "source_sha256": "618ab603aa9f6c2aa74a35cd3759f40c8d56fa4d49f95d18260a75ebf94e102b",
+      "location": "§1.2",
+      "premises": "Cp293 (3), harmonic gain bound, MVT telescoping of F(L_t), direct cp291 (8) parameter choice, and 1,530-point rational grid replay plus asymptotic controls.",
+      "conclusion": "E410-cp293-prefix passes independent audit. Global bound (4) repairs cp291 (9)–(10) over all stated parameters including endpoints; direct cp291 (8) repair covers the original strict ranges; pointwise beta=1/2, gamma=5/2076 adjacent sum <= 1+o(1) holds for z < (c_*/2)(c_*/4 + (log 2)/2).",
+      "mathematical_verdict": "Independent paper and exact finite replay pass.",
+      "formal_level": "Independent paper review with exact replay and asymptotic controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp295/AUDIT_CP293_294.md",
+        "research/experiments/cp295_audit/audit_cp293.py",
+        "research/experiments/cp295_audit/AUDIT_CP293_RECEIPT.json",
+        "research/notes/cp293/OUTPUT_CUTOFF.md"
+      ]
+    },
+    {
+      "id": "E410-cp295-audit-cp293-dyadic",
+      "source": "research/notes/cp295/AUDIT_CP293_294.md",
+      "source_sha256": "618ab603aa9f6c2aa74a35cd3759f40c8d56fa4d49f95d18260a75ebf94e102b",
+      "location": "§1.2",
+      "premises": "Cp293 (2)–(3), auxiliary enlargement K = max(kappa, exp(-b(W_l))), band condition M <= H, and 36-case enlargement controls.",
+      "conclusion": "E410-cp293-dyadic passes independent audit. Dyadic bound (5) justifies the larger b(sqrt(M L_t)) cutoff from cp291's introduction uniformly for 0 < kappa <= 1 and 0 < c < 5/519.",
+      "mathematical_verdict": "Independent paper and numerical control pass.",
+      "formal_level": "Independent paper review with numerical controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp295/AUDIT_CP293_294.md",
+        "research/experiments/cp295_audit/audit_cp293.py",
+        "research/experiments/cp295_audit/AUDIT_CP293_RECEIPT.json",
+        "research/notes/cp293/OUTPUT_CUTOFF.md"
+      ]
+    },
+    {
+      "id": "E410-cp295-audit-cp294-relative16",
+      "source": "research/notes/cp295/AUDIT_CP293_294.md",
+      "source_sha256": "618ab603aa9f6c2aa74a35cd3759f40c8d56fa4d49f95d18260a75ebf94e102b",
+      "location": "§§2.1–2.2",
+      "premises": "Unindexed Codex cp294 §1, cp232 §§11 and 13 finite power exclusions, CP230.quadSquareRatio, line-by-line audit of relative.py and imported cp290/cp292 predicates, isolated byte-exact replay, and standalone column-first reimplementation.",
+      "conclusion": "Unindexed cp294 §1 passes independent paper and computational audit. No sequence of windows a_0,...,a_400 has all primes >= X^{1-o(1)} and all a_t <= X^{16+o(1)} as X -> infinity. Standalone column-first DFS matches all 13,092 initial orbits and stage sets 3299 -> 1738 -> 206 -> 0 (exact active radius 85 <= 199), and empties both without the hardcoded e = 8 filter (13,133 -> 0) and at exact H = 16, EPS = 0 (12,619 -> 0).",
+      "mathematical_verdict": "Independent paper, byte-exact replay, and standalone reimplementation pass.",
+      "formal_level": "Independent paper review with byte-exact replay and standalone exact finite computation. No formal submission.",
+      "evidence": [
+        "research/notes/cp295/AUDIT_CP293_294.md",
+        "research/notes/cp294/RELATIVE_BOUNDARY.md",
+        "research/experiments/cp295_audit/replay_cp294_relative.py",
+        "research/experiments/cp295_audit/REPLAY_CP294_RECEIPT.json",
+        "research/experiments/cp295_audit/independent_relative16.py",
+        "research/experiments/cp295_audit/INDEPENDENT_RELATIVE16_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp295-audit-cp294-constant16",
+      "source": "research/notes/cp295/AUDIT_CP293_294.md",
+      "source_sha256": "618ab603aa9f6c2aa74a35cd3759f40c8d56fa4d49f95d18260a75ebf94e102b",
+      "location": "§2.3",
+      "premises": "Audited cp294 §1, cp280 Theorem 1 Part 1 (lambda >= 1/8 constant bound), cp238 uniform superpolynomial growth, and cp278 §§2–3 support propagation and backward contraction without finite minimum set M.",
+      "conclusion": "Unindexed cp294 §2 passes independent paper audit. Every actual inclusive divisor-sum interval obeying real balanced weights w_{ti} >= 1/16 has length N = O(1) with no finite layer-minimum restriction M, repairing cp290 Theorem 2 (5) at lambda = 1/16.",
+      "mathematical_verdict": "Independent paper pass (using independently verified finite elimination of §1).",
+      "formal_level": "Independent paper review with independently verified finite component. No formal submission.",
+      "evidence": [
+        "research/notes/cp295/AUDIT_CP293_294.md",
+        "research/notes/cp294/RELATIVE_BOUNDARY.md",
+        "research/experiments/cp295_audit/INDEPENDENT_RELATIVE16_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp295-audit-cp294-independent",
+      "source": "research/notes/cp295/AUDIT_CP293_294.md",
+      "source_sha256": "618ab603aa9f6c2aa74a35cd3759f40c8d56fa4d49f95d18260a75ebf94e102b",
+      "location": "§2.4",
+      "premises": "Unindexed Codex cp294 §3, independent.py (D = 4, height 16.25), and independent_partial.log.",
+      "conclusion": "Confirmed inconclusive: independent.py was interrupted during its first joint pass at 8,687 matrices (exit 1). Its integer caps and symmetry breaking are sound for height 16 + 1/D (D >= 2), while line 222 under-charges joint rounds in its reported radius variable (1 instead of 2 per active round).",
+      "mathematical_verdict": "Inconclusive (interrupted computation, as reported by submitter).",
+      "formal_level": "Code audit of interrupted finite script. No formal submission.",
+      "evidence": [
+        "research/notes/cp295/AUDIT_CP293_294.md",
+        "research/notes/cp294/RELATIVE_BOUNDARY.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp295-audit-cp293-output",
+      "relation": "uses",
+      "to": "E410-cp293-output"
+    },
+    {
+      "from": "E410-cp295-audit-cp293-prefix",
+      "relation": "uses",
+      "to": "E410-cp293-prefix"
+    },
+    {
+      "from": "E410-cp295-audit-cp293-dyadic",
+      "relation": "uses",
+      "to": "E410-cp293-dyadic"
+    },
+    {
+      "from": "E410-cp295-audit-cp294-relative16",
+      "relation": "uses",
+      "to": "E410-cp290-real-boundary-16-32"
+    },
+    {
+      "from": "E410-cp295-audit-cp294-relative16",
+      "relation": "uses",
+      "to": "E410-cp292-audit-real-boundaries"
+    },
+    {
+      "from": "E410-cp295-audit-cp294-constant16",
+      "relation": "uses",
+      "to": "E410-cp295-audit-cp294-relative16"
+    },
+    {
+      "from": "E410-cp295-audit-cp294-constant16",
+      "relation": "uses",
+      "to": "E410-cp280-separation-repair"
+    },
+    {
+      "from": "E410-cp295-audit-cp294-constant16",
+      "relation": "uses",
+      "to": "E410-cp284-audit-280-separation-repair"
+    },
+    {
+      "from": "E410-cp295-audit-cp294-constant16",
+      "relation": "uses",
+      "to": "E410-cp279-audit-278-connections"
+    },
+    {
+      "from": "E410-cp295-audit-cp294-constant16",
+      "relation": "uses",
+      "to": "E410-cp292-audit-real-boundaries"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp294": "a18f271efb476a38dd95d0bf0fe19d833274abd93db417a6b9e5a8f659411ad5",
+    "research/experiments/cp295_audit": "93a290f8da3b548e59ffa63d85e697d42584aea136bcc3e2a4d1cb792286c8bf",
+    "research/notes/cp294": "27782000bbd81a445c85b0559d5ea3926094dc0db255bdef86d2e2f376aa8abf",
+    "research/notes/cp295": "ccb65ba09922d86837edb57836285d3fe47a8681085a671497df511e57989099"
+  }
+}

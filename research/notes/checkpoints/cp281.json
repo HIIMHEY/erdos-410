@@ -1,0 +1,100 @@
+{
+  "id": "cp281",
+  "parent": "cp280",
+  "parent_sha256": "364dd4fc8ffbd4923096b3307eb254522589678bd4a0f45a098fa7401b4ee156",
+  "status": "open",
+  "summary": "Uniform-in-alpha >= 1 Dual Surplus and Reciprocal Localization on arbitrary clean {2,4} chains (proving span-free linear residence for surplus-free chains and exponential bottom-deficit/top-surplus localization), plus exact settlement of the zero-gain leading-log/mod-5/Q1/near-double phase-transition span at beta* = 96/59: unconditional linear residence N <<_beta 1 + log a_N for all beta < 96/59 (absolute constant for beta < 13/8), matched by an explicit 56-high/84-low simple bipartite stationary symbolic control right at beta* = 96/59 (and a 24/36 control at 23/14).",
+  "established": [
+    "Cp238 remains separately Comparator accepted for uniform superpolynomial growth. Cp279 audited cp276–cp278. Cp280 repaired cp278 Theorem 2, generalized it to finite real weight palettes, and proved the sharp H^{d(s)} cascade barrier.",
+    "Cp281 Theorem 1 proves uniform-in-alpha >= 1 near-equality growth and telescoping residence bounds with absolute constants on both Z_i(alpha) = sum h^{-alpha} and W_i(alpha) = sum h^{+alpha} on arbitrary clean {2,4} chains, giving span-free linear residence m << 1 + M_m for surplus-free chains and quantitative exponential bottom-deficit / top-surplus log-gap localization.",
+    "Cp281 Theorem 2 improves cp276's clean {2,4} linear residence corollary from beta < 29/18 to all fixed beta < 96/59 (with absolute implied constant for beta < 13/8) via a unified 5-factor quartic budget E~_i = 2 f_{i+1} + h_{i+1} - z_i >= 1_{f_{i+1}>=1} + c_i/2 and an iterated count-8 double chain.",
+    "Cp281 Theorem 3 proves beta* = 96/59 is exact by constructing explicit 0/1 simple bipartite stationary symbolic controls at beta* = 96/59 (56 high, 84 low, deficit share 2/7) and beta = 23/14 (24 high, 36 low, deficit share 1/3), satisfying exact leading-log conservation, full columns, mod-3/4/5 congruences on the 1x graph, per-vertex Q1 rising capacity, and both-endpoint near-double capacity, while both are blocked as exact prime realizations in O(log P) returns by cp274 Theorem 2's canonical backward DP."
+  ],
+  "obstacle": "Zero-gain leading-log, mod-5, and Q1/near-double capacity bounds cannot pass beta* = 96/59 (where the count-8 fixed point 2*beta/3 traps the double chain); breaking past 96/59 on clean {2,4} chains requires coupling positive Euler gains or higher arithmetic with changing scales. Unconditional exponential growth and full Erdős #410 remain open.",
+  "next": [
+    "Cp282 (Route 3): prove unconditional unrestricted-exponent exclusion of p <= L (and large-exponent p <= L^B) feeding sub-critical targets q <= L exp(b(L)/200) via Stewart Theorem 2 + cp277 (2),(6); establish the universal Stewart exponent ceiling e <<_delta q (log q) exp(-b(q)/52), sharp logarithmic floor x_p >> (L log log L)/log L and exponent-mass coupling for polynomial targets q <= L^A, growing K(L) = o(log L) in cp277 (2), and unconditional stationarity bounds on sub-critical Type-II atoms in cp210.",
+    "Reassess global avenues connecting Routes 1–4 toward unconditional exponential growth (e.g., non-stationary positive-gain / DP ceiling localization across scales, or multi-step arithmetic obstructions on unrestricted exponents)."
+  ],
+  "evidence": [
+    "research/notes/cp281/DUAL_SURPLUS_AND_THRESHOLD.md",
+    "research/experiments/cp281/verify_cp281.py",
+    "research/experiments/cp281/exact_lp_and_controls.py",
+    "research/experiments/cp281/farkas_and_threshold.py",
+    "research/experiments/cp281/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp281-dual-surplus",
+      "source": "research/notes/cp281/DUAL_SURPLUS_AND_THRESHOLD.md",
+      "source_sha256": "c8d039bdc723ef9866044a49d23ef22aa6d3473e7ac8ce8c335705ad0da2be38",
+      "location": "§§1–2 (Theorem 1, Corollaries 1A–1B)",
+      "premises": "Clean {2,4} two-step chain incidence and cp276 RECIPROCAL.md §3 arithmetic obstruction.",
+      "conclusion": "Near-equality growth and telescoping bounds hold uniformly across all alpha >= 1 with absolute constants on both Z_i(alpha) = sum h^{-alpha} and W_i(alpha) = sum h^{+alpha}. In particular m << 1 + M_m + sum C_i^+(1) (giving span-free linear residence for surplus-free chains), and any slow clean {2,4} chain must simultaneously sustain persistent deficits near h_min(i) and persistent surpluses near h_max(i) within multiplicative factor exp(O(log M_m)).",
+      "mathematical_verdict": "Solo solver paper result; independent audit pending.",
+      "formal_level": "Paper proof with exact numerical verification of AM-GM lower bounds.",
+      "evidence": [
+        "research/notes/cp281/DUAL_SURPLUS_AND_THRESHOLD.md",
+        "research/experiments/cp281/verify_cp281.py",
+        "research/experiments/cp281/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp281-span-96-59",
+      "source": "research/notes/cp281/DUAL_SURPLUS_AND_THRESHOLD.md",
+      "source_sha256": "c8d039bdc723ef9866044a49d23ef22aa6d3473e7ac8ce8c335705ad0da2be38",
+      "location": "§§1, 3 (Theorem 2)",
+      "premises": "Cp276 RECIPROCAL.md (1), cp239 Q1 rising uniqueness, unified 5-factor budget E~_i = 2 f_{i+1} + h_{i+1} - z_i, and iterated count-8 double chain.",
+      "conclusion": "For every fixed 8/5 < beta < 96/59 and P >= P_0(beta), every clean {2,4} interval with primes in [P, P^beta] satisfies N <<_beta 1 + log a_N (with an absolute implied constant for all beta < 13/8 = 1.625), improving cp276's 29/18 threshold to the exact zero-gain phase transition.",
+      "mathematical_verdict": "Solo solver paper result; independent audit pending.",
+      "formal_level": "Paper proof with exact Fraction inequality checks.",
+      "evidence": [
+        "research/notes/cp281/DUAL_SURPLUS_AND_THRESHOLD.md",
+        "research/experiments/cp281/verify_cp281.py",
+        "research/experiments/cp281/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp281-controls-96-59",
+      "source": "research/notes/cp281/DUAL_SURPLUS_AND_THRESHOLD.md",
+      "source_sha256": "c8d039bdc723ef9866044a49d23ef22aa6d3473e7ac8ce8c335705ad0da2be38",
+      "location": "§§1, 4 (Theorem 3)",
+      "premises": "Exact rational LP certification via flint.fmpq_mat and explicit 0/1 simple bipartite incidence construction.",
+      "conclusion": "Constructs explicit 0/1 simple bipartite stationary symbolic clean {2,4} controls at beta* = 96/59 (56 high, 84 low, deficit share 2/7) and beta = 23/14 (24 high, 36 low, deficit share 1/3) obeying exact leading-log balance, full columns, mod-3/4/5 congruences on the 1x graph, per-vertex Q1 rising capacity, and both-endpoint near-double capacity (strictly below cp270/CONTROL's 5/3). Both are blocked as exact prime realizations in O(log P) returns by cp274 Theorem 2's canonical backward DP.",
+      "mathematical_verdict": "Solo solver symbolic barrier constructions and exact verification (no prime realizations claimed); independent audit pending.",
+      "formal_level": "Exact rational LP, explicit 0/1 graph verification, and DP ceiling computation.",
+      "evidence": [
+        "research/notes/cp281/DUAL_SURPLUS_AND_THRESHOLD.md",
+        "research/experiments/cp281/verify_cp281.py",
+        "research/experiments/cp281/exact_lp_and_controls.py",
+        "research/experiments/cp281/farkas_and_threshold.py",
+        "research/experiments/cp281/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp281-dual-surplus",
+      "relation": "uses",
+      "to": "E410-cp276-reciprocal"
+    },
+    {
+      "from": "E410-cp281-span-96-59",
+      "relation": "uses",
+      "to": "E410-cp276-reset"
+    },
+    {
+      "from": "E410-cp281-span-96-59",
+      "relation": "uses",
+      "to": "E410-cp276-reciprocal"
+    },
+    {
+      "from": "E410-cp281-controls-96-59",
+      "relation": "uses",
+      "to": "E410-cp281-span-96-59"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp281": "c2380922a2b8d48b04b41cce76232dc87299d13de09b2b3e86ca2d49f0b62db8",
+    "research/notes/cp281": "b9373d92d8ae664e00e003ffbde962d5d1c330fe31a0bb9e9134feed692b99c5"
+  }
+}

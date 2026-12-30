@@ -1,0 +1,786 @@
+{
+  "id": "cp322",
+  "parent": "cp321",
+  "parent_sha256": "e604a1be8e0e2386004aa4f52ba318b74fc5502dc91b977e87166cc7b9fa6b00",
+  "status": "open",
+  "summary": "Independent pre-repair verdict on all 34 CP310–CP321 claims. All twelve original controls reproduced. The audited static locking and finite conditional band bound stand. The audit identifies the CP312 localized drift gap, the CP318 Fejér counterexample, the CP319 sharpness defect, and the CP320–CP321 prefix issues.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth.",
+    "CP310's static graph and Heavy-Light estimates are paper-checked. CP321's exact locking and cyclotomic rigidity are paper-checked with the stated hypotheses.",
+    "CP321 Theorem 2(1), the finite band lower bound on upper mass, holds under the stated polynomial abc assumption. Its prefix passage needs a truncated-band argument.",
+    "CP320's arbitrary-band bound holds. The fixed-E vanishing statement at its stated global cutoff follows pointwise from the number of available primes.",
+    "The audit records individual dispositions, counterexamples and reproducible controls for the full submission. Earlier CPs and all new Gemini originals are preserved."
+  ],
+  "obstacle": "The CP321 final-band bookkeeping remains to be completed. Both unconditional exponential growth and the full root limit remain open.",
+  "next": [
+    "Complete the CP321 finite-to-prefix argument under its original polynomial abc assumption. Keep this subsequent repair separate from CP322.",
+    "For an authorised later solver, consult the qualified results and the exact gaps in the audit before reusing CP312 or CP318."
+  ],
+  "evidence": [
+    "research/notes/cp322/AUDIT_CP310_321.md",
+    "research/experiments/cp322_audit/replay.py",
+    "research/experiments/cp322_audit/REPLAY.json",
+    "research/experiments/cp322_audit/independent.py",
+    "research/experiments/cp322_audit/INDEPENDENT.txt",
+    "research/experiments/cp322_audit/CP308_LATE_RUN.json",
+    "research/experiments/cp322_audit/cp308_late/height17.log",
+    "research/experiments/cp322_audit/cp308_late/survivors17.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp322-audit-cp310-static-graph-transfer",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 13 and CP310 findings below the table",
+      "premises": "The exact submitted claim E410-cp310-static-graph-transfer and its sealed premises.",
+      "conclusion": "Pass. Product packing, deep column bound, and both off-graph estimates.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp310.json",
+        "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp310-heavy-light-rigidity",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 14 and CP310 findings below the table",
+      "premises": "The exact submitted claim E410-cp310-heavy-light-rigidity and its sealed premises.",
+      "conclusion": "Pass. Exact light-flow inequality and logarithmic order of the abstract sharpness example.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp310.json",
+        "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp310-static-exponent-locking",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 15 and CP310 findings below the table",
+      "premises": "The exact submitted claim E410-cp310-static-exponent-locking and its sealed premises.",
+      "conclusion": "Pass. Local locking, coverage and stated mean localization on slow bands.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp310.json",
+        "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp310-conditional-collapse",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 16 and CP310 findings below the table",
+      "premises": "The exact submitted claim E410-cp310-conditional-collapse and its sealed premises.",
+      "conclusion": "Pass. Polynomial abc is required for 4A. Graph emptiness is required for 4B.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp310.json",
+        "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp311-order-and-highval",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 17 and CP311 findings below the table",
+      "premises": "The exact submitted claim E410-cp311-order-and-highval and its sealed premises.",
+      "conclusion": "Pass. Uniform asymptotic bounds with the stated fixed parameters.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp311.json",
+        "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp311-pair-discrepancy",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 18 and CP311 findings below the table",
+      "premises": "The exact submitted claim E410-cp311-pair-discrepancy and its sealed premises.",
+      "conclusion": "Pass. Both Fourier estimates with coprimality and the indicated injectivity condition.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp311.json",
+        "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp311-upper-annulus-transfer",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 19 and CP311 findings below the table",
+      "premises": "The exact submitted claim E410-cp311-upper-annulus-transfer and its sealed premises.",
+      "conclusion": "Qualified. Theorem 1's actual cutoff passes. Its claimed attained exponent $3/5-\\varepsilon/2$ is only an upper envelope.",
+      "mathematical_verdict": "Qualified in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp311.json",
+        "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp311-slowband-G-boost",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 20 and CP311 findings below the table",
+      "premises": "The exact submitted claim E410-cp311-slowband-G-boost and its sealed premises.",
+      "conclusion": "Pass. The cutoff is valid and the specialization uses sufficiently small $\\xi$ and a suitable order floor.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp311.json",
+        "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp312-localized-reciprocal",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 21 and CP312 findings below the table",
+      "premises": "The exact submitted claim E410-cp312-localized-reciprocal and its sealed premises.",
+      "conclusion": "Gap. The three-step localized substitution does not follow from the four displayed inequalities.",
+      "mathematical_verdict": "Gap in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp312.json",
+        "research/notes/cp312/LOCALIZED_POTENTIALS_AND_DEFICITS.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp312-localized-quadratic-deficit",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 22 and CP312 findings below the table",
+      "premises": "The exact submitted claim E410-cp312-localized-quadratic-deficit and its sealed premises.",
+      "conclusion": "Qualified. Potential identity, short-copy count and local debit mechanism pass. The stated tradeoff omits the deficit at a prime endpoint $P$.",
+      "mathematical_verdict": "Qualified in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp312.json",
+        "research/notes/cp312/LOCALIZED_POTENTIALS_AND_DEFICITS.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp313-small-order-universal",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 23 and CP313 findings below the table",
+      "premises": "The exact submitted claim E410-cp313-small-order-universal and its sealed premises.",
+      "conclusion": "Pass. Single-modulus first moment and the two stated Siegel–Walfisz ranges.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp313.json",
+        "research/notes/cp313/SMALL_ORDER_UPPER_ANNULUS.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp313-small-order-G0",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 24 and CP313 findings below the table",
+      "premises": "The exact submitted claim E410-cp313-small-order-G0 and its sealed premises.",
+      "conclusion": "Pass. Both cutoffs with their minimum and maximum in the stated order.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp313.json",
+        "research/notes/cp313/SMALL_ORDER_UPPER_ANNULUS.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp313-slowband-gap-closure",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 25 and CP313 findings below the table",
+      "premises": "The exact submitted claim E410-cp313-slowband-gap-closure and its sealed premises.",
+      "conclusion": "Qualified. The proof uses the full small-order lemma out of range. Its single-copy estimate is the relevant ingredient. At $\\gamma=5/18$ the displayed cutoff includes the $\\varepsilon'$ loss.",
+      "mathematical_verdict": "Qualified in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp313.json",
+        "research/notes/cp313/SMALL_ORDER_UPPER_ANNULUS.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp314-fejer-majorant",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 26 and CP314 findings below the table",
+      "premises": "The exact submitted claim E410-cp314-fejer-majorant and its sealed premises.",
+      "conclusion": "Pass. Total weight $4M$ and the uniform kernel bound.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp314.json",
+        "research/notes/cp314/FEJER_SUBPOLY_TRANSFER.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp314-subpoly-transfer",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 27 and CP314 findings below the table",
+      "premises": "The exact submitted claim E410-cp314-subpoly-transfer and its sealed premises.",
+      "conclusion": "Qualified. Pointwise cutoff passes. The mean proof loses a little in the exponent of $M$. The logarithmic improvement requires a choice of small $\\xi,\\varepsilon$.",
+      "mathematical_verdict": "Qualified in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp314.json",
+        "research/notes/cp314/FEJER_SUBPOLY_TRANSFER.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp315-all-order-Rplus",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 28 and CP315 findings below the table",
+      "premises": "The exact submitted claim E410-cp315-all-order-Rplus and its sealed premises.",
+      "conclusion": "Pass. Pointwise piecewise cutoff and exact $R_+$ threshold.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp315.json",
+        "research/notes/cp315/UNIFIED_SLOWDOWN_BRIDGE.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp315-unified-two-thirds-bridge",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 29 and CP315 findings below the table",
+      "premises": "The exact submitted claim E410-cp315-unified-two-thirds-bridge and its sealed premises.",
+      "conclusion": "Qualified. Sieved pair lemma and pointwise bridge pass. The mean specialization at $\\gamma=5/18$ needs a parameter choice.",
+      "mathematical_verdict": "Qualified in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp315.json",
+        "research/notes/cp315/UNIFIED_SLOWDOWN_BRIDGE.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp316-highval-and-shallow",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 30 and CP316 findings below the table",
+      "premises": "The exact submitted claim E410-cp316-highval-and-shallow and its sealed premises.",
+      "conclusion": "Pass. Bounded intrinsic valuations at high order and both weighted column estimates.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp316.json",
+        "research/notes/cp316/BEYOND_TWO_THIRDS_TO_LINEAR.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp316-beyond-two-thirds",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 31 and CP316 findings below the table",
+      "premises": "The exact submitted claim E410-cp316-beyond-two-thirds and its sealed premises.",
+      "conclusion": "Qualified. Off-graph mass bound and strict slow-band exponent pass with cutoff slack. Small total mass does not give absence of each individual low-order graph hit.",
+      "mathematical_verdict": "Qualified in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp316.json",
+        "research/notes/cp316/BEYOND_TWO_THIRDS_TO_LINEAR.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp316-locking-to-linear",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 32 and CP316 findings below the table",
+      "premises": "The exact submitted claim E410-cp316-locking-to-linear and its sealed premises.",
+      "conclusion": "Pass. The graph inclusion and mean bound give the stated locking condition. The collapse is conditional.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp316.json",
+        "research/notes/cp316/BEYOND_TWO_THIRDS_TO_LINEAR.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp317-zero-exception-past-Rplus",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 33 and CP317 findings below the table",
+      "premises": "The exact submitted claim E410-cp317-zero-exception-past-Rplus and its sealed premises.",
+      "conclusion": "Pass. The required comparison is $R_1\\le Q$, including the branch where the submitted equality fails.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp317.json",
+        "research/notes/cp317/SUPERLINEAR_TRANSFER_AND_LOCKING.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp317-superlinear-transfer",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 34 and CP317 findings below the table",
+      "premises": "The exact submitted claim E410-cp317-superlinear-transfer and its sealed premises.",
+      "conclusion": "Qualified. Period discrepancy and the power estimates pass for each fixed $\\varepsilon_0$. The proof does not give a power independent of $\\varepsilon_0$.",
+      "mathematical_verdict": "Qualified in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp317.json",
+        "research/notes/cp317/SUPERLINEAR_TRANSFER_AND_LOCKING.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp317-superlinear-escape-and-locking",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 35 and CP317 findings below the table",
+      "premises": "The exact submitted claim E410-cp317-superlinear-escape-and-locking and its sealed premises.",
+      "conclusion": "Qualified. The pointwise-to-band proof needs strict slack in the size and slowdown parameters and a separate argument for the low end of its $\\beta$ range. The mixed-exponent statement loses the actual excluded mass share.",
+      "mathematical_verdict": "Qualified in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp317.json",
+        "research/notes/cp317/SUPERLINEAR_TRANSFER_AND_LOCKING.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp318-bad-prime-narrow-strip",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 36 and CP318 findings below the table",
+      "premises": "The exact submitted claim E410-cp318-bad-prime-narrow-strip and its sealed premises.",
+      "conclusion": "Pass. Both bad-prime counts and the single-copy bound.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp318.json",
+        "research/notes/cp318/NARROW_STRIP_BAD_PRIMES.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp318-fejer-and-dyadic-l2",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 37 and CP318 findings below the table",
+      "premises": "The exact submitted claim E410-cp318-fejer-and-dyadic-l2 and its sealed premises.",
+      "conclusion": "False in part. Fejér (9) uses half the correct zero-frequency term. The frequency multiplicity and dyadic divisor moment pass.",
+      "mathematical_verdict": "False in part in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp318.json",
+        "research/notes/cp318/NARROW_STRIP_BAD_PRIMES.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp318-crossing-root-logL",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 38 and CP318 findings below the table",
+      "premises": "The exact submitted claim E410-cp318-crossing-root-logL and its sealed premises.",
+      "conclusion": "Qualified. With the correct Fejér center the pointwise error estimates have the stated powers. The published mean argument and unqualified endpoint comparison need further justification.",
+      "mathematical_verdict": "Qualified in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp318.json",
+        "research/notes/cp318/NARROW_STRIP_BAD_PRIMES.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp319-deficit-telescoping",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 39 and CP319 findings below the table",
+      "premises": "The exact submitted claim E410-cp319-deficit-telescoping and its sealed premises.",
+      "conclusion": "Qualified. The local debit and its time sum pass. Formula (4) inherits CP312's endpoint issue.",
+      "mathematical_verdict": "Qualified in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp319.json",
+        "research/notes/cp319/UNCONDITIONAL_DEFICIT_ELIMINATION.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp319-superexp-and-full-escape",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 40 and CP319 findings below the table",
+      "premises": "The exact submitted claim E410-cp319-superexp-and-full-escape and its sealed premises.",
+      "conclusion": "Qualified. The counting implications use the local exponent cap. At the quoted sublinear cutoffs the small-prime mass already vanishes by counting available primes.",
+      "mathematical_verdict": "Qualified in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp319.json",
+        "research/notes/cp319/UNCONDITIONAL_DEFICIT_ELIMINATION.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp319-exp-potential-and-sharpness",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 41 and CP319 findings below the table",
+      "premises": "The exact submitted claim E410-cp319-exp-potential-and-sharpness and its sealed premises.",
+      "conclusion": "False in part. The proof uses a genuine cutoff different from the displayed positive part. The model only checks leading balance and does not establish the claimed residence sharpness with gain at both dates.",
+      "mathematical_verdict": "False in part in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp319.json",
+        "research/notes/cp319/UNCONDITIONAL_DEFICIT_ELIMINATION.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp320-unrestricted-band-bound",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 42 and CP320 findings below the table",
+      "premises": "The exact submitted claim E410-cp320-unrestricted-band-bound and its sealed premises.",
+      "conclusion": "Pass. Separating the deficits repairs the endpoint in the restricted sum and gives the stated arbitrary-band bound.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp320.json",
+        "research/notes/cp320/UNRESTRICTED_BOUNDED_EXPONENT_ESCAPE.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp320-counterexample-bounded-exp-vanishing",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 43 and CP320 findings below the table",
+      "premises": "The exact submitted claim E410-cp320-counterexample-bounded-exp-vanishing and its sealed premises.",
+      "conclusion": "Qualified. The prefix proof includes dates after the endpoint in its final band. At its global cutoff the conclusion holds pointwise by elementary counting. The general slow-band bound has the stated scale conditions.",
+      "mathematical_verdict": "Qualified in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp320.json",
+        "research/notes/cp320/UNRESTRICTED_BOUNDED_EXPONENT_ESCAPE.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp321-cyclotomic-order-rigidity",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 44 and CP321 findings below the table",
+      "premises": "The exact submitted claim E410-cp321-cyclotomic-order-rigidity and its sealed premises.",
+      "conclusion": "Pass. The arithmetic implication holds on every set meeting its valuation and order hypotheses.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp321.json",
+        "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp321-zero-slowdown-locking",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 45 and CP321 findings below the table",
+      "premises": "The exact submitted claim E410-cp321-zero-slowdown-locking and its sealed premises.",
+      "conclusion": "Pass. Exact static locking and the full mass estimate under the stated upper-mass hypothesis.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp321.json",
+        "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    },
+    {
+      "id": "E410-cp322-audit-cp321-conditional-double-exp-and-410",
+      "source": "research/notes/cp322/AUDIT_CP310_321.md",
+      "source_sha256": "b32f973d7f776a9cbda522199ce137ad4091f361324d55bf75bc020f26dc90b0",
+      "location": "Claim disposition at line 46 and CP321 findings below the table",
+      "premises": "The exact submitted claim E410-cp321-conditional-double-exp-and-410 and its sealed premises.",
+      "conclusion": "Qualified. The finite-band lower bound passes under polynomial abc. Assembly of the global statements mishandles the final band and the distinction between dates and steps.",
+      "mathematical_verdict": "Qualified in independent verifier mode; consult the unchanged original and the full scope in the audit.",
+      "formal_level": "Independent paper audit with finite computational controls. No formal submission.",
+      "evidence": [
+        "research/notes/cp322/AUDIT_CP310_321.md",
+        "research/notes/checkpoints/cp321.json",
+        "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+        "research/experiments/cp322_audit/REPLAY.json",
+        "research/experiments/cp322_audit/INDEPENDENT.txt"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp322-audit-cp310-static-graph-transfer",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp322-audit-cp310-heavy-light-rigidity",
+      "relation": "uses",
+      "to": "E410-cp310-heavy-light-rigidity"
+    },
+    {
+      "from": "E410-cp322-audit-cp310-static-exponent-locking",
+      "relation": "uses",
+      "to": "E410-cp310-static-exponent-locking"
+    },
+    {
+      "from": "E410-cp322-audit-cp310-conditional-collapse",
+      "relation": "uses",
+      "to": "E410-cp310-conditional-collapse"
+    },
+    {
+      "from": "E410-cp322-audit-cp311-order-and-highval",
+      "relation": "uses",
+      "to": "E410-cp311-order-and-highval"
+    },
+    {
+      "from": "E410-cp322-audit-cp311-pair-discrepancy",
+      "relation": "uses",
+      "to": "E410-cp311-pair-discrepancy"
+    },
+    {
+      "from": "E410-cp322-audit-cp311-upper-annulus-transfer",
+      "relation": "limits",
+      "to": "E410-cp311-upper-annulus-transfer"
+    },
+    {
+      "from": "E410-cp322-audit-cp311-slowband-G-boost",
+      "relation": "uses",
+      "to": "E410-cp311-slowband-G-boost"
+    },
+    {
+      "from": "E410-cp322-audit-cp312-localized-reciprocal",
+      "relation": "limits",
+      "to": "E410-cp312-localized-reciprocal"
+    },
+    {
+      "from": "E410-cp322-audit-cp312-localized-quadratic-deficit",
+      "relation": "limits",
+      "to": "E410-cp312-localized-quadratic-deficit"
+    },
+    {
+      "from": "E410-cp322-audit-cp313-small-order-universal",
+      "relation": "uses",
+      "to": "E410-cp313-small-order-universal"
+    },
+    {
+      "from": "E410-cp322-audit-cp313-small-order-G0",
+      "relation": "uses",
+      "to": "E410-cp313-small-order-G0"
+    },
+    {
+      "from": "E410-cp322-audit-cp313-slowband-gap-closure",
+      "relation": "limits",
+      "to": "E410-cp313-slowband-gap-closure"
+    },
+    {
+      "from": "E410-cp322-audit-cp314-fejer-majorant",
+      "relation": "uses",
+      "to": "E410-cp314-fejer-majorant"
+    },
+    {
+      "from": "E410-cp322-audit-cp314-subpoly-transfer",
+      "relation": "limits",
+      "to": "E410-cp314-subpoly-transfer"
+    },
+    {
+      "from": "E410-cp322-audit-cp315-all-order-Rplus",
+      "relation": "uses",
+      "to": "E410-cp315-all-order-Rplus"
+    },
+    {
+      "from": "E410-cp322-audit-cp315-unified-two-thirds-bridge",
+      "relation": "limits",
+      "to": "E410-cp315-unified-two-thirds-bridge"
+    },
+    {
+      "from": "E410-cp322-audit-cp316-highval-and-shallow",
+      "relation": "uses",
+      "to": "E410-cp316-highval-and-shallow"
+    },
+    {
+      "from": "E410-cp322-audit-cp316-beyond-two-thirds",
+      "relation": "limits",
+      "to": "E410-cp316-beyond-two-thirds"
+    },
+    {
+      "from": "E410-cp322-audit-cp316-locking-to-linear",
+      "relation": "uses",
+      "to": "E410-cp316-locking-to-linear"
+    },
+    {
+      "from": "E410-cp322-audit-cp317-zero-exception-past-Rplus",
+      "relation": "uses",
+      "to": "E410-cp317-zero-exception-past-Rplus"
+    },
+    {
+      "from": "E410-cp322-audit-cp317-superlinear-transfer",
+      "relation": "limits",
+      "to": "E410-cp317-superlinear-transfer"
+    },
+    {
+      "from": "E410-cp322-audit-cp317-superlinear-escape-and-locking",
+      "relation": "limits",
+      "to": "E410-cp317-superlinear-escape-and-locking"
+    },
+    {
+      "from": "E410-cp322-audit-cp318-bad-prime-narrow-strip",
+      "relation": "uses",
+      "to": "E410-cp318-bad-prime-narrow-strip"
+    },
+    {
+      "from": "E410-cp322-audit-cp318-fejer-and-dyadic-l2",
+      "relation": "limits",
+      "to": "E410-cp318-fejer-and-dyadic-l2"
+    },
+    {
+      "from": "E410-cp322-audit-cp318-crossing-root-logL",
+      "relation": "limits",
+      "to": "E410-cp318-crossing-root-logL"
+    },
+    {
+      "from": "E410-cp322-audit-cp319-deficit-telescoping",
+      "relation": "limits",
+      "to": "E410-cp319-deficit-telescoping"
+    },
+    {
+      "from": "E410-cp322-audit-cp319-superexp-and-full-escape",
+      "relation": "limits",
+      "to": "E410-cp319-superexp-and-full-escape"
+    },
+    {
+      "from": "E410-cp322-audit-cp319-exp-potential-and-sharpness",
+      "relation": "limits",
+      "to": "E410-cp319-exp-potential-and-sharpness"
+    },
+    {
+      "from": "E410-cp322-audit-cp320-unrestricted-band-bound",
+      "relation": "uses",
+      "to": "E410-cp320-unrestricted-band-bound"
+    },
+    {
+      "from": "E410-cp322-audit-cp320-counterexample-bounded-exp-vanishing",
+      "relation": "limits",
+      "to": "E410-cp320-counterexample-bounded-exp-vanishing"
+    },
+    {
+      "from": "E410-cp322-audit-cp321-cyclotomic-order-rigidity",
+      "relation": "uses",
+      "to": "E410-cp321-cyclotomic-order-rigidity"
+    },
+    {
+      "from": "E410-cp322-audit-cp321-zero-slowdown-locking",
+      "relation": "uses",
+      "to": "E410-cp321-zero-slowdown-locking"
+    },
+    {
+      "from": "E410-cp322-audit-cp321-conditional-double-exp-and-410",
+      "relation": "limits",
+      "to": "E410-cp321-conditional-double-exp-and-410"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp322_audit": "b14af6ee86b37a94db0753b819853f7c77762a4396b3258892cc3c595c811700",
+    "research/notes/cp322": "80a26daed2f04d7201603585d1256e337ae805a5d6490991e082d627fc0969bf"
+  },
+  "title": "Independent audit of Gemini CP310–CP321"
+}

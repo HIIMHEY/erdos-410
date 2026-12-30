@@ -1,0 +1,5 @@
+.\computation\.venv\Scripts\python.exe -I -B -u research/experiments/cp303/powers.py
+deep columns 920 row hits including nested cutoffs 1326
+CRT integer second moments 200
+exponential margins in units of c_star -43/200 -7/40 -1/50
+exit 0

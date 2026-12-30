@@ -1,0 +1,65 @@
+{
+  "id": "cp299",
+  "parent": "cp298",
+  "parent_sha256": "61e6323167cf3b291f58333f93862264f846ea9777ea238bd18f75663086b2b1",
+  "status": "open",
+  "summary": "Architectural obstruction audit (negative control) of constantterm/gln's internal proof engine (GaussianModel/AbcAndZeta and AbcConjecture/NumberFields, commit 9924a353b78b2920c20fdf585ae0e302d6206451): reverse-engineers the 5-stage diagonalization -> Markov-Kakutani/Banach-limit AdelicModel -> hyperfilter-ultralimit CAT(0) FiltrationCone -> prime-ultrafilter WittVanishing / CastelnuovoSeveri architecture and establishes why it yields neither an elementary unconditional ATG-style shortcut nor any bound beyond black-box abc + GRH on Erdős #410's diffuse Regimes II and III.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth. Cp293 and cp294 §§1–2 passed independent audit in cp295. Cp296, cp297, cp298, and the cp299 negative-control audit below are solo solver records pending independent audit.",
+    "Cp297 unconditionally extinguishes all slow-band exponents up to (log U)^{1/2 - delta} on p <= L_t, all composite lengths up to (log U)^{4/3 - delta}, and smooth/highly composite lengths up to Q_* = exp(c_1 (log Y_*)^{1/4}). Cp298 maps constantterm/gln's black-box theorems (plain abc Radical-Transfer Flux Law & Bounded-Width Exponent Collapse, effective GRH composite-length Selberg sieve, plain-abc reduction of H*=50/3 to AB[2] killed under SharpHigherABC, and unconditional odd-square quadratic reciprocity (p/q) = +1).",
+    "Architectural Negative Control on constantterm/gln's Internal Engine (cp299, commit 9924a353b78b2920c20fdf585ae0e302d6206451): direct audit of 25 core Lean modules in GaussianModel/AbcAndZeta and AbcConjecture/NumberFields confirms (1) no elementary finite-scale unconditional inequality can be extracted from WittVanishing/gibbsMean because global arithmetic vanishing requires four stacked non-constructive layers (planar circuit diagonalization PlaneNet.hasNonTreeFunctional or Diagonal.noRingIdentity.liouvilleClass, Markov-Kakutani + Banach-limit AdelicModel, hyperfilter N CAT(0) FiltrationCone, and prime ultrafilter stageUltrafilter F); (2) on Regime II, squarefree L_t-smooth factors have zero radical deficit (rad - ell = 0) and CastelnuovoSeveri only bounds linear Frobenius shifts (Dedekind/Artin GRH); (3) on Regimes II–III, variable count M ~ L_t / polylog(L_t) >> log p = h inverts WittVanishing.inVanishingRange's height threshold H >= Y^{2^{35}(s+3)^2 a n}. Only fixed-width Regime I patterns (e.g. N=2 AB[2]) match the scaling, and remain conditional on gln's unreviewed engine."
+  ],
+  "obstacle": "Both unconditional exponential growth (liminf L_T / T > 0) and full Erdős #410 (L_T / T -> infinity) remain open. Neither constantterm/gln's black-box theorems (abc + GRH) nor its internal FiltrationCone/WittVanishing/CastelnuovoSeveri engine addresses the two diffuse barriers: (1) Regime II: sub-linear growing prime-length clouds p <= L_t with prime ell = e_p + 1 > (log U)^{1/2 - delta} whose U_ell(p) has a large squarefree L_t-smooth factor; and (2) Regime III: super-linear quadratic clouds p ~ L_t^B (B > 1), e_p = 2, with squarefree U_3(p) = q_1 q_2 colliding into an odd square a_{t+1}.",
+  "next": [
+    "Option A (active): attack Regime II (growing prime-length diffuse cloud p <= L_t, prime ell = e_p + 1 > (log U)^{1/2 - delta}) unconditionally via multi-step sigma-orbit dynamics, cp297 composite-length extinction, and cp298 Proposition 4.1 odd-square quadratic reciprocity.",
+    "Independently audit solo solver checkpoints cp296, cp297, cp298, and cp299."
+  ],
+  "evidence": [
+    "research/notes/cp299/GLN_ENGINE_OBSTRUCTION.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp299-gln-engine-obstruction",
+      "source": "research/notes/cp299/GLN_ENGINE_OBSTRUCTION.md",
+      "source_sha256": "7a57fabd753ef8f6e6509d28c07c61ffd86cb2ceaa877d900b9f3b8e3fade18d",
+      "location": "§§1–3",
+      "premises": "Direct source audit of 25 core modules of constantterm/gln (commit 9924a353b78b2920c20fdf585ae0e302d6206451) across NonTreeFunctional, Model/Gaussian, Model/Adelic, Lift/FiltrationCone, WittVanishing, Vojta, Zeta, and AbcConjecture/NumberFields/LiouvilleRule.",
+      "conclusion": "Reverse-engineers the 5-stage proof architecture of GaussianModel/AbcAndZeta and proves three obstructions preventing transfer to Erdős #410: (1) four stacked non-constructive layers (planar diagonalization, Markov-Kakutani + Banach limit, hyperfilter N ultralimit, prime ultrafilter) block elementary unconditional extraction; (2) squarefree L_t-smooth factors have zero radical deficit and CastelnuovoSeveri is limited to linear Frobenius correlations (Dedekind/Artin GRH); (3) diffuse cloud dimension M ~ L_t / polylog(L_t) >> log p inverts WittVanishing.inVanishingRange's height threshold H >= Y^{2^{35}(s+3)^2 a n}.",
+      "mathematical_verdict": "Direct architectural source audit and negative control on pinned commit 9924a353b78b2920c20fdf585ae0e302d6206451. Independent audit pending.",
+      "formal_level": "Source audit and structural negative control. No formal submission.",
+      "evidence": [
+        "research/notes/cp299/GLN_ENGINE_OBSTRUCTION.md"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp299-gln-engine-obstruction",
+      "relation": "uses",
+      "to": "E410-cp298-gln-verification-map"
+    },
+    {
+      "from": "E410-cp299-gln-engine-obstruction",
+      "relation": "uses",
+      "to": "E410-cp298-abc-flux-width-collapse"
+    },
+    {
+      "from": "E410-cp299-gln-engine-obstruction",
+      "relation": "uses",
+      "to": "E410-cp298-grh-composite-sieve"
+    },
+    {
+      "from": "E410-cp299-gln-engine-obstruction",
+      "relation": "uses",
+      "to": "E410-cp298-abc-barrier-50-3"
+    },
+    {
+      "from": "E410-cp299-gln-engine-obstruction",
+      "relation": "uses",
+      "to": "E410-cp297-growing-exponent-extinction"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/notes/cp299": "d4098d1e5cf009c115a80f257316bc22febbcdf1c5a7493fb40ae2db6d13b06e"
+  }
+}

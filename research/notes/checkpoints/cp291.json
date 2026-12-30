@@ -1,0 +1,112 @@
+{
+  "id": "cp291",
+  "parent": "cp290",
+  "parent_sha256": "c4550081a88c2132fdeb1e4ccd6ea7de08cde51ca52dc4692e146b6bbeabcf9f",
+  "status": "open",
+  "summary": "Unconditional solo solver results on the unrestricted slow band (Route C): (1) self-contained Selberg Lambda^2 sieve for Phi_ell(p) proving zero-slope extinction of bounded-exponent mass on p <= L_t * Psi(min(M, L_t)) and an exponential growth criterion liminf L_T/T > 0 from positive mean mass on bounded-exponent p <= L_t; (2) exact p*x_{t,p} gain identity proving liminf L_T/T > 0 from positive mean mass on p*e_p*log(p) <= C*L_t (unrestricted exponents, closing cp283's log T gap) plus refined bounded-exponent integral gain L_T >> (T/log T)^{1/B}; (3) Dynamic Gain-Stewart scale duality and Gain-Mesoscopic fusion breaking dynamically past cp283's L_t^{1/2} repulsion barrier across all slowness regimes.",
+  "established": [
+    "Cp238 remains separately Comparator accepted for uniform superpolynomial growth. Cp289 passed all eight claims in cp285–cp288; cp290 added ultra-tight resultant/equal-weight obstructions, real-weight lambda=1/16 and lambda=1/32 boundaries, and integer-slot bounds through s=43.",
+    "Cp291 Theorem 1 & Corollary 1.1 (provisional solo paper): self-contained Selberg Lambda^2 sieve proves #{p <= X : P^-(Phi_ell(p)) > Y} <= C_ell * X / (log X * max(1, log min(Y, X^{1/(40*ell)}))). Hence on every zero-slope subsequence L_{T_j}/T_j -> 0, bounded-exponent mass on p <= L_t * Psi(min(M_j, L_t)) (Psi(u) = o(log u)) vanishes (killing bounded-exponent realizations of cp210 §7's u=1, v=0 law), positive mean mass on bounded-exponent p <= L_t forces unconditional exponential growth liminf L_T/T > 0, and S-divisible growing exponents e_p = o(log min(M, L_t)) also vanish.",
+    "Cp291 Theorem 2 (provisional solo paper): for unrestricted exponents, nu_a(Theta) = L^{-1} sum_{p*x_{a,p} <= Theta} x_{a,p} <= c_gain * (Theta/L) * g_a, giving sum_{t<T} nu_t(C*L_t) <= c_gain*C*(L_T - L_0) (unconditional exponential growth liminf L_T/T > 0 from positive mean mass on p*e_p*log p <= C*L_t, removing cp283 Theorem 4's log T loss) and sum nu_t(L_t^B) <= (c_gain/B) L_T^B. For bounded exponents e_p <= E on p <= L_t^B (B >= 1), sum_{t<T, L_t>=1} mu_t^{<=E}(L_t^B) <= E*L_T^B*log(L_T) + (E*B/(2e))*L_T, forcing L_T >> (T/log T)^{1/B} (a full power of L_T stronger than cp285 §2).",
+    "Cp291 Theorem 3 (provisional solo paper): Dynamic Gain-Stewart Duality replaces Chebyshev's 2YD/L in cp283 (4) by c_gain*(YD log Y / L)*g_a, giving for every beta in (1/2, 1], gamma < beta/208, and sigma < beta/104 - 2*gamma the global growth-repulsion dichotomy (1/T) sum mu_t(L_t^beta e^{gamma*b(L_t)}) <= 1/2 + (c_gain/(4*beta)) * L_T^{2*beta} e^{-sigma*b(L_T)} / T + o(1) (lifting the 1/2 repulsion cap to L_t e^{c_0*b(L_t)} on all L_T = O(T^{1/2}) orbits and forcing L_T >> T^{1/(2*beta)} e^{(sigma/(2*beta))*b} whenever >1/2 mean mass stays below L_t^beta e^{gamma*b}), plus geometric-mean repulsion at sqrt(kappa*M*L_t / log(2+M*L_t))*e^{(c/2)*b} on dyadic slow bands and pointwise Gain-Mesoscopic fusion mu_t(min(R_t e^{eta*b}, L_t e^{c_0*b})) + mu_{t+1}(L_{t+1} e^{c_0*b}) <= 1 + c_gain*R_t*g_t + O(e^{-delta*b})."
+  ],
+  "obstacle": "Fixed-seed unconditional exponential growth and full Erdős #410 remain open. On p <= L_t at near-exponential slowness (e.g. M ~ (log L_t)^2), growing-exponent diffuse clouds with p in (sqrt(M*L_t), L_t] and e_p -> infinity survive Theorems 1–3. Clean {2,4} residence still faces the beta = 96/59 threshold; bounded-slot results still require a weight floor lambda > 0.",
+  "next": [
+    "Investigate whether cp290's Resultant + Real-Weight machinery can push real-weight linear residence beyond lambda = 1/32 (testing real-weight lambda = 1/18 and ultra-tight S = 24+) or identify universal obstructions independent of S.",
+    "Diagnose the exact clean {2,4} perturbation barrier just above beta = 96/59 (showing strictly separated two-contact models survive size + cp286 + cp287) and test genuinely non-size arithmetic coupling (Eisenstein / cp274 Theorem 3 / cyclotomic rigidity) to bypass the barrier.",
+    "Attack growing-exponent diffuse clouds on p in (sqrt(M*L_t), L_t] and super-polynomial macroscopic orbits toward unconditional exponential growth."
+  ],
+  "evidence": [
+    "research/notes/cp291/SELBERG_SIEVE_AND_MESOSCOPIC_FUSION.md",
+    "research/experiments/cp291/verify_cp291.py",
+    "research/experiments/cp291/CP291_RECEIPT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp291-selberg-sublinear",
+      "source": "research/notes/cp291/SELBERG_SIEVE_AND_MESOSCOPIC_FUSION.md",
+      "source_sha256": "f56834b5eed4b2464f469b3375e10c43acc7040fd5d0e13854a6ea64755ca6ec",
+      "location": "§§1, 2.1 (Theorem 1, Corollary 1.1)",
+      "premises": "Self-contained Selberg Lambda^2 sieve (level z = X^{1/4}, Y' = min(Y, X^{1/(40*ell)})), Mertens' 1874 theorem in arithmetic progressions, Chebyshev's bound theta(t) < 2t, and elementary odd-square / roughness date counts.",
+      "conclusion": "For every odd prime ell >= 3 and all X, Y >= 2, #{p <= X : P^-(Phi_ell(p)) > Y} <= C_ell * X / (log X * max(1, log min(Y, X^{1/(40*ell)}))). On every zero-slope subsequence L_{T_j}/T_j -> 0, bounded-exponent mass on p <= L_t * Psi(min(M_j, L_t)) (Psi(u) = o(log u)) vanishes (and S-divisible growing exponents e_p = o(log min(M, L_t)) also vanish); equivalently, positive lower mean mass on bounded-exponent p <= L_t forces unconditional exponential growth liminf L_T/T > 0.",
+      "mathematical_verdict": "Solo solver unconditional paper proof with exact Fraction sieve checks and empirical counts; independent review pending.",
+      "formal_level": "Paper proof with exact finite verification; no formal verification.",
+      "evidence": [
+        "research/notes/cp291/SELBERG_SIEVE_AND_MESOSCOPIC_FUSION.md",
+        "research/experiments/cp291/verify_cp291.py",
+        "research/experiments/cp291/CP291_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp291-px-gain",
+      "source": "research/notes/cp291/SELBERG_SIEVE_AND_MESOSCOPIC_FUSION.md",
+      "source_sha256": "f56834b5eed4b2464f469b3375e10c43acc7040fd5d0e13854a6ea64755ca6ec",
+      "location": "§§1, 2.2 (Theorem 2)",
+      "premises": "Elementary prime-gain bounds 1/p <= c_gain * log(1 + 1/p) and log(1 + 1/Y) >= 1/(Y + 1/2) (cp283 Theorem 4, cp285 §2).",
+      "conclusion": "For unrestricted exponents, nu_a(Theta) <= c_gain*(Theta/L)*g_a and sum_{t<T} nu_t(Psi(L_t)*L_t) <= c_gain * int_{L_0}^{L_T} Psi(x) dx. Positive lower mean mass on p*e_p*log(p) <= C*L_t forces unconditional exponential growth liminf L_T/T >= delta/(c_gain*C) > 0, and sum nu_t(L_t^B) <= (c_gain/B) L_T^B. For bounded exponents e_p <= E on p <= L_t^B (B >= 1), sum_{t<T, L_t>=1} mu_t^{<=E}(L_t^B) <= E*L_T^B*log(L_T) + (E*B/(2e))*L_T, forcing L_T >> (T/log T)^{1/B}.",
+      "mathematical_verdict": "Solo solver unconditional paper proof with exact orbit verification; independent review pending.",
+      "formal_level": "Paper proof with exact finite verification; no formal verification.",
+      "evidence": [
+        "research/notes/cp291/SELBERG_SIEVE_AND_MESOSCOPIC_FUSION.md",
+        "research/experiments/cp291/verify_cp291.py",
+        "research/experiments/cp291/CP291_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp291-dynamic-repulsion",
+      "source": "research/notes/cp291/SELBERG_SIEVE_AND_MESOSCOPIC_FUSION.md",
+      "source_sha256": "f56834b5eed4b2464f469b3375e10c43acc7040fd5d0e13854a6ea64755ca6ec",
+      "location": "§§1, 2.3 (Theorem 3)",
+      "premises": "Cp283 Theorem 2 eq. (3), cp283 Theorem 3 eq. (8), and cp291 Theorem 2 eq. (5).",
+      "conclusion": "Finite-integer Dynamic Gain-Stewart Duality bounds mu_a(Y) + mu_{sigma(a)}(D*e^{c*b(D)}) <= 1 + c_gain*(YD log Y / L)*g_a + O(e^{-(1/104-c-eta)*b(D)}) + g_a/L', yielding for every beta in (1/2, 1], gamma < beta/208, sigma < beta/104 - 2*gamma the global dichotomy (1/T) sum mu_t(L_t^beta e^{gamma*b(L_t)}) <= 1/2 + (c_gain/(4*beta)) * L_T^{2*beta} e^{-sigma*b(L_T)} / T + o(1) (and L_T e^{tau*b(L_T)}/T at beta=1/2, gamma >= 1/416), dyadic-band geometric-mean repulsion at sqrt(kappa*M*L_t / log(2+M*L_t))*e^{(c/2)*b}, and pointwise Gain-Mesoscopic fusion mu_t(min(R_t e^{eta*b}, L_t e^{c_0*b})) + mu_{t+1}(L_{t+1} e^{c_0*b}) <= 1 + c_gain*R_t*g_t + O(e^{-delta*b}).",
+      "mathematical_verdict": "Solo solver unconditional paper proof with exact orbit, synthetic split, and integral checks; independent review pending.",
+      "formal_level": "Paper proof with exact finite verification; no formal verification.",
+      "evidence": [
+        "research/notes/cp291/SELBERG_SIEVE_AND_MESOSCOPIC_FUSION.md",
+        "research/experiments/cp291/verify_cp291.py",
+        "research/experiments/cp291/CP291_RECEIPT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp291-selberg-sublinear",
+      "relation": "uses",
+      "to": "S16-cp210-scale"
+    },
+    {
+      "from": "E410-cp291-selberg-sublinear",
+      "relation": "uses",
+      "to": "E410-cp285-cutoff-integral"
+    },
+    {
+      "from": "E410-cp291-px-gain",
+      "relation": "uses",
+      "to": "E410-cp283-integral-gain-bound"
+    },
+    {
+      "from": "E410-cp291-px-gain",
+      "relation": "uses",
+      "to": "E410-cp285-cutoff-integral"
+    },
+    {
+      "from": "E410-cp291-dynamic-repulsion",
+      "relation": "uses",
+      "to": "E410-cp283-scale-duality"
+    },
+    {
+      "from": "E410-cp291-dynamic-repulsion",
+      "relation": "uses",
+      "to": "E410-cp283-mesoscopic-and-upgrades"
+    },
+    {
+      "from": "E410-cp291-dynamic-repulsion",
+      "relation": "uses",
+      "to": "E410-cp291-px-gain"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp291": "a498b9ce6cf78d695fc7cbc84fdfcf6905e1ef427f425ddeba4f98fd0032238d",
+    "research/notes/cp291": "a6611663eee7f1ad218ed68bb95237a9aa23eed2e69e042bb112a6bb70778086"
+  }
+}

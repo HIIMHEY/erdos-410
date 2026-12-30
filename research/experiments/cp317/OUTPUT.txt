@@ -1,0 +1,9 @@
+cp317 exact verification PASSED (exit 0).
+Full-period zero discrepancy checked: 3 cases.
+Mod q^2 exact-order count checked: 32 (q, h) pairs.
+Superlinear phase table (gamma in (2/3, 3/2)):
+  gamma=3/4: beta*=21/20 vs baseline=1 (gain +1/20), max_err_exp=-63071/10276000 (s=367)
+  gamma=5/6: beta*=11/10 vs baseline=1 (gain +1/10), max_err_exp=-10519/1713600 (s=408)
+  gamma=1: beta*=6/5 vs baseline=1 (gain +1/5), max_err_exp=-28003/4564000 (s=489)
+  gamma=5/4: beta*=27/20 vs baseline=5/4 (gain +1/10), max_err_exp=-104947/17108000 (s=611)
+  gamma=7/5: beta*=36/25 vs baseline=7/5 (gain +1/25), max_err_exp=-117693/19180000 (s=685)

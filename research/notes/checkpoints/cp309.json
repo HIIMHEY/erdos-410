@@ -1,0 +1,356 @@
+{
+  "id": "cp309",
+  "parent": "cp307",
+  "parent_sha256": "7b382ee91b61450fab6fbd4f9ee8d67bb7525aa4e23b1cd815b9b85d8d11171a",
+  "status": "open",
+  "summary": "Independent pre-repair audit of cp301-cp307 (24 solver claims plus cp301 spot-check) and unindexed cp308 (ANGLE, QUARTIC, WINDOWS, plus exploratory height-17 probes). All 24 claims in cp302-cp307 and all three proved notes in cp308 PASS independent mathematical and zero-import computational verification; cp308's height-17 equality probes remain exploratory/inconclusive. Protected cp238 stands; unrestricted exponential growth and full Erdős #410 remain open.",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth. Cp309 is an independent pre-repair audit preserving all cp301-cp307 and unindexed cp308 originals byte-for-byte.",
+    "Cp301's 10 PASS and 6 LIMITED verdicts on cp296-cp300 pass spot-check. All 24 solver claims in cp302-cp307 pass independent paper review, primary-source literature checks (Iwaniec 2022 Theorem 2, Konyagin/Shkredov-Vyugin, Montgomery-Vaughan Vol. II, Evertse-Ferretti), verbatim script replays, and standalone zero-import controls.",
+    "Unindexed cp308/ANGLE.md (elementary Z[omega] exclusion of M0, M1, M2 and mixed blocks for H<=18), cp308/QUARTIC.md (unconditional relative integer s=18 exclusion via mod-7 and Q(zeta_5)+Subspace Theorem; standalone zero-import re-enumeration reproduced 142 -> 9338 -> 7092 -> 223 -> 5 with identical SHA-256), and cp308/WINDOWS.md (H_*<17, real floor lambda>1/17 with finite-min/palette exponents, integer s<=19 and odd s<=39; below17.py replayed identically in 6m36s) all PASS.",
+    "Unindexed cp308 height-17 equality probes (boundary*.json/log) stop at 205/188 edges and are recorded as exploratory/inconclusive (not claimed proved in WINDOWS.md). No L^(2/3) graph note exists on disk in cp308."
+  ],
+  "obstacle": "Unrestricted exponential growth (liminf L_T/T > 0) for every fixed seed and full Erdős #410 (L_T/T -> infinity) remain open. Cp305-cp306 clear all-length transfer from p<=CL through sqrt(L log L)/loglog L (and sqrt(L) h^(1/20) for large orders), leaving the upper sublinear annulus (sqrt(L), L), superlinear suppliers, row deficits (n_p < e_p) in cp307's reciprocal potential, and the H=17 equality boundary.",
+  "next": [
+    "No repair checkpoint is needed before Phase 2 solver work because all audited theorems in cp302-cp308 passed.",
+    "Investigate whether a Teichmüller/product-count bound below L^alpha (alpha < 2/3) forces almost all small-prime transfer onto an in-degree <= 1 static arithmetic graph with fixed outgoing choices across repeated visits, and test whether this yields a new unconditional growth criterion across the (L^(1/2), L^(2/3)) annulus.",
+    "In parallel or subsequently, investigate row deficits (n_p < e_p) in cp307's reciprocal potential."
+  ],
+  "evidence": [
+    "research/notes/cp309/AUDIT_CP301_308.md",
+    "research/notes/cp309/REPRODUCTION.md",
+    "research/experiments/cp309_audit/independent_audit_cp302_308.py",
+    "research/experiments/cp309_audit/INDEPENDENT_AUDIT_RECEIPT.json",
+    "research/experiments/cp309_audit/INTEGRITY_CP301_308.json",
+    "research/experiments/cp309_audit/LP_CROSSCHECK.json",
+    "research/experiments/cp309_audit/SUPPLEMENTARY_CHECKS.json",
+    "research/experiments/cp309_audit/replay_below17.log"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp309-audit-cp301",
+      "source": "research/notes/cp309/AUDIT_CP301_308.md",
+      "source_sha256": "16596f45348ba75e13c219595b4108400e70d072d52321ba2c0f32d611eabb1b",
+      "location": "§1, §2.1",
+      "premises": "Independent spot-check of cp301's pre-repair audit of cp296-cp300 and cp295.",
+      "conclusion": "Cp301's 10 PASS and 6 LIMITED verdicts are accurate and well-supported.",
+      "mathematical_verdict": "PASS (spot-check)",
+      "formal_level": "Independent paper audit and source verification. No new formal submission.",
+      "evidence": [
+        "research/notes/cp309/AUDIT_CP301_308.md",
+        "research/notes/cp301/AUDIT_CP296_300.md"
+      ]
+    },
+    {
+      "id": "E410-cp309-audit-cp302",
+      "source": "research/notes/cp309/AUDIT_CP301_308.md",
+      "source_sha256": "16596f45348ba75e13c219595b4108400e70d072d52321ba2c0f32d611eabb1b",
+      "location": "§1, §2.2",
+      "premises": "Independent review of all six claims in cp302/REPAIRS.md under their stated hypotheses.",
+      "conclusion": "All six claims PASS: 4-modulus labelled exclusion of 59 N1/M1 blocks (independent radius 29), conditional SharpHigherABC radical-star exclusion of 50/3 with slack, min(Q_*, D+1) Page union repair, slowdown-aware prefix scope, Iwaniec 2022 Theorem 2 sparse-endpoint bound (including bounded-m Brun-Titchmarsh cancellation at alpha=1/2), and weighted block count.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit, verbatim replays, and zero-import finite verification.",
+      "evidence": [
+        "research/notes/cp309/AUDIT_CP301_308.md",
+        "research/notes/cp302/REPAIRS.md",
+        "research/experiments/cp309_audit/INDEPENDENT_AUDIT_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp309-audit-cp303",
+      "source": "research/notes/cp309/AUDIT_CP301_308.md",
+      "source_sha256": "16596f45348ba75e13c219595b4108400e70d072d52321ba2c0f32d611eabb1b",
+      "location": "§1, §2.3",
+      "premises": "Independent review of all four claims in cp303/POWER_TAILS.md.",
+      "conclusion": "All four claims PASS: Teichmüller product-count column bound (3)-(4), F_2(X_+; V^4, R_+)=O(L/sqrt(V)), universal near-root cutoff (2), and quarter-length exclusion §4.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit, verbatim replay, and standalone controls.",
+      "evidence": [
+        "research/notes/cp309/AUDIT_CP301_308.md",
+        "research/notes/cp303/POWER_TAILS.md",
+        "research/experiments/cp309_audit/INDEPENDENT_AUDIT_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp309-audit-cp304",
+      "source": "research/notes/cp309/AUDIT_CP301_308.md",
+      "source_sha256": "16596f45348ba75e13c219595b4108400e70d072d52321ba2c0f32d611eabb1b",
+      "location": "§1, §2.4",
+      "premises": "Independent review of all three claims in cp304/SIFTED_ANNULUS.md.",
+      "conclusion": "All three claims PASS: Bombieri-Vinogradov top-down telescoping (2)-(3), AP Selberg sieve (4) and tau(d)^2/d average (5), rough-output transfer bound (1), and slow-band/prefix consequence (6).",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit, verbatim replay, and standalone controls.",
+      "evidence": [
+        "research/notes/cp309/AUDIT_CP301_308.md",
+        "research/notes/cp304/SIFTED_ANNULUS.md",
+        "research/experiments/cp309_audit/INDEPENDENT_AUDIT_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp309-audit-cp305",
+      "source": "research/notes/cp309/AUDIT_CP301_308.md",
+      "source_sha256": "16596f45348ba75e13c219595b4108400e70d072d52321ba2c0f32d611eabb1b",
+      "location": "§1, §2.5",
+      "premises": "Independent review of all five claims in cp305/TARGET_SIEVE.md.",
+      "conclusion": "All five claims PASS: uniform omitted-prime sieve sum (2)-(3), shifted prime divisor L^s moments (4)-(5), all-length half-power transfer (1)/(7) with all §5 boundary terms, slow-band/prefix consequences (8)-(9), and §8 fixed-divisor prefix repair.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit, verbatim replay, and standalone controls.",
+      "evidence": [
+        "research/notes/cp309/AUDIT_CP301_308.md",
+        "research/notes/cp305/TARGET_SIEVE.md",
+        "research/experiments/cp309_audit/INDEPENDENT_AUDIT_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp309-audit-cp306",
+      "source": "research/notes/cp309/AUDIT_CP301_308.md",
+      "source_sha256": "16596f45348ba75e13c219595b4108400e70d072d52321ba2c0f32d611eabb1b",
+      "location": "§1, §2.6",
+      "premises": "Independent review of all three claims in cp306/PAIR_ENERGY.md.",
+      "conclusion": "All three claims PASS: CRT pair Fourier discrepancy (3) via Konyagin/Shkredov-Vyugin E(H)<<h^(5/2), all-length endpoint up to o(sqrt(L log L/loglog L)) as L->infinity, G->0, and large-order extension q<=sqrt(L) h^(1/20) on A^512<=h<=q^(2/3).",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit, verbatim replay, and 234-subgroup standalone control.",
+      "evidence": [
+        "research/notes/cp309/AUDIT_CP301_308.md",
+        "research/notes/cp306/PAIR_ENERGY.md",
+        "research/experiments/cp309_audit/INDEPENDENT_AUDIT_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp309-audit-cp307",
+      "source": "research/notes/cp309/AUDIT_CP301_308.md",
+      "source_sha256": "16596f45348ba75e13c219595b4108400e70d072d52321ba2c0f32d611eabb1b",
+      "location": "§1, §2.7",
+      "premises": "Independent review of all three claims in cp307/FIFTH_ROOT_SPACING.md.",
+      "conclusion": "All three claims PASS: 4x4 cyclotomic determinant spacing D>=q^(3/4)/8 and all-near 6 cost >=1/(1600q), 3-step reciprocal potential (1) and band/gain consequences under n_p>=e_p on rough {2,4,6}, and §5 bounded-exponent n_p=e_p difference count (4).",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit, verbatim replay, and 632-triple standalone control.",
+      "evidence": [
+        "research/notes/cp309/AUDIT_CP301_308.md",
+        "research/notes/cp307/FIFTH_ROOT_SPACING.md",
+        "research/experiments/cp309_audit/INDEPENDENT_AUDIT_RECEIPT.json",
+        "research/experiments/cp309_audit/SUPPLEMENTARY_CHECKS.json"
+      ]
+    },
+    {
+      "id": "E410-cp309-audit-cp308-angle",
+      "source": "research/notes/cp309/AUDIT_CP301_308.md",
+      "source_sha256": "16596f45348ba75e13c219595b4108400e70d072d52321ba2c0f32d611eabb1b",
+      "location": "§1, §2.8 (ANGLE.md)",
+      "premises": "Independent review of unindexed cp308/ANGLE.md (SHA-256 b2c342da005bb20f8e0d04198e4bdab9c230cf8b00916b5bb28f969c401775c0).",
+      "conclusion": "PASS. Elementary Z[omega] signed factorization, pair bound (1), odd cofactors across all 1,792 signings of M0, M1, M2, and mixed ABAB exclusion for H<=18 are completely rigorous.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit, verbatim replay, and zero-import exhaustive signing check.",
+      "evidence": [
+        "research/notes/cp309/AUDIT_CP301_308.md",
+        "research/notes/cp308/ANGLE.md",
+        "research/experiments/cp309_audit/INDEPENDENT_AUDIT_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp309-audit-cp308-quartic",
+      "source": "research/notes/cp309/AUDIT_CP301_308.md",
+      "source_sha256": "16596f45348ba75e13c219595b4108400e70d072d52321ba2c0f32d611eabb1b",
+      "location": "§1, §2.8 (QUARTIC.md)",
+      "premises": "Independent review of unindexed cp308/QUARTIC.md (SHA-256 f757fbbda0219d3d815ae31eb17cdc0e28cdbafdcfb5dfedcf97821ca94121ca).",
+      "conclusion": "PASS. Unconditional relative integer s=18 exclusion verified by zero-import re-enumeration (142 -> 9338 -> 7092 -> 223 -> 5 matching s18_1.json SHA-256 bb596959..., radius 104), exhaustive mod-7 check, all 256 Z[i] unit choices, dimension-2 Subspace Theorem (E!=0), and F_7[z]/(Phi_5) reduction (E=0).",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit, verbatim replays, and zero-import re-enumeration.",
+      "evidence": [
+        "research/notes/cp309/AUDIT_CP301_308.md",
+        "research/notes/cp308/QUARTIC.md",
+        "research/experiments/cp309_audit/INDEPENDENT_AUDIT_RECEIPT.json"
+      ]
+    },
+    {
+      "id": "E410-cp309-audit-cp308-windows",
+      "source": "research/notes/cp309/AUDIT_CP301_308.md",
+      "source_sha256": "16596f45348ba75e13c219595b4108400e70d072d52321ba2c0f32d611eabb1b",
+      "location": "§1, §2.8 (WINDOWS.md)",
+      "premises": "Independent review of unindexed cp308/WINDOWS.md (SHA-256 d6e5f517566376d21f483792c0fede8ecaf4433a59dfc496fbfd0b0850d51c34).",
+      "conclusion": "PASS. Exact open cutoff 17 - 10^(-60) justified by Cramer bound 8!(48*256)^8 < 10^60; below17.py replayed verbatim in 6m36s (digest db4c3dba..., 6 survivors, radius 99); independent exact LP cross-check and §4 contraction/odd-slot deductions verify H_*<17, real floor lambda>1/17 (with finite-min/palette exponents), integer s<=19, and odd s<=39.",
+      "mathematical_verdict": "PASS",
+      "formal_level": "Independent paper audit, verbatim replay, and independent LP/arithmetic controls.",
+      "evidence": [
+        "research/notes/cp309/AUDIT_CP301_308.md",
+        "research/notes/cp308/WINDOWS.md",
+        "research/experiments/cp309_audit/replay_below17.log",
+        "research/experiments/cp309_audit/LP_CROSSCHECK.json",
+        "research/experiments/cp309_audit/SUPPLEMENTARY_CHECKS.json"
+      ]
+    },
+    {
+      "id": "E410-cp309-audit-cp308-height17-probes",
+      "source": "research/notes/cp309/AUDIT_CP301_308.md",
+      "source_sha256": "16596f45348ba75e13c219595b4108400e70d072d52321ba2c0f32d611eabb1b",
+      "location": "§1, §2.8 (exploratory height-17 probes)",
+      "premises": "Inspection of unindexed cp308 height.py, core.py, align.py, coherent.py, boundary*.json/log.",
+      "conclusion": "INCONCLUSIVE (exploratory). Exact H=17 equality pruning terminates at 205 edges (boundaryj2.json) and 188 edges (boundarym2p0.json); not claimed as an exclusion in WINDOWS.md.",
+      "mathematical_verdict": "INCONCLUSIVE",
+      "formal_level": "Digest and count audit of exploratory scripts/logs.",
+      "evidence": [
+        "research/notes/cp309/AUDIT_CP301_308.md",
+        "research/experiments/cp308/boundary.log",
+        "research/experiments/cp308/boundarym2p.log"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp309-audit-cp301",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp296-relative-below-50-3"
+    },
+    {
+      "from": "E410-cp309-audit-cp301",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp296-sharpness-barrier-50-3"
+    },
+    {
+      "from": "E410-cp309-audit-cp301",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp297-growing-exponent-extinction"
+    },
+    {
+      "from": "E410-cp309-audit-cp301",
+      "relation": "uses",
+      "to": "E410-cp301-audit-cp300-dyadic-large-sieve-barrier"
+    },
+    {
+      "from": "E410-cp309-audit-cp302",
+      "relation": "uses",
+      "to": "E410-cp302-labelled-59"
+    },
+    {
+      "from": "E410-cp309-audit-cp302",
+      "relation": "uses",
+      "to": "E410-cp302-radical-star"
+    },
+    {
+      "from": "E410-cp309-audit-cp302",
+      "relation": "uses",
+      "to": "E410-cp302-page-union"
+    },
+    {
+      "from": "E410-cp309-audit-cp302",
+      "relation": "uses",
+      "to": "E410-cp302-prefix-scope"
+    },
+    {
+      "from": "E410-cp309-audit-cp302",
+      "relation": "uses",
+      "to": "E410-cp302-sparse-endpoint"
+    },
+    {
+      "from": "E410-cp309-audit-cp302",
+      "relation": "uses",
+      "to": "E410-cp302-weighted-count"
+    },
+    {
+      "from": "E410-cp309-audit-cp303",
+      "relation": "uses",
+      "to": "E410-cp303-column-products"
+    },
+    {
+      "from": "E410-cp309-audit-cp303",
+      "relation": "uses",
+      "to": "E410-cp303-repeat-tail"
+    },
+    {
+      "from": "E410-cp309-audit-cp303",
+      "relation": "uses",
+      "to": "E410-cp303-universal-near-root"
+    },
+    {
+      "from": "E410-cp309-audit-cp303",
+      "relation": "uses",
+      "to": "E410-cp303-quarter-length"
+    },
+    {
+      "from": "E410-cp309-audit-cp304",
+      "relation": "uses",
+      "to": "E410-cp304-average-sieve"
+    },
+    {
+      "from": "E410-cp309-audit-cp304",
+      "relation": "uses",
+      "to": "E410-cp304-rough-half-power"
+    },
+    {
+      "from": "E410-cp309-audit-cp304",
+      "relation": "uses",
+      "to": "E410-cp304-slow-half-power"
+    },
+    {
+      "from": "E410-cp309-audit-cp305",
+      "relation": "uses",
+      "to": "E410-cp305-omitted-primes"
+    },
+    {
+      "from": "E410-cp309-audit-cp305",
+      "relation": "uses",
+      "to": "E410-cp305-shifted-divisors"
+    },
+    {
+      "from": "E410-cp309-audit-cp305",
+      "relation": "uses",
+      "to": "E410-cp305-all-length-transfer"
+    },
+    {
+      "from": "E410-cp309-audit-cp305",
+      "relation": "uses",
+      "to": "E410-cp305-slow-all-length"
+    },
+    {
+      "from": "E410-cp309-audit-cp305",
+      "relation": "uses",
+      "to": "E410-cp305-fixed-divisor-prefix"
+    },
+    {
+      "from": "E410-cp309-audit-cp306",
+      "relation": "uses",
+      "to": "E410-cp306-fourier-pair"
+    },
+    {
+      "from": "E410-cp309-audit-cp306",
+      "relation": "uses",
+      "to": "E410-cp306-root-endpoint"
+    },
+    {
+      "from": "E410-cp309-audit-cp306",
+      "relation": "uses",
+      "to": "E410-cp306-order-extension"
+    },
+    {
+      "from": "E410-cp309-audit-cp307",
+      "relation": "uses",
+      "to": "E410-cp307-root-spacing"
+    },
+    {
+      "from": "E410-cp309-audit-cp307",
+      "relation": "uses",
+      "to": "E410-cp307-reciprocal"
+    },
+    {
+      "from": "E410-cp309-audit-cp307",
+      "relation": "uses",
+      "to": "E410-cp307-difference-count"
+    },
+    {
+      "from": "E410-cp309-audit-cp308-windows",
+      "relation": "uses",
+      "to": "E410-cp309-audit-cp308-angle"
+    },
+    {
+      "from": "E410-cp309-audit-cp308-windows",
+      "relation": "uses",
+      "to": "E410-cp309-audit-cp308-quartic"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp308": "826eeb4f67b5440e8ef48815946e4940f9edd733609756eaf5f1e7595b71a55a",
+    "research/experiments/cp309_audit": "7c2d1fe382df888c86c2833b49dba996a18558a8eade6c0953d30c91c46e7b61",
+    "research/notes/cp308": "59719ae61769c258bdd4ad440843ae57341cfd23e56abf1ed271dfc6f744f828",
+    "research/notes/cp309": "59a33123a41300a8ad196e1b181e7dd5242beeb1280c69aee9dc6738f7d5a07e"
+  }
+}

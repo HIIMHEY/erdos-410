@@ -1,0 +1,4 @@
+.\computation\.venv\Scripts\python.exe -I -B -u research/experiments/cp306/pair_energy.py
+CRT cells 315 frequency fold controls 315 singular controls 210
+pair error saving 1/50 log-power budget 256/25 deep tail power 583/600
+exit 0

@@ -1,0 +1,150 @@
+{
+  "id": "cp316",
+  "parent": "cp315",
+  "parent_sha256": "23e069c6c932610657d213e4d8550cdb0d2459607bce4e052807fa32cf98fc8a",
+  "status": "open",
+  "summary": "Breaks the L^(2/3) sublinear transfer wall up to L^(1-delta) outside the static in-degree<=1 super-Wieferich graph G_{CL,Q} (all lengths, all orders, all valuations), strictly beating cp305 §6 (8) across all gamma in (1/5, 1) and reaching L^(1-delta) with an explicit power saving at N=H^(5/3) (vs N=H^2 in cp305); extends cp310 Heavy-Light outgoing rigidity, exact static exponent locking, and polynomial-abc collapse up to X=(2H)^(1-delta).",
+  "established": [
+    "Cp238 retains protected Comparator acceptance for uniform superpolynomial growth; cp309 audited cp301-cp308; cp310-cp315 are Phase 2 solo solver checkpoints. Cp316 is a solo Phase 2 solver checkpoint pending independent audit.",
+    "Shallow and G-weighted high-valuation bounds above R_0 (Lemma 1): for q > R_0 > sqrt(CL), shallow pairs q^(nu_q(p)) <= (CL)^2 force nu_q(p) <= 3, so cp311 Proposition 1 kills all shallow intrinsic transfers at h >= q^(2/3) universally as O(L^(1 - 1/20)); G-weighting cp310 Lemma 2 bounds all intermediate deep transfers Y^2 < q^nu <= Y^(sqrt(2q)) by O_C(L^(5/6)(log L)^2), and G-weighting Range 1+3 via cp311 (13) kills all high valuations at 1 < h <= q^(2/3) (even inside G_{CL,Q}) up to Q(L,G) <= L^(1-delta).",
+    "Breaking L^(2/3) to L^(1-delta) outside G_{CL,Q} (Theorems 1-2): for U=G^(-1) >= exp((log L)^(1/4)), tilde_U=min(U, L^(2/3)), and Q(L,G)=min(L^(1-delta), max(sqrt(L) tilde_U^(1/2-xi), L^(3/7) tilde_U^(6/7-xi))), all non-G_{CL,Q} transfer F^out(CL, Q(L,G)) is o(L) (every surviving edge in (R_0, Q] also has h_q(p) > q^(2/3)). On slow bands N=H^(1+gamma) (gamma in (0,1)), every step delivers an explicit power saving H^(-c) up to (2H)^beta for all beta < min(1, max(1/2 + gamma/2, 3/7 + 6*gamma/7)), hitting L^(1-delta) at gamma=2/3 (N=H^(5/3), where 3/7 + 6*gamma/7 and 3/5 + 3*gamma/5 coincide at 1).",
+    "Heavy-Light static locking and polynomial-abc collapse up to L^(1-delta) (Theorem 3): since F_t^out(X,X) <= F_t^out(2H,X) pointwise for X=(2H)^beta <= 2H, Theorem 2's power saving H^(-c) absorbs the floor(log_2 pi(X)) Heavy-Light factor of cp310 Theorem 2, extending cp310 Theorem 3's exact static exponent locking e_p(t)=ord_{phi_X(p)}(p)-1 and Corollary 4A's polynomial-abc collapse from L^(2/3 - eps) up to arbitrary X=(2H)^(1-delta) on slow bands N=H^(5/3) with eta_bar(X) log H -> 0."
+  ],
+  "obstacle": "Four core obstacles remain: (1) unconditional arithmetic elimination of super-Wieferich locked cycles in H_X (now tightened to h_q(p) > q^(2/3) and nu_q(p) log q > (1-eps) h log p) without abc; (2) controlling top-edge and superlinear mass share eta_bar((2H)^(1-delta)) (needed at o(1/log H) for Heavy-Light rigidity); (3) local row deficits D_t^-(2P) forced by cp312 in the superlinear bounded-exponent regime; and (4) unconditional exponential growth and full Erdős #410.",
+  "next": [
+    "Test whether G-weighted Fourier/high-valuation bounds extend to mildly superlinear inputs p <= L M_1 (beating cp305 §6's R <= X^(1/2-eps) barrier) and investigate two-step prime-sharing obstructions on cp312 local row deficits D_t^-(2P).",
+    "Investigate unconditional arithmetic obstructions (Ljunggren, linear forms in q-adic logarithms, or cyclotomic norm/cycle products) on cp316's sharpened super-Wieferich locked cycles with h_q(p) > q^(2/3) and nu_q(p) log q > (1-eps) h log p."
+  ],
+  "evidence": [
+    "research/notes/cp316/BEYOND_TWO_THIRDS_TO_LINEAR.md",
+    "research/experiments/cp316/verify_beyond_two_thirds.py",
+    "research/experiments/cp316/OUTPUT.txt",
+    "research/experiments/cp316/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp316-highval-and-shallow",
+      "source": "research/notes/cp316/BEYOND_TWO_THIRDS_TO_LINEAR.md",
+      "source_sha256": "63f02a74ed13fba7563141464cee7142089ef4d1944e915460f04db28408bd76",
+      "location": "§1 (Lemma 1)",
+      "premises": "Fixed C >= 1, delta in (0, 1/4), xi in (0, min(1/4, delta)); Y=CL, L -> infinity, G -> 0, U=G^(-1) >= exp((log L)^(1/4)), tilde_U=min(U, L^(2/3)), Q=Q(L,G) <= L^(1-delta); cp310 Lemmas 1-2, cp311 Proposition 1 & (13).",
+      "conclusion": "Above R_0: (1) shallow pairs q^(nu_q(p)) <= Y^2 force nu_q(p) <= 3 and have O(L^(1-1/20)) intrinsic/non-lifting transfer at h >= q^(2/3) universally; (2) all intermediate deep pairs Y^2 < q^nu <= Y^(sqrt(2q)) (all orders) contribute O_C(L^(5/6)(log L)^2); (3) all high valuations nu >= 2 at 1 < h <= q^(2/3) (even inside G_{Y,Q}) contribute o(L).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact rational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp316/BEYOND_TWO_THIRDS_TO_LINEAR.md",
+        "research/experiments/cp316/verify_beyond_two_thirds.py",
+        "research/experiments/cp316/OUTPUT.txt",
+        "research/experiments/cp316/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp316-beyond-two-thirds",
+      "source": "research/notes/cp316/BEYOND_TWO_THIRDS_TO_LINEAR.md",
+      "source_sha256": "63f02a74ed13fba7563141464cee7142089ef4d1944e915460f04db28408bd76",
+      "location": "§§0, 2 (Theorems 1-2)",
+      "premises": "Lemma 1, cp315 Lemma 1, cp313 (4) & (7), cp311 Proposition 1, cp306 §5 & (1)(i), cp305 (6) & (8), cp293 (2).",
+      "conclusion": "For U >= exp((log L)^(1/4)), F^out(CL, Q(L,G)) = o(L) up to Q(L,G) = min(L^(1-delta), max(sqrt(L) tilde_U^(1/2-xi), L^(3/7) tilde_U^(6/7-xi))) (every surviving G_{CL,Q} edge in (R_0, Q] has h > q^(2/3)). On slow bands N=H^(1+gamma) (gamma in (0,1)), mean normalized F_t^out(CH, (2H)^beta)/L_t << H^(-c) for all beta < min(1, max(1/2 + gamma/2, 3/7 + 6*gamma/7)), hitting L^(1-delta) at gamma=2/3 (N=H^(5/3)).",
+      "mathematical_verdict": "Unconditional solo solver paper proof with exact rational controls; independent audit pending.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp316/BEYOND_TWO_THIRDS_TO_LINEAR.md",
+        "research/experiments/cp316/verify_beyond_two_thirds.py",
+        "research/experiments/cp316/OUTPUT.txt",
+        "research/experiments/cp316/RESULT.json"
+      ]
+    },
+    {
+      "id": "E410-cp316-locking-to-linear",
+      "source": "research/notes/cp316/BEYOND_TWO_THIRDS_TO_LINEAR.md",
+      "source_sha256": "63f02a74ed13fba7563141464cee7142089ef4d1944e915460f04db28408bd76",
+      "location": "§§0, 2 (Theorem 3)",
+      "premises": "Theorem 2, cp310 Theorems 2-3 & Corollary 4A; slow band H <= L_t < 2H of length N=H^(1+gamma) with X=(2H)^beta (beta < min(1, max(1/2+gamma/2, 3/7+6*gamma/7))) and eta_bar(X) log H -> 0.",
+      "conclusion": "Pointwise F_t^out(X,X) <= F_t^out(2H,X) extends cp310 Theorem 3's Heavy-Light outgoing rigidity and exact static exponent locking e_p(t)=ord_{phi_X(p)}(p)-1, plus Corollary 4A's conditional collapse under any fixed polynomial abc bound, all the way up to arbitrary X=(2H)^(1-delta) once gamma >= 2/3 (N=H^(5/3)).",
+      "mathematical_verdict": "Unconditional locking theorem plus conditional polynomial-abc corollary; solo solver paper proof pending independent audit.",
+      "formal_level": "Paper mathematics and exact Python controls only. No new formal verification.",
+      "evidence": [
+        "research/notes/cp316/BEYOND_TWO_THIRDS_TO_LINEAR.md",
+        "research/experiments/cp316/verify_beyond_two_thirds.py",
+        "research/experiments/cp316/OUTPUT.txt",
+        "research/experiments/cp316/RESULT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp316-highval-and-shallow",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp316-highval-and-shallow",
+      "relation": "uses",
+      "to": "E410-cp311-order-and-highval"
+    },
+    {
+      "from": "E410-cp316-highval-and-shallow",
+      "relation": "uses",
+      "to": "E410-cp311-pair-discrepancy"
+    },
+    {
+      "from": "E410-cp316-beyond-two-thirds",
+      "relation": "uses",
+      "to": "E410-cp316-highval-and-shallow"
+    },
+    {
+      "from": "E410-cp316-beyond-two-thirds",
+      "relation": "uses",
+      "to": "E410-cp315-unified-two-thirds-bridge"
+    },
+    {
+      "from": "E410-cp316-beyond-two-thirds",
+      "relation": "uses",
+      "to": "E410-cp313-small-order-G0"
+    },
+    {
+      "from": "E410-cp316-beyond-two-thirds",
+      "relation": "uses",
+      "to": "E410-cp305-all-length-transfer"
+    },
+    {
+      "from": "E410-cp316-beyond-two-thirds",
+      "relation": "uses",
+      "to": "E410-cp305-slow-all-length"
+    },
+    {
+      "from": "E410-cp316-beyond-two-thirds",
+      "relation": "uses",
+      "to": "E410-cp306-root-endpoint"
+    },
+    {
+      "from": "E410-cp316-beyond-two-thirds",
+      "relation": "uses",
+      "to": "E410-cp293-output"
+    },
+    {
+      "from": "E410-cp316-locking-to-linear",
+      "relation": "uses",
+      "to": "E410-cp316-beyond-two-thirds"
+    },
+    {
+      "from": "E410-cp316-locking-to-linear",
+      "relation": "uses",
+      "to": "E410-cp310-heavy-light-rigidity"
+    },
+    {
+      "from": "E410-cp316-locking-to-linear",
+      "relation": "uses",
+      "to": "E410-cp310-static-exponent-locking"
+    },
+    {
+      "from": "E410-cp316-locking-to-linear",
+      "relation": "uses",
+      "to": "E410-cp310-conditional-collapse"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp316": "db060ca7ffd4e79c9df8bd6598aaf9986b75038faf2048c0caf2f9f0c7380ac3",
+    "research/notes/cp316": "05ce43d0fe6ab04b6ad4d9914488d1667594b01bcb4124d4b9c2270eb68bef61"
+  }
+}

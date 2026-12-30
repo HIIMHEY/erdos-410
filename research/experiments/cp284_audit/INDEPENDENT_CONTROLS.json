@@ -1,0 +1,61 @@
+{
+  "cascade": {
+    "exact_walsh_basis_checks": 91,
+    "schedules_checked": 78,
+    "base_pairs_at_k1_m4": 6,
+    "global_bridges_at_k1_m4": 4,
+    "level_2_component_without_a_base_pair": [
+      0,
+      2,
+      4,
+      6
+    ]
+  },
+  "packets": {
+    "own_prime": 544,
+    "nontrivial_order": 7712,
+    "binary_base_3_mod_4": 144,
+    "binary_odd_length": 256,
+    "binary_base_1_mod_4": 112,
+    "order_one": 480
+  },
+  "identities": {
+    "beta": "96/59",
+    "mod_5_triples": [
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        3,
+        3
+      ],
+      [
+        3,
+        4,
+        4
+      ]
+    ],
+    "tied_counts_mod_3": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "replay_comparisons": {
+    "cp276_draft/TIED.json": true,
+    "cp279_audit/AUDIT_RESULT.json": true,
+    "cp280/RESULT.json": true,
+    "cp281/RESULT.json": true,
+    "cp282/RESULT.json": true,
+    "cp283/RESULT.json": true
+  }
+}

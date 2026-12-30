@@ -1,0 +1,9 @@
+case 0 quartic inputs and outputs mod 7 [((1, 3, 1, 1), (5, 3, 2, 5))]
+case 1 quartic inputs and outputs mod 7 [((1, 1, 1, 3), (5, 3, 5, 2)), ((1, 1, 3, 1), (5, 3, 2, 5))]
+case 2 quartic inputs and outputs mod 7 [((1, 1, 1, 3), (5, 3, 2, 5)), ((1, 1, 3, 1), (5, 3, 5, 2))]
+residual d coefficients for both differences, squared Gaussian norms
+0 [[1, 5, 9], [4]]
+1 [[4], [9]]
+2 [[4], [1, 5, 9]]
+residue 1 power 20 difference low degree first [0, 0, 0, 0]
+residue 3 power 20 difference low degree first [6, 5, 4, 1]
