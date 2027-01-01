@@ -1,5 +1,7 @@
 # Uniform superpolynomial growth of the iterated sum of divisors
 
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2027-01-01-000245.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000245)
+
 **Gabriel Chan** · [Read the paper (PDF, 27 pages)](Erdos410_Uniform_Superpolynomial_Growth.pdf) · [LaTeX sources](paper/cp238/main.tex) · [Lean proof](research/Research410/Lemmas/CP238Words.lean#L160)
 
 Let $\sigma(n)$ be the sum of all positive divisors of $n$, including $n$ itself. Write $\sigma^{[T]}$ for its $T$-fold iterate, starting with the identity at $T=0$.
