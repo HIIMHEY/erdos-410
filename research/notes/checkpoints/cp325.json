@@ -1,0 +1,75 @@
+{
+  "id": "cp325",
+  "parent": "cp324",
+  "parent_sha256": "b185db1e93715dd42f7d899a9f7c13414d1f9d51a7eb87b936278506f092ef3e",
+  "status": "open",
+  "summary": "Builds a same-date collision forest for all rising quadratic packets. Exact root residues force the second supplier to be more than four times larger, and packet size controls the sum of child log masses. An arbitrary moving factor-four cloud carries at most two-fifths of successor log size on the retained odd-square and 3-free dates.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth.",
+    "CP325 gives pointwise bounds for the squarefree kernel and for exterior copies needed to make the product of rising quadratic packets square. The outside supply is localized above the source band's lower endpoint, with three copies per terminal prime when a further step avoids 3.",
+    "In long zero-rate bands, the mean mass share of full exponent-two rows with rising factors inside any chosen moving factor-four interval is at most 2/5+O((H+1)/N). The bound is independent of prime width, seed and scale, and allows arbitrary other rows.",
+    "CP324 unconditionally bounds short static-cycle mass when transfer from above the cutoff into those cycles is small. CP323 remains conditional at its growth step."
+  ],
+  "obstacle": "Both growth targets remain open. The quadratic forest requires supply from other rows, but those rows can carry recycled stock. Wide quadratic clouds, large-clock transfer, and long high-valuation circuits are still possible under the available constraints.",
+  "next": [
+    "Use exact arithmetic to test whether the one-lap deficit can be amplified uniformly in cycle length without using the condition that every shifted quantity is a prime power.",
+    "Follow the three required exterior copies at quadratic terminal primes to test whether they can be repeatedly recycled while the relevant receiving clocks avoid 3. Address multiple multiplicative scales before treating this as a growth bound."
+  ],
+  "evidence": [
+    "research/notes/cp325/QUADRATIC_COLLISION_FOREST.md",
+    "research/experiments/cp325/check_quadratic_forest.py",
+    "research/experiments/cp325/OUTPUT.txt",
+    "research/notes/cp324/RETURN_DEFICIT.md",
+    "research/notes/cp324/RELATED_WORK.md",
+    "research/notes/cp239_draft/QUADRATIC.md",
+    "research/notes/cp104/solver-extended/slow-power/check_square_pairs.py"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp325-quadratic-collision-forest",
+      "source": "research/notes/cp325/QUADRATIC_COLLISION_FOREST.md",
+      "location": "Sections 1â€“2, equations (1)â€“(5)",
+      "premises": "Any finite set of distinct primes p>=5 in class 5 mod 6 for which F(p)=p^2+p+1 has a prime factor greater than p. The square-completion corollary assumes B=R product F(p) is a square, and its stronger constant assumes 3 does not divide sigma(B).",
+      "conclusion": "Partner supplies form a forest with parent prime greater than four times its child and total child log mass at most parent log mass. Each root's rising prime is distinct and occurs once in the selected product. At any interval the terminal log primes cover the source log mass with the explicit multiplicative-interval count. Their squared logs also control the total source mass without a span bound.",
+      "mathematical_verdict": "Unconditional solo paper proof. Finite controls include a genuine branching subfamily and the inherited certified CP104 counterexample when rising is omitted.",
+      "formal_level": "Paper proof with exact integer controls.",
+      "evidence": [
+        "research/notes/cp325/QUADRATIC_COLLISION_FOREST.md",
+        "research/experiments/cp325/check_quadratic_forest.py",
+        "research/experiments/cp325/OUTPUT.txt"
+      ],
+      "source_sha256": "ba963f50be82c6d5ae6db15232461d1d0c5004753829b018bca6c22248917e41"
+    },
+    {
+      "id": "E410-cp325-moving-quadratic-cloud",
+      "source": "research/notes/cp325/QUADRATIC_COLLISION_FOREST.md",
+      "location": "Section 3, equation (6)",
+      "premises": "Any actual orbit window H<=L_t<2H, with an arbitrary real scale P_t>=5 at each source date. W_t counts log mass of full exponent-two rows in [P_t,4P_t] having a larger target prime.",
+      "conclusion": "On retained odd-square phases with no 3, the complement contributes log mass at least 3W_t/2 and W_t<=2L_(t+1)/5. In the band mean of W_t/L_t the bound is 2/5+O((H+1)/N). The coefficient becomes 2J/(2J+3) at any fixed multiplicative span with covering number J.",
+      "mathematical_verdict": "Unconditional solo paper proof. This is a bound on a class of diffuse configurations, not a residence bound.",
+      "formal_level": "Paper proof. Independent review pending.",
+      "evidence": [
+        "research/notes/cp325/QUADRATIC_COLLISION_FOREST.md",
+        "research/notes/cp239_draft/QUADRATIC.md"
+      ],
+      "source_sha256": "ba963f50be82c6d5ae6db15232461d1d0c5004753829b018bca6c22248917e41"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp325-moving-quadratic-cloud",
+      "relation": "uses",
+      "to": "E410-cp325-quadratic-collision-forest"
+    },
+    {
+      "from": "E410-cp325-moving-quadratic-cloud",
+      "relation": "uses",
+      "to": "E410-cp239-residence"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp325": "5a13643a77fd5e213f7ab5da4c61dd014d9d4f0d7dc0e3a8def9aa2e4bb14805",
+    "research/notes/cp325": "766fd852de985cfd91d065e5689d561d3fe1bade152d19a294d1ebba0de37061"
+  },
+  "title": "External supply for rising quadratic packets"
+}

@@ -1,0 +1,5 @@
+Orders and root products {'exact orders': 1092, 'multiple copies': 10, 'composite orders': 528, 'rectangles': 6891, 'nontrivial in both directions': 60, 'equal orders': 4410, 'spacing premise': 9}
+Python 3.12.13. Certified 775 primes and 294 seed-2 steps.
+Full packet factorizations checked on 293 edges with both endpoints factored.
+Successive corrections {'partial products': 22666, 'same endpoint': 18108, 'triples of steps': 291}
+Admissible parameter pairs 1155

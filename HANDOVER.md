@@ -1,6 +1,6 @@
 # Public research handover for Erdős #410
 
-Start with the [public research status](CURRENT.md), the [GitHub checkpoint index](research/notes/GITHUB_CHECKPOINT_INDEX.md), and the [frozen problem statement](reference/410.lean). Read the original theorem together with its later audit before using an archived claim. The [CP323 continuation note](research/handover/CONTINUE_AFTER_CP323.md) locates the frontier.
+Start with the [public research status](CURRENT.md), the [GitHub checkpoint index](research/notes/GITHUB_CHECKPOINT_INDEX.md), and the [frozen problem statement](reference/410.lean). Read the original theorem together with its later audit before using an archived claim. The [research directions](research/notes/EXPONENTIAL.md#research-frontier-through-cp348) describe the current frontier. The [CP323 continuation note](research/handover/CONTINUE_AFTER_CP323.md) records the earlier state.
 
 ## CP238 uniform superpolynomial growth
 
@@ -8,10 +8,28 @@ The protected Comparator accepted `Audit238.uniformSuperpolynomial`. For each no
 
 ## Where the open arguments stand
 
-- **Unrestricted transfer.** CP303–CP306 develop exact order bounds around the square root cutoff. CP310–CP318 push farther under additional order, gain, or slow band hypotheses. Read CP322 before using a mean statement or an endpoint bound from this range. The zero rate range around $\sqrt{L\log L}$ remains open. [CP309 audit](research/notes/cp309/AUDIT_CP301_308.md) · [CP322 audit](research/notes/cp322/AUDIT_CP310_321.md)
-- **Locked support.** CP310 and CP321 prove locking results under their respective hypotheses. CP321 requires sufficiently small mean mass above the cutoff. The available growth deduction uses polynomial abc. Ruling out the high valuation configurations without abc is open. [CP310](research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md) · [CP321](research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md) · [CP323](research/notes/cp323/PREFIX_BANDS.md)
-- **Unbounded exponents.** CP320 gives an arbitrary band bound within stated scales. CP323 establishes that the fixed bounded exponent mass at CP320's global cutoff vanishes pointwise. A global growth proof still needs control of the mass carried by larger bases or unbounded exponents. [CP320](research/notes/cp320/UNRESTRICTED_BOUNDED_EXPONENT_ESCAPE.md) · [CP323, section 3](research/notes/cp323/PREFIX_BANDS.md#3-the-adjacent-cp320-prefix-at-its-stated-cutoff)
-- **Restricted odd square chains.** The range and quota conclusions in CP287–CP309 require the indicated exponents, leading balances, and weight or slot conditions. CP309 covers the stated strict height boundary. The exact height 17 work is exploratory. [CP288](research/notes/cp288/INTEGER_SLOTS.md) · [CP309](research/notes/cp309/AUDIT_CP301_308.md)
+- **Start with the global obligations.** [CP239](research/notes/cp239_draft/RESIDENCE.md) reduces the problem to slow bands on a single fixed orbit. [CP326 §2](research/notes/cp326/QUADRATIC_ALTERNATIVE.md#2-the-size-of-the-missing-factor) gives three explicit remaining mass classes and the factor that amplifies the tail estimate when slowdown is arbitrarily slow.
+- **Use the transfer and return results within their ranges.** [CP328](research/notes/cp328/ALL_ORDERS.md) gives an output cutoff on slow sequences, [CP330](research/notes/cp330/ESCAPE.md) proves escape to large prime bases, and [CP337](research/notes/cp337/REBUILD_WITH_WIDE_INTERMEDIATES.md) gives a cumulative budget for one descendant family. [CP342](research/notes/cp342/TWO_UPDATES.md) excludes a sparse concentration pattern. The obligation to control mean Euler gain on unrestricted bands remains.
+- **Read corrections alongside the sources.** [CP322](research/notes/cp322/AUDIT_CP310_321.md) records the CP312 gap and the CP318 counterexample. [CP323](research/notes/cp323/PREFIX_BANDS.md) repairs prefix assembly under the stated polynomial abc assumption. [CP346](research/notes/cp346/AUDIT_CP323_330.md), [CP347](research/notes/cp347/AUDIT_CP331_345.md), and [CP348](research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md) complete the later audit coverage.
+
+## Replay CP346–CP348 in disposable checkouts
+
+The records used Python 3.12.13 with SymPy 1.14.0, python-flint 0.7.1, and gmpy2 2.2.1. Read the audit reports for individual replay scopes. From the archive root, use a separate disposable checkout for each audit since the scripts write local outputs.
+
+~~~sh
+python -m pip install "sympy==1.14.0" "python-flint==0.7.1" "gmpy2==2.2.1"
+python -I -B research/experiments/cp346_audit/independent_audit.py
+python -I -B research/experiments/cp347_audit/independent_audit.py
+~~~
+
+CP348 also checks the SHA-256 of earlier sources. In its disposable checkout, restore the exact recorded inputs over the earlier public adaptations before running it.
+
+~~~sh
+cp -R research/experiments/cp348_audit/exact-inputs/. .
+python -I -B research/experiments/cp348_audit/independent_audit.py
+~~~
+
+The CP346 report and script describe a different potential from CP330. Its 30 floating point checks do not test the potential used in the proof. Consult [CP330’s argument](research/notes/cp330/SPLITTING.md#2-a-convex-function-for-the-actual-transfers) for the analytic inequality and the [original CP330 script](research/experiments/cp330/check_split.py#L40) for the finite controls on the actual function.
 
 ## Replay CP322 in a disposable checkout
 
@@ -29,9 +47,9 @@ Earlier audits have their own replay instructions and package requirements. Repl
 
 ## Public provenance and checksums
 
-The sealed JSON files here are an extract of the local ledger. Their parent hashes and evidence pointers refer to the canonical local records. The extract begins with CP239 and CP275 anchors and includes the available sealed records for CP276–CP323. Complete earlier parent chains, private handoffs, and local operational material are kept in the working archive. CP294 and CP308 are unsealed submissions with later reviews. The two CP308 files under `cp322_audit/cp308_late/` are separate late probe outputs. [GitHub checkpoint index](research/notes/GITHUB_CHECKPOINT_INDEX.md) · [CP308 provenance receipt](research/experiments/cp322_audit/CP308_LATE_RUN.json)
+The sealed JSON files here are an extract of the local ledger. Their parent hashes and evidence pointers refer to the canonical local records. The extract includes CP239, CP252–CP259, CP275, and the sealed CP276–CP348 records. Complete earlier parent chains, private handoffs, and local operational material are kept in the working archive. CP294 and CP308 are unsealed submissions with later reviews. The two CP308 files under `cp322_audit/cp308_late/` are separate late probe outputs. [GitHub checkpoint index](research/notes/GITHUB_CHECKPOINT_INDEX.md) · [CP308 provenance receipt](research/experiments/cp322_audit/CP308_LATE_RUN.json)
 
-Run `sha256sum --check --strict research/notes/ARCHIVE_CP276_CP323.sha256` from the repository root to verify the files added or updated in this archive refresh. Use the [original manifest](SHA256SUMS.txt) separately for the protected CP238 snapshot. GitHub uses the committed file bytes, including any original UTF-16 output. The table below identifies adapted public copies whose hashes may differ from the local originals. Canonical source and input hashes quoted inside historical receipts are kept as recorded.
+Run `sha256sum --check --strict research/notes/ARCHIVE_CP324_CP348.sha256` in a clean checkout to verify the current archive addition and its navigation. Verify the earlier archive manifest at its [pinned CP323 commit](https://github.com/HIIMHEY/erdos-410/tree/11290ec41d88c2ed46049b72dcedf0b05c5e4fc0). Use the [original manifest](SHA256SUMS.txt) separately for the protected CP238 snapshot. The files are committed byte for byte except for the public adaptations indicated here. Exact CP348 inputs for adapted older notes are available in the [replay overlay](research/experiments/cp348_audit/exact-inputs/). Canonical source and input hashes quoted inside historical receipts are kept as recorded.
 
 | Public copy | Adaptation |
 | --- | --- |
@@ -56,3 +74,5 @@ Run `sha256sum --check --strict research/notes/ARCHIVE_CP276_CP323.sha256` from 
 | [THRESHOLD_50_3_AND_ODD_SLOTS.md](research/notes/cp296/THRESHOLD_50_3_AND_ODD_SLOTS.md) | Replace the workstation path with a placeholder. |
 | [REPRODUCTION.md](research/notes/cp301/REPRODUCTION.md) | Replace the workstation path with a placeholder. |
 | [REPRODUCTION.md](research/notes/cp309/REPRODUCTION.md) | Replace the workstation path with a placeholder. |
+| [CP327 reading guide](research/handover/CONTINUE_AFTER_CP327.md) · [CP330 reading guide](research/handover/CONTINUE_AFTER_CP330.md) | Public guides for the cited historical handoffs. |
+| [ITERATED_ABUNDANCE_STRIPPING.md](research/notes/cp119/solver/noether/ITERATED_ABUNDANCE_STRIPPING.md) | Use a portable Python command in place of the workstation path. |

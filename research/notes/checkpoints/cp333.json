@@ -1,0 +1,91 @@
+{
+  "id": "cp333",
+  "parent": "cp332",
+  "parent_sha256": "25a7aff7b9ba26fe6dcf46a108dffb2a7a12bc2a049fb32d0bab536489331274",
+  "title": "The odd-square condition at a large import with a predecessor",
+  "status": "open",
+  "summary": "A marked large import survives a real preceding step and all local square tests at small primes. The middle state is still nonsquare. A second construction selects large donors that cannot occur in any odd divisor sum with a preceding log height of comparable size.",
+  "established": [
+    "CP238 has protected acceptance for uniform superpolynomial growth. Positive lower exponential growth and the full root limit remain open.",
+    "CP331 and CP332 bound several classes of inflow to large prime powers and leave exceptionally large short sources and some other classes.",
+    "CP333 constructs genuine two-step segments with two small source gains and a marked import into one column. The middle state passes specified local square tests, but the final state is even.",
+    "A different CP333 family of large donors is absent from every odd divisor sum with preceding log height at most a constant times the square of the donor base logarithm. Exact elimination also excludes three bounded rough square pools."
+  ],
+  "obstacle": "The local construction does not produce three consecutive small gains after a true predecessor. The required global odd-square completion can involve many packets, and large returns on unrestricted actual orbits remain open.",
+  "next": [
+    "Use cyclotomic conjugate ratios to control losses when an extremely large short packet sends nearly all of its log size to a few smaller columns.",
+    "Cancel the full powers of the very large primes in the middle of a true two-step segment. Measure exterior input and spill using the exact merged exponents."
+  ],
+  "evidence": [
+    "research/notes/cp333_draft/ONE_PRECEDING_STEP.md",
+    "research/notes/cp333/PREDECESSOR_AND_SQUARE.md",
+    "research/notes/cp333/FINITE_SQUARE_POOLS.md",
+    "research/experiments/cp333/PREDECESSOR_OUTPUT.txt",
+    "research/experiments/cp333/POOL_20000.txt",
+    "research/experiments/cp333/POOL_50000.txt",
+    "research/experiments/cp333/POOL_100000.txt",
+    "research/handover/CONTINUE_AFTER_CP333.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp333-local-square-predecessor",
+      "source": "research/notes/cp333/PREDECESSOR_AND_SQUARE.md",
+      "location": "Section 1, (1)",
+      "premises": "0<ρ<1 fixed, L tending to infinity with varying actual initial integers u=r^4.",
+      "conclusion": "There are two-step segments with negligible gains at u and σ(u) and a macroscopic marked transfer p² to q^F at the second step. The middle state is locally square through the specified growing cutoffs and at p, and yet is an odd nonsquare, so the final gain is at least log(3/2).",
+      "mathematical_verdict": "Solo paper proof with an exact finite witness, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp333/FINITE_SQUARE_POOLS.md",
+        "research/experiments/cp333/PREDECESSOR_OUTPUT.txt"
+      ],
+      "source_sha256": "72c65818ec7266ffa1d8884ba925ee2d7806231407f646bccd742b76f885903d"
+    },
+    {
+      "id": "E410-cp333-order-excluded-predecessors",
+      "source": "research/notes/cp333/PREDECESSOR_AND_SQUARE.md",
+      "location": "Section 2, (2)",
+      "premises": "A subfamily of the independently chosen CP331 donors, with small odd factors of p−1 excluded by CRT and the resulting bounded-height packet inventory removed from the supply of prime representatives.",
+      "conclusion": "For an absolute c>0 the selected p does not divide σ(u) when σ(u) is odd and log u≤c(log p)^2. In particular the pure prime-square state p² has no predecessor.",
+      "mathematical_verdict": "Solo paper proof with an exact finite witness, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp333/FINITE_SQUARE_POOLS.md",
+        "research/experiments/cp333/PREDECESSOR_OUTPUT.txt"
+      ],
+      "source_sha256": "72c65818ec7266ffa1d8884ba925ee2d7806231407f646bccd742b76f885903d"
+    },
+    {
+      "id": "E410-cp333-bounded-square-pools",
+      "source": "research/notes/cp333/FINITE_SQUARE_POOLS.md",
+      "location": "Pool table and elimination rule",
+      "premises": "A nontrivial input with all primes in (Y,X] and all full exponents in the indicated palette, for each of the three stated pairs (Y,X).",
+      "conclusion": "The middle state cannot simultaneously be square and have all prime factors of both it and its successor exceed Y. Exhaustive integer mask elimination removes every candidate row in each pool.",
+      "mathematical_verdict": "Exact finite exclusion, pending independent review.",
+      "formal_level": "Finite computation with a paper justification of elimination.",
+      "evidence": [
+        "research/experiments/cp333/POOL_20000.txt",
+        "research/experiments/cp333/POOL_50000.txt",
+        "research/experiments/cp333/POOL_100000.txt"
+      ],
+      "source_sha256": "5242e85c7284d7936f003becda0036cb4b044d1dcf6790e1074fb6f9ed4446c1"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp333-local-square-predecessor",
+      "relation": "uses",
+      "to": "E410-cp331-linnik-import"
+    },
+    {
+      "from": "E410-cp333-order-excluded-predecessors",
+      "relation": "limits",
+      "to": "E410-cp331-linnik-import"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp333": "9113430ea951f1bfb12b559c7cd3ee69c18fb34d9f2212a736f53714909e44d3",
+    "research/notes/cp333": "f750ec5128df8c8ea2dfda51bf22ad86fcdc95c36a25d3f0c4419bac882b1b69",
+    "research/notes/cp333_draft": "e6e184f848d10619419f99ba1b9cc30947313be6fe5f4533ff937f43cdd9a108"
+  }
+}

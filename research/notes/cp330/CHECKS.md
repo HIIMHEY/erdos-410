@@ -1,0 +1,27 @@
+# CP330 · Scope, source checks and exact controls
+
+## What changed
+
+[The splitting argument](SPLITTING.md) prices every sufficiently large row on the graph by placing the entire remainder in a single real logarithm. A convex function of the actual prime-power log mass then makes the cost additive over time, even on an unbounded sequence of new vertices. [The escape theorem](ESCAPE.md) combines this loss with an explicit transfer estimate at the required logarithmic scale. Both are solo paper results pending independent review. There is no new formal verification.
+
+[CP317's open question](../cp317/SUPERLINEAR_TRANSFER_AND_LOCKING.md) included Diophantine estimates for exceptional cycles. [CP324](../cp324/RETURN_DEFICIT.md) obtained a larger loss for short exact returns, and [CP327](../cp327/EXCESS_FLOW.md) isolated the imports into large powers. The present proof uses no fixed path length. Its bound requires a quantitative margin on imports to make the mass of large powers negligible. In particular it does not turn an arbitrary \(o(1)\) import share into an \(o(1)\) conclusion. The local window result forces a share above \(cL^{2/3}/(\log L)^2\) unconditionally at the cost of a smaller fraction than the conditional [CP321](../cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md) and [CP323](../cp323/PREFIX_BANDS.md) bounds. The earlier conclusions with a single power of \(\log L\) retain their stated hypotheses.
+
+## Analytical checks
+
+* [Matveev II, original publication](https://doi.org/10.1070/im2000v064n06ABEH000314), [English text, pp. 1218–1219](https://www.mathnet.ru/links/ece4aa0032f96dfaf141673d5dc77324/im314_eng.pdf#page=2), equation (1.3), Theorem 2.2 and Corollary 2.3. The coefficient parameter is the maximum of one and the ratios \(|b_j|A_j/A_n\), with the final height in the denominator. Corollary 2.3 permits (1.3) in the general case and also permits the coarser maximum of the coefficients. We use the former. [Bugeaud's Theorem 1.1](https://arxiv.org/pdf/2209.00275#page=2) gives the same dependence up to constants. The integer cofactor is allowed to depend on the primes and exponents. A nonzero real logarithm is chosen for each argument even if the cofactor equals one, by using a dummy base with zero coefficient. The form is positive. No assertion of independence is used.
+* The entropy loss is at a single **actual** prime label. Combining all the other outputs into a single scalar is an upper bound for their potential by superadditivity. Counting only graph outputs drops nonnegative terms. On input to the next state one needs the opposite estimate. The unique incoming graph edge makes it possible to charge all other contributions by the Lipschitz constant, and only if the full received mass exceeds \(B\). Two graph inputs of six each at threshold eight would violate this step if both were retained.
+* The estimate on ordinary edges uses [CP310 Lemma 2](../cp310/STATIC_GRAPH_TWO_THIRDS.md) only above twice the log of the base cutoff. The proof of the prime representative bound uses [Shkredov–Vyugin, Statement 5.3](https://arxiv.org/pdf/1102.1172#page=15) and the elementary square of [CP328](../cp328/INVERSE_FREQUENCIES.md). The progression count for target primes uses [Montgomery–Vaughan, Theorem 2](https://personal.science.psu.edu/rcv4/personal/Publications/large_sieve.pdf#page=3) with logarithmic denominator bounded below by a positive multiple of \(\log H\). The two savings are on different primes. The sum at large orders charges the true budget \(\sum_{1<h\mid d}\varphi(h)=d-1\). Splitting at \(h=D\) and replacing the totient by \(h\) without a proof would not preserve the log factors.
+* All windows use \(N\) source dates and \(N+1\) states, and require no statement about a future completion of a dyadic band. In the fixed-seed prefix argument the remainder of a window has length at most \(1+C(\log L_T)^3\), and the harmonic upper bound implies that this length is \(o(T)\).
+* A possible slow sequence can satisfy the new lower bound while assigning the required share to primes with negligible reciprocal sum. The new constraint does not control how the upper part returns, and it supplies no lower bound independent of the height for the time average of the log gain.
+
+## Exact reproduction
+
+From the problem root with pinned CPython 3.12.13 run
+
+~~~powershell
+.\computation\.venv\Scripts\python.exe -I -B -X utf8 research/experiments/cp330/check_split.py
+~~~
+
+[Script](../../experiments/cp330/check_split.py) · [Output](../../experiments/cp330/OUTPUT.txt) · exit status 0.
+
+The script checks all packet incidences for primes \(p\le79,\ q\le127\) and \(2\le d\le80\), including observations with zero spill. These observations do not satisfy the asymptotic large-mass requirement. It then uses the identity \(\exp(\Phi_B(x))=(x/B)^x\) above threshold, one below, for integer inputs. The split test enumerates three retained amounts and one discarded amount in 0 through 9 and thresholds 1 through 7 for \(P\ge2B\). The two-row control takes four transfers and two outside imports independently in 0 through 3, both choices of parent at each target, and thresholds 1, 2, 4. The rational Lipschitz bound uses \(\exp(1)<3\). The script enumerates every unit residue for odd primes through 151, verifies the totient identities for lengths through 1000 at the eight specified cutoffs, and checks the relevant rational exponents. These controls check finite identities. The asymptotic constants and conclusions rely on the paper arguments.

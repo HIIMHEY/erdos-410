@@ -1,0 +1,6 @@
+Exact cross-height and mass margins on 1155 parameter pairs.
+Repeated 3^4 gives fixed 11^2 in two middle squares, with final total valuation of 19 changing from 1 to 2.
+Exact common-divisor boxes by number of distinct bases {2: 405, 3: 56}
+Python 3.12.13. Certified 775 primes and 294 seed-2 steps.
+Full packet factorizations checked on 293 edges with both endpoints factored.
+Actual first packets and linked repeats {'linked supplier incidences': 3561, 'changed length': 14437, 'same length': 2688}

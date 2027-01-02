@@ -1,0 +1,598 @@
+{
+  "id": "cp348",
+  "title": "Independent audit of CP252–CP258 and post-CP238 audit coverage reconciliation",
+  "parent": "cp347",
+  "parent_sha256": "7cc135b5d5c61f38f9370f331546bedfb4d058eef58ee94011b986aa266935b6",
+  "status": "open",
+  "summary": "Independent solo verifier audit of all 25 sealed claims in CP252–CP258 plus the 2 remaining uncovered post-CP238 sealed claims (E410-cp239-residence, E410-cp259-comparison) and full post-CP238 coverage reconciliation. Of the 25 CP252–CP258 claims, 23 pass, E410-cp255-split fails on its unsupported §2 nonsurplus inequality (repaired by E410-cp256-count), and E410-cp255-rank is qualified (single-window rank theorem passes with a minor §4 typo; density requires CP256). Both E410-cp239-residence and E410-cp259-comparison pass. Every sealed non-audit claim in CP239–CP345 now has a recorded independent audit verdict.",
+  "established": [
+    "CP238 retains protected Comparator acceptance for uniform superpolynomial growth; both unconditional exponential growth and full Erdős #410 remain open.",
+    "In CP252–CP258 (25 claims): all claims in CP252, CP253, CP254, CP256, CP257, and CP258 pass independent paper verification; E410-cp255-split fails in §2 (middle bound equals (6/5)Z_t - B_t/16 < (6/5)Z_t for B_t > 0, already repaired by E410-cp256-count); E410-cp255-rank passes on any surplus window (minor typo (4+8*delta)^r -> (8+4*delta)^r does not affect 12^r * delta^d; density requires CP256).",
+    "E410-cp239-residence and E410-cp259-comparison pass independent verification; all 6 supplied scripts in CP252–CP256 replay with exact JSON agreement, and independent checks verify all 4,096 simultaneous 3-layer CP256 sign choices and pure-Python rational harmonic solves for CP254.",
+    "Together with CP346, CP347, and earlier audit records (CP245, CP251, CP261, CP268, CP272, CP275, CP279, CP284, CP289, CP292, CP295, CP301, CP309, CP322), 100% of sealed non-audit claims in CP239–CP345 now have independent audit verdicts, with all unsealed drafts and inconclusive probes separated."
+  ],
+  "obstacle": "Both unconditional exponential growth and full Erdős #410 remain open. All originals, sealed records, frozen targets, and the accepted CP238 proof remain preserved.",
+  "next": [
+    "Stop verifier audit phase after local checkpoint index update and full ledger/link verification; await operator instructions for any future solver or formalisation work."
+  ],
+  "evidence": [
+    "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+    "research/experiments/cp348_audit/independent_audit.py",
+    "research/experiments/cp348_audit/INDEPENDENT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp348-audit-cp252-quartic",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 21 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp252-quartic and its sealed premises.",
+      "conclusion": "Pass. Exact order-5 cyclic unit-group cases ($j \\in \\{1,2,3,4\\}$) give $\\max(xy, x^3) > 2m$ and $m < 3xy$ unconditionally.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp252.json",
+        "research/notes/cp252/SWITCH_AND_PRODUCTS.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp252-switch",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 22 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp252-switch and its sealed premises.",
+      "conclusion": "Pass. Linear simplex margins $> 2/5$, total 3-step error $< 9\\log 2$, $25 \\nmid G(p) \\implies q_{3,3} \\ge 11$, and oddness of $R_1, R_2$ rule out $B_a A B_b A$ unconditionally.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp252.json",
+        "research/notes/cp252/SWITCH_AND_PRODUCTS.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp252-switch2",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 23 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp252-switch2 and its sealed premises.",
+      "conclusion": "Pass. $5 \\nmid U_{12}(r)$ forces $q_1, q_2 \\equiv 1 \\pmod 5$, yielding $s^8 \\equiv 2 \\pmod 5$ via left kernel $(3,-1) \\bmod 4$; real switching control also verified.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp252.json",
+        "research/notes/cp252/SWITCH_AND_PRODUCTS.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp252-products",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 24 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp252-products and its sealed premises.",
+      "conclusion": "Pass. Symmetric convex orthant-simplex body volume $\\binom{2r}{r} M^r / (r! \\prod l_i)$ + Minkowski on index-$\\le D$ lattice and $b$-subset pigeonhole bound both verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp252.json",
+        "research/notes/cp252/SWITCH_AND_PRODUCTS.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp253-independence",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 25 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp253-independence and its sealed premises.",
+      "conclusion": "Pass. Roth-based angle separation (1) ($\\gcd(A,B) \\mid 2$ preserves denominator order $\\sqrt{q}$), $X_i \\equiv \\sqrt{-3} \\pmod{\\pi_b}$, and $b \\mid E^2 + 3A^2$ obstruction (including zero-sum coefficients up to $R^{\\delta+o(1)}$, $\\delta < 1/2$) all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp253.json",
+        "research/notes/cp253/LOCAL_INDEPENDENCE.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp253-cuts",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 26 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp253-cuts and its sealed premises.",
+      "conclusion": "Pass. Shared-edge relative sign opposition, colour-1 triangle sum $3e_{d_1}$, $\\mathbb{F}_2$ rank $\\ge 5$ on all $\\le 2$ deletions except $\\{1,6\\}, \\{2,4\\}$, and two-path span exclusion for $\\{1,6\\}, \\{2,4\\}$ all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp253.json",
+        "research/notes/cp253/LOCAL_INDEPENDENCE.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp253-residence",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 27 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp253-residence and its sealed premises.",
+      "conclusion": "Pass. Slot double-sum dispersion $\\sum D_t/s \\le 4 L_N$, edge-difference bound $\\le D_t + g_t$, connectivity of all $\\le 2$-cut patterns, and prime-count threshold $2 s^{1/2}$ give $O_\\eta((1+L_N)/\\log(2+s))$.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp253.json",
+        "research/notes/cp253/LOCAL_INDEPENDENCE.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp254-strip",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 28 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp254-strip and its sealed premises.",
+      "conclusion": "Pass. Fourier leading-mode decay $|\\lambda(\\theta)| \\le e^{-c\\theta^2}$, uniform-in-$M$ ring integral/sum bound $J(P^l x) \\ll (1+l)^{-3/2}\\|x\\|_1$, 4th-moment martingale bound $J(P^l x) \\le \\epsilon_l G(x)$, nonlinear separation $e^{-X} \\ll |D| + J$, cyclic zero-sum lift $G \\ll J$, and $l$-step log contraction all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp254.json",
+        "research/notes/cp254/STRIP.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp254-examples",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 29 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp254-examples and its sealed premises.",
+      "conclusion": "Pass. Exact harmonic values $\\mu = 17/160$, $H_P$, Hadamard bound $(\\sqrt{3})^5 < 16$, exhaustive $74a_0 + 3024a_1 - 2475a_2 = 0$ exclusion, flat control ($\\mu = h = 0$), and §6 $K \\ge 2$ generic-displacement proof all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp254.json",
+        "research/notes/cp254/STRIP.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp254-curvature",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 30 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp254-curvature and its sealed premises.",
+      "conclusion": "Pass. Second-order $(z-1)^2$ eigenvector with $\\binom{-1}{2} = 1$, 10th-moment martingale bound $J_3(P^l x) = o_l(1) G_2(x)$, local-patch $G_2 \\ll J_3$ bound, and exhaustive $|a_i| \\le 9$ exclusion of $98a_0 + 612a_1 - 399a_2 = 0$ all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp254.json",
+        "research/notes/cp254/CURVATURE.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp255-split",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 31 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp255-split and its sealed premises.",
+      "conclusion": "Fail (mathematical; repaired by `E410-cp256-count`). In §2, the nonsurplus display claims $\\frac{3}{2} B_t + \\frac{5}{4} R_t - Z_t/20 \\ge \\frac{6}{5} Z_t$ with $Z_t = R_t + \\frac{5}{4} B_t$. Exact expansion is $\\frac{6}{5} Z_t - \\frac{1}{16} B_t < \\frac{6}{5} Z_t$ whenever $B_t > 0$ (witness: $B_t = 16, R_t = 20, Z_t = 40$ gives $47 < 48$). Section 2's row counts (1) and Eisenstein split survive intact; the $N/9 - O(1+L_N)$ density is recovered separately by `E410-cp256-count`.",
+      "mathematical_verdict": "Fail in independent verifier mode; see audit report for first gap and surviving parts.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp255.json",
+        "research/notes/cp255/SPLIT_RANK.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp255-rank",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 32 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp255-rank and its sealed premises.",
+      "conclusion": "Qualified (single-window rank theorem passes; density requires `E410-cp256-count`; minor algebraic typo in §4). On any surplus window ($R_t - B_{t+1} \\ge Z_t/25$, primes $> 10^{100}$), §§3–4 establish $> W_t/100$ independent bounded-degree polynomial gradients. Note minor slip in §4 middle display: $1 \\le (4+8\\delta)^r \\delta^d$ is false (witness $r=2, d=1$: true Hadamard sum is bounded by $(8+4\\delta)^r \\delta^d$), while the used bound $12^r \\delta^d$ holds intact.",
+      "mathematical_verdict": "Qualified in independent verifier mode; see audit report for scope and exact notes.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp255.json",
+        "research/notes/cp255/SPLIT_RANK.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp256-count",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 33 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp256-count and its sealed premises.",
+      "conclusion": "Pass. Replaces $Z_t$ by $P_t = R_t + \\frac{49}{40} B_t$ while preserving the original surplus test $R_t - B_{t+1} \\ge Z_t/25$; exact ratios $147/125 > 117/100$, $1151/980 > 117/100$, $(117/100)^8(49/160) > 1$, and $49/50 \\le P_t/Z_t \\le 1$ rigorously recover $N/9 - O_Y(1+L_N)$.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp256.json",
+        "research/notes/cp256/COUNT_CORRECTION.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp256-singular",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 34 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp256-singular and its sealed premises.",
+      "conclusion": "Pass. Multilinear determinant monomial extraction on external signs, Walsh orthogonality giving $|\\det B| \\ge 1$, tree-ball even-traversal trace identity $\\operatorname{tr}(A^T A)^k - \\operatorname{tr}(B^T B)^k = o(M)$, polynomial $(1-z/C^2)^k$ tail comparison, and block-triangular preservation of property (A) all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp256.json",
+        "research/notes/cp256/THREE_CYCLES.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp256-pullback",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 35 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp256-pullback and its sealed premises.",
+      "conclusion": "Pass. $96M \\times 92M$ enlarged system surjects onto terminal kernel, $o(M)$ row deletion & operator-norm perturbation preserve nullity $o(M)$, $Q$-angle block + $P$-angle elimination + 59-column matching with $1 \\times 1$ nonsingular internal anchor pivots verified across all $2^{12} = 4096$ 3-layer sign choices, and exact terminal null vector $(-1,1,1,1,1,1,-2,-2)$ confirmed.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp256.json",
+        "research/notes/cp256/THREE_CYCLES.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp256-reciprocals",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 36 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp256-reciprocals and its sealed premises.",
+      "conclusion": "Pass. Modulo-$X_i$ divisibility with $\\gcd(2q, X_i) = 1$, scale test at $T = 2^{100}, X \\ge 200$ for $(4,3),(8,6)$, and exact pigeonhole fibre inequality $(T+1)^{11.9M}/(4T+1)^{8M} > 2^{3M}(T+1)^{3M}$ all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp256.json",
+        "research/notes/cp256/RECIPROCALS.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp257-transport",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 37 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp257-transport and its sealed premises.",
+      "conclusion": "Pass. Compactified stationary realization, primal Hilbert norm $\\|v\\|_t^2 = \\sum v_i^2/s_{ti}$ Jensen contraction eliminating bounded displacements ($c \\in R_t \\implies c h_t \\to 0$), and dual norm $\\sum s_{ti} v_{ti}^2$ contraction forcing stationary transported rational row classes to equal $m\\mathbf{1}^T \\bmod A_t$ with $m \\in \\mathbb{Q}$ all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp257.json",
+        "research/notes/cp257/STATIONARY_ERRORS.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp257-spacing",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 38 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp257-spacing and its sealed premises.",
+      "conclusion": "Pass. Preimage isomorphism $R_t/B_t \\xrightarrow{\\sim} R_{t+1}/B_{t+1}$, elementary $\\varphi(D)/D$ prime-spacing contradiction forcing $k > 0$, scaled homogeneous coset contradiction ruling out $D_t \\asymp M_t$, algebraic independence $d \\ge r + 1$, and leading-fraction corollary all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp257.json",
+        "research/notes/cp257/STATIONARY_ERRORS.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp257-floor",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 39 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp257-floor and its sealed premises.",
+      "conclusion": "Pass. $b < \\mu$ coset contraction giving $\\lim(-\\log D_t)/L_t \\ge \\mu$, endpoint upgrades for both $\\rho = r_0$ (unbounded left endpoints of rank-$r_0$ products) and $d = r_0$ (rationality of $\\mu$ in span), both §2 arithmetic consequences ($< kv + \\mu$ shell bound and $u < 2\\mu$ parity exclusion), and §3 Cantor switching control ($\\det = 1/3$, infimum $1/48$) all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp257.json",
+        "research/notes/cp257/UNATTAINED.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp258-isolate",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 40 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp258-isolate and its sealed premises.",
+      "conclusion": "Pass. Cyclotomic unit-circle telescoping $|\\sigma W - 1| \\le 4\\delta$, pigeonhole small element $\\pi \\in \\mathfrak{q}$ giving $h(\\pi/\\bar\\pi) \\le n^{-1}\\log q + O_d(1)$, finite-list quotient $\\gamma = W/z^k$, and number-field Roth theorem at all $n/2$ complex places ($n_v/[K:\\mathbb{Q}] = 2/n$) give (2) cleanly.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp258.json",
+        "research/notes/cp258/CYCLOTOMIC_GROWTH.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp258-minimum",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 41 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp258-minimum and its sealed premises.",
+      "conclusion": "Pass. Weight $b(p) = \\sqrt{2}$ for $p \\equiv 1 \\bmod 3$ (else $1$) unifies $d=3$ and odd $d \\ge 5$ to factor $2\\sqrt{2}/(2+\\epsilon) > \\lambda$; uniform $N \\ll 1 + L_N$ (logarithmic above threshold), exceptional-drop telescoping (6), and stationary limit contradiction all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp258.json",
+        "research/notes/cp258/CYCLOTOMIC_GROWTH.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp258-circles",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 42 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp258-circles and its sealed premises.",
+      "conclusion": "Pass. Canonical generator-independent circle vector $x_{\\mathfrak{r}}$, Theorem 3 reciprocal sum (8), exact Hölder exponent identity $\\frac{21}{10}\\cdot\\frac{5}{6} + \\frac{3}{2}\\cdot\\frac{1}{6} = 2$ yielding two-step contraction $\\nu = 100/63 > 1$, single-step AM-GM test, and §4 elementary Eisenstein free-angle lower bound $K_1 \\gg \\sqrt{Y}$ all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp258.json",
+        "research/notes/cp258/ANGLE_SUMS.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp258-return",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 43 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp258-return and its sealed premises.",
+      "conclusion": "Pass. PSD monotone convergence $P[t,u] D_u P[t,u]^T \\to s_t s_t^T$ via primal/dual Jensen contractions, smooth real pullback onto the connected positive hyperplane patch, monodromy loop separation around pairwise distinct coordinate hyperplanes ($|I| \\ge 3$), vanishing row difference $\\|A_i - A_j\\|_\\infty < 1$ along returns, and §4 prime-index two-label affine-pole exclusion all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp258.json",
+        "research/notes/cp258/RETURN.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp258-critical",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 44 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp258-critical and its sealed premises.",
+      "conclusion": "Pass. Independent two-variable gradient proportionality + residue recovery proving left nullity $\\le 1$ and odd quadratic Galois character ($\\ell \\equiv 3 \\bmod 4$); global forward analytic continuation of $G(y_t) = b^* y_s$ on $\\mathbb{R}^{w_t}$ with nonnegative $J^{-1}$ and single-critical-angle construction in $(0, \\pi)^{|I|}$ ruling out any first left kernel after an $S_3$ relation all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp258.json",
+        "research/notes/cp258/TWO_EQUATIONS.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp258-dichotomy",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 45 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp258-dichotomy and its sealed premises.",
+      "conclusion": "Pass. Constant width $w_t = w$ from $s_\\ell \\ge r_\\ell$ ($\\ell \\ge 5$) and §3 at $s = t$, full row rank of $S_3$ from Theorem 4 + §3, square equality $s_\\ell = r_\\ell$, Galois-equivariant 1D right kernel for singular $\\ell \\ge 7, \\ell \\equiv 3 \\bmod 4$ yielding pair-difference certificate (15) with height $2\\log q/(\\ell-1)$ and $z_{t+1} \\ge \\frac{3}{2\\sqrt{2}} z_t$ contradiction all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp258.json",
+        "research/notes/cp258/TWO_EQUATIONS.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp239-residence",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 46 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp239-residence and its sealed premises.",
+      "conclusion": "Pass. Dyadic bounds $D/2 \\le B \\le 2D$, $g_t \\le \\log(1+L_t)$, $\\log N = o(H)$ from Comparator-accepted CP238, and simultaneous roughness/slope-window counts in R1–R2 verify cleanly.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp239.json",
+        "research/notes/cp239_draft/RESIDENCE.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp348-audit-cp259-comparison",
+      "source": "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+      "source_sha256": "0c85a901c335d040080e83be4e4f12e774a38a467884f1b6aee92b2f2f810fde",
+      "location": "Claim disposition table line 47 and technical notes in AUDIT_CP252_258_AND_COVERAGE.md",
+      "premises": "The exact submitted claim E410-cp259-comparison and its sealed premises.",
+      "conclusion": "Pass. Scope comparison against preserved `backlands420` (`ff49acc`) and `cp106` is accurate; the extra `cp028` truncated-potential proof of (b) via $K/2$ adjacent bounded-ratio divisible pairs verifies directly against `cp028/finite-height.md`.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp348/AUDIT_CP252_258_AND_COVERAGE.md",
+        "research/notes/checkpoints/cp259.json",
+        "research/notes/cp259/COMPARISON.md",
+        "research/experiments/cp348_audit/INDEPENDENT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp348-audit-cp252-quartic",
+      "relation": "uses",
+      "to": "E410-cp252-quartic"
+    },
+    {
+      "from": "E410-cp348-audit-cp252-switch",
+      "relation": "uses",
+      "to": "E410-cp252-switch"
+    },
+    {
+      "from": "E410-cp348-audit-cp252-switch2",
+      "relation": "uses",
+      "to": "E410-cp252-switch2"
+    },
+    {
+      "from": "E410-cp348-audit-cp252-products",
+      "relation": "uses",
+      "to": "E410-cp252-products"
+    },
+    {
+      "from": "E410-cp348-audit-cp253-independence",
+      "relation": "uses",
+      "to": "E410-cp253-independence"
+    },
+    {
+      "from": "E410-cp348-audit-cp253-cuts",
+      "relation": "uses",
+      "to": "E410-cp253-cuts"
+    },
+    {
+      "from": "E410-cp348-audit-cp253-residence",
+      "relation": "uses",
+      "to": "E410-cp253-residence"
+    },
+    {
+      "from": "E410-cp348-audit-cp254-strip",
+      "relation": "uses",
+      "to": "E410-cp254-strip"
+    },
+    {
+      "from": "E410-cp348-audit-cp254-examples",
+      "relation": "uses",
+      "to": "E410-cp254-examples"
+    },
+    {
+      "from": "E410-cp348-audit-cp254-curvature",
+      "relation": "uses",
+      "to": "E410-cp254-curvature"
+    },
+    {
+      "from": "E410-cp348-audit-cp255-split",
+      "relation": "limits",
+      "to": "E410-cp255-split"
+    },
+    {
+      "from": "E410-cp348-audit-cp255-rank",
+      "relation": "limits",
+      "to": "E410-cp255-rank"
+    },
+    {
+      "from": "E410-cp348-audit-cp256-count",
+      "relation": "uses",
+      "to": "E410-cp256-count"
+    },
+    {
+      "from": "E410-cp348-audit-cp256-singular",
+      "relation": "uses",
+      "to": "E410-cp256-singular"
+    },
+    {
+      "from": "E410-cp348-audit-cp256-pullback",
+      "relation": "uses",
+      "to": "E410-cp256-pullback"
+    },
+    {
+      "from": "E410-cp348-audit-cp256-reciprocals",
+      "relation": "uses",
+      "to": "E410-cp256-reciprocals"
+    },
+    {
+      "from": "E410-cp348-audit-cp257-transport",
+      "relation": "uses",
+      "to": "E410-cp257-transport"
+    },
+    {
+      "from": "E410-cp348-audit-cp257-spacing",
+      "relation": "uses",
+      "to": "E410-cp257-spacing"
+    },
+    {
+      "from": "E410-cp348-audit-cp257-floor",
+      "relation": "uses",
+      "to": "E410-cp257-floor"
+    },
+    {
+      "from": "E410-cp348-audit-cp258-isolate",
+      "relation": "uses",
+      "to": "E410-cp258-isolate"
+    },
+    {
+      "from": "E410-cp348-audit-cp258-minimum",
+      "relation": "uses",
+      "to": "E410-cp258-minimum"
+    },
+    {
+      "from": "E410-cp348-audit-cp258-circles",
+      "relation": "uses",
+      "to": "E410-cp258-circles"
+    },
+    {
+      "from": "E410-cp348-audit-cp258-return",
+      "relation": "uses",
+      "to": "E410-cp258-return"
+    },
+    {
+      "from": "E410-cp348-audit-cp258-critical",
+      "relation": "uses",
+      "to": "E410-cp258-critical"
+    },
+    {
+      "from": "E410-cp348-audit-cp258-dichotomy",
+      "relation": "uses",
+      "to": "E410-cp258-dichotomy"
+    },
+    {
+      "from": "E410-cp348-audit-cp239-residence",
+      "relation": "uses",
+      "to": "E410-cp239-residence"
+    },
+    {
+      "from": "E410-cp348-audit-cp259-comparison",
+      "relation": "uses",
+      "to": "E410-cp259-comparison"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp348_audit": "fb269cb6d5ae949b602e63cdcd78b7b3834750765f455e8dc3597990824058bb",
+    "research/notes/cp348": "74a1bd18f6fd5b6978975b71a50c40ac143cb2252e1dca9008054196fd24d1af"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "cp335",
+  "parent": "cp334",
+  "parent_sha256": "aed0c5741b79539d02f29f6de809fa074f31935177c2781241ac65d54eaa56a1",
+  "title": "Net exchange and rebuilding large powers through merged spill",
+  "status": "open",
+  "summary": "An actual return can cancel matching transfers across dates before a logarithmic form is applied. Large powers on odd bases admit the same treatment at arbitrary base sizes. The resulting bounds obstruct compensation among a family of routes, and a separate congruence prices a same-prime return through short full intermediate exponents.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. Positive lower exponential growth and full Erdős #410 remain open.",
+    "For blocks of very large sources, matching labelled copies can be cancelled across all dates and the reduced exchange still has a quantitative height outside a sparse set of polynomial size prime labels.",
+    "The same obstruction holds for short blocks whose selected odd-base rows have macroscopic log mass, allowing arbitrary full exponents. Under a rank bound, even several compensating routes cannot balance their net exchanges on the large labels.",
+    "On a same-prime two-step return with a nonsquare source packet, an odd-square middle and bounded full exponents at the participating recipients force nonreturning output or merged outside supply."
+  ],
+  "obstacle": "Spill can traverse rows below the retained mass threshold and later merge again. The reduced exchange can also keep changing large prime labels or move persistently in one direction. The local bounds do not establish a time-averaged Euler gain for those mechanisms.",
+  "next": [
+    "Trace returns whose first large receiving power is assembled from light rows and determine which such mergers can supply the very large bases at the next update.",
+    "Test whether the signed exchange of the resulting collection can be tied to a bounded inventory on a long genuine band."
+  ],
+  "evidence": [
+    "research/notes/cp335/NET_RETURNS.md",
+    "research/notes/cp335/TWO_DATE_REBUILD.md",
+    "research/notes/cp335/CHECKS.md",
+    "research/experiments/cp335/check_net_returns.py",
+    "research/experiments/cp335/OUTPUT.txt"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp335-reduced-exchange",
+      "source": "research/notes/cp335/NET_RETURNS.md",
+      "location": "Sections 1–2, (1)–(4)",
+      "premises": "Actual log-height band, a nonempty selection of source rows on bases of logarithm at least U, all selected powers taken at their full exponents, and a set of s polynomial size prime labels. The logarithmic estimate uses U≥H^θ and N≤exp(U/4).",
+      "conclusion": "The boundary product after all output-input cancellations and endpoint adjustment equals the product of the selected Euler factors. Its reduced height outside the small prime set obeys (3). At an exact return completely matched imports force gain at least log 2.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp335/CHECKS.md",
+        "research/experiments/cp335/OUTPUT.txt"
+      ],
+      "source_sha256": "0549a42830ede64d09583ea7014daaf749fc088643d3d5b366705a00d31a74d2"
+    },
+    {
+      "id": "E410-cp335-compensating-exchanges",
+      "source": "research/notes/cp335/NET_RETURNS.md",
+      "location": "Sections 3 and 5, (5), (10)",
+      "premises": "Family of actual blocks with exchange supported on a common small-prime set and some larger labels. In §3 the selected bases are all very large and satisfy (5). In §5 the selected odd-base powers have fixed positive log-mass share, bounded block lengths, and the projected exchange rank satisfies (10).",
+      "conclusion": "The projected exchange vectors admit a common strictly positive linear functional. No real mixture of the specified blocks can have zero aggregate exchange on the large labels. A bounded reservoir whose actual changes equal those vectors cannot revisit an inventory state.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp335/CHECKS.md",
+        "research/experiments/cp335/OUTPUT.txt"
+      ],
+      "source_sha256": "0549a42830ede64d09583ea7014daaf749fc088643d3d5b366705a00d31a74d2"
+    },
+    {
+      "id": "E410-cp335-massive-small-bases",
+      "source": "research/notes/cp335/NET_RETURNS.md",
+      "location": "Section 4, (6)–(9) and omitted mass consequence",
+      "premises": "A nonempty selection of odd-base powers in an actual band. All selected source rows have log mass at least λH with λ fixed for (9), and N(s+1)log log H=o(log H).",
+      "conclusion": "After correction by inverse limiting Euler factors, positivity of the valuation at 2 or strict positive Euler gain guarantees nonvanishing. A gap among the base sizes gives at least H^(1−ε) reduced boundary height outside the selected polynomial size labels, for any fixed ε>0 in the stated range. This includes merged powers on small bases.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp335/CHECKS.md",
+        "research/experiments/cp335/OUTPUT.txt"
+      ],
+      "source_sha256": "0549a42830ede64d09583ea7014daaf749fc088643d3d5b366705a00d31a74d2"
+    },
+    {
+      "id": "E410-cp335-two-date-rebuild",
+      "source": "research/notes/cp335/TWO_DATE_REBUILD.md",
+      "location": "(6)–(7) and the singly supplied case",
+      "premises": "Actual two-step return to an odd source label p with terminal exponent k. For (7), the middle is an odd square, the original packet is nonsquare, and the full exponents of the intermediate recipient rows that return to p are at most F.",
+      "conclusion": "The log size of nonreturning output plus other supply into the returning intermediates is at least log(p/2)/(F+1)^k. If a sole returning intermediary gives all k≥2 copies and p>F+1, nonreturning output alone is forced without the square condition.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp335/CHECKS.md",
+        "research/experiments/cp335/OUTPUT.txt"
+      ],
+      "source_sha256": "c4648c6b76f2463edd9e542dba4f2c594e6531230fc729bc7a57b439c38ea967"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp335-reduced-exchange",
+      "relation": "uses",
+      "to": "E410-cp334-intermediate-cancellation"
+    },
+    {
+      "from": "E410-cp335-compensating-exchanges",
+      "relation": "uses",
+      "to": "E410-cp335-reduced-exchange"
+    },
+    {
+      "from": "E410-cp335-compensating-exchanges",
+      "relation": "uses",
+      "to": "E410-cp335-massive-small-bases"
+    },
+    {
+      "from": "E410-cp335-massive-small-bases",
+      "relation": "uses",
+      "to": "E410-cp335-reduced-exchange"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp335": "49c21377ab314a78ae5366bfd06e2ccf2490cdffe1f0189d0daba6cde0b5d146",
+    "research/notes/cp335": "e2d7820cea2a52c2e45cef5c8329c3676a22759b6e873b28e5f3bcea5015603b"
+  }
+}

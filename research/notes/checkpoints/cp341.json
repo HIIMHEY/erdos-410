@@ -1,0 +1,86 @@
+{
+  "id": "cp341",
+  "parent": "cp340",
+  "parent_sha256": "fb3c9a8a5ca9c195b3d78e074c6f1c0595f6a60a249f87174d6d9e27dfdd04ad",
+  "status": "open",
+  "summary": "The class order attached to an odd prime power bounds the residual packet needed for a square successor. A sufficiently dominant polynomial size prime power with a polynomial remainder forces an even date within two updates. Reuse of the same residual square class also constrains reuse of the clock.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. Positive lower exponential growth and full Erdős #410 remain open.",
+    "For an odd prime q and odd length d the split prime ideal over q has order d in the field of the square class of 1-q^d, apart from the known exceptional 3^5 case. The proof supplies the exact order, using the classical divisibility result as context and an exact trace control.",
+    "If a dominant polynomial size power q^e has only a small numerical remainder R, then a square successor would require (q-1) sigma(R) to be at least a constant times (e+1)^2 divided by the square of its logarithm. When q is at most H^x and R at most H^delta with x+delta<2, there must be an even date within two updates.",
+    "At a fixed dominant prime, repeated square completions with the same residual square class must have the same clock, aside from the finite exception. Pairwise coprime clocks in the same field are constrained by one class number."
+  ],
+  "obstacle": "The numerical polynomial remainder condition is much stronger than a power-small logarithmic residual. More generally the residual square class can change and no density of the required dominant profile on a fixed orbit is proved.",
+  "next": [
+    "Test whether the residual square classes of successive square completions are constrained when the same orbit repeatedly supplies the CP340 medium and smaller-base routes.",
+    "Look for a quantitative bridge from a merely power-small log residual to the class number obstruction without imposing a polynomial numerical remainder."
+  ],
+  "evidence": [
+    "research/notes/cp341/SQUARE_COMPLETION_CLASS_ORDER.md",
+    "research/notes/cp341/CHECKS.md",
+    "research/experiments/cp341/check_class_order.py",
+    "research/experiments/cp341/OUTPUT.txt"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp341-split-ideal-order",
+      "source": "research/notes/cp341/SQUARE_COMPLETION_CLASS_ORDER.md",
+      "location": "Section 1",
+      "premises": "An odd prime q, odd integer d≥3, and the imaginary quadratic field of the square class of 1-q^d.",
+      "conclusion": "The two split prime ideals above q have class order d, apart from (q,d)=(3,5) where the order is one. The paper proof treats the units and reduces to the exact finite trace enumeration.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp341/CHECKS.md",
+        "research/experiments/cp341/OUTPUT.txt"
+      ],
+      "source_sha256": "d168a2cf11f318d91c85aa0e676138950e08b2a3be47b5015c6b0605130f8d5b"
+    },
+    {
+      "id": "E410-cp341-dominant-square-completion",
+      "source": "research/notes/cp341/SQUARE_COMPLETION_CLASS_ORDER.md",
+      "location": "Section 2, (1)",
+      "premises": "A full odd prime power of even exponent, actual residual R, and a square successor. The even-date criterion assumes q≤H^x, R≤H^delta and x+delta<2 at a date with dominant stock.",
+      "conclusion": "The residual divisor sum must satisfy (1) if the successor is a square, and the stated dominant profile forces an even date within two updates.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp341/CHECKS.md",
+        "research/experiments/cp341/OUTPUT.txt"
+      ],
+      "source_sha256": "d168a2cf11f318d91c85aa0e676138950e08b2a3be47b5015c6b0605130f8d5b"
+    },
+    {
+      "id": "E410-cp341-residual-square-class-reuse",
+      "source": "research/notes/cp341/SQUARE_COMPLETION_CLASS_ORDER.md",
+      "location": "Section 3",
+      "premises": "Actual odd-square source and successor, and recurrence of the field obtained from the square class of (q-1) sigma(R).",
+      "conclusion": "At a fixed q the field fixes the clock away from the exceptional pair. With varying q, pairwise coprime clocks in the same field draw against the single class number bound.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp341/CHECKS.md",
+        "research/experiments/cp341/OUTPUT.txt"
+      ],
+      "source_sha256": "d168a2cf11f318d91c85aa0e676138950e08b2a3be47b5015c6b0605130f8d5b"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp341-dominant-square-completion",
+      "relation": "uses",
+      "to": "E410-cp341-split-ideal-order"
+    },
+    {
+      "from": "E410-cp341-residual-square-class-reuse",
+      "relation": "uses",
+      "to": "E410-cp341-split-ideal-order"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp341": "3afb0b242bd3d22703914344279e9055f7767eb38016d878ed4d55089d24c57f",
+    "research/notes/cp341": "009420b1aa7739ce72f3e8b841ec751a71d03b1c636cd6e88a9b0619e6c98dfe",
+    "research/notes/cp341_draft": "b5992a666f4607392e56da7566ca21a490158a27d6a5155c8ddec655e3c3ddfd"
+  },
+  "title": "A class group obstruction to completing a dominant power to a square"
+}

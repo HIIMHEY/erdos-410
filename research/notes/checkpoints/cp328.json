@@ -1,0 +1,153 @@
+{
+  "id": "cp328",
+  "parent": "cp327",
+  "parent_sha256": "34e0dd8f336343b024351183591715f489956be2d887f2ced6083f781f7701b5",
+  "status": "open",
+  "summary": "For each fixed C, transfers from p ≤ CL to q ≤ c√L log L log log L have vanishing normalized size for every fixed c when the successor reciprocal sum tends to zero, at any rate. The proof uses a sieve on the second prime and counts rare orders in both moments.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. The two stronger growth goals are open.",
+    "CP326 controls order and multiplicity and limits the mean mass of rising quadratic rows. CP327 bounds ordinary flow into large powers and limits short cycles with small actual imports.",
+    "CP328 gives a solo paper bound for all orders and all valuations. With A=log L, B=log A and G the reciprocal sum over successor primes, the cutoff is any o(√L A B/(G+√(B/A))) as L tends to infinity and G tends to zero.",
+    "Every slow band and every prefix subsequence of vanishing log slope satisfies the mean version, with the stated dependence on its length."
+  ],
+  "obstacle": "The new cutoff leaves a power gap to the linear scale. Superlinear suppliers may feed smaller outputs. Deep individual valuations, recycling between prime sizes and large non-rising quadratic rows remain possible.",
+  "next": [
+    "Use the inverse-frequency estimate at polynomial orders, retaining actual receiving-set sizes. Compare its power range with the surviving scales of CP326 and CP327.",
+    "Examine how the order on an incoming edge limits the entire next column, particularly when that column has many independent suppliers."
+  ],
+  "evidence": [
+    "research/notes/cp328/INVERSE_FREQUENCIES.md",
+    "research/notes/cp328/SHORT_ORDERS.md",
+    "research/notes/cp328/ALL_ORDERS.md",
+    "research/notes/cp328/CHECKS.md",
+    "research/experiments/cp328/check_inverse.py",
+    "research/experiments/cp328/OUTPUT.txt",
+    "research/notes/cp328/TRANSFER.md",
+    "research/notes/cp318/NARROW_STRIP_BAD_PRIMES.md",
+    "research/notes/cp306/PAIR_ENERGY.md",
+    "research/notes/cp322/AUDIT_CP310_321.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp328-inverse-frequency",
+      "source": "research/notes/cp328/INVERSE_FREQUENCIES.md",
+      "location": "Sections 1–3, equations (1)–(3)",
+      "premises": "Fixed K, 2 ≤ h ≤ (log Q)^K, primes q,r in (Q/2,Q] congruent to 1 modulo h. For the pair estimate Q²/P tends to infinity and is o(Q).",
+      "conclusion": "For t nonzero modulo q the sum over r≠q of the squared Fourier magnitude at t/r is O_K(Q/log Q). The ordered distinct pair count through P is O_K(P φ(h)² N_h²/Q² + Q N_h/log Q).",
+      "mathematical_verdict": "Solo paper proof with exact finite controls. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp328/INVERSE_FREQUENCIES.md",
+        "research/notes/cp328/CHECKS.md",
+        "research/experiments/cp328/check_inverse.py",
+        "research/experiments/cp328/OUTPUT.txt"
+      ],
+      "source_sha256": "406bb16198f433d2b67783774a696b052da69309e2678c2064f18283e1245772"
+    },
+    {
+      "id": "E410-cp328-order-families",
+      "source": "research/notes/cp328/SHORT_ORDERS.md",
+      "location": "Sections 1–3, (1)–(4) and the four-family table",
+      "premises": "G ≤ 1/4, odd orders through A^512, √A ≤ D ≤ A³ and a single target interval in the stated strip. Set δ=G/B+1/√(AB).",
+      "conclusion": "Each family admits δ ≤ ρ ≤ 2 with total weight through D bounded by O(D δ²/ρ) and tail of squared reciprocal totients O(ρ/D). Single copies in that interval cost O_C(w(h)/A) at one order after normalization.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp328/SHORT_ORDERS.md",
+        "research/notes/cp328/CHECKS.md",
+        "research/experiments/cp328/check_inverse.py",
+        "research/experiments/cp328/OUTPUT.txt"
+      ],
+      "source_sha256": "0912d1e09780539601039e485d343ae0f4731936177502c659d2ab2690f9eb09"
+    },
+    {
+      "id": "E410-cp328-strip",
+      "source": "research/notes/cp328/ALL_ORDERS.md",
+      "location": "Sections 1–5, (1)–(5)",
+      "premises": "Fixed C ≥ 1. G ≤ 1/4. From p ≤ CL to √(LA)/B < q ≤ R, where R ≥ √(LA)/B, A=log L, B=log A.",
+      "conclusion": "The normalized transfer including all valuations is O_C((R/R_*)^(2/3)+B A^(-1/4)), with R_* = √L A B/(G+√(B/A)).",
+      "mathematical_verdict": "Solo paper proof with exact finite controls. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp328/ALL_ORDERS.md",
+        "research/notes/cp328/CHECKS.md",
+        "research/experiments/cp328/check_inverse.py",
+        "research/experiments/cp328/OUTPUT.txt"
+      ],
+      "source_sha256": "8f406e25060c31e05169d1a3e48fcfc2f01acff4bd0a9f23249685b10e7df5e4"
+    },
+    {
+      "id": "E410-cp328-all-orders",
+      "source": "research/notes/cp328/ALL_ORDERS.md",
+      "location": "Sections 1 and 6, (2) and (6)",
+      "premises": "L tends to infinity, G tends to zero at any rate. For the averaged conclusions N/H or T/L_T tends to infinity as specified.",
+      "conclusion": "All transfers from p ≤ CL to q ≤ o(R_*) are o(L). Any fixed multiple of √L log L log log L is allowed. The mean version holds on entire slow bands and vanishing-slope prefixes, with the accelerated cutoff (6) and the mass-share inequality.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp328/ALL_ORDERS.md",
+        "research/notes/cp328/CHECKS.md",
+        "research/experiments/cp328/check_inverse.py",
+        "research/experiments/cp328/OUTPUT.txt"
+      ],
+      "source_sha256": "8f406e25060c31e05169d1a3e48fcfc2f01acff4bd0a9f23249685b10e7df5e4"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp328-order-families",
+      "relation": "uses",
+      "to": "E410-cp304-average-sieve"
+    },
+    {
+      "from": "E410-cp328-order-families",
+      "relation": "uses",
+      "to": "E410-cp305-all-length-transfer"
+    },
+    {
+      "from": "E410-cp328-order-families",
+      "relation": "uses",
+      "to": "E410-cp318-bad-prime-narrow-strip"
+    },
+    {
+      "from": "E410-cp328-strip",
+      "relation": "uses",
+      "to": "E410-cp328-inverse-frequency"
+    },
+    {
+      "from": "E410-cp328-strip",
+      "relation": "uses",
+      "to": "E410-cp328-order-families"
+    },
+    {
+      "from": "E410-cp328-strip",
+      "relation": "uses",
+      "to": "E410-cp303-repeat-tail"
+    },
+    {
+      "from": "E410-cp328-strip",
+      "relation": "uses",
+      "to": "E410-cp306-fourier-pair"
+    },
+    {
+      "from": "E410-cp328-all-orders",
+      "relation": "uses",
+      "to": "E410-cp328-strip"
+    },
+    {
+      "from": "E410-cp328-all-orders",
+      "relation": "uses",
+      "to": "E410-cp306-root-endpoint"
+    },
+    {
+      "from": "E410-cp328-all-orders",
+      "relation": "uses",
+      "to": "E410-cp305-slow-all-length"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp328": "767ed3b349c673cc563ee2f73f1478eceb5cb1340206acfe657d0759cc2cf989",
+    "research/notes/cp328": "293733e9cf4749017cd216fd18b949aef629a18fd88f1a2afcef518b9b42c93b"
+  },
+  "title": "Transfer beyond the square root times a logarithm"
+}

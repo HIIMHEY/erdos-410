@@ -1,0 +1,4 @@
+Trace candidates examined: 81; sole solution (j,a,Q,V_j) = (5, 2, 3, 2)
+Small discriminants checked by norm representation and reduced forms: 21
+Sole exceptional row (q,d,b,order,class number): (3, 5, 2, 1, 1)
+The exception gives the actual odd-square transition 81 -> 121.

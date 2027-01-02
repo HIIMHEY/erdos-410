@@ -1,0 +1,599 @@
+{
+  "id": "cp346",
+  "title": "Independent audit of Codex CP323–CP330",
+  "parent": "cp345",
+  "parent_sha256": "d30047257df937a3cbc1458fb26421f4097feb29f1c84fbbd84b4bfe48e4d71d",
+  "status": "open",
+  "summary": "Independent solo verifier audit of all 27 sealed claims in CP323–CP330. All 27 source hashes match, all 7 supplied scripts replay identically, independent exact checks pass, and all CP309/CP322 dependencies reconcile cleanly. All 27 claims pass on paper within their recorded scopes (one minor b=1 dummy-base note on CP330 row-split).",
+  "established": [
+    "CP238 retains protected Comparator acceptance for uniform superpolynomial growth; both unconditional exponential growth and full Erdős #410 remain open.",
+    "All 27 claims in CP323–CP330 pass independent paper verification within their recorded premises, with CP323 conditional on fixed polynomial abc and CP321 Theorem 2(1) and all CP324–CP330 results unconditional except the explicitly conditional polynomial abc consequence in CP327.",
+    "All upstream dependencies in CP303–CP321 reconcile against the sealed Pass verdicts of CP309 and CP322; CP328 explicitly avoids CP318's false Fejér center.",
+    "Independent zero-import exact checks verify the 10-vertex CP326 scalar LP extrema (29w+7n<=9, n+29z/24>=1/4), 796 CP324 batches, 976 CP325 partner separations, 79 Kloosterman 4th-moment identities, and 30 CP330 convex superadditivity checks."
+  ],
+  "obstacle": "Both unconditional exponential growth and full Erdős #410 remain open. CP331–CP345 and CP252–CP258 audits proceed separately in CP347 and CP348.",
+  "next": [
+    "Publish CP347 covering all 42 sealed claims in CP331–CP345 (plus separate notes on unsealed cp333_draft and cp341_draft).",
+    "Publish CP348 covering all 25 sealed claims in CP252–CP258 and complete post-CP238 audit coverage reconciliation."
+  ],
+  "evidence": [
+    "research/notes/cp346/AUDIT_CP323_330.md",
+    "research/experiments/cp346_audit/independent_audit.py",
+    "research/experiments/cp346_audit/INDEPENDENT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp346-audit-cp323-cp321-prefix-completion",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 17 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp323-cp321-prefix-completion and its sealed premises.",
+      "conclusion": "Pass (conditional on fixed polynomial abc and CP321 Thm 2(1)). Truncating the final band at $T-1$ and counting transitions $m_k - 1$ cleanly repairs CP321's global prefix step (8) on $(\\log L_T)^2 = o(T)$ and gives $L_T \\ge \\exp(c\\sqrt{T})$ under the eventual small upper-mass premise. Uses only the CP322-passed part of CP321.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp323.json",
+        "research/notes/cp323/PREFIX_BANDS.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp323-cp320-pointwise-prefix",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 18 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp323-cp320-pointwise-prefix and its sealed premises.",
+      "conclusion": "Pass (unconditional). Direct prime count $\\pi(P) \\le P$ gives $\\mu_t^{(\\le E)}(P(L_t)) \\le E/\\sqrt{2 L_t} \\to 0$ pointwise for every fixed $n \\ge 2, E \\ge 2$, independently of band assembly or slope.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp323.json",
+        "research/notes/cp323/PREFIX_BANDS.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp324-batch-return-deficit",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 19 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp324-batch-return-deficit and its sealed premises.",
+      "conclusion": "Pass (unconditional). Exact divisibility $(AI - BO)/\\gcd(A,B) \\ge 1$ for any nonempty list (allowing repeated bases) and complete-lap spill bound verify cleanly.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp324.json",
+        "research/notes/cp324/RETURN_DEFICIT.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp324-short-static-cycle-mass",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 20 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp324-short-static-cycle-mass and its sealed premises.",
+      "conclusion": "Pass (unconditional). Lap charging with $\\min(K, N)$ tail trim keeps $t + k \\le N - 1$; uses CP310 `static-graph-transfer` (CP322: Pass) and CP321 `zero-slowdown-locking` (CP322: Pass).",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp324.json",
+        "research/notes/cp324/RETURN_DEFICIT.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp325-quadratic-collision-forest",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 21 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp325-quadratic-collision-forest and its sealed premises.",
+      "conclusion": "Pass (unconditional). Exact partner separation $p' > 4r > 4p$, forest antichain, square-difference telescoping, and square-completion corollary ($b \\in \\{1,3\\}$) all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp325.json",
+        "research/notes/cp325/QUADRATIC_COLLISION_FOREST.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp325-moving-quadratic-cloud",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 22 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp325-moving-quadratic-cloud and its sealed premises.",
+      "conclusion": "Pass (unconditional). Retained odd-square phases give $W_t \\le \\frac{2}{5} L_{t+1}$, band mean $\\frac{2}{5} + O((H+1)/N)$, and $\\frac{2J}{2J+3}$ for covering number $J$; uses `E410-cp239-residence` (CP348: Pass).",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp325.json",
+        "research/notes/cp325/QUADRATIC_COLLISION_FOREST.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp326-order-multiplicity",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 23 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp326-order-multiplicity and its sealed premises.",
+      "conclusion": "Pass (unconditional). Packet expectation $\\le 5\\log\\log(3d) + O(1)$, median cutoff $q m_q \\ge d^2/(\\log d)^{12}$, and small-prime input bound (6) all verify.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp326.json",
+        "research/notes/cp326/ORDER_AND_MULTIPLICITY.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp326-joint-scale",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 24 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp326-joint-scale and its sealed premises.",
+      "conclusion": "Pass (unconditional). Almost-sure scale constraint $u' + v' \\ge 2v + w$ on CP210 zero-slope log-profile laws and stationary $u \\ge 1/2$ on $u + v = 1$ verify cleanly.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp326.json",
+        "research/notes/cp326/ORDER_AND_MULTIPLICITY.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp326-quadratic-shares",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 25 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp326-quadratic-shares and its sealed premises.",
+      "conclusion": "Pass (unconditional). Inequalities (2)–(4) yield $29w + 7n \\le 9 + O((H+1)/N)$ and $n + \\frac{29}{24}z \\ge \\frac{1}{4} - O((H+1)/N)$; independent 10-vertex rational LP enumeration confirms exact sharpness at $(9,0,14,6,1)/29$.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp326.json",
+        "research/notes/cp326/QUADRATIC_ALTERNATIVE.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp326-small-copy-return",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 26 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp326-small-copy-return and its sealed premises.",
+      "conclusion": "Pass (unconditional). Two-step tracking (5) and fixed-seed positive exponential rate under eventual $\\{2,4\\}$ with non-rising quadratic bases $o(L_t^{3/2})$ verify cleanly.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp326.json",
+        "research/notes/cp326/QUADRATIC_ALTERNATIVE.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp327-sparse-columns",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 27 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp327-sparse-columns and its sealed premises.",
+      "conclusion": "Pass (unconditional). Combines Shkredov (`arXiv:1311.5726` Thm 1) for $h \\le q^{2/3}$ with Gauss $\\sqrt{q}$ above, singular bound $D^2/Q \\le D Q^{1/3}$; uses CP310 `static-graph-transfer` & CP311 `pair-discrepancy` (CP322: both Pass).",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp327.json",
+        "research/notes/cp327/SPARSE_RECIPIENTS.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp327-large-columns",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 28 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp327-large-columns and its sealed premises.",
+      "conclusion": "Pass (unconditional; superseded by `E410-cp329-large-powers`). Saves a power at sublinear cutoffs and vanishes in band mean at $Y = CH, \\beta > 5/8$; uses CP305 `all-length-transfer` (CP309: Pass).",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp327.json",
+        "research/notes/cp327/SPARSE_RECIPIENTS.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp327-excess",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 29 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp327-excess and its sealed premises.",
+      "conclusion": "Pass (excess budget & locking unconditional; polynomial abc consequence explicitly conditional). Exact excess-mass bookkeeping and static locking verify; uses CP310 `heavy-light-rigidity` & CP321 `zero-slowdown-locking` (CP322: both Pass).",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp327.json",
+        "research/notes/cp327/EXCESS_FLOW.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp327-excess-cycles",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 30 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp327-excess-cycles and its sealed premises.",
+      "conclusion": "Pass (unconditional). Combines excess-flow budget with `E410-cp324-batch-return-deficit` to exclude positive mean share above $2B$ on short cycles at $Y = CH, \\beta > 5/8$ with small upper imports.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp327.json",
+        "research/notes/cp327/EXCESS_FLOW.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp328-inverse-frequency",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 31 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp328-inverse-frequency and its sealed premises.",
+      "conclusion": "Pass (unconditional). Elementary Kloosterman 4th-moment identity, Selberg upper sieve ($\\varphi(h)/h$ cancellation), and positive Fejér kernel explicitly avoid CP318's half-center bug (`cp322`: False in part).",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp328.json",
+        "research/notes/cp328/INVERSE_FREQUENCIES.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp328-order-families",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 32 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp328-order-families and its sealed premises.",
+      "conclusion": "Pass (unconditional). Four-family partition I–IV weight and tail bounds verify; uses CP304 `average-sieve` (CP309: Pass), CP305 `all-length-transfer` (CP309: Pass), and CP318 `bad-prime-narrow-strip` (CP322: Pass — avoids the defective CP318 Lemma 2).",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp328.json",
+        "research/notes/cp328/SHORT_ORDERS.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp328-strip",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 33 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp328-strip and its sealed premises.",
+      "conclusion": "Pass (unconditional). Normalized strip bound $O_C((R/R_*)^{2/3} + B A^{-1/4})$ verifies; uses CP303 `repeat-tail` & CP306 `fourier-pair` (CP309: both Pass).",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp328.json",
+        "research/notes/cp328/ALL_ORDERS.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp328-all-orders",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 34 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp328-all-orders and its sealed premises.",
+      "conclusion": "Pass (unconditional). Crosses $\\sqrt{L} \\log L \\log\\log L$ at arbitrarily slow decay $G \\to 0$ with band and prefix means; uses CP305 `slow-all-length` & CP306 `root-endpoint` (CP309: both Pass).",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp328.json",
+        "research/notes/cp328/ALL_ORDERS.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp329-coset-variance",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 35 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp329-coset-variance and its sealed premises.",
+      "conclusion": "Pass (unconditional). Multiplicative large sieve, Fejér duality when $TM > Q$, and Shkredov–Vyugin (`arXiv:1102.1172` Statement 5.3 (50)) give the stated variance and squared Fourier sum bounds.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp329.json",
+        "research/notes/cp329/COSET_PAIRS.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp329-pair-error",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 36 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp329-pair-error and its sealed premises.",
+      "conclusion": "Pass (unconditional). Weighted two-prime discrepancy bound $Q^{o(1)}(sQ/D + s^{3/4} Q^{1/4}\\sqrt{Y/(vD)})$ follows cleanly from `coset-variance` and CP306 `fourier-pair` (CP309: Pass).",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp329.json",
+        "research/notes/cp329/COSET_PAIRS.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp329-sparse-transfer",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 37 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp329-sparse-transfer and its sealed premises.",
+      "conclusion": "Pass (unconditional). Off-graph bound (1) and $O(L^{-c} + G^{1/4})$ at $Y = CL, s \\le L^{1/2-\\kappa}$ verify cleanly.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp329.json",
+        "research/notes/cp329/SPARSE_AND_ORDER.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp329-large-powers",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 38 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp329-large-powers and its sealed premises.",
+      "conclusion": "Pass (unconditional; supersedes `E410-cp327-large-columns`). Improves column-mass thresholds to $\\beta > \\alpha/2$ (sublinear) and $\\beta > 1/2$ (linear), plus power slow-band saving for $\\alpha \\le 1, \\alpha < 1/2 + \\gamma$.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp329.json",
+        "research/notes/cp329/SPARSE_AND_ORDER.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp329-order-range",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 39 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp329-order-range and its sealed premises.",
+      "conclusion": "Pass (unconditional). Shallow hits vanish on $q^2 \\le L^{1-\\varepsilon} h$ as $G \\to 0$, and off-graph transfer to $q \\le L^\\alpha$ ($\\alpha < 2/3$) from lengths $\\ge L^\\lambda$ ($\\lambda > \\max(0, 2\\alpha-1)$) is $o(L)$.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp329.json",
+        "research/notes/cp329/SPARSE_AND_ORDER.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp330-row-split",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 40 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp330-row-split and its sealed premises.",
+      "conclusion": "Pass (unconditional; minor technical note on $b = 1$). Matveev II (2000) Cor. 2.3 with cofactor in final position yields $W(1+\\log(P/W)) \\gg m/A^2$ and $W \\ge P/A^3$. See §2.2 regarding the $b = 1$ dummy-base phrasing.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp330.json",
+        "research/notes/cp330/SPLITTING.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp330-graph-loss",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 41 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp330-graph-loss and its sealed premises.",
+      "conclusion": "Pass (unconditional). Convex superadditive potential $\\psi_B(x) = (x - B(1+\\log(x/B)))_+$ and tangent-line comparison bound all graph paths and cycles in (3)–(5).",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp330.json",
+        "research/notes/cp330/SPLITTING.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp330-ordinary",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 42 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp330-ordinary and its sealed premises.",
+      "conclusion": "Pass (unconditional). Sifting exact-order representatives and splitting at a totient threshold yields $O(Y^{3/2} + Y H^{1/3}/\\log H + H^{99/100})$ for $H^{3/5} \\le Y \\le H^{2/3}$.",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp330.json",
+        "research/notes/cp330/ESCAPE.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    },
+    {
+      "id": "E410-cp346-audit-cp330-escape",
+      "source": "research/notes/cp346/AUDIT_CP323_330.md",
+      "source_sha256": "d118ec01a3d0164e16c256db66382af92b2d25da2ca32b095b44c89d9f8fca50",
+      "location": "Claim disposition table line 43 and technical notes in AUDIT_CP323_330.md",
+      "premises": "The exact submitted claim E410-cp330-escape and its sealed premises.",
+      "conclusion": "Pass (unconditional). Every seed $n \\ge 2$ has cumulative log-mass share $\\ge 1$ above $c L^{2/3}/(\\log L)^2$ on every sufficiently late window of $\\lceil C(\\log L)^3 \\rceil$ steps and positive weighted prefix liminf (2).",
+      "mathematical_verdict": "Pass in independent verifier mode; consult the unchanged original and full audit scope.",
+      "formal_level": "Independent solo paper audit with zero-import exact computational controls. No Lean submission.",
+      "evidence": [
+        "research/notes/cp346/AUDIT_CP323_330.md",
+        "research/notes/checkpoints/cp330.json",
+        "research/notes/cp330/ESCAPE.md",
+        "research/experiments/cp346_audit/INDEPENDENT.json"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp346-audit-cp323-cp321-prefix-completion",
+      "relation": "uses",
+      "to": "E410-cp323-cp321-prefix-completion"
+    },
+    {
+      "from": "E410-cp346-audit-cp323-cp320-pointwise-prefix",
+      "relation": "uses",
+      "to": "E410-cp323-cp320-pointwise-prefix"
+    },
+    {
+      "from": "E410-cp346-audit-cp324-batch-return-deficit",
+      "relation": "uses",
+      "to": "E410-cp324-batch-return-deficit"
+    },
+    {
+      "from": "E410-cp346-audit-cp324-short-static-cycle-mass",
+      "relation": "uses",
+      "to": "E410-cp324-short-static-cycle-mass"
+    },
+    {
+      "from": "E410-cp346-audit-cp325-quadratic-collision-forest",
+      "relation": "uses",
+      "to": "E410-cp325-quadratic-collision-forest"
+    },
+    {
+      "from": "E410-cp346-audit-cp325-moving-quadratic-cloud",
+      "relation": "uses",
+      "to": "E410-cp325-moving-quadratic-cloud"
+    },
+    {
+      "from": "E410-cp346-audit-cp326-order-multiplicity",
+      "relation": "uses",
+      "to": "E410-cp326-order-multiplicity"
+    },
+    {
+      "from": "E410-cp346-audit-cp326-joint-scale",
+      "relation": "uses",
+      "to": "E410-cp326-joint-scale"
+    },
+    {
+      "from": "E410-cp346-audit-cp326-quadratic-shares",
+      "relation": "uses",
+      "to": "E410-cp326-quadratic-shares"
+    },
+    {
+      "from": "E410-cp346-audit-cp326-small-copy-return",
+      "relation": "uses",
+      "to": "E410-cp326-small-copy-return"
+    },
+    {
+      "from": "E410-cp346-audit-cp327-sparse-columns",
+      "relation": "uses",
+      "to": "E410-cp327-sparse-columns"
+    },
+    {
+      "from": "E410-cp346-audit-cp327-large-columns",
+      "relation": "uses",
+      "to": "E410-cp327-large-columns"
+    },
+    {
+      "from": "E410-cp346-audit-cp327-excess",
+      "relation": "uses",
+      "to": "E410-cp327-excess"
+    },
+    {
+      "from": "E410-cp346-audit-cp327-excess-cycles",
+      "relation": "uses",
+      "to": "E410-cp327-excess-cycles"
+    },
+    {
+      "from": "E410-cp346-audit-cp328-inverse-frequency",
+      "relation": "uses",
+      "to": "E410-cp328-inverse-frequency"
+    },
+    {
+      "from": "E410-cp346-audit-cp328-order-families",
+      "relation": "uses",
+      "to": "E410-cp328-order-families"
+    },
+    {
+      "from": "E410-cp346-audit-cp328-strip",
+      "relation": "uses",
+      "to": "E410-cp328-strip"
+    },
+    {
+      "from": "E410-cp346-audit-cp328-all-orders",
+      "relation": "uses",
+      "to": "E410-cp328-all-orders"
+    },
+    {
+      "from": "E410-cp346-audit-cp329-coset-variance",
+      "relation": "uses",
+      "to": "E410-cp329-coset-variance"
+    },
+    {
+      "from": "E410-cp346-audit-cp329-pair-error",
+      "relation": "uses",
+      "to": "E410-cp329-pair-error"
+    },
+    {
+      "from": "E410-cp346-audit-cp329-sparse-transfer",
+      "relation": "uses",
+      "to": "E410-cp329-sparse-transfer"
+    },
+    {
+      "from": "E410-cp346-audit-cp329-large-powers",
+      "relation": "uses",
+      "to": "E410-cp329-large-powers"
+    },
+    {
+      "from": "E410-cp346-audit-cp329-order-range",
+      "relation": "uses",
+      "to": "E410-cp329-order-range"
+    },
+    {
+      "from": "E410-cp346-audit-cp330-row-split",
+      "relation": "uses",
+      "to": "E410-cp330-row-split"
+    },
+    {
+      "from": "E410-cp346-audit-cp330-graph-loss",
+      "relation": "uses",
+      "to": "E410-cp330-graph-loss"
+    },
+    {
+      "from": "E410-cp346-audit-cp330-ordinary",
+      "relation": "uses",
+      "to": "E410-cp330-ordinary"
+    },
+    {
+      "from": "E410-cp346-audit-cp330-escape",
+      "relation": "uses",
+      "to": "E410-cp330-escape"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp346_audit": "dcee5a17092d0a91d92f32e609a49b9bc024fef741e5b9eda714eb0fdb1524d6",
+    "research/notes/cp346": "8e49c5070ade7a648c6a46d78832533cd9bca9d86b4a324b06f2b6e50509925f"
+  }
+}

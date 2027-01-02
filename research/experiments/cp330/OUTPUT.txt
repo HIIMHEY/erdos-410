@@ -1,0 +1,4 @@
+packet incidences 5054 unit b 4 zero spill 10
+row splits 65204 dominant 8373 truncated remainders 1380
+two-row graph assignments with imports 49152
+order classes 256 sieved range 50 totient budgets 7992

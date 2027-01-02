@@ -1,0 +1,12 @@
+Python 3.12.13. Certified 775 primes and 294 seed-2 steps.
+Full packet factorizations checked on 293 edges with both endpoints factored.
+distinct even witnesses within inventory classes: 6
+exact backward traffic bounds: 6632
+expanded corrected endpoint forms: 289
+forms with a change of endpoint label: 253
+loss bound with a repeated dominant label: 199
+short intervals for repeated actual inventories: 6
+strict improvements over all-date traffic: 6580
+strictly decreasing dominant exponents: 49
+With one preferred donor and eight interior dates:
+three final entrants give width sum 24; three entrants at every step give 108.

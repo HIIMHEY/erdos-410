@@ -1,0 +1,242 @@
+{
+  "python": "3.12.13 (main, Jun  2 2026, 22:47:20) [MSC v.1944 64 bit (AMD64)]",
+  "sympy": "1.14.0",
+  "gmpy2": "2.2.1",
+  "flint": "0.7.1",
+  "source_hashes": {
+    "E410-cp252-quartic": {
+      "source": "research/notes/cp252/SWITCH_AND_PRODUCTS.md",
+      "sha256": "2bb86ba0341315ca28cfe0970b9497ee5a49c202cf15de1ccccc824e50478290",
+      "ok": true
+    },
+    "E410-cp252-switch": {
+      "source": "research/notes/cp252/SWITCH_AND_PRODUCTS.md",
+      "sha256": "2bb86ba0341315ca28cfe0970b9497ee5a49c202cf15de1ccccc824e50478290",
+      "ok": true
+    },
+    "E410-cp252-switch2": {
+      "source": "research/notes/cp252/SWITCH_AND_PRODUCTS.md",
+      "sha256": "2bb86ba0341315ca28cfe0970b9497ee5a49c202cf15de1ccccc824e50478290",
+      "ok": true
+    },
+    "E410-cp252-products": {
+      "source": "research/notes/cp252/SWITCH_AND_PRODUCTS.md",
+      "sha256": "2bb86ba0341315ca28cfe0970b9497ee5a49c202cf15de1ccccc824e50478290",
+      "ok": true
+    },
+    "E410-cp253-independence": {
+      "source": "research/notes/cp253/LOCAL_INDEPENDENCE.md",
+      "sha256": "29718316a118d9115dcb52eaedcbf3c66b5c40f7cd53a0116c0e70de2c77573c",
+      "ok": true
+    },
+    "E410-cp253-cuts": {
+      "source": "research/notes/cp253/LOCAL_INDEPENDENCE.md",
+      "sha256": "29718316a118d9115dcb52eaedcbf3c66b5c40f7cd53a0116c0e70de2c77573c",
+      "ok": true
+    },
+    "E410-cp253-residence": {
+      "source": "research/notes/cp253/LOCAL_INDEPENDENCE.md",
+      "sha256": "29718316a118d9115dcb52eaedcbf3c66b5c40f7cd53a0116c0e70de2c77573c",
+      "ok": true
+    },
+    "E410-cp254-strip": {
+      "source": "research/notes/cp254/STRIP.md",
+      "sha256": "472108b4a060cc090faeb84110e6724bb51b43d381dd76582a1cc7ad4b7aee33",
+      "ok": true
+    },
+    "E410-cp254-examples": {
+      "source": "research/notes/cp254/STRIP.md",
+      "sha256": "472108b4a060cc090faeb84110e6724bb51b43d381dd76582a1cc7ad4b7aee33",
+      "ok": true
+    },
+    "E410-cp254-curvature": {
+      "source": "research/notes/cp254/CURVATURE.md",
+      "sha256": "08b9c2f4dd7a879ee98a8bb7c69a952d54e2a0a0c97cdcc3d10b6c36a03985d9",
+      "ok": true
+    },
+    "E410-cp255-split": {
+      "source": "research/notes/cp255/SPLIT_RANK.md",
+      "sha256": "7d935ec96d2a14e9d9c5e5ac3924bb879bc71e170d0d8fe8b5c791f925bd70a5",
+      "ok": true
+    },
+    "E410-cp255-rank": {
+      "source": "research/notes/cp255/SPLIT_RANK.md",
+      "sha256": "7d935ec96d2a14e9d9c5e5ac3924bb879bc71e170d0d8fe8b5c791f925bd70a5",
+      "ok": true
+    },
+    "E410-cp256-count": {
+      "source": "research/notes/cp256/COUNT_CORRECTION.md",
+      "sha256": "ea3307f9e9c3f53494d56424e7c647316905cf29e737e808c53af20a8f178caf",
+      "ok": true
+    },
+    "E410-cp256-singular": {
+      "source": "research/notes/cp256/THREE_CYCLES.md",
+      "sha256": "3dce957ca76f28b2c39ddfb9fb0d11b6d5fc87a86674efc39a66c2a48cc8a77d",
+      "ok": true
+    },
+    "E410-cp256-pullback": {
+      "source": "research/notes/cp256/THREE_CYCLES.md",
+      "sha256": "3dce957ca76f28b2c39ddfb9fb0d11b6d5fc87a86674efc39a66c2a48cc8a77d",
+      "ok": true
+    },
+    "E410-cp256-reciprocals": {
+      "source": "research/notes/cp256/RECIPROCALS.md",
+      "sha256": "9fa7199c105ed0cc37fb2676e3d2e111471724320a3be9fd39a256b14c047df8",
+      "ok": true
+    },
+    "E410-cp257-transport": {
+      "source": "research/notes/cp257/STATIONARY_ERRORS.md",
+      "sha256": "b09e1a0112985f3cdd3b828aa4c1ab4bed619e99180d9fed6e8857befa9e18ac",
+      "ok": true
+    },
+    "E410-cp257-spacing": {
+      "source": "research/notes/cp257/STATIONARY_ERRORS.md",
+      "sha256": "b09e1a0112985f3cdd3b828aa4c1ab4bed619e99180d9fed6e8857befa9e18ac",
+      "ok": true
+    },
+    "E410-cp257-floor": {
+      "source": "research/notes/cp257/UNATTAINED.md",
+      "sha256": "e757b03248c23c969943f477854fd455f9880f70df17c914845fa951f89a9f91",
+      "ok": true
+    },
+    "E410-cp258-isolate": {
+      "source": "research/notes/cp258/CYCLOTOMIC_GROWTH.md",
+      "sha256": "007a9b4ddb9675e49defb3bab75a7a5bea01079fc5b06eb9ca5e138614824bde",
+      "ok": true
+    },
+    "E410-cp258-minimum": {
+      "source": "research/notes/cp258/CYCLOTOMIC_GROWTH.md",
+      "sha256": "007a9b4ddb9675e49defb3bab75a7a5bea01079fc5b06eb9ca5e138614824bde",
+      "ok": true
+    },
+    "E410-cp258-circles": {
+      "source": "research/notes/cp258/ANGLE_SUMS.md",
+      "sha256": "78fb9990bf524ac1862e176909b695516a7676826207a95847099311ea069aed",
+      "ok": true
+    },
+    "E410-cp258-return": {
+      "source": "research/notes/cp258/RETURN.md",
+      "sha256": "0f7e104b361849b8a3ed1a0a12b58d80c634f835b8f57acd86a22fb8f70e64a5",
+      "ok": true
+    },
+    "E410-cp258-critical": {
+      "source": "research/notes/cp258/TWO_EQUATIONS.md",
+      "sha256": "4d6737ff1549ba638db9f1c79e71d0f97faf1405de0ed1bf2813be60aed767c3",
+      "ok": true
+    },
+    "E410-cp258-dichotomy": {
+      "source": "research/notes/cp258/TWO_EQUATIONS.md",
+      "sha256": "4d6737ff1549ba638db9f1c79e71d0f97faf1405de0ed1bf2813be60aed767c3",
+      "ok": true
+    },
+    "E410-cp239-residence": {
+      "source": "research/notes/cp239_draft/RESIDENCE.md",
+      "sha256": "3b78db64156407d23144df3a40021de90c5cdecc3cf8da700755cf3502ab6750",
+      "ok": true
+    },
+    "E410-cp259-comparison": {
+      "source": "research/notes/cp259/COMPARISON.md",
+      "sha256": "74b7a1d29b25b9a7bcefd0ea7a5efb7912d9daeba01ab57ccf4f3cd35ee0659a",
+      "ok": true
+    }
+  },
+  "supplied_replays": {
+    "cp252": {
+      "script": "research/experiments/cp252/controls.py",
+      "script_sha256": "9feafe8eba04d088675358d3eb6a6745f254dae47eef319f0a51f05f040dffd8",
+      "saved_output": "research/experiments/cp252/RESULT.json",
+      "saved_output_sha256": "c8647c0f27f2760ed80a076883f8245ee6ad192eff4e69ed5b65379d1cd9942b",
+      "returncode": 0,
+      "json_exact_match": true
+    },
+    "cp253": {
+      "script": "research/experiments/cp253/incidence.py",
+      "script_sha256": "547fe148fd79caf61e6fdf15eba6be5fa05927549bbc9b27ec7573907cc36e5e",
+      "saved_output": "research/experiments/cp253/RESULT.json",
+      "saved_output_sha256": "69ca5ff9abbb4b288e803d446163f8c6b98e55f9fdd600209c9503b47a6eae96",
+      "returncode": 0,
+      "json_exact_match": true
+    },
+    "cp254": {
+      "script": "research/experiments/cp254/ring.py",
+      "script_sha256": "c4a18d885a3b34bcec70636d3a05287ccbc0d7d1c85512c5711a3e5524364a17",
+      "saved_output": "research/experiments/cp254/RESULT_SECOND.json",
+      "saved_output_sha256": "0c359edd8f88b28a7991d8d35ab1d68712dbfe3cc7d9da42c8a8d53d934a7563",
+      "returncode": 0,
+      "json_exact_match": true
+    },
+    "cp255": {
+      "script": "research/experiments/cp255/split.py",
+      "script_sha256": "adc945246c71db4d94b381d560510b0cc0fd44a7a4453b8f108eb4b1ab56ac98",
+      "saved_output": "research/experiments/cp255/RESULT.json",
+      "saved_output_sha256": "37645624a48daef479b877fd9ff154b40a587fbe593f301a2118478da24b4a71",
+      "returncode": 0,
+      "json_exact_match": true
+    },
+    "cp256_routes": {
+      "script": "research/experiments/cp256/routes.py",
+      "script_sha256": "9e7330784f9d50a5e7ae95843a0bfc059cefe2c38be3ef1b598d7f641b8f1d88",
+      "saved_output": "research/experiments/cp256/MATCHING.json",
+      "saved_output_sha256": "e84a28b115bd9f257faebdc3d59aad63b6aadd835d6d2a7a8a1b2cde6f56b1a2",
+      "returncode": 0,
+      "json_exact_match": true
+    },
+    "cp256_reciprocals": {
+      "script": "research/experiments/cp256/reciprocals.py",
+      "script_sha256": "47823b52dbaca23f69bde2850904ecb97d6b49a0b3938efa738cdf4ce2bf771c",
+      "saved_output": "research/experiments/cp256/RESULT.json",
+      "saved_output_sha256": "7ac9c787c146bb584d73e4e475cb1c010798e5f54805d66c3feb8590dba16523",
+      "returncode": 0,
+      "json_exact_match": true
+    }
+  },
+  "independent_checks": {
+    "cp252": {
+      "quartic_cases_le_1000": 2561,
+      "switch_min_margin": "512545/1149184",
+      "switch2_mod5_sols": 0
+    },
+    "cp253": {
+      "low_rank_double_deletions": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "three_term_divisibility_checks": 176
+    },
+    "cp254": {
+      "mu_ring": "17/160",
+      "ring_zero_triples_le_15": 0,
+      "nu_flat": "3/32",
+      "flat_zero_triples_le_9": 0
+    },
+    "cp255_256": {
+      "cp255_split_counterexample": {
+        "B_t": 16,
+        "R_t": 20,
+        "Z_t": 40,
+        "middle": 47,
+        "claimed_6Z_over_5": 48
+      },
+      "cp255_rank_middle_typo_confirmed": true,
+      "cp256_count_margin_gt_1": true,
+      "cp256_full_4096_sign_checks": 4096,
+      "cp256_reciprocals_exact_box_ineq": true
+    },
+    "cp257_258": {
+      "cp257_cantor_infimum": "1/48",
+      "cp258_holder_nu": "100/63",
+      "cp258_even_Ue_real_critical_counts": {
+        "2": 1,
+        "4": 1,
+        "6": 1,
+        "8": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "cp254",
+  "parent": "cp253",
+  "parent_sha256": "8971f21c99336cc74d645071244451f31d26798f717c989d9d8e5de300440018",
+  "status": "open",
+  "summary": "A summable spatial difference estimate and exact Eisenstein relations give O(1+L_end) residence uniformly in ring length for periodic strips satisfying a finite test. The test holds for generic displacements of fixed connected beads under the stated rank assumptions. A ring with zero first-order response is excluded at second order.",
+  "established": [
+    "Cp238 is the separately accepted uniform superpolynomial theorem. Cp251 contains the prior audit, cp252 the switching exclusions, and cp253 the local independence test.",
+    "Cp254 treats finite amplitudes, arbitrary arithmetic signs and exceptional dates. The residence constants depend on the fixed template, with no inverse gap of the growing ring.",
+    "The explicit three-row displacement and the flat first-order control both satisfy exponential residence. The latter requires the second-order calculation."
+  ],
+  "obstacle": "The size of one cell, the response coefficients and the displacement law are fixed. Growing beads, variable wiring and unrestricted exponents remain open. There is no proof of exponential growth on unrestricted orbits.",
+  "next": [
+    "Push the arithmetic constraints to growing blocks. Short kernel vectors may have large support. Verify the actual two-field dimension loss and its obstructions.",
+    "Seek a width-independent substitute for the fixed-template heat estimate or a new global mechanism."
+  ],
+  "evidence": [
+    "research/notes/cp254/STRIP.md",
+    "research/notes/cp254/CURVATURE.md",
+    "research/experiments/cp254/ring.py",
+    "research/experiments/cp254/RESULT_SECOND.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp254-strip",
+      "source": "research/notes/cp254/STRIP.md",
+      "location": "Sections 1–4",
+      "premises": "Fixed periodic one-dimensional template with primitive, aperiodic cycle walk, stated weights and local signed arithmetic test.",
+      "conclusion": "Residence is O(1+L_end) uniformly in ring length without roughness.",
+      "mathematical_verdict": "Unconditional solo paper proof. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp254/CURVATURE.md",
+        "research/experiments/cp254/ring.py",
+        "research/experiments/cp254/RESULT_SECOND.json"
+      ],
+      "source_sha256": "472108b4a060cc090faeb84110e6724bb51b43d381dd76582a1cc7ad4b7aee33"
+    },
+    {
+      "id": "E410-cp254-examples",
+      "source": "research/notes/cp254/STRIP.md",
+      "location": "Sections 5–6",
+      "premises": "Specified three displaced return rows or generic outward shifts of the fixed connected beads under the incidence hypotheses.",
+      "conclusion": "The finite test passes. Opposite displacements on equal-weight outputs can instead give identically zero first-order response.",
+      "mathematical_verdict": "Unconditional solo paper proof. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp254/CURVATURE.md",
+        "research/experiments/cp254/ring.py",
+        "research/experiments/cp254/RESULT_SECOND.json"
+      ],
+      "source_sha256": "472108b4a060cc090faeb84110e6724bb51b43d381dd76582a1cc7ad4b7aee33"
+    },
+    {
+      "id": "E410-cp254-curvature",
+      "source": "research/notes/cp254/CURVATURE.md",
+      "location": "Entire note",
+      "premises": "Zero row displacement means, retained local rows and second-order test, in particular the flat control from STRIP.",
+      "conclusion": "The same O(1+L_end) residence follows using the next spatial difference.",
+      "mathematical_verdict": "Unconditional solo paper proof. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp254/STRIP.md",
+        "research/experiments/cp254/ring.py",
+        "research/experiments/cp254/RESULT_SECOND.json"
+      ],
+      "source_sha256": "08b9c2f4dd7a879ee98a8bb7c69a952d54e2a0a0c97cdcc3d10b6c36a03985d9"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp254-strip",
+      "relation": "uses",
+      "to": "E410-cp253-independence"
+    },
+    {
+      "from": "E410-cp254-strip",
+      "relation": "uses",
+      "to": "E410-cp249-eisenstein-rigidity"
+    },
+    {
+      "from": "E410-cp254-strip",
+      "relation": "limits",
+      "to": "E410-cp248-necklace-and-switch"
+    },
+    {
+      "from": "E410-cp254-examples",
+      "relation": "uses",
+      "to": "E410-cp254-strip"
+    },
+    {
+      "from": "E410-cp254-curvature",
+      "relation": "uses",
+      "to": "E410-cp254-strip"
+    },
+    {
+      "from": "E410-cp254-curvature",
+      "relation": "uses",
+      "to": "E410-cp254-examples"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp254": "55cdb0d8bb4991062c33dbdaa1c2b67d4828cfc3a98bdcdb27c781440b3afc64",
+    "research/notes/cp254": "82790594160cc108d933ec3d13b1ca626ae372b036872304f4f592647a0325e0"
+  }
+}

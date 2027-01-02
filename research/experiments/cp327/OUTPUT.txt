@@ -1,0 +1,5 @@
+Python 3.12.13
+interpolation: exact crossover Q=Y^(3/4), s=H^(3/8) at Y=H
+comparable odd prime pairs through 97 and common orders >1: 225
+outgoing identities 179964 incoming identities 15606 two-predecessor obstruction verified
+CP327 exact controls passed

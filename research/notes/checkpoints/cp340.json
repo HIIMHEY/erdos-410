@@ -1,0 +1,86 @@
+{
+  "id": "cp340",
+  "parent": "cp339",
+  "parent_sha256": "ed1631536a2eb394377caaeb80afb7fd71e9707f746f34cc917735b2d84c98cc",
+  "status": "open",
+  "summary": "Between two tightly concentrated polynomial size states, the larger intermediate rows are fixed by the original selected packets. Correcting their actual stock identity forces additional spill through smaller bases and actual smaller-base supply into the final bundle. The spill and return can be localized to a range of base sizes.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. Positive lower exponential growth and full Erdős #410 remain open.",
+    "An actual two-step route between concentrated polynomial size bundles must send stock from the first bundle through bases below a range of log cutoffs, outside a sparse polynomial size label list, and obtain actual smaller-base input into the final bundle.",
+    "Combining the upper and lower spill estimates places part of both flows in an explicit range of intermediate base sizes. For sufficiently small endpoint residuals the full rows in this range are supplied by the original bundle alone.",
+    "The forced smaller-base routes include substantial total input from repeated intrinsic valuations if the intermediate lengths meet the roughness condition imposed by strong concentration."
+  ],
+  "obstacle": "The required smaller-base supply can pass repeatedly through the same actual orbit without a proved bound on its cumulative Euler cost. The extreme endpoint concentration is also not known to occur frequently.",
+  "next": [
+    "Try to bound the compulsory high intrinsic multiplicities between polynomial sources and the required intermediate interval on repeated linked dates.",
+    "Compare the deterministic larger-base projection across changing concentrated bundles and test what it forces about the residual that returns."
+  ],
+  "evidence": [
+    "research/notes/cp340/TWO_STEP_SCALE_SPILL.md",
+    "research/notes/cp340/CHECKS.md",
+    "research/experiments/cp340/check_scale_spill.py",
+    "research/experiments/cp340/OUTPUT.txt"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp340-two-step-residual-debit",
+      "source": "research/notes/cp340/TWO_STEP_SCALE_SPILL.md",
+      "location": "Section 1, (1)–(2)",
+      "premises": "An actual two-update band with concentrated polynomial size endpoint bundles, a smaller power-size endpoint residual, and the indicated logarithmic split and sparse polynomial label set.",
+      "conclusion": "The larger intermediate powers are fixed exactly by the original selected packets. The stock outside the polynomial label set below the split and the actual smaller-base supply at the terminal bundle are both at least the lower bound in (2).",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp340/CHECKS.md",
+        "research/experiments/cp340/OUTPUT.txt"
+      ],
+      "source_sha256": "9765a318715f1f2d607de84006a447a35c03fe0b8d55136fc8e5302a497dbe6c"
+    },
+    {
+      "id": "E410-cp340-interval-flow-attribution",
+      "source": "research/notes/cp340/TWO_STEP_SCALE_SPILL.md",
+      "location": "Section 2",
+      "premises": "The hypotheses of Section 1, an odd-square intermediate state, and the cutoff and exponent ranges in Section 2.",
+      "conclusion": "The required spill and the actual feed into the terminal powers both have subclasses confined to the stated base interval. When b>rho the full interval rows come entirely from the original bundle. Some intrinsic contributors have the stated aggregate weight and multiplicity.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp340/CHECKS.md",
+        "research/experiments/cp340/OUTPUT.txt"
+      ],
+      "source_sha256": "9765a318715f1f2d607de84006a447a35c03fe0b8d55136fc8e5302a497dbe6c"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp340-two-step-residual-debit",
+      "relation": "uses",
+      "to": "E410-cp338-polynomial-endpoint-replacement"
+    },
+    {
+      "from": "E410-cp340-two-step-residual-debit",
+      "relation": "uses",
+      "to": "E410-cp335-massive-small-bases"
+    },
+    {
+      "from": "E410-cp340-interval-flow-attribution",
+      "relation": "uses",
+      "to": "E410-cp340-two-step-residual-debit"
+    },
+    {
+      "from": "E410-cp340-interval-flow-attribution",
+      "relation": "uses",
+      "to": "E410-cp339-required-medium-predecessor"
+    },
+    {
+      "from": "E410-cp340-interval-flow-attribution",
+      "relation": "uses",
+      "to": "E410-cp339-collective-spill"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp340": "073a5239e61089c9a17d53ee30a1ea864f58bb87528935cf0429d8cd76418dfc",
+    "research/notes/cp340": "a265444344b78b511e198f346031c88d8b35a9c63096d0ade0768f2824a4f2fa"
+  },
+  "title": "Necessary smaller-base spill between two concentrated states"
+}

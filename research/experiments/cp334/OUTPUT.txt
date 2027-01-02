@@ -1,0 +1,4 @@
+Python 3.12.13
+Exact generator, norm and residual checks for 30 packets in degrees 2 and 4.
+Exact bound of one ramified copy checked on 2301 base, index and prime triples.
+Exact genuine packet identities for 180 selections, 51 with spill and imports.

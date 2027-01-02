@@ -1,0 +1,6 @@
+Python 3.12.13
+Interpolation identities passed. Powers before losses: -13/20 -3/80 -1/16 -1/40 -3/200
+Column charge length checked on 194481 integer cases.
+Exact valuation classes checked: 77
+Trial-divided donor p=106908671, CRT modulus=14488320, successor=11429464041894913.
+Exact q-adic exponent 2 at q=7, next marked packet=57.

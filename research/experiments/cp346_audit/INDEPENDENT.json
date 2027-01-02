@@ -1,0 +1,242 @@
+{
+  "python": "3.12.13 (main, Jun  2 2026, 22:47:20) [MSC v.1944 64 bit (AMD64)]",
+  "sympy": "1.14.0",
+  "gmpy2": "2.2.1",
+  "flint": "0.7.1",
+  "source_hashes": {
+    "E410-cp323-cp321-prefix-completion": {
+      "source": "research/notes/cp323/PREFIX_BANDS.md",
+      "sha256": "ff4d0dc7031b89c81f5de2c9de26677a4ab0ff59c614de238e3d1c5d18ca0be4",
+      "ok": true
+    },
+    "E410-cp323-cp320-pointwise-prefix": {
+      "source": "research/notes/cp323/PREFIX_BANDS.md",
+      "sha256": "ff4d0dc7031b89c81f5de2c9de26677a4ab0ff59c614de238e3d1c5d18ca0be4",
+      "ok": true
+    },
+    "E410-cp324-batch-return-deficit": {
+      "source": "research/notes/cp324/RETURN_DEFICIT.md",
+      "sha256": "ef049063f2def0654456bff0b5e1ed4e64ff87b9741bbd85458591155d2dd473",
+      "ok": true
+    },
+    "E410-cp324-short-static-cycle-mass": {
+      "source": "research/notes/cp324/RETURN_DEFICIT.md",
+      "sha256": "ef049063f2def0654456bff0b5e1ed4e64ff87b9741bbd85458591155d2dd473",
+      "ok": true
+    },
+    "E410-cp325-quadratic-collision-forest": {
+      "source": "research/notes/cp325/QUADRATIC_COLLISION_FOREST.md",
+      "sha256": "ba963f50be82c6d5ae6db15232461d1d0c5004753829b018bca6c22248917e41",
+      "ok": true
+    },
+    "E410-cp325-moving-quadratic-cloud": {
+      "source": "research/notes/cp325/QUADRATIC_COLLISION_FOREST.md",
+      "sha256": "ba963f50be82c6d5ae6db15232461d1d0c5004753829b018bca6c22248917e41",
+      "ok": true
+    },
+    "E410-cp326-order-multiplicity": {
+      "source": "research/notes/cp326/ORDER_AND_MULTIPLICITY.md",
+      "sha256": "c2038f1619db190f1bba05ddb62b636883ea7fddd801bd655df31495cdfee7bf",
+      "ok": true
+    },
+    "E410-cp326-joint-scale": {
+      "source": "research/notes/cp326/ORDER_AND_MULTIPLICITY.md",
+      "sha256": "c2038f1619db190f1bba05ddb62b636883ea7fddd801bd655df31495cdfee7bf",
+      "ok": true
+    },
+    "E410-cp326-quadratic-shares": {
+      "source": "research/notes/cp326/QUADRATIC_ALTERNATIVE.md",
+      "sha256": "5f0afe53361013246c842b4397c2f9dd8a2a459f26c69ed0cd9329191694435c",
+      "ok": true
+    },
+    "E410-cp326-small-copy-return": {
+      "source": "research/notes/cp326/QUADRATIC_ALTERNATIVE.md",
+      "sha256": "5f0afe53361013246c842b4397c2f9dd8a2a459f26c69ed0cd9329191694435c",
+      "ok": true
+    },
+    "E410-cp327-sparse-columns": {
+      "source": "research/notes/cp327/SPARSE_RECIPIENTS.md",
+      "sha256": "665bef209f42baffd09b2ced051fdbacaf2542dfea6a8fb6a5a1bbbfcc670bf6",
+      "ok": true
+    },
+    "E410-cp327-large-columns": {
+      "source": "research/notes/cp327/SPARSE_RECIPIENTS.md",
+      "sha256": "665bef209f42baffd09b2ced051fdbacaf2542dfea6a8fb6a5a1bbbfcc670bf6",
+      "ok": true
+    },
+    "E410-cp327-excess": {
+      "source": "research/notes/cp327/EXCESS_FLOW.md",
+      "sha256": "8ecf6c902ea274598b791e99af7562b4913992d70d29d5917b0d44f904546e9d",
+      "ok": true
+    },
+    "E410-cp327-excess-cycles": {
+      "source": "research/notes/cp327/EXCESS_FLOW.md",
+      "sha256": "8ecf6c902ea274598b791e99af7562b4913992d70d29d5917b0d44f904546e9d",
+      "ok": true
+    },
+    "E410-cp328-inverse-frequency": {
+      "source": "research/notes/cp328/INVERSE_FREQUENCIES.md",
+      "sha256": "406bb16198f433d2b67783774a696b052da69309e2678c2064f18283e1245772",
+      "ok": true
+    },
+    "E410-cp328-order-families": {
+      "source": "research/notes/cp328/SHORT_ORDERS.md",
+      "sha256": "0912d1e09780539601039e485d343ae0f4731936177502c659d2ab2690f9eb09",
+      "ok": true
+    },
+    "E410-cp328-strip": {
+      "source": "research/notes/cp328/ALL_ORDERS.md",
+      "sha256": "8f406e25060c31e05169d1a3e48fcfc2f01acff4bd0a9f23249685b10e7df5e4",
+      "ok": true
+    },
+    "E410-cp328-all-orders": {
+      "source": "research/notes/cp328/ALL_ORDERS.md",
+      "sha256": "8f406e25060c31e05169d1a3e48fcfc2f01acff4bd0a9f23249685b10e7df5e4",
+      "ok": true
+    },
+    "E410-cp329-coset-variance": {
+      "source": "research/notes/cp329/COSET_PAIRS.md",
+      "sha256": "6f22296bf0def144467ccd9bdfe9eaa955a71dc4f1599c9771f517dafd3a21a6",
+      "ok": true
+    },
+    "E410-cp329-pair-error": {
+      "source": "research/notes/cp329/COSET_PAIRS.md",
+      "sha256": "6f22296bf0def144467ccd9bdfe9eaa955a71dc4f1599c9771f517dafd3a21a6",
+      "ok": true
+    },
+    "E410-cp329-sparse-transfer": {
+      "source": "research/notes/cp329/SPARSE_AND_ORDER.md",
+      "sha256": "9d08ddcc4279bf5a24912720b95b00e4a0ed626b0c9a57f3561ec22c0b83bd1c",
+      "ok": true
+    },
+    "E410-cp329-large-powers": {
+      "source": "research/notes/cp329/SPARSE_AND_ORDER.md",
+      "sha256": "9d08ddcc4279bf5a24912720b95b00e4a0ed626b0c9a57f3561ec22c0b83bd1c",
+      "ok": true
+    },
+    "E410-cp329-order-range": {
+      "source": "research/notes/cp329/SPARSE_AND_ORDER.md",
+      "sha256": "9d08ddcc4279bf5a24912720b95b00e4a0ed626b0c9a57f3561ec22c0b83bd1c",
+      "ok": true
+    },
+    "E410-cp330-row-split": {
+      "source": "research/notes/cp330/SPLITTING.md",
+      "sha256": "f071f3488f7cee15ca7d4d18173722b6fa700fb9a66abb44451700262782bef2",
+      "ok": true
+    },
+    "E410-cp330-graph-loss": {
+      "source": "research/notes/cp330/SPLITTING.md",
+      "sha256": "f071f3488f7cee15ca7d4d18173722b6fa700fb9a66abb44451700262782bef2",
+      "ok": true
+    },
+    "E410-cp330-ordinary": {
+      "source": "research/notes/cp330/ESCAPE.md",
+      "sha256": "bcf0410179a7d366e527e2fa88d7f05f9783a223a5b3c7e580e1d041098c9362",
+      "ok": true
+    },
+    "E410-cp330-escape": {
+      "source": "research/notes/cp330/ESCAPE.md",
+      "sha256": "bcf0410179a7d366e527e2fa88d7f05f9783a223a5b3c7e580e1d041098c9362",
+      "ok": true
+    }
+  },
+  "supplied_replays": {
+    "cp324": {
+      "script": "research/experiments/cp324/check_return_deficit.py",
+      "script_sha256": "6f0e31c7d70bd831cc820aa4206f2408962b4fb01443cc445ee6dc389e900f27",
+      "saved_output": "research/experiments/cp324/OUTPUT.txt",
+      "saved_output_sha256": "64f5a1624205aac70535b29c7e78a052b655fdd1f0379bacc93d97fda47d9502",
+      "returncode": 0,
+      "stdout_matches_saved": true,
+      "lines": 6
+    },
+    "cp325": {
+      "script": "research/experiments/cp325/check_quadratic_forest.py",
+      "script_sha256": "0f86326e53b34cb126f6466ae671d7a3cc5d44eebeec18dce2fbf527da5d3d03",
+      "saved_output": "research/experiments/cp325/OUTPUT.txt",
+      "saved_output_sha256": "83e0222b56e506341fdf4fbfeaf628b97d5b1dd9d5334ded2a14d6a0e2b91b09",
+      "returncode": 0,
+      "stdout_matches_saved": true,
+      "lines": 6
+    },
+    "cp326": {
+      "script": "research/experiments/cp326/check_multiplicity.py",
+      "script_sha256": "d5d97011aa7f095aefa8fb7775c12d68a2a6a06547580806ac9e98390f0d8a47",
+      "saved_output": "research/experiments/cp326/OUTPUT.txt",
+      "saved_output_sha256": "0887ed8b427eb7e277f8883be5142fe6b1a4b40ec25fccd869a5de127c1e9c86",
+      "returncode": 0,
+      "stdout_matches_saved": true,
+      "lines": 7
+    },
+    "cp327": {
+      "script": "research/experiments/cp327/check_excess.py",
+      "script_sha256": "b448518e0b78bbf9007358762ba47f065e17e82bbf20a6c60151cad28456566b",
+      "saved_output": "research/experiments/cp327/OUTPUT.txt",
+      "saved_output_sha256": "b43a011b23346f5e443d43e96170d3d7e27820b0ac5daa39ed4dca8b804532c8",
+      "returncode": 0,
+      "stdout_matches_saved": true,
+      "lines": 5
+    },
+    "cp328": {
+      "script": "research/experiments/cp328/check_inverse.py",
+      "script_sha256": "db8be58bec068843b12e783b7bcb6251f537142ed79d6a5a9352f4ccb7e9d5e4",
+      "saved_output": "research/experiments/cp328/OUTPUT.txt",
+      "saved_output_sha256": "8cc9823bc8b5f4018a44a0fed725e16fd511bd36770a51fa6c69f086b0137199",
+      "returncode": 0,
+      "stdout_matches_saved": true,
+      "lines": 7
+    },
+    "cp329": {
+      "script": "research/experiments/cp329/check_pairs.py",
+      "script_sha256": "9d66997919dd22b0125cc3e05254910df5237287236853d3a4b09637ba8d674e",
+      "saved_output": "research/experiments/cp329/OUTPUT.txt",
+      "saved_output_sha256": "2ae7008a60e92c6afa5c03ea43ad6dccf8c829fc0916bde3935fa5b353651d6b",
+      "returncode": 0,
+      "stdout_matches_saved": true,
+      "lines": 4
+    },
+    "cp330": {
+      "script": "research/experiments/cp330/check_split.py",
+      "script_sha256": "2af14dc3ba4623844bfa5f38b55ac0d13c76dc95b59e98479ad982ac0c918235",
+      "saved_output": "research/experiments/cp330/OUTPUT.txt",
+      "saved_output_sha256": "82058e077e729e418e57001c1e54352c611ca0a91943f041f3d3d25d85d2e147",
+      "returncode": 0,
+      "stdout_matches_saved": true,
+      "lines": 4
+    }
+  },
+  "independent_checks": {
+    "cp323": {
+      "truncated_band_checks": 40,
+      "pointwise_cutoff_checks": 15
+    },
+    "cp324": {
+      "batches_checked": 796,
+      "min_exact_ratio_ge_1": "1574/121"
+    },
+    "cp325": {
+      "q1_collisions_5mod6": 0,
+      "parent_separation_checks": 976,
+      "cloud_constants": {
+        "1": "2/5",
+        "2": "4/7",
+        "3": "2/3",
+        "4": "8/11",
+        "5": "10/13"
+      }
+    },
+    "cp326": {
+      "lp_vertices": 10,
+      "max_29w_plus_7n": "9",
+      "min_n_plus_29z_over_24": "1/4",
+      "packet_checks": 345,
+      "max_excess_over_5loglog3d": -1.529696
+    },
+    "cp327_330": {
+      "cp327_beta_threshold": "5/8",
+      "cp328_kloosterman_checks": 79,
+      "cp328_fejer_counterexample_exact": "48",
+      "cp330_convex_checks": 30
+    }
+  }
+}

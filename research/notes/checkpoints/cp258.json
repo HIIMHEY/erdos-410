@@ -1,0 +1,159 @@
+{
+  "id": "cp258",
+  "parent": "cp257",
+  "parent_sha256": "f10aa72dad19e916ee7c3e337bd34e9443c89567d9becd0737a3d6f3baec38f3",
+  "status": "open",
+  "summary": "A cyclotomic angle estimate gives exponential residence under a condition on a single minimizing recipient, uniformly in width. In a finite stationary component with all log shares positive, either two algebraic constraints recur or different prime orders merge.",
+  "established": [
+    "Cp238 remains the protected uniform superpolynomial result. All cp258 arguments are solo paper results pending independent review.",
+    "Isolating a prime ideal from complete cyclotomic packets gives a lower exponent approaching half the field degree. A residue weight modulo three turns this into growth if each step covers one minimizing recipient.",
+    "A separate inequality on circles controls sums over recipients and yields another sufficient condition. A two-coordinate version tests quadratic triples even with a free common angle.",
+    "At a recurring hypersurface with a prime-index angle equation, continuation near infinity forces two equal rows in a later ordinary transfer product. For index three a critical point forbids the required singular step.",
+    "With finite shapes and positive log shares, a connected stationary component must see codimension at least two or a prime supplied at distinct prime orders. The latter is impossible when the lengths have only two possible prime divisors."
+  ],
+  "obstacle": "A slow orbit need not isolate its smallest recipient. The return argument currently uses a hypersurface and positive mass on each label. Higher codimension, mixed orders, vanishing log shares, escaping shapes and diffuse mass remain open. Neither unrestricted growth target is proved.",
+  "next": [
+    "Test the return and critical point arguments with extra equations and with prime factors negligible on the leading scale.",
+    "Control the cumulative cost of failures at the minimizing prime. Investigate the circle inequality on actual complete subsystems with unbounded width."
+  ],
+  "evidence": [
+    "research/notes/cp258/CYCLOTOMIC_GROWTH.md",
+    "research/notes/cp258/ANGLE_SUMS.md",
+    "research/notes/cp258/RETURN.md",
+    "research/notes/cp258/TWO_EQUATIONS.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp258-isolate",
+      "source": "research/notes/cp258/CYCLOTOMIC_GROWTH.md",
+      "location": "Sections 1 and 2",
+      "premises": "Fixed odd index d. Signed ideal combination isolating one split pair with bounded multiplier k. No bound on the number of suppliers.",
+      "conclusion": "For delta the sum of absolute coefficients divided by the respective source primes, log(1/delta) is at most (2+epsilon)log(q)/phi(d) plus a constant.",
+      "mathematical_verdict": "Unconditional solo paper argument. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp258/CYCLOTOMIC_GROWTH.md"
+      ],
+      "source_sha256": "007a9b4ddb9675e49defb3bab75a7a5bea01079fc5b06eb9ca5e138614824bde"
+    },
+    {
+      "id": "E410-cp258-minimum",
+      "source": "research/notes/cp258/CYCLOTOMIC_GROWTH.md",
+      "location": "Sections 3 to 5",
+      "premises": "At each step some minimizer of the specified weighted log prime has a bounded certificate with the source restriction at three. Exceptional steps are charged separately.",
+      "conclusion": "N is O(1+L_N) uniformly in width and exponents, logarithmic in L_N above a threshold on the initial minimum. In general the positive drops of the log minimum on uncovered steps enter the bound.",
+      "mathematical_verdict": "Unconditional solo paper argument. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp258/CYCLOTOMIC_GROWTH.md"
+      ],
+      "source_sha256": "007a9b4ddb9675e49defb3bab75a7a5bea01079fc5b06eb9ca5e138614824bde"
+    },
+    {
+      "id": "E410-cp258-circles",
+      "source": "research/notes/cp258/ANGLE_SUMS.md",
+      "location": "Sections 1 to 4",
+      "premises": "The stated norm inequality on circles for the actual signed ideal matrices. For the separate pair obstruction the quadratic rows have at least three copies and a distinct selected pair.",
+      "conclusion": "An aggregate reciprocal estimate and nonlinear two-step contraction imply exponential residence under coverage. The pair inequality requires a constant at least a fixed multiple of the square root of the minimum output.",
+      "mathematical_verdict": "Unconditional solo paper argument. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp258/CYCLOTOMIC_GROWTH.md",
+        "research/notes/cp258/ANGLE_SUMS.md"
+      ],
+      "source_sha256": "78fb9990bf524ac1862e176909b695516a7676826207a95847099311ea069aed"
+    },
+    {
+      "id": "E410-cp258-return",
+      "source": "research/notes/cp258/RETURN.md",
+      "location": "Sections 1 to 4",
+      "premises": "Finite shapes and positive masses in a stationary connected component. One equation of the specified type in codimension one. Prime-index angular relations meet its support and smoothness requirements.",
+      "conclusion": "Two different rows on the support must coincide in a finite later product of the ordinary normalized transfers.",
+      "mathematical_verdict": "Unconditional solo paper argument. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp258/RETURN.md"
+      ],
+      "source_sha256": "0f7e104b361849b8a3ed1a0a12b58d80c634f835b8f57acd86a22fb8f70e64a5"
+    },
+    {
+      "id": "E410-cp258-critical",
+      "source": "research/notes/cp258/TWO_EQUATIONS.md",
+      "location": "Sections 2 and 3",
+      "premises": "Codimension at most one in the equality type. For the critical point proof an angular relation at index three, followed by invertible square ordinary transfers up to the proposed first left kernel.",
+      "conclusion": "Each prime-index angular left nullity is at most one, with only an odd rational character possible. A relation at three forbids the proposed left kernel, including one at the initial step.",
+      "mathematical_verdict": "Unconditional solo paper argument. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp258/RETURN.md",
+        "research/notes/cp258/TWO_EQUATIONS.md"
+      ],
+      "source_sha256": "4d6737ff1549ba638db9f1c79e71d0f97faf1405de0ed1bf2813be60aed767c3"
+    },
+    {
+      "id": "E410-cp258-dichotomy",
+      "source": "research/notes/cp258/TWO_EQUATIONS.md",
+      "location": "Sections 1 to 6",
+      "premises": "Stationary component of a slow orbit with finite shapes at each date and all component log fractions positive.",
+      "conclusion": "Dates with algebraic codimension at least two or a recipient supplied at two distinct prime orders recur in both directions almost surely. If only two prime divisors of the lengths occur, the mixed case is impossible.",
+      "mathematical_verdict": "Unconditional solo paper argument. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp258/CYCLOTOMIC_GROWTH.md",
+        "research/notes/cp258/RETURN.md",
+        "research/notes/cp258/TWO_EQUATIONS.md"
+      ],
+      "source_sha256": "4d6737ff1549ba638db9f1c79e71d0f97faf1405de0ed1bf2813be60aed767c3"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp258-isolate",
+      "relation": "uses",
+      "to": "E410-cp253-independence"
+    },
+    {
+      "from": "E410-cp258-minimum",
+      "relation": "uses",
+      "to": "E410-cp258-isolate"
+    },
+    {
+      "from": "E410-cp258-circles",
+      "relation": "uses",
+      "to": "E410-cp258-isolate"
+    },
+    {
+      "from": "E410-cp258-return",
+      "relation": "uses",
+      "to": "E410-cp257-transport"
+    },
+    {
+      "from": "E410-cp258-critical",
+      "relation": "uses",
+      "to": "E410-cp258-return"
+    },
+    {
+      "from": "E410-cp258-dichotomy",
+      "relation": "uses",
+      "to": "E410-cp258-critical"
+    },
+    {
+      "from": "E410-cp258-dichotomy",
+      "relation": "uses",
+      "to": "E410-cp258-return"
+    },
+    {
+      "from": "E410-cp258-dichotomy",
+      "relation": "uses",
+      "to": "E410-cp258-isolate"
+    },
+    {
+      "from": "E410-cp258-dichotomy",
+      "relation": "uses",
+      "to": "E410-cp258-minimum"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/notes/cp258": "ec6c615d05be7fabeb16cfaff971b123184380efdf909991277d9f3dcc33a843"
+  }
+}

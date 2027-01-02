@@ -1,0 +1,7 @@
+complete Kloosterman moment: (q,a,c) cells 1552
+sieve denominators and quadratic forms 1188
+reciprocal sieve expansions 336 zero residues excluded 336
+positive kernel CRT cells 1791 actual hits in [1,P] 58
+old center counterexample, k=1..8: 16k, not 8k
+order partitions 243 orders per partition 75
+rational balance cells 144 tail exponent -938/25

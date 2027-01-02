@@ -1,0 +1,158 @@
+{
+  "id": "cp330",
+  "parent": "cp329",
+  "parent_sha256": "0941bf0b1dd2bb2286bad32c90caad4522af4de6c8eef73ee80f9bf2160b68f1",
+  "status": "open",
+  "summary": "Every sufficiently late window of C(log L)^3 steps carries a cumulative share at least one above c L_t^(2/3)/(log L_t)^2. The proof uses a logarithmic form and a convex function of the transferred log size to control long chains and cycles without abc.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. Neither positive lower exponential growth nor the full root limit is proved.",
+    "CP328 and CP329 give paper bounds on transfer at arbitrary slowdown, including sparse receiving sets and large orders. CP329 treats ordinary inflow into powers of log size > H^β at a linear cutoff for β > 1/2.",
+    "CP330 gives an unconditional solo paper lower bound on the upper mass. For every seed the liminf of (log L_T)^3 times the prefix mean share above c L_t^(2/3)/(log L_t)^2 is positive.",
+    "The same argument bounds large powers on all paths and cycles in terms of actual imports to the large receiving columns. It retains a cubic logarithmic cost."
+  ],
+  "obstacle": "Large prime factors now have a forced share on short windows, but that share can coexist with very small reciprocal gain. Concentrated returns from larger bases, upper-range ordinary transfers and diffuse large quadratic rows still require control.",
+  "next": [
+    "Analyze the actual incoming supply needed to restore large powers. Charge only transfers that increase their potential, and compare the size of the importing primes with the target exponent.",
+    "Seek a stronger dichotomy for prime powers above the new cutoff by combining CP329's length restriction with the order distributions and new path bound."
+  ],
+  "evidence": [
+    "research/notes/cp330/SPLITTING.md",
+    "research/notes/cp330/ESCAPE.md",
+    "research/notes/cp330/CHECKS.md",
+    "research/experiments/cp330/check_split.py",
+    "research/experiments/cp330/OUTPUT.txt",
+    "research/notes/cp329/COSET_PAIRS.md",
+    "research/notes/cp329/SPARSE_AND_ORDER.md",
+    "research/notes/cp327/EXCESS_FLOW.md",
+    "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+    "research/notes/cp323/PREFIX_BANDS.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp330-row-split",
+      "source": "research/notes/cp330/SPLITTING.md",
+      "location": "Section 1, (1)–(2)",
+      "premises": "A=log H, p,q≤Y≤CH. A^5≤m=e log p≤2H. P=log σ(p^e), q divides that packet, W is log size outside q.",
+      "conclusion": "For all sufficiently large H, W(1+log(P/W)) ≫ m/A² and W ≥ P/A³ by Matveev II with the cofactor in the final position.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp330/SPLITTING.md",
+        "research/notes/cp330/CHECKS.md",
+        "research/experiments/cp330/check_split.py",
+        "research/experiments/cp330/OUTPUT.txt"
+      ],
+      "source_sha256": "f071f3488f7cee15ca7d4d18173722b6fa700fb9a66abb44451700262782bef2"
+    },
+    {
+      "id": "E410-cp330-graph-loss",
+      "source": "research/notes/cp330/SPLITTING.md",
+      "location": "Sections 2–3, (3)–(5)",
+      "premises": "H≤L_t<2H throughout N steps including endpoints, 1≤B≤H, 3≤Y≤CH. I and V count other supply to columns over B from above Y and from non-edges respectively.",
+      "conclusion": "The sum of mass at p≤Y above max((log H)^5,B(log H)^3) is O((log H)^2(1+log(2H/B))(H+I+V)), including long paths and cycles. The quantitative consequences use CP329.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp330/SPLITTING.md",
+        "research/notes/cp330/CHECKS.md",
+        "research/experiments/cp330/check_split.py",
+        "research/experiments/cp330/OUTPUT.txt"
+      ],
+      "source_sha256": "f071f3488f7cee15ca7d4d18173722b6fa700fb9a66abb44451700262782bef2"
+    },
+    {
+      "id": "E410-cp330-ordinary",
+      "source": "research/notes/cp330/ESCAPE.md",
+      "location": "Sections 1–3, (3)–(4)",
+      "premises": "H≤log a≤2H, H^(3/5)≤Y≤H^(2/3), p,q≤Y and transfers outside the CP310 graph.",
+      "conclusion": "Total ordinary transfer is O(Y^(3/2)+Y H^(1/3)/log H+H^(99/100)). The proof sifts exact-order representatives and splits at a totient threshold.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp330/ESCAPE.md",
+        "research/notes/cp330/CHECKS.md",
+        "research/experiments/cp330/check_split.py",
+        "research/experiments/cp330/OUTPUT.txt"
+      ],
+      "source_sha256": "bcf0410179a7d366e527e2fa88d7f05f9783a223a5b3c7e580e1d041098c9362"
+    },
+    {
+      "id": "E410-cp330-escape",
+      "source": "research/notes/cp330/ESCAPE.md",
+      "location": "Opening statements (1)–(2) and Section 4",
+      "premises": "Every seed ≥2, with no rate assumption. H≤L_t<2H on any N-step band, or any sufficiently late starting date with log height L.",
+      "conclusion": "For absolute c>0, the sum of shares above c H^(2/3)/(log H)^2 is ≫ N/(log H)^3 up to an additive constant. On every late window of length ceil(C(log L)^3) the cumulative share above a corresponding moving cutoff is at least one. The weighted prefix liminf (2) is positive.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp330/ESCAPE.md",
+        "research/notes/cp330/CHECKS.md",
+        "research/experiments/cp330/check_split.py",
+        "research/experiments/cp330/OUTPUT.txt"
+      ],
+      "source_sha256": "bcf0410179a7d366e527e2fa88d7f05f9783a223a5b3c7e580e1d041098c9362"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp330-row-split",
+      "relation": "uses",
+      "to": "S8-strip"
+    },
+    {
+      "from": "E410-cp330-graph-loss",
+      "relation": "uses",
+      "to": "E410-cp330-row-split"
+    },
+    {
+      "from": "E410-cp330-graph-loss",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp330-graph-loss",
+      "relation": "uses",
+      "to": "E410-cp327-excess"
+    },
+    {
+      "from": "E410-cp330-graph-loss",
+      "relation": "uses",
+      "to": "E410-cp329-large-powers"
+    },
+    {
+      "from": "E410-cp330-ordinary",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp330-ordinary",
+      "relation": "uses",
+      "to": "E410-cp328-inverse-frequency"
+    },
+    {
+      "from": "E410-cp330-ordinary",
+      "relation": "uses",
+      "to": "E410-cp328-order-families"
+    },
+    {
+      "from": "E410-cp330-ordinary",
+      "relation": "uses",
+      "to": "E410-cp329-coset-variance"
+    },
+    {
+      "from": "E410-cp330-escape",
+      "relation": "uses",
+      "to": "E410-cp330-graph-loss"
+    },
+    {
+      "from": "E410-cp330-escape",
+      "relation": "uses",
+      "to": "E410-cp330-ordinary"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp330": "eb1adc9971fe5c41d81f043b38f5bcf810665ae484070fee4d2ff3f180f2a36d",
+    "research/notes/cp330": "338f222e4831f92fcb9d09d19c199522a41f26f637e4132a38022bf6f2cd2466"
+  },
+  "title": "Unconditional escape to large prime factors on every long window"
+}

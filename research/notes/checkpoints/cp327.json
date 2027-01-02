@@ -1,0 +1,149 @@
+{
+  "id": "cp327",
+  "parent": "cp326",
+  "parent_sha256": "dac60437b84d082f03f6ea71fa8f5b82fbc06752a08a96d740b3597200712532",
+  "status": "open",
+  "summary": "Bounds the total ordinary transfer into any small set of targets. Tracking excess above a mass threshold extends the short-cycle analysis to large powers at primes up to CH on arbitrarily slow bands.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. Both stronger growth targets are open.",
+    "CP326 gives the joint order and multiplicity estimate, a 9/29 upper bound for mean rising quadratic mass on slow bands, and a two-step alternative for the other quadratic rows.",
+    "CP327 bounds transfers outside the CP310 graph entering primes of log mass above H^beta. For beta>5/8 and primes up to CH the normalized mean tends to zero whenever N/H tends to infinity.",
+    "Excess flow controls output splitting, radicals and large prime powers on fixed short cycles with only the actual imports into large columns charged. Polynomial abc is needed only for the conditional consequence."
+  ],
+  "obstacle": "Smaller columns in the upper annulus, sustained exceptional valuations along long routes, and large non-rising quadratic primes can still carry significant mass. No unconditional estimate yet bounds the required imports or eliminates all these cases.",
+  "next": [
+    "Test the narrow strip around sqrt(L log L) by counting simultaneous coincidences of Fourier frequency and second prime modulus.",
+    "Attack the remaining transfers to large prime powers by following exceptional edges along long paths and relating the high-order column scales to CP326."
+  ],
+  "evidence": [
+    "research/notes/cp327/SPARSE_RECIPIENTS.md",
+    "research/notes/cp327/EXCESS_FLOW.md",
+    "research/notes/cp327/CHECKS.md",
+    "research/experiments/cp327/check_excess.py",
+    "research/experiments/cp327/OUTPUT.txt",
+    "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+    "research/notes/cp311/UPPER_ANNULUS_FOURIER_SHKREDOV.md",
+    "research/notes/cp305/TARGET_SIEVE.md",
+    "research/notes/cp324/RETURN_DEFICIT.md",
+    "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+    "research/notes/cp326/ORDER_AND_MULTIPLICITY.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp327-sparse-columns",
+      "source": "research/notes/cp327/SPARSE_RECIPIENTS.md",
+      "location": "Sections 1-2, equations (1)-(6)",
+      "premises": "H<=log a<=log sigma(a)<2H. Primes p,q<=Y<=CH and any selected set of s target primes.",
+      "conclusion": "Outside the static graph the transfer to the selected set is at most H^o(1) times (sqrt(HY)+s sqrt(Y)+H^(1/3) s^(2/3) Y^(5/12)). There is a refined first term and separate lifting cost above a lower target cutoff.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls within the documented scope. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp327/SPARSE_RECIPIENTS.md",
+        "research/notes/cp327/CHECKS.md",
+        "research/experiments/cp327/check_excess.py",
+        "research/experiments/cp327/OUTPUT.txt"
+      ],
+      "source_sha256": "665bef209f42baffd09b2ced051fdbacaf2542dfea6a8fb6a5a1bbbfcc670bf6"
+    },
+    {
+      "id": "E410-cp327-large-columns",
+      "source": "research/notes/cp327/SPARSE_RECIPIENTS.md",
+      "location": "Section 3, equation (7)",
+      "premises": "Target prime powers with full log mass greater than H^beta, beta<1. Use the specified sublinear pointwise regimes or Y=CH and beta>5/8 on a band of N steps.",
+      "conclusion": "The normalized off-graph inflow from p<=Y saves a power at the sublinear cutoffs. At Y=CH it is O(H^(-c)+(N/H)^(-1/4)+1/N) in the band mean.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls within the documented scope. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp327/SPARSE_RECIPIENTS.md",
+        "research/notes/cp327/CHECKS.md",
+        "research/experiments/cp327/check_excess.py",
+        "research/experiments/cp327/OUTPUT.txt"
+      ],
+      "source_sha256": "665bef209f42baffd09b2ced051fdbacaf2542dfea6a8fb6a5a1bbbfcc670bf6"
+    },
+    {
+      "id": "E410-cp327-excess",
+      "source": "research/notes/cp327/EXCESS_FLOW.md",
+      "location": "Sections 1-2, equations (1)-(4)",
+      "premises": "Any actual band H<=L_t<2H with threshold B>0 and cutoff Y<=CH. Locking uses B=H^beta. Charge actual upper inputs into large columns.",
+      "conclusion": "The undelivered log mass from rows of size at least 2B, counting only graph deliveries greater than B, is at most twice the stated budget. This controls the log radical and gives exact exponent locking with a single-scale bound and a separate static bound. Vanishing of the share via polynomial abc is conditional.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls within the documented scope. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp327/EXCESS_FLOW.md",
+        "research/notes/cp327/CHECKS.md",
+        "research/experiments/cp327/check_excess.py",
+        "research/experiments/cp327/OUTPUT.txt"
+      ],
+      "source_sha256": "8ecf6c902ea274598b791e99af7562b4913992d70d29d5917b0d44f904546e9d"
+    },
+    {
+      "id": "E410-cp327-excess-cycles",
+      "source": "research/notes/cp327/EXCESS_FLOW.md",
+      "location": "Section 3, equation (5)",
+      "premises": "Fixed graph at Y<=CH on an actual band. K>=1, B>=max(K log Y+log K,10 log(4H)), H sufficiently large.",
+      "conclusion": "The cumulative mass above 2B on cycles of length at most K is at most 2HK+16(K+1) times their import budget. At Y=CH and beta>5/8 this excludes a positive mean share for fixed K on slow bands with small actual upper imports to the large cycle columns.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls within the documented scope. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp327/EXCESS_FLOW.md",
+        "research/notes/cp327/CHECKS.md",
+        "research/experiments/cp327/check_excess.py",
+        "research/experiments/cp327/OUTPUT.txt"
+      ],
+      "source_sha256": "8ecf6c902ea274598b791e99af7562b4913992d70d29d5917b0d44f904546e9d"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp327-sparse-columns",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp327-sparse-columns",
+      "relation": "uses",
+      "to": "E410-cp311-pair-discrepancy"
+    },
+    {
+      "from": "E410-cp327-large-columns",
+      "relation": "uses",
+      "to": "E410-cp327-sparse-columns"
+    },
+    {
+      "from": "E410-cp327-large-columns",
+      "relation": "uses",
+      "to": "E410-cp305-all-length-transfer"
+    },
+    {
+      "from": "E410-cp327-excess",
+      "relation": "uses",
+      "to": "E410-cp327-large-columns"
+    },
+    {
+      "from": "E410-cp327-excess",
+      "relation": "uses",
+      "to": "E410-cp310-heavy-light-rigidity"
+    },
+    {
+      "from": "E410-cp327-excess",
+      "relation": "uses",
+      "to": "E410-cp321-zero-slowdown-locking"
+    },
+    {
+      "from": "E410-cp327-excess-cycles",
+      "relation": "uses",
+      "to": "E410-cp327-excess"
+    },
+    {
+      "from": "E410-cp327-excess-cycles",
+      "relation": "uses",
+      "to": "E410-cp324-batch-return-deficit"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp327": "7cf35facbbb9f3eca92820abf07bfb1f4285df31ff14c8cf9912cb39abe8592a",
+    "research/notes/cp327": "3e0bde2d5378407b94926f4cfeb49d0f579e841a2da3f626df0d79f35a780c16"
+  },
+  "title": "Sparse recipients and transfers above a mass threshold"
+}

@@ -1,0 +1,9 @@
+Python 3.12.13. Certified 775 primes and 294 seed-2 steps.
+Full packet factorizations checked on 293 edges with both endpoints factored.
+Reduced boundary checks: {'selections': 13875, 'positive exact returns below doubling': 3420, 'those returns with cancellation': 3383}
+First exact return with cancellation and gain below doubling: ([(16, (127, 43)), (17, (13, 11)), (18, (31, 11)), (19, (127, 5)), (20, (127, 43))], Fraction(25367150592, 15372469255), 5461)
+Corrected boundary controls on odd-base rows: {'below 1': 293, 'above 1': 580}.
+Positive integer powers of one corrected ratio of each real sign still give a nontrivial product.
+Two date return checks on seed 2: {'all repeated odd labels': 2971, 'with related immediate supplier': 855, 'all original factors return': 150, 'odd square middle': 0, 'nonempty outside supply at returning recipients': 731}
+Odd square middle control 183^2: all original copies enter returning rows, with outside product 183.
+Exact Cramer weights (3, 2, 6). The two initial binary/ternary ratios cancel at label 3 and give 2.

@@ -1,0 +1,422 @@
+{
+  "python": "3.12.13 (main, Jun  2 2026, 22:47:20) [MSC v.1944 64 bit (AMD64)]",
+  "sympy": "1.14.0",
+  "gmpy2": "2.2.1",
+  "flint": "0.7.1",
+  "hashes": {
+    "sealed_claims": {
+      "E410-cp331-asymmetric-inflow": {
+        "source": "research/notes/cp331/ASYMMETRIC_INFLOW.md",
+        "sha256": "9e1da4772bad60d3ade3d49a78d580b4f24bb03a72272be4ceb5d3d73e96024b",
+        "ok": true
+      },
+      "E410-cp331-annulus-loss": {
+        "source": "research/notes/cp331/ASYMMETRIC_INFLOW.md",
+        "sha256": "9e1da4772bad60d3ade3d49a78d580b4f24bb03a72272be4ceb5d3d73e96024b",
+        "ok": true
+      },
+      "E410-cp331-linnik-import": {
+        "source": "research/notes/cp331/POINTWISE_OBSTRUCTION.md",
+        "sha256": "a61d4c38e2272f056a90683f16ed9fe57b736dc42eb06ea0be208eac162bd577",
+        "ok": true
+      },
+      "E410-cp332-product-threshold": {
+        "source": "research/notes/cp332/PRODUCT_THRESHOLD.md",
+        "sha256": "eb4e1f0a7587d8f012c1aca8fc6fc638d68dbcb094180c399cd2b24778b96b0e",
+        "ok": true
+      },
+      "E410-cp332-annular-return": {
+        "source": "research/notes/cp332/PRODUCT_THRESHOLD.md",
+        "sha256": "eb4e1f0a7587d8f012c1aca8fc6fc638d68dbcb094180c399cd2b24778b96b0e",
+        "ok": true
+      },
+      "E410-cp333-local-square-predecessor": {
+        "source": "research/notes/cp333/PREDECESSOR_AND_SQUARE.md",
+        "sha256": "72c65818ec7266ffa1d8884ba925ee2d7806231407f646bccd742b76f885903d",
+        "ok": true
+      },
+      "E410-cp333-order-excluded-predecessors": {
+        "source": "research/notes/cp333/PREDECESSOR_AND_SQUARE.md",
+        "sha256": "72c65818ec7266ffa1d8884ba925ee2d7806231407f646bccd742b76f885903d",
+        "ok": true
+      },
+      "E410-cp333-bounded-square-pools": {
+        "source": "research/notes/cp333/FINITE_SQUARE_POOLS.md",
+        "sha256": "5242e85c7284d7936f003becda0036cb4b044d1dcf6790e1074fb6f9ed4446c1",
+        "ok": true
+      },
+      "E410-cp334-cyclotomic-spill": {
+        "source": "research/notes/cp334/CYCLOTOMIC_SPILL.md",
+        "sha256": "ecac357f24bffd58b455348f71d47d1ce0c770eed89d2c47da01253fee588298",
+        "ok": true
+      },
+      "E410-cp334-uniform-index": {
+        "source": "research/notes/cp334/CYCLOTOMIC_SPILL.md",
+        "sha256": "ecac357f24bffd58b455348f71d47d1ce0c770eed89d2c47da01253fee588298",
+        "ok": true
+      },
+      "E410-cp334-intermediate-cancellation": {
+        "source": "research/notes/cp334/TWO_STEP_SPILL.md",
+        "sha256": "b6cdd12fe8f406564671098a573418b04da9f2ac215a8a8a3c1acacd42ec9007",
+        "ok": true
+      },
+      "E410-cp334-heavy-alternation": {
+        "source": "research/notes/cp334/TWO_STEP_SPILL.md",
+        "sha256": "b6cdd12fe8f406564671098a573418b04da9f2ac215a8a8a3c1acacd42ec9007",
+        "ok": true
+      },
+      "E410-cp335-reduced-exchange": {
+        "source": "research/notes/cp335/NET_RETURNS.md",
+        "sha256": "0549a42830ede64d09583ea7014daaf749fc088643d3d5b366705a00d31a74d2",
+        "ok": true
+      },
+      "E410-cp335-compensating-exchanges": {
+        "source": "research/notes/cp335/NET_RETURNS.md",
+        "sha256": "0549a42830ede64d09583ea7014daaf749fc088643d3d5b366705a00d31a74d2",
+        "ok": true
+      },
+      "E410-cp335-massive-small-bases": {
+        "source": "research/notes/cp335/NET_RETURNS.md",
+        "sha256": "0549a42830ede64d09583ea7014daaf749fc088643d3d5b366705a00d31a74d2",
+        "ok": true
+      },
+      "E410-cp335-two-date-rebuild": {
+        "source": "research/notes/cp335/TWO_DATE_REBUILD.md",
+        "sha256": "c4648c6b76f2463edd9e542dba4f2c594e6531230fc729bc7a57b439c38ea967",
+        "ok": true
+      },
+      "E410-cp336-deep-supplier-lists": {
+        "source": "research/notes/cp336/DEEP_SUPPLIERS.md",
+        "sha256": "3a1375cf3a7d671c146181f064544a50b96b0f60eed17dc619cafae3ff19dfcb",
+        "ok": true
+      },
+      "E410-cp336-light-two-step-supply": {
+        "source": "research/notes/cp336/DEEP_SUPPLIERS.md",
+        "sha256": "3a1375cf3a7d671c146181f064544a50b96b0f60eed17dc619cafae3ff19dfcb",
+        "ok": true
+      },
+      "E410-cp336-depth-cutoff-band": {
+        "source": "research/notes/cp336/LIGHT_IMPORTS_ON_A_BAND.md",
+        "sha256": "330bc18f68bf3beb194a0fc4094b0e08eff4597fd2ac923a6499a4db9022d5e7",
+        "ok": true
+      },
+      "E410-cp337-backward-compression": {
+        "source": "research/notes/cp337/REBUILD_WITH_WIDE_INTERMEDIATES.md",
+        "sha256": "8399f87354e1e8c5942cda8a020d1538dff1c51527b9aae2b01ebbb410067500",
+        "ok": true
+      },
+      "E410-cp337-wide-return-supply": {
+        "source": "research/notes/cp337/REBUILD_WITH_WIDE_INTERMEDIATES.md",
+        "sha256": "8399f87354e1e8c5942cda8a020d1538dff1c51527b9aae2b01ebbb410067500",
+        "ok": true
+      },
+      "E410-cp337-descendant-reunion-budget": {
+        "source": "research/notes/cp337/REBUILD_WITH_WIDE_INTERMEDIATES.md",
+        "sha256": "8399f87354e1e8c5942cda8a020d1538dff1c51527b9aae2b01ebbb410067500",
+        "ok": true
+      },
+      "E410-cp338-traffic-and-delay": {
+        "source": "research/notes/cp338/LONGER_RETURN_CORRIDORS.md",
+        "sha256": "99ae21acd75f24c2dd49322412a44292fb8a609d34362508d3db7b1eb28fe0f2",
+        "ok": true
+      },
+      "E410-cp338-inventory-diversity": {
+        "source": "research/notes/cp338/LONGER_RETURN_CORRIDORS.md",
+        "sha256": "99ae21acd75f24c2dd49322412a44292fb8a609d34362508d3db7b1eb28fe0f2",
+        "ok": true
+      },
+      "E410-cp338-polynomial-endpoint-replacement": {
+        "source": "research/notes/cp338/CHANGING_SMALLER_ENDPOINTS.md",
+        "sha256": "678f349867d0509142115a0a96e993b28ff6a12fa9f59cd25daf516a56d74b55",
+        "ok": true
+      },
+      "E410-cp339-collective-spill": {
+        "source": "research/notes/cp339/PREDECESSOR_OF_A_CONCENTRATED_STATE.md",
+        "sha256": "e46b005e404ac81ee1f1cf03fdff5f54d7cac41a4d8f763db90059e18a8118e7",
+        "ok": true
+      },
+      "E410-cp339-required-medium-predecessor": {
+        "source": "research/notes/cp339/PREDECESSOR_OF_A_CONCENTRATED_STATE.md",
+        "sha256": "e46b005e404ac81ee1f1cf03fdff5f54d7cac41a4d8f763db90059e18a8118e7",
+        "ok": true
+      },
+      "E410-cp340-two-step-residual-debit": {
+        "source": "research/notes/cp340/TWO_STEP_SCALE_SPILL.md",
+        "sha256": "9765a318715f1f2d607de84006a447a35c03fe0b8d55136fc8e5302a497dbe6c",
+        "ok": true
+      },
+      "E410-cp340-interval-flow-attribution": {
+        "source": "research/notes/cp340/TWO_STEP_SCALE_SPILL.md",
+        "sha256": "9765a318715f1f2d607de84006a447a35c03fe0b8d55136fc8e5302a497dbe6c",
+        "ok": true
+      },
+      "E410-cp341-split-ideal-order": {
+        "source": "research/notes/cp341/SQUARE_COMPLETION_CLASS_ORDER.md",
+        "sha256": "d168a2cf11f318d91c85aa0e676138950e08b2a3be47b5015c6b0605130f8d5b",
+        "ok": true
+      },
+      "E410-cp341-dominant-square-completion": {
+        "source": "research/notes/cp341/SQUARE_COMPLETION_CLASS_ORDER.md",
+        "sha256": "d168a2cf11f318d91c85aa0e676138950e08b2a3be47b5015c6b0605130f8d5b",
+        "ok": true
+      },
+      "E410-cp341-residual-square-class-reuse": {
+        "source": "research/notes/cp341/SQUARE_COMPLETION_CLASS_ORDER.md",
+        "sha256": "d168a2cf11f318d91c85aa0e676138950e08b2a3be47b5015c6b0605130f8d5b",
+        "ok": true
+      },
+      "E410-cp342-quadratic-projection": {
+        "source": "research/notes/cp342/QUADRATIC_PROJECTION.md",
+        "sha256": "8e6f164489fb5e192f5856810c3d7ba969fbf3910f16e3fa83b18ae8be6ceb06",
+        "ok": true
+      },
+      "E410-cp342-odd-spill": {
+        "source": "research/notes/cp342/ODD_VALUES.md",
+        "sha256": "83a4485f720a398f8f236d7c6b785aa730da91ad8cc10d3fd64497bc8e700999",
+        "ok": true
+      },
+      "E410-cp342-two-updates": {
+        "source": "research/notes/cp342/TWO_UPDATES.md",
+        "sha256": "a9a42fb43ebd1c11f3983dac396c21d92e313a73d8b0a884d68d2636e078ec08",
+        "ok": true
+      },
+      "E410-cp343-band-suppliers": {
+        "source": "research/notes/cp343/STATIC_SUPPLIERS.md",
+        "sha256": "44b9daebd7f7d29505bce85f865b9be5631a89e08419f1d61f43547e9c4f95ce",
+        "ok": true
+      },
+      "E410-cp343-occupied-heights": {
+        "source": "research/notes/cp343/OCCUPIED_HEIGHTS.md",
+        "sha256": "0b02c2778cfcfc7cc5b398e3bde36861dddca29acc5e44c10153684ef4c90fe1",
+        "ok": true
+      },
+      "E410-cp344-unique-predecessor": {
+        "source": "research/notes/cp344/ONE_PREDECESSOR.md",
+        "sha256": "103b58a1e3d5dbe3b2b604e0484bdb3faf1ddd26074d89e488fe201e22108b4a",
+        "ok": true
+      },
+      "E410-cp344-three-step-lengths": {
+        "source": "research/notes/cp344/THREE_UPDATES.md",
+        "sha256": "d323be4750a8225366fc1a7acb2bcd01ef305d27f47ffb422cfc358b87c2ccaa",
+        "ok": true
+      },
+      "E410-cp345-across-heights": {
+        "source": "research/notes/cp345/PREDECESSOR_ACROSS_HEIGHTS.md",
+        "sha256": "8a4acc0962b2b505396e5da1cdb4cc4c6e054253e5c2af1cf13102d8389e50c1",
+        "ok": true
+      },
+      "E410-cp345-same-start-suppliers": {
+        "source": "research/notes/cp345/DISTINCT_STARTS.md",
+        "sha256": "66d7ed1d245fe0f25ce94a541d6bf49bf6151aee2dd76108f5db3cae08ac0a72",
+        "ok": true
+      },
+      "E410-cp345-distinct-start-budget": {
+        "source": "research/notes/cp345/DISTINCT_STARTS.md",
+        "sha256": "66d7ed1d245fe0f25ce94a541d6bf49bf6151aee2dd76108f5db3cae08ac0a72",
+        "ok": true
+      }
+    },
+    "unsealed_drafts": {
+      "research/notes/cp333_draft/ONE_PRECEDING_STEP.md": "635c8403dc3cf14622e2f338703a14c493611e2ad1a2effd2d54bf44cdab399a",
+      "research/notes/cp341_draft/RADICAL_AND_CLOCK_CONTROLS.md": "944b743aad31cf91ddb24d3b13155b8772b7d6b29e482c6323ac5f5f2c0d4ebe"
+    }
+  },
+  "supplied_replays": {
+    "cp331": {
+      "script": "research/experiments/cp331/check_inflow.py",
+      "script_sha256": "3e5bdf19abdfdb27092667dc00cc93c987e5c4989d1289cc592ffaf837ae2f05",
+      "saved_output": "research/experiments/cp331/OUTPUT.txt",
+      "saved_output_sha256": "a53e398d30e95c0aeb42810d3c91665f58c2d0559595c3e1fab81068c5ddaf2b",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp332": {
+      "script": "research/experiments/cp332/check_product_threshold.py",
+      "script_sha256": "9f860e5e37cf0bffddb85c48832129cccb95ebeee0c2d0487970f5fcb94005a0",
+      "saved_output": "research/experiments/cp332/OUTPUT.txt",
+      "saved_output_sha256": "b3840e1f85f03612bd7e947c4553534a8a5921867ff01541c533584b89665554",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp333_pred": {
+      "script": "research/experiments/cp333/check_predecessors.py",
+      "script_sha256": "db939fca2680f81ef4599b7c29b9b877ef815b8d195827154da20904d60b1129",
+      "saved_output": "research/experiments/cp333/PREDECESSOR_OUTPUT.txt",
+      "saved_output_sha256": "51824521e59f1fc7c1425b0b5c4dbe9cba95e2d5d11daecb5484332aad8e94ac",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp334": {
+      "script": "research/experiments/cp334/check_spill.py",
+      "script_sha256": "67bf187c2523a4de0dcabe3d18a34b88dbc0d2354497a5638110e4d473fd3c41",
+      "saved_output": "research/experiments/cp334/OUTPUT.txt",
+      "saved_output_sha256": "2e00f6eff6d239e5a1f5bc32c07399eddd824ce2dcd619eeb21a248adaab3c6b",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp335": {
+      "script": "research/experiments/cp335/check_net_returns.py",
+      "script_sha256": "8a6d40b717ad3ff7d2682ca8458723948274947c0eb9a23f6ff27f3c48d710f9",
+      "saved_output": "research/experiments/cp335/OUTPUT.txt",
+      "saved_output_sha256": "b97384ff6f74bdadd0aa32ccbf69bc39134f79ec8bed9dde6566c55e7dc15ca6",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp336": {
+      "script": "research/experiments/cp336/check_deep_suppliers.py",
+      "script_sha256": "3c38aea6ab4f091abddbb002f1a7e791e4576acaf49b64630c82c8c0ec121a0a",
+      "saved_output": "research/experiments/cp336/OUTPUT.txt",
+      "saved_output_sha256": "46d13d7043edf63744e400c10f96e3b05d92b2246c119c1509469ecc20172c88",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp337": {
+      "script": "research/experiments/cp337/check_descendant_budget.py",
+      "script_sha256": "a68a80f17b2a2a74f72e79814a381a24f41cc98af29def80fff57182ed065366",
+      "saved_output": "research/experiments/cp337/OUTPUT.txt",
+      "saved_output_sha256": "8d58cf856924e849b3c1e96eb901a91e0ebb49af5419ab4fc71993f8ba3012a6",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp338": {
+      "script": "research/experiments/cp338/check_traffic_width.py",
+      "script_sha256": "64d8963eee5409841e07ab65ff6de8da6e8f583d28ce0caa0581ff141540db10",
+      "saved_output": "research/experiments/cp338/OUTPUT.txt",
+      "saved_output_sha256": "5e84f1e1be3c6e56581f984a4145f12b234c09953194fb7fcbf9e0aaf79b2352",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp339": {
+      "script": "research/experiments/cp339/check_spill_packets.py",
+      "script_sha256": "8d95382fdee38c2ded274b356462c06be9f502cedf0826f10dcae4767c6e5df0",
+      "saved_output": "research/experiments/cp339/OUTPUT.txt",
+      "saved_output_sha256": "1fd888d23b1afb5794ab8d04ec976434c607e9267ef9a9396a4c2666604c2fb1",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp340": {
+      "script": "research/experiments/cp340/check_scale_spill.py",
+      "script_sha256": "90e2fccf00347adf40ee4f7b9c4ba00bd582e3df238200c0b21cad56b73d7265",
+      "saved_output": "research/experiments/cp340/OUTPUT.txt",
+      "saved_output_sha256": "8a1ee9e008a497f29daafdc65917043bf047632f2d8907a3e81e4c55b26fbdd8",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp341": {
+      "script": "research/experiments/cp341/check_class_order.py",
+      "script_sha256": "80f9c734d993f86be0f0a21b343f6090b01efb85d293d38d2b072ed78c95ae9b",
+      "saved_output": "research/experiments/cp341/OUTPUT.txt",
+      "saved_output_sha256": "9fa9f4cf03eb37555c44f5b83ca17ee6068da474de11369f88c5f68d540d24ce",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp342": {
+      "script": "research/experiments/cp342/check_projection.py",
+      "script_sha256": "f4fdeb083cf522075499e610213ab248d7f20b494e1f39f6cb3951750250f526",
+      "saved_output": "research/experiments/cp342/OUTPUT.txt",
+      "saved_output_sha256": "e7dd470e97e6ef290bf17dc0961700262dd5d4278a8fb40d68f6549cead1d699",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp343": {
+      "script": "research/experiments/cp343/check_suppliers.py",
+      "script_sha256": "da878bfb0d537fe3447748738d74c82396c7707ea74c44f7ab466e71bed82bb1",
+      "saved_output": "research/experiments/cp343/OUTPUT.txt",
+      "saved_output_sha256": "1b3dbfb9b5d4c0ad193512c04b624fae9aefe9ef1959f886edbe408e3b4074a0",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp344": {
+      "script": "research/experiments/cp344/check_orders.py",
+      "script_sha256": "585ef13d79c942678f3e569c252a6018e859e2b6d424ab84ddb7d7e52da4398b",
+      "saved_output": "research/experiments/cp344/OUTPUT.txt",
+      "saved_output_sha256": "955f1a96eaab036eca5b37b96dbdbde829faa56ce61b1e6e98fed4c54f3ef6e3",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp345": {
+      "script": "research/experiments/cp345/check_distinct_starts.py",
+      "script_sha256": "66f275a578689b0ad3f530589ea537a189f316de14f95de01fab80d1fb488e8d",
+      "saved_output": "research/experiments/cp345/OUTPUT.txt",
+      "saved_output_sha256": "f62f793c248a68e925f18e627415144f18868c8ca3b45bee411a0d898319e576",
+      "returncode": 0,
+      "stdout_matches_saved": true
+    },
+    "cp333_pool_hashes": {
+      "research/experiments/cp333/search_square_middle.py": "248e30016c68b727168ab9fd16be184042cee8497343891c0e542b16604a9d4d",
+      "research/experiments/cp333/POOL_20000.txt": "663702d5d4726bf002aa89672d061f7fc959f63421fc4ddeaebe096fbffe71a2",
+      "research/experiments/cp333/POOL_50000.txt": "ee61f6235d92c4e7214d0c7c2e017caf4805661c261e6dc0d8c9d1248238f634",
+      "research/experiments/cp333/POOL_100000.txt": "c3c7c7164e04f7eedd48779e19c9f9baed008dabe678ad8c9e9c6061ed0a59ba"
+    }
+  },
+  "independent_checks": {
+    "cp331_332": {
+      "cp331_margin_beta_minus_halfx": "3/80",
+      "cp331_p_106908671_factors": {
+        "7": 2,
+        "31": 1,
+        "283": 1,
+        "26587754269": 1
+      }
+    },
+    "cp333": {
+      "draft_witness_ok": true,
+      "sealed_witness_ok": true,
+      "pools": [
+        {
+          "X": 20000,
+          "Y": 3,
+          "exps": [
+            2,
+            4,
+            6
+          ],
+          "initial_rows": 5656,
+          "surviving_rows": 0
+        },
+        {
+          "X": 50000,
+          "Y": 11,
+          "exps": [
+            2,
+            4,
+            6
+          ],
+          "initial_rows": 8311,
+          "surviving_rows": 0
+        },
+        {
+          "X": 100000,
+          "Y": 5,
+          "exps": [
+            2,
+            4
+          ],
+          "initial_rows": 12007,
+          "surviving_rows": 0
+        }
+      ]
+    },
+    "cp334_340": {
+      "cp334_ramification_checks": 522,
+      "cp336_340_checks": true
+    },
+    "cp341": {
+      "trace_candidates_tested": 81,
+      "trace_hits": [
+        [
+          5,
+          2,
+          3,
+          2
+        ]
+      ],
+      "small_ideal_order_checks": 21
+    },
+    "cp342_345": {
+      "cp342_repunit_gcd_checks": 390,
+      "cp345_repeat_3pow4_ok": true,
+      "cp345_param_checks": 25
+    }
+  }
+}

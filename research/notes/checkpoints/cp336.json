@@ -1,0 +1,106 @@
+{
+  "id": "cp336",
+  "parent": "cp335",
+  "parent_sha256": "6265a6445df931286e62b490fc531977eb5afa6d142eea9f5cdfad77876278f5",
+  "status": "open",
+  "summary": "Products of distinct source primes give a bound on deep supply into each polynomial size recipient. A sparse set of recipients gets little from diffuse long exponents below a stretched exponential source cutoff. When there is one preferred supplier per recipient, an actual band estimate charges its outside input only above the depth cutoff.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. Positive lower exponential growth and full Erdős #410 remain open.",
+    "For any exponent lengths below a fixed cutoff on the logarithm of the source base, a polynomial size receiving prime has only a bounded list of deep suppliers that need special treatment. The combined remaining long-exponent input into sparse receiving sets saves arbitrary fixed logarithmic powers.",
+    "At an odd square, light inputs below the base cutoff can send at most half their log mass plus the listed errors to a sparse set of polynomial size recipients. An ensuing supply of more than half the starting stock to very large prime labels needs other input at the preceding update.",
+    "For polynomial size targets through exponent x<2 and source log cutoff H^theta with theta+x/2<1, the window estimate prices actual high stocks using only short-exponent input, sources above the base cutoff, and preferred outside input above the threshold. It includes mergers, moving suppliers and long return paths."
+  ],
+  "obstacle": "Repeated input from short exponents, larger bases, and individually large preferred suppliers still has no time-averaged Euler gain bound. The two-step estimate leaves room for rebuilding shares of at most one half of the total stock and for returns after longer delays.",
+  "next": [
+    "Use the rowwise bound to follow old stock from a large power through short exponent receiving rows and distinguish stock returning from new or remixed supply.",
+    "Test whether repeated transfer through bounded clocks and very large bases can be excluded by using the actual preceding packets, odd-square parity, and constraints on their common receiving primes."
+  ],
+  "evidence": [
+    "research/notes/cp336/DEEP_SUPPLIERS.md",
+    "research/notes/cp336/LIGHT_IMPORTS_ON_A_BAND.md",
+    "research/notes/cp336/CHECKS.md",
+    "research/experiments/cp336/check_deep_suppliers.py",
+    "research/experiments/cp336/OUTPUT.txt"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp336-deep-supplier-lists",
+      "source": "research/notes/cp336/DEEP_SUPPLIERS.md",
+      "location": "Section 1, (1)–(2)",
+      "premises": "An odd recipient q, any set of actual rows with source base logarithms at most U, and integers k≥1 and m≥2.",
+      "conclusion": "After setting aside at most m−1 strongest intrinsic suppliers, the total input is bounded by the log-base and lifting sums plus the rank and dyadic root-product error in (1). The m-th intrinsic depth satisfies (2).",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp336/CHECKS.md",
+        "research/experiments/cp336/OUTPUT.txt"
+      ],
+      "source_sha256": "3a1375cf3a7d671c146181f064544a50b96b0f60eed17dc619cafae3ff19dfcb"
+    },
+    {
+      "id": "E410-cp336-light-two-step-supply",
+      "source": "research/notes/cp336/DEEP_SUPPLIERS.md",
+      "location": "Sections 2–3, (3)–(5)",
+      "premises": "A log-height band and the stated sparse set of polynomial size recipients. The eligible source base logarithms are at most H^theta with fixed theta<1. The one-half bound and two-update application assume the starting odd square.",
+      "conclusion": "The base-log allowance extends to arbitrary exponents after removing the bounded lists of high-exponent suppliers. Light eligible rows cannot rebuild a square power on a prime with log size above (1/4+epsilon) times the starting log height in two updates through polynomial size intermediate suppliers without the deficit (5).",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp336/CHECKS.md",
+        "research/experiments/cp336/OUTPUT.txt"
+      ],
+      "source_sha256": "3a1375cf3a7d671c146181f064544a50b96b0f60eed17dc619cafae3ff19dfcb"
+    },
+    {
+      "id": "E410-cp336-depth-cutoff-band",
+      "source": "research/notes/cp336/LIGHT_IMPORTS_ON_A_BAND.md",
+      "location": "(6)–(7)",
+      "premises": "Actual height band, odd tracked primes up to H^x, theta+x/2<1, and threshold B between H/[A^2(1+log A)] and H, with A=log H. All source and receiving exponents are full.",
+      "conclusion": "The sum of tracked log stocks at least 2B is bounded by (7) on any band. Only the excess of the preferred outside supplier above B is charged, with the other remaining classes of import specified by (6).",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp336/CHECKS.md",
+        "research/experiments/cp336/OUTPUT.txt"
+      ],
+      "source_sha256": "330bc18f68bf3beb194a0fc4094b0e08eff4597fd2ac923a6499a4db9022d5e7"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp336-light-two-step-supply",
+      "relation": "uses",
+      "to": "E410-cp336-deep-supplier-lists"
+    },
+    {
+      "from": "E410-cp336-light-two-step-supply",
+      "relation": "uses",
+      "to": "E410-cp332-product-threshold"
+    },
+    {
+      "from": "E410-cp336-depth-cutoff-band",
+      "relation": "uses",
+      "to": "E410-cp336-deep-supplier-lists"
+    },
+    {
+      "from": "E410-cp336-depth-cutoff-band",
+      "relation": "uses",
+      "to": "E410-cp330-row-split"
+    },
+    {
+      "from": "E410-cp336-depth-cutoff-band",
+      "relation": "uses",
+      "to": "E410-cp330-graph-loss"
+    },
+    {
+      "from": "E410-cp336-depth-cutoff-band",
+      "relation": "uses",
+      "to": "E410-cp331-annulus-loss"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp336": "0b3fde800aa838c4a8692a710b70f4d384b69bc0f5e192d2c2609782e8a65bc2",
+    "research/notes/cp336": "735fe85cd0b0d7c7b480f0218ba49bdb44e9ad84f99e6a3525b7406b0bed420a"
+  },
+  "title": "Dominant suppliers and the cost of rebuilding through light rows"
+}

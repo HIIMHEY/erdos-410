@@ -1,0 +1,126 @@
+{
+  "id": "cp256",
+  "parent": "cp255",
+  "parent_sha256": "66bafb4e624a0539d02a71583d84afd205f7d6862dc4517687075836578d576f",
+  "status": "open",
+  "summary": "Across three cycles of the specified alternating covers, the pulled-back Eisenstein differentials have rank 8M-o(M) at actual solutions on almost all slow windows when short cycles are rare. An exact terminal direction survives. A separate repair restores the one-in-nine count of cp255.",
+  "established": [
+    "Cp238 remains the protected uniform superpolynomial result. The cp251 audit qualifications on the model apply.",
+    "Cp255 used an unsupported factor 6/5. A second potential with coefficient 49/40 gives 117/100 and preserves the original density and rank claims.",
+    "A matching and a trace comparison handle cancellations in sparse matrices with bounded internal blocks. Under the stated local tree and edge conditions they give nearly full rank in the 8M terminal coordinates after three cycles, with arbitrary signs and varying lift permutations.",
+    "A separate denominator test forces many nonzero local reciprocal sums within one short angle relation. Cancellation between groups is uncontrolled."
+  ],
+  "obstacle": "Local dimension does not control the existence or height of isolated integer points, or exclude many different successive wirings. The argument requires a particular alternating incidence. Unrestricted exponential growth and the full root limit remain open.",
+  "next": [
+    "Seek an arithmetic obstruction on the remaining low-dimensional sets. Use the exact terminal scaling symmetry as a control.",
+    "Test methods that use the actual integer factors and the slow-growth hypothesis without the template or a bound on exponents."
+  ],
+  "evidence": [
+    "research/notes/cp256/THREE_CYCLES.md",
+    "research/notes/cp256/COUNT_CORRECTION.md",
+    "research/notes/cp256/RECIPROCALS.md",
+    "research/experiments/cp256/routes.py",
+    "research/experiments/cp256/MATCHING.json",
+    "research/experiments/cp256/reciprocals.py",
+    "research/experiments/cp256/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp256-count",
+      "source": "research/notes/cp256/COUNT_CORRECTION.md",
+      "location": "Entire note",
+      "premises": "As in cp255 Sections 1 and 2, with the optional Section 5 loss hypothesis for exceptional exponents.",
+      "conclusion": "The original surplus count N/9-O(1+L_N) follows via P=R+49B/40. The old nonsurplus comparison with 6Z/5 was unsupported.",
+      "mathematical_verdict": "Unconditional solo paper argument. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/experiments/cp256/routes.py",
+        "research/experiments/cp256/MATCHING.json"
+      ],
+      "source_sha256": "ea3307f9e9c3f53494d56424e7c647316905cf29e737e808c53af20a8f178caf"
+    },
+    {
+      "id": "E410-cp256-singular",
+      "source": "research/notes/cp256/THREE_CYCLES.md",
+      "location": "Section 3",
+      "premises": "Bounded sparse integer entries, a locally tree-like graph of bounded blocks, and a column-saturating matching whose remaining internal minors are nonsingular.",
+      "conclusion": "The fraction relative to M of column singular values below every vanishing threshold tends to zero.",
+      "mathematical_verdict": "Unconditional solo paper argument. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/experiments/cp256/routes.py",
+        "research/experiments/cp256/MATCHING.json"
+      ],
+      "source_sha256": "3dce957ca76f28b2c39ddfb9fb0d11b6d5fc87a86674efc39a66c2a48cc8a77d"
+    },
+    {
+      "id": "E410-cp256-pullback",
+      "source": "research/notes/cp256/THREE_CYCLES.md",
+      "location": "Sections 1 to 5",
+      "premises": "Actual M-sheet lifts of the displayed incidence, M tending to infinity, local tree condition on six transfers, normalized log variation tending to zero in edge density. The latter follows on typical windows under L_(2n)=o(n).",
+      "conclusion": "The rank after solving all ordinary equations backwards is 8M-o(M) for the three combined integral left-kernel systems. An exact terminal scaling symmetry prevents full rank.",
+      "mathematical_verdict": "Unconditional solo paper argument. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/experiments/cp256/routes.py",
+        "research/experiments/cp256/MATCHING.json"
+      ],
+      "source_sha256": "3dce957ca76f28b2c39ddfb9fb0d11b6d5fc87a86674efc39a66c2a48cc8a77d"
+    },
+    {
+      "id": "E410-cp256-reciprocals",
+      "source": "research/notes/cp256/RECIPROCALS.md",
+      "location": "Entire note",
+      "premises": "One model return with at least 11.9M quadratic rows in complete groups meeting the stated scale test, avoiding 3.",
+      "conclusion": "A signed kernel relation of sup norm at most 2^100 has nonzero rational reciprocal sums on more than M groups. The sums need not have a common sign.",
+      "mathematical_verdict": "Unconditional solo paper argument. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/experiments/cp256/reciprocals.py",
+        "research/experiments/cp256/RESULT.json"
+      ],
+      "source_sha256": "9fa7199c105ed0cc37fb2676e3d2e111471724320a3be9fd39a256b14c047df8"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp256-count",
+      "relation": "corrects",
+      "to": "E410-cp255-split"
+    },
+    {
+      "from": "E410-cp256-pullback",
+      "relation": "uses",
+      "to": "E410-cp256-singular"
+    },
+    {
+      "from": "E410-cp256-pullback",
+      "relation": "uses",
+      "to": "E410-cp253-residence"
+    },
+    {
+      "from": "E410-cp256-pullback",
+      "relation": "uses",
+      "to": "E410-cp251-audit-angle"
+    },
+    {
+      "from": "E410-cp256-pullback",
+      "relation": "uses",
+      "to": "E410-cp251-audit-model"
+    },
+    {
+      "from": "E410-cp256-pullback",
+      "relation": "uses",
+      "to": "E410-cp255-rank"
+    },
+    {
+      "from": "E410-cp256-reciprocals",
+      "relation": "uses",
+      "to": "E410-cp253-independence"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp256": "9de2db08ff310452e0505dfab65e1260c40ff49e31f95913c4f75411cd4edbdc",
+    "research/notes/cp256": "3f82015d3bbdd288bc3e74b6cd2c3866abb81f583bebb7a1cb019d68bd6c132f"
+  }
+}

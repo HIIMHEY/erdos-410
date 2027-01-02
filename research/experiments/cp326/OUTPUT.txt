@@ -1,0 +1,7 @@
+Python 3.12.13
+p <= 101, 2 <= d <= 40, U <= 10^11: 225 packets, 701 prime incidences
+binary cases 101 odd incidences with q dividing d 58 prime-power divisor checks 372 incidences q*m < h^2 203
+quadratic bases through 3000: 220 rising 185 other 35
+square completions 9401 rising overlaps 1595 also quartic 576 higher receiving exponent on selected prime 4458
+scalar vertices 10 max w 9/29, max 29w+7n 9, min n+29z/24 1/4
+CP326 finite integer and rational controls passed

@@ -1,0 +1,3 @@
+Python 3.12.13
+Exhaustive unit-root counts passed for 260 prime-power and length pairs.
+Source cases: 73380. Exceptional cases: 724. Nonempty level groups: 414.

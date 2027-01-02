@@ -1,0 +1,102 @@
+{
+  "id": "cp331",
+  "parent": "cp330",
+  "parent_sha256": "49a6ff9612df6d3bddd9446618001b36b67e8307f4d4a1282a080fcfa42e93bd",
+  "title": "Asymmetric inflow into large prime powers and a pointwise obstruction",
+  "status": "open",
+  "summary": "Ordinary transfers from bases up to H^(9/8) into selected large powers save a power of H. The band estimate isolates exceptional inputs and larger sources. Genuine prime-square starts show that the latter source term can be a fixed fraction of the log height despite two successive small gains.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. The lower exponential rate and the full root limit remain open.",
+    "CP330 forces a cumulative share of at least one above a constant times L^(2/3)/(log L)^2 on every sufficiently late window of C(log L)^3 steps.",
+    "CP331 proves an asymmetric ordinary inflow bound for any sparse set of receiving primes, with a superlinear source cutoff in the stated region and no assumption on reciprocal gains.",
+    "The same checkpoint locates the required outside supply in a convex band estimate and reduces the loss for one dyadic mass slice. A Linnik construction gives a pointwise obstruction to removing all outside supply."
+  ],
+  "obstacle": "A macroscopic contribution to a polynomial-size receiving prime can come from a single source beyond every fixed polynomial cutoff even at two adjacent dates with very small gains. Its repeated formation on a fixed orbit and exceptional imports from smaller bases remain unbounded.",
+  "next": [
+    "Use products of selected receiving prime powers to separate contributions from short diffuse rows and macroscopic outside donors.",
+    "Trace how macroscopic outside donors are formed one or more steps earlier and seek a band estimate that uses the actual adjacent transfers."
+  ],
+  "evidence": [
+    "research/notes/cp331/ASYMMETRIC_INFLOW.md",
+    "research/notes/cp331/POINTWISE_OBSTRUCTION.md",
+    "research/notes/cp331/CHECKS.md",
+    "research/experiments/cp331/check_inflow.py",
+    "research/experiments/cp331/OUTPUT.txt",
+    "research/handover/CONTINUE_AFTER_CP331.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp331-asymmetric-inflow",
+      "source": "research/notes/cp331/ASYMMETRIC_INFLOW.md",
+      "location": "Sections 1–2, (1)–(2)",
+      "premises": "H≤log a<2H, log σ(a)≤3H, X=H^x. Selected recipients are odd q in (Q/2,Q] with q≤X. For the band consequence H^α≤q≤H^ω, column mass exceeds H^β, and (2) holds.",
+      "conclusion": "The ordinary transfer outside G_X obeys (1). In the stated annulus it is O(H^(1-c)) for some c>0 per step. In particular X=H^(9/8), α=13/20 and β=3/5 allow c=1/100 with no reciprocal-sum hypothesis.",
+      "mathematical_verdict": "Solo paper proof with finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp331/CHECKS.md",
+        "research/experiments/cp331/OUTPUT.txt"
+      ],
+      "source_sha256": "9e1da4772bad60d3ade3d49a78d580b4f24bb03a72272be4ceb5d3d73e96024b"
+    },
+    {
+      "id": "E410-cp331-annulus-loss",
+      "source": "research/notes/cp331/ASYMMETRIC_INFLOW.md",
+      "location": "Section 3, (3)–(4)",
+      "premises": "An N-step band including endpoints at log height in [H,2H), (2), fixed set of primes in [H^α,H^ω], and threshold B≥H^β. J_B is the actual clipped outside supply defined in Section 3.",
+      "conclusion": "The mass at or above B(log H)^3 in the annulus is at most O((log H)^2(1+log(2H/B))(H+J_B+V)), with V=O(NH^(1-c)). For one dyadic mass slice and threshold B=S/(log H)^3 the multiplicative loss is O((log H)^2(1+log log H)).",
+      "mathematical_verdict": "Solo paper proof with finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp331/CHECKS.md",
+        "research/experiments/cp331/OUTPUT.txt"
+      ],
+      "source_sha256": "9e1da4772bad60d3ade3d49a78d580b4f24bb03a72272be4ceb5d3d73e96024b"
+    },
+    {
+      "id": "E410-cp331-linnik-import",
+      "source": "research/notes/cp331/POINTWISE_OBSTRUCTION.md",
+      "location": "Sections 1–3, (5)",
+      "premises": "A fixed 0<ρ<1 and independently chosen starts a=p² with L=log a tending to infinity.",
+      "conclusion": "Exact successors have vanishing prime reciprocal sum and can receive a fixed share of L at a single prime power q^F from p=exp(L/2), with q comparable to L^ρ and F+1 prime. One can also tune q to just below the CP330 cutoff up to constants. The marked packet then goes to primes at least of order L/log L and cannot directly return to p.",
+      "mathematical_verdict": "Solo paper proof with finite controls, pending independent review. The starts vary and no fixed-orbit frequency is claimed.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp331/CHECKS.md",
+        "research/experiments/cp331/OUTPUT.txt"
+      ],
+      "source_sha256": "a61d4c38e2272f056a90683f16ed9fe57b736dc42eb06ea0be208eac162bd577"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp331-asymmetric-inflow",
+      "relation": "uses",
+      "to": "E410-cp329-pair-error"
+    },
+    {
+      "from": "E410-cp331-asymmetric-inflow",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp331-annulus-loss",
+      "relation": "uses",
+      "to": "E410-cp331-asymmetric-inflow"
+    },
+    {
+      "from": "E410-cp331-annulus-loss",
+      "relation": "uses",
+      "to": "E410-cp330-graph-loss"
+    },
+    {
+      "from": "E410-cp331-linnik-import",
+      "relation": "limits",
+      "to": "E410-cp331-annulus-loss"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp331": "0f56bb0c2bd16c50c55a945e5571f0c2c92937e005fa56c0c9b039965e6bd721",
+    "research/notes/cp331": "60c7d9c3f1d021eecb52ddb207e3f698d9181b23fb8ded15c6012d59dc863478"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "cp255",
+  "parent": "cp254",
+  "parent_sha256": "615fec1279d3b1d6582250add073cd8d206167aea8bb3252293a2c0b0cbaaa83",
+  "status": "open",
+  "summary": "On long slow intervals with exponents two or four, at least a ninth of dates asymptotically force a positive fraction of independent polynomial gradients in the quadratic bases after prime-output substitution. The result is uniform in width, arbitrary wiring and prime-packet frequency. Independence across time is open.",
+  "established": [
+    "Cp238 is the protected uniform superpolynomial theorem. Cp251 preserves the prior audit and cp252–254 exclude the stated switching and periodic strip regimes.",
+    "A prime quartic output splits the following quadratic row into two complete Eisenstein rows. This forces a positive density of surplus windows despite prime packets.",
+    "After imposing the prime-row substitutions the retained gradients have rank greater than one percent of the width on those dates. Each polynomial has a bounded degree in every variable separately."
+  ],
+  "obstacle": "The differentials can lose rank under the full transfer Jacobians. No general theorem excludes slow orbits with these independent constraints. Outside exponents can still absorb the width budget.",
+  "next": [
+    "Test the pullbacks to a common terminal variety. Preserve all signs, split rows and actual order constraints.",
+    "Look for a global inequality that forces repeated new constraints or restricts exponents on the slow orbit. Keep the full root limit distinct."
+  ],
+  "evidence": [
+    "research/notes/cp255/SPLIT_RANK.md",
+    "research/experiments/cp255/split.py",
+    "research/experiments/cp255/RESULT.json"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp255-split",
+      "source": "research/notes/cp255/SPLIT_RANK.md",
+      "location": "Sections 1 and 2",
+      "premises": "Intervals of actual iterates with all exponents two or four. The exceptional-exponent extension has the logarithmic loss assumption in Section 5.",
+      "conclusion": "At least N/9-O(1+L_N) dates have A_t+V_(t-1)-B_(t+1)>=Z_t/25 after the Eisenstein split.",
+      "mathematical_verdict": "Unconditional solo paper proof. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/experiments/cp255/split.py",
+        "research/experiments/cp255/RESULT.json"
+      ],
+      "source_sha256": "7d935ec96d2a14e9d9c5e5ac3924bb879bc71e170d0d8fe8b5c791f925bd70a5"
+    },
+    {
+      "id": "E410-cp255-rank",
+      "source": "research/notes/cp255/SPLIT_RANK.md",
+      "location": "Sections 3 to 5",
+      "premises": "Surplus window with primes above 10^100, full signed split valuations and exact prime-output substitutions.",
+      "conclusion": "Polynomials of bounded individual degree vanish with independent gradients of rank greater than W_t/100 in the indicated date variables. This is a single-date rank statement.",
+      "mathematical_verdict": "Unconditional solo paper proof. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/experiments/cp255/split.py",
+        "research/experiments/cp255/RESULT.json"
+      ],
+      "source_sha256": "7d935ec96d2a14e9d9c5e5ac3924bb879bc71e170d0d8fe8b5c791f925bd70a5"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp255-split",
+      "relation": "uses",
+      "to": "E410-cp243-powers"
+    },
+    {
+      "from": "E410-cp255-split",
+      "relation": "uses",
+      "to": "E410-cp243-two-scales"
+    },
+    {
+      "from": "E410-cp255-rank",
+      "relation": "uses",
+      "to": "E410-cp255-split"
+    },
+    {
+      "from": "E410-cp255-rank",
+      "relation": "uses",
+      "to": "E410-cp249-eisenstein-rigidity"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp255": "93654a18808e16af33af8b0a7c694411fca1939d06896e2c00cf86a8fd66dbfd",
+    "research/notes/cp255": "caa304f9b977fd8196dda0370ef02efacf17d821c211b7719596575446dcbd44"
+  }
+}

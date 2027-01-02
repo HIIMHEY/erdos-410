@@ -1,0 +1,20 @@
+# CP326 · Checks, prior work and limits
+
+The mathematical evidence is in [the packet estimate](ORDER_AND_MULTIPLICITY.md) and [the orbit application](QUADRATIC_ALTERNATIVE.md). Both are solo paper results. The [finite check](../../experiments/cp326/check_multiplicity.py) uses standard-library integer arithmetic and rational elimination on CPython 3.12.13. Run in the problem directory with assertions enabled.
+
+~~~powershell
+.\computation\.venv\Scripts\python.exe -I -B -X utf8 research/experiments/cp326/check_multiplicity.py
+~~~
+
+[Saved output](../../experiments/cp326/OUTPUT.txt). Exit status 0. Trial division through the square root of the stated cap covers every factorization. The checks cover all 225 packets with prime base through 101, length 2 through 40 and packet value at most 10^11. They check the divisibility form of the lifting bound for every prime power dividing the length, the binary formula, the order weights and the progression bound before the logarithmic estimates. The 203 incidences with q times its multiplicity less than the squared order show why an individual pointwise bound would fail. The expectation and its asymptotic consequences require the proof.
+
+The second calculation examines all primes above 5 through 3000 congruent to 5 modulo 6. It also forms the 9,401 nonempty subsets of size at most five from the 17 indicated quadratic and quartic rows. It adds as many copies per column as needed to make the product square with its next divisor sum coprime to 15. These are tests of the counting inequalities with arbitrary extra supplies. They need not be actual orbit steps. An initial choice of rows had no mixed supply at a selected rising prime. The final fixture includes 991 shared by the packets at 113 squared and 197 to the fourth power. Both copies must be counted. The scalar proof was checked independently by rational enumeration of the ten vertices of (4) with nonnegative variables and the exact mass partition.
+
+## Related work consulted
+
+* [Clayton and Hansen, Definition 2.10 and Lemma 3.10](https://arxiv.org/pdf/2303.11974#page=4) use a linked prime to bound counts of quadratic suppliers in odd perfect numbers. Their setting includes a self-divisibility relation. Here the injection on a single transition follows from the residues in CP239 Q1, and (3) in the orbit note uses the actual columns of the next two states. [CP286 §1](../cp286/COMPETING_SUPPLIERS.md) already has the sharper size separation used in CP325.
+* The conjectural comment (3) in [OEIS A008848](https://oeis.org/A008848) would preclude three nontrivial consecutive squares. [CP102](../cp102/solver-main/SQUARE_TESTS.md) already distinguishes this conjecture from the available finite checks. It would be sufficient for a bounded gap between even dates. The argument here allows consecutive squares of arbitrary length.
+* [Wei Xie, Primary components and large prime factors of cyclotomic values, §§3 and 5](https://arxiv.org/pdf/2611.00075#page=7) studies the size of a prime **power** dividing a cyclotomic value, and assignments of distinct primitive primes to bases in an interval with a common index. The product of a prime and its multiplicity can be much smaller than the prime power. Our estimate has logarithmic losses and uses the whole divisor sum with all orders. The proof is elementary. No result from that preprint is required. Its matching method suggests comparing donors of a common order before combining distinct orders at the same recipient.
+* [CP239 Q6](../cp239_draft/Q6_MOD3_PARITY.md) uses the exclusions at 3 and 5 and a linear combination of directed flow and count bounds for width. CP326 concerns mass shares. The criterion in the orbit note also differs from [CP287](../cp287/ENDPOINT.md), which proves residence in a common interval of prime sizes. Neither criterion covers the other in all parameter ranges.
+
+The distinction between a new restriction in this project and a priority claim in the literature matters here. No claim of priority or independent verification is made.

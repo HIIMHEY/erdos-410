@@ -1,0 +1,77 @@
+{
+  "id": "cp343",
+  "parent": "cp342",
+  "parent_sha256": "6d2022eb9781417661acb2c63dbe61a86d015e679cd7b4a8b585ffa469d812f1",
+  "status": "open",
+  "summary": "A bounded list for each small recipient captures the substantial suppliers across all inputs in a height band. This confines concentrated odd values to explicitly few height intervals and bounds both visits and small-prime appearances nearby.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. The lower exponential rate and the full root limit remain open.",
+    "For a sparse polynomial size recipient list and log residual at most H^rho, all predecessor rows of mass at least H^tau for fixed tau>rho belong to a bounded list per recipient. Their lengths are bounded multiples of the corresponding orders. The other rows together cost at most O((1+s)H^tau).",
+    "The largest chosen recipient is at least H^(2(1−rho)/3−o(1)). In particular an odd output near one prime up to H^x has log residual at least H^(max(1/4,1−3x/2)−o(1)).",
+    "For one such prime with residual ≤H^rho, marked dates earn at most H^(x+rho+o(1)) gain in a band and number at most H^(2x+rho+o(1)). Equations (9)–(12) cover companion primes, nearby small-prime dates and prefix consequences."
+  ],
+  "obstacle": "The occupied height intervals may have many low-gain visits. The method needs a way to exclude repeated reconstruction over longer delays, or to force gain outside the sparse profiles.",
+  "next": [
+    "Use the singleton order identity and comparisons of two distinct suppliers to test a three-update return in the range 1/4<rho<2/5. In particular, constrain the divisors of the penultimate prime minus one.",
+    "Test whether an unrestricted slow orbit must spend enough time in the classes controlled by the estimate, or whether the other classes can be handled directly."
+  ],
+  "evidence": [
+    "research/notes/cp343/STATIC_SUPPLIERS.md",
+    "research/notes/cp343/OCCUPIED_HEIGHTS.md",
+    "research/notes/cp343/CHECKS.md",
+    "research/experiments/cp343/check_suppliers.py",
+    "research/experiments/cp343/OUTPUT.txt"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp343-band-suppliers",
+      "source": "research/notes/cp343/STATIC_SUPPLIERS.md",
+      "location": "Sections 1–2, (1)–(8)",
+      "premises": "Odd divisor sum of an input of log size at most 2H, s=o(log H/log log H) primes ≤H^x and fixed mass and spill thresholds.",
+      "conclusion": "There are O(1) possible qualifying source bases per recipient over the entire band. Equations (3) and (6) bound the omitted mass, (7)–(8) bound the largest recipient and residual.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp343/CHECKS.md",
+        "research/experiments/cp343/OUTPUT.txt"
+      ],
+      "source_sha256": "44b9daebd7f7d29505bce85f865b9be5631a89e08419f1d61f43547e9c4f95ce"
+    },
+    {
+      "id": "E410-cp343-occupied-heights",
+      "source": "research/notes/cp343/OCCUPIED_HEIGHTS.md",
+      "location": "Sections 3–4, (9)–(12)",
+      "premises": "Odd dates with a predecessor, residual log size ≤H^rho and product of the selected primes above H^y at most H^x as in (9), rho+3y/2<1.",
+      "conclusion": "All such heights admit the cover of Section 3. Its length bounds actual gains, visits and near visits to small primes, with a conditional-on-frequency prefix lower bound (12).",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp343/CHECKS.md",
+        "research/experiments/cp343/OUTPUT.txt"
+      ],
+      "source_sha256": "0b02c2778cfcfc7cc5b398e3bde36861dddca29acc5e44c10153684ef4c90fe1"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp343-band-suppliers",
+      "relation": "uses",
+      "to": "E410-cp342-odd-spill"
+    },
+    {
+      "from": "E410-cp343-band-suppliers",
+      "relation": "uses",
+      "to": "E410-cp336-deep-supplier-lists"
+    },
+    {
+      "from": "E410-cp343-occupied-heights",
+      "relation": "uses",
+      "to": "E410-cp343-band-suppliers"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp343": "fa6aca9da742901064ca45027984391d57c14ab2a719ee02764d8318670ac0e5",
+    "research/notes/cp343": "9eeefd4248aab5fb87636e7aee39b410906e930d2ccb570119741f3b458a8ba6"
+  },
+  "title": "Uniform supplier lists and time spent near concentrations"
+}

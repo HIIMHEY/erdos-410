@@ -1,0 +1,163 @@
+{
+  "id": "cp259",
+  "parent": "cp258",
+  "parent_sha256": "98b451c4d2a854b29f47cb10744c551f5a1802ff9bf36cd98e6af7359146ade8",
+  "status": "open",
+  "summary": "A finite invertible transfer word cannot return to the same linear family of angles in any codimension under the stated coordinate conditions. A slow limit with exponents two and four must violate even a leading version of that description on a positive fraction of dates.",
+  "established": [
+    "Cp238 remains the protected uniform superpolynomial theorem. The new growth research is solo paper work pending independent review.",
+    "The finite return argument counts surviving coordinates and retains all exterior factors. It needs no lower bound on limiting log shares. In codimension at most one at every date, a quadratic angle relation is impossible even with mixed orders.",
+    "With exponents two and four, split quartic prime outputs force failure of the simple linear leading family with probability above 13% in the finite stationary regime.",
+    "For fixed finite shapes, cancelling all positive-share columns in a signed combination of positive-share suppliers forces exact cancellation. Isolation of one positive column is a different condition.",
+    "A separate paper audit passes both claims of backlands420 at ff49acc. The quantitative failure count is recorded with attribution. The density-one condition is sufficient for the full limit and is unproved on actual seeds. The moving-lag draft is separate and unused."
+  ],
+  "obstacle": "Several independent constraints can leave a nonlinear locus or proportional leading coordinates. The argument also leaves rank losses at such dates, unbounded shapes, and diffuse mass open. Neither unrestricted growth target is proved.",
+  "next": [
+    "Study nonlinear limiting varieties by transporting multiplicative dependencies of their coordinate functions across returns. Test whether a persistent direction can be forced into a torus.",
+    "Exploit the extra ordinary identities on the dates where split rows outnumber recipients. Track repeated roots, small factors and all column exponents."
+  ],
+  "evidence": [
+    "research/notes/cp259/PRIVATE_PATHS.md",
+    "research/notes/cp259/SEVERAL_ANGLES.md",
+    "research/notes/cp259/SPLIT_AT_INFINITY.md",
+    "research/notes/cp259/OMITTED_FACTORS.md",
+    "research/notes/cp259/EXTERNAL_AUDIT.md",
+    "research/notes/cp259/COMPARISON.md",
+    "research/notes/cp259/as_received/ff49acc/README.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp259-private",
+      "source": "research/notes/cp259/PRIVATE_PATHS.md",
+      "location": "Sections 1 to 4",
+      "premises": "An invertible full word returns to the same single angle hypersurface and exponent list. For the stationary consequence all widths are at most the algebraic dimension plus one.",
+      "conclusion": "Such a return is impossible. The stationary case has no relation on the signed matrix at index three even with zero log shares and mixed orders.",
+      "mathematical_verdict": "Solo paper argument pending independent audit.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp259/PRIVATE_PATHS.md"
+      ],
+      "source_sha256": "8d8880fb5fdca62d12e71b6836f389fa2b1f55f247b4fe5d67414a689368cadd"
+    },
+    {
+      "id": "E410-cp259-angles",
+      "source": "research/notes/cp259/SEVERAL_ANGLES.md",
+      "location": "Sections 1 to 4",
+      "premises": "Finite invertible return to a linear subspace in separate angle variables, with pairwise nonproportional coordinate forms and equal endpoint exponents. The stationary version requires a complete local description.",
+      "conclusion": "The return is impossible in every codimension. If every finite date in the specified stationary component has this description or full dimension, every date has full dimension.",
+      "mathematical_verdict": "Solo paper argument pending independent audit.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp259/SEVERAL_ANGLES.md",
+        "research/notes/cp259/PRIVATE_PATHS.md"
+      ],
+      "source_sha256": "ccad3981229e149d40726f5016d0db98bf3290f1848dc5dfbc23cd26c1e3756a"
+    },
+    {
+      "id": "E410-cp259-split",
+      "source": "research/notes/cp259/SPLIT_AT_INFINITY.md",
+      "location": "Sections 1 and 2",
+      "premises": "Finite stationary shapes with only exponents two and four. The local leading arcs obey the full ordinary split identities.",
+      "conclusion": "The marked split rows are independent on a linear family of the stated kind. Such families are absent with probability at least log(6/5)/(log(6/5)+log(160/49)).",
+      "mathematical_verdict": "Solo paper argument pending independent audit.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp259/SPLIT_AT_INFINITY.md",
+        "research/notes/cp259/SEVERAL_ANGLES.md"
+      ],
+      "source_sha256": "9e31a4a68d485fb88435992765151a5ffc3a8fa7d5470363027d1d0eb58dc3eb"
+    },
+    {
+      "id": "E410-cp259-projection",
+      "source": "research/notes/cp259/OMITTED_FACTORS.md",
+      "location": "Entire note",
+      "premises": "Signed cyclotomic combination fully cancelling retained columns and satisfying (4 delta)^n D < 1.",
+      "conclusion": "The whole product is one. In finite shapes the positive-source row kernel is preserved on projecting to positive recipients. This does not lift isolation certificates.",
+      "mathematical_verdict": "Solo paper argument pending independent audit.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp259/OMITTED_FACTORS.md"
+      ],
+      "source_sha256": "7892cfb15e4f25fd75b090a674687685041cdbe5bc3e6263ef06e645aa381c12"
+    },
+    {
+      "id": "E410-cp259-backlands",
+      "source": "research/notes/cp259/EXTERNAL_AUDIT.md",
+      "location": "Line audit, lines 1 to 38",
+      "premises": "Inclusive sigma, fixed n > 1 and fixed d >= 1. The second conclusion also assumes E_d(K)=o(K) on the full sequence.",
+      "conclusion": "backlands420 ff49acc proves E_d(K) >>_{n,d} K/(log K)^d and, under the added assumption, the full root limit on that seed.",
+      "mathematical_verdict": "Independent paper audit passes both arguments as written. No assertion of priority.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp259/EXTERNAL_AUDIT.md",
+        "research/notes/cp259/as_received/ff49acc/README.md"
+      ],
+      "source_sha256": "c6b0025108b47d79d43ee7329634c19c6f82a1013fd818ce2ac1f85cc6c32a4e"
+    },
+    {
+      "id": "E410-cp259-comparison",
+      "source": "research/notes/cp259/COMPARISON.md",
+      "location": "Entire note",
+      "premises": "Fixed-lag comparison with cp106 and the cp028 truncated valuation potential.",
+      "conclusion": "The cp106 statement has eventual divisibility. The density-one implication also follows by adapting cp028. No matching quantitative lower bound for failures was found in the comparison.",
+      "mathematical_verdict": "Solo paper argument pending independent audit.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp259/COMPARISON.md",
+        "research/notes/cp259/EXTERNAL_AUDIT.md",
+        "research/notes/cp259/as_received/ff49acc/README.md"
+      ],
+      "source_sha256": "74b7a1d29b25b9a7bcefd0ea7a5efb7912d9daeba01ab57ccf4f3cd35ee0659a"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp259-private",
+      "relation": "uses",
+      "to": "E410-cp258-return"
+    },
+    {
+      "from": "E410-cp259-private",
+      "relation": "uses",
+      "to": "E410-cp258-critical"
+    },
+    {
+      "from": "E410-cp259-angles",
+      "relation": "uses",
+      "to": "E410-cp259-private"
+    },
+    {
+      "from": "E410-cp259-angles",
+      "relation": "uses",
+      "to": "E410-cp257-transport"
+    },
+    {
+      "from": "E410-cp259-split",
+      "relation": "uses",
+      "to": "E410-cp255-split"
+    },
+    {
+      "from": "E410-cp259-split",
+      "relation": "uses",
+      "to": "E410-cp256-count"
+    },
+    {
+      "from": "E410-cp259-split",
+      "relation": "uses",
+      "to": "E410-cp259-angles"
+    },
+    {
+      "from": "E410-cp259-projection",
+      "relation": "uses",
+      "to": "E410-cp258-isolate"
+    },
+    {
+      "from": "E410-cp259-comparison",
+      "relation": "uses",
+      "to": "E410-cp259-backlands"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/notes/cp259": "88ea466514f0b64682528add2f0802c3cf8f74631d3c456afb63680fcb13c7fc"
+  }
+}

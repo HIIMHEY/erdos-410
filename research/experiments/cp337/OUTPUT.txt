@@ -1,0 +1,9 @@
+Python 3.12.13. Certified 775 primes and 294 seed-2 steps.
+Full packet factorizations checked on 293 edges with both endpoints factored.
+descendant prefix budgets: 52228
+exact nested trimming bounds: 150379
+exact selected stock identities: 308356
+reunion blocks with both endpoints trimmed: 142780
+Exact triple 2686005218 -> 4364319969 -> 6765112419 returns 13^2.
+The middle square supplies it through 3^2 and 61^2, with outside input 183.
+The last spill is 291 and the corrected rational is 3880/3721.

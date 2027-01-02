@@ -1,0 +1,4 @@
+Python 3.12.13 python-flint 0.7.1
+Source cutoff 50000, roughness >11, exponents (2, 4, 6).
+Initial rows: 8311. Empty admissible target masks: 7625. Survivors: 0.
+Surviving rows: []

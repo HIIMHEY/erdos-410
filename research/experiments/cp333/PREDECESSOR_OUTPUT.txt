@@ -1,0 +1,6 @@
+Python 3.12.13
+Local-square witness r=261112545207359, p=1451, q=7, f=2.
+Middle packet U_5(r)=4648479846106745055136779139604604780759590304637521655681; congruent to 1 modulo 27720.
+Marked square unit at p verified, and middle packet lies strictly between squares.
+No-predecessor witness p=9404159, q=7, f=2, cutoff=9.
+Exact candidate packets divisibility-checked: 64.

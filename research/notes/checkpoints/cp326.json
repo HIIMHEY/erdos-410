@@ -1,0 +1,150 @@
+{
+  "id": "cp326",
+  "parent": "cp325",
+  "parent_sha256": "c0d0dc4a70e1c9e50c05bc120ce8c58580957da825d67bef72bd922da65d33dd",
+  "status": "open",
+  "summary": "Tracks the product of the receiving prime and its supplied multiplicity. On slow bands at most 9/29 of the mean log size comes from rising quadratic rows, up to a vanishing error. Counting the other rows' small factors for one more step gives an exponential-growth criterion with unrestricted exceptions.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. CP324 and CP325 remain solo paper results.",
+    "For a packet of length d, almost all log mass has q times its packet valuation at least d^(2-epsilon) for each fixed epsilon>0 as d grows. The log-size path law satisfies u'+v'>=2v+w unconditionally.",
+    "On slow bands the non-rising quadratic share plus 29/24 times the share outside exponents two and four is at least 1/4-o(1). The rising share is at most 9/29+o(1), independently of prime span.",
+    "CP326 equation (5) locates the required exceptional mass. For eventual exponents two and four, having all non-rising quadratic bases uniformly o(L_t^(3/2)) suffices for a positive lower exponential rate without size restrictions on the other bases."
+  ],
+  "obstacle": "Both unrestricted growth goals remain open. Large non-rising quadratic rows, higher exponents beyond the small-prime range and returns with a large product of prime and exponent can still account for the estimate. The product bound permits high multiplicity on a single prime.",
+  "next": [
+    "Separate donors with the same order at a receiving prime from donors with different orders. Test whether joint multiplicity and the exact limits on how often a prime can receive high powers exclude a positive mass of returning large clocks.",
+    "Study the three or more factors of a large non-rising quadratic row. The factor below p^(2/3) can still exceed the scale controlled by the available gain budget."
+  ],
+  "evidence": [
+    "research/notes/cp326/ORDER_AND_MULTIPLICITY.md",
+    "research/notes/cp326/QUADRATIC_ALTERNATIVE.md",
+    "research/notes/cp326/CHECKS.md",
+    "research/experiments/cp326/check_multiplicity.py",
+    "research/experiments/cp326/OUTPUT.txt",
+    "research/notes/cp325/QUADRATIC_COLLISION_FOREST.md",
+    "research/notes/cp239_draft/QUADRATIC.md",
+    "research/notes/cp239_draft/RESIDENCE.md",
+    "research/notes/cp239_draft/Q6_MOD3_PARITY.md",
+    "research/notes/cp210/LOG_PROFILE.md",
+    "research/notes/cp135/SATURATED_LOW_ESCAPE.md",
+    "research/notes/cp137/HIGH_ORDER_OUTPUT_GAIN.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp326-order-multiplicity",
+      "source": "research/notes/cp326/ORDER_AND_MULTIPLICITY.md",
+      "location": "Sections 1-3 and 5, equations (1)-(4) and (6)",
+      "premises": "Any prime p, integer d>=2, U=(p^d-1)/(p-1). Use probabilities m_q log q/log U, m_q=v_q(U), h_q=ord_q(p). For (6) the full orbit step lies in a band H<=L<2H and 0<theta<1/2.",
+      "conclusion": "The expected 2 log(d/h_q)+log^+(h_q^2/(q m_q)) is at most 5 log log(3d)+O(1). At least half the weight has q m_q>=d^2/(log d)^12 for large d. The total inputs at p<=H^theta have log size O(H/log H) plus at most twice the successor log size at q f_q>=H^(2-2theta)/(log H)^18, with a separate copy-count bound.",
+      "mathematical_verdict": "Unconditional solo paper deduction. Exact finite controls cover the indicated arithmetic and scalar inequalities. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp326/ORDER_AND_MULTIPLICITY.md",
+        "research/notes/cp326/CHECKS.md",
+        "research/experiments/cp326/check_multiplicity.py",
+        "research/experiments/cp326/OUTPUT.txt"
+      ],
+      "source_sha256": "c2038f1619db190f1bba05ddb62b636883ea7fddd801bd655df31495cdfee7bf"
+    },
+    {
+      "id": "E410-cp326-joint-scale",
+      "source": "research/notes/cp326/ORDER_AND_MULTIPLICITY.md",
+      "location": "Section 4, equation (5)",
+      "premises": "The CP210 log-size path law along a zero-slope subsequence, with u=log p/log L, v=log(e+1)/log L and w=log(max(1,log p))/log L.",
+      "conclusion": "Almost surely u'+v'>=2v+w. In particular a stationary law supported on u+v=1 has u>=1/2 almost surely.",
+      "mathematical_verdict": "Unconditional solo paper deduction. Exact finite controls cover the indicated arithmetic and scalar inequalities. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp326/ORDER_AND_MULTIPLICITY.md",
+        "research/notes/cp326/CHECKS.md",
+        "research/experiments/cp326/check_multiplicity.py",
+        "research/experiments/cp326/OUTPUT.txt"
+      ],
+      "source_sha256": "c2038f1619db190f1bba05ddb62b636883ea7fddd801bd655df31495cdfee7bf"
+    },
+    {
+      "id": "E410-cp326-quadratic-shares",
+      "source": "research/notes/cp326/QUADRATIC_ALTERNATIVE.md",
+      "location": "Section 1, equations (1)-(4)",
+      "premises": "Actual band H<=L_t<2H for t=0,...,N. Mean log shares w,n,b,z count rising quadratic, other quadratic, quartic and remaining powers respectively.",
+      "conclusion": "29w+7n<=9+O((H+1)/N), and n+(29/24)z>=1/4-O((H+1)/N). The prime span, exponents of other rows, and seed are unrestricted.",
+      "mathematical_verdict": "Unconditional solo paper deduction. Exact finite controls cover the indicated arithmetic and scalar inequalities. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp326/QUADRATIC_ALTERNATIVE.md",
+        "research/notes/cp326/CHECKS.md",
+        "research/experiments/cp326/check_multiplicity.py",
+        "research/experiments/cp326/OUTPUT.txt"
+      ],
+      "source_sha256": "5f0afe53361013246c842b4397c2f9dd8a2a459f26c69ed0cd9329191694435c"
+    },
+    {
+      "id": "E410-cp326-small-copy-return",
+      "source": "research/notes/cp326/QUADRATIC_ALTERNATIVE.md",
+      "location": "Sections 2-3, equations (5)-(6)",
+      "premises": "Actual band H<=L_t<2H with M=N/H>=64. Fix 0<theta<1/2, H^(-1/2)<=eta<=1. D, Z and E have the exact cutoffs in section 2.",
+      "conclusion": "The three mean shares obey (5). On slow bands Z=o(1) and E=O(1/log H), or Z=o(1) with uniformly bounded exponents, require D>=1/4-o(1) for eta=o(1). The stated fixed-seed conditions give a positive lower exponential rate.",
+      "mathematical_verdict": "Unconditional solo paper deduction. Exact finite controls cover the indicated arithmetic and scalar inequalities. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp326/QUADRATIC_ALTERNATIVE.md",
+        "research/notes/cp326/CHECKS.md",
+        "research/experiments/cp326/check_multiplicity.py",
+        "research/experiments/cp326/OUTPUT.txt"
+      ],
+      "source_sha256": "5f0afe53361013246c842b4397c2f9dd8a2a459f26c69ed0cd9329191694435c"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp326-order-multiplicity",
+      "relation": "uses",
+      "to": "S11-cp135-clock-escape"
+    },
+    {
+      "from": "E410-cp326-order-multiplicity",
+      "relation": "uses",
+      "to": "S12-cp137-large-order-support"
+    },
+    {
+      "from": "E410-cp326-joint-scale",
+      "relation": "uses",
+      "to": "E410-cp326-order-multiplicity"
+    },
+    {
+      "from": "E410-cp326-joint-scale",
+      "relation": "uses",
+      "to": "S16-cp210-scale"
+    },
+    {
+      "from": "E410-cp326-quadratic-shares",
+      "relation": "uses",
+      "to": "E410-cp325-quadratic-collision-forest"
+    },
+    {
+      "from": "E410-cp326-quadratic-shares",
+      "relation": "uses",
+      "to": "E410-cp239-residence"
+    },
+    {
+      "from": "E410-cp326-small-copy-return",
+      "relation": "uses",
+      "to": "E410-cp326-order-multiplicity"
+    },
+    {
+      "from": "E410-cp326-small-copy-return",
+      "relation": "uses",
+      "to": "E410-cp326-quadratic-shares"
+    },
+    {
+      "from": "E410-cp326-small-copy-return",
+      "relation": "uses",
+      "to": "E410-cp239-residence"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp326": "34b2f64c2dd6217a61c8564f0419a2f3c4350f2c7704a83fac054f5fe86b4335",
+    "research/notes/cp326": "2bf6179433af3240dd6828a90cc754d370e0d6d0f9f152ef48e80804e981d3dd"
+  },
+  "title": "Receiving multiplicity and quadratic mass across all prime sizes"
+}

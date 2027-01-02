@@ -1,0 +1,82 @@
+{
+  "id": "cp324",
+  "parent": "cp323",
+  "parent_sha256": "c9d17e4984ce99f986554edbee19080b4fe8015b27b525686c1197d46e38ac77",
+  "status": "open",
+  "summary": "Uses the exact difference between two products of shifted prime powers to force a missing block of log mass on a locked return. Short static cycles below (2H)^Î±, Î±<2/3, require external supply to retain positive mean mass. This is unconditional and uses the unique predecessor of a cycle vertex instead of a Heavy-Light nesting factor.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth.",
+    "CP324 bounds the input deficit of any finite list of prime-power packets, including repeated bases. A chronological lap whose closing exponent matches the initial exponent must spill at least its minimum row height minus an explicit list-size and radical cost.",
+    "For fixed 0<Î±<2/3 and bounded cycle length, CP324 proves that in long bands the mean log-mass share on those static cycles vanishes whenever their actual transfer from primes above (2H)^Î± is o(NH). It suffices that mean upper mass tends to zero. The conclusion needs no odd-square, slope, polynomial abc, or mean upper mass times log H assumption.",
+    "CP322 independently audited CP310â€“CP321. CP323 completes the prefix consequences of CP321 under fixed polynomial abc and the direct bounded-exponent count from CP320."
+  ],
+  "obstacle": "Both growth targets remain open. Long static cycles can dilute a one-lap debit. Noncyclic mass below the cutoff, upper mass away from the short cycles, and diffuse transfer outside their range are not controlled by CP324.",
+  "next": [
+    "Look for an independent obstruction to diffuse transfer among large quadratic rows by pairing each rising copy with a distinct later or larger source. Quantify how much outside supply the entire cloud needs with full square parity.",
+    "For high-valuation returns, try to force charges on disjoint subblocks or show that long cycles require comparable external replenishment at each date. CP324 Â§2 identifies a limitation of a single multilinear product."
+  ],
+  "evidence": [
+    "research/notes/cp324/RETURN_DEFICIT.md",
+    "research/experiments/cp324/check_return_deficit.py",
+    "research/experiments/cp324/OUTPUT.txt",
+    "research/notes/cp324/RELATED_WORK.md",
+    "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+    "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+    "research/notes/cp323/PREFIX_BANDS.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp324-batch-return-deficit",
+      "source": "research/notes/cp324/RETURN_DEFICIT.md",
+      "location": "Sections 1â€“2, equations (1) and (3)",
+      "premises": "Any nonempty finite list of prime powers, allowing repeated bases. For the lap application, actual consecutive designated transfers on a cycle and equality of the full exponents at the opening and closing occurrence of its first prime.",
+      "conclusion": "The reduced input product I satisfies log I >= -log(sum_i p_i^(-e_i-1)) - log(A/gcd(A,B)), where A=prod_i p_i and B=prod_i(p_i-1). A complete compatible lap must spill at least one minimum packet height minus the explicit radical and list-size costs.",
+      "mathematical_verdict": "Unconditional solo paper proof. The primitive-order cycle controls use actual packets and cap each receiving exponent, without claiming orbit realizations.",
+      "formal_level": "Paper proof with exact integer controls.",
+      "evidence": [
+        "research/notes/cp324/RETURN_DEFICIT.md",
+        "research/experiments/cp324/check_return_deficit.py",
+        "research/experiments/cp324/OUTPUT.txt"
+      ],
+      "source_sha256": "ef049063f2def0654456bff0b5e1ed4e64ff87b9741bbd85458591155d2dd473"
+    },
+    {
+      "id": "E410-cp324-short-static-cycle-mass",
+      "source": "research/notes/cp324/RETURN_DEFICIT.md",
+      "location": "Sections 3â€“4, equations (4)â€“(5)",
+      "premises": "Exact orbit window H<=L_t<2H, fixed 0<Î±<2/3, X=(2H)^Î±, and the static graph of CP310. U_K counts actual transfers from p>X to cycles of length at most K.",
+      "conclusion": "Their N-date mean log-mass share is O_Î±(K/N + K U_K/(NH) + K H^(3Î±/2-1) d(H) + K^2 H^(Î±-1)), with d(H)=max_{2<=j<=6H} Ï„(j). In particular the mean share for fixed K vanishes in long bands when U_K=o(NH).",
+      "mathematical_verdict": "Unconditional solo paper proof using CP310's paper-reviewed static graph and local transfer estimate. Uses no Heavy-Light time averaging and no abc.",
+      "formal_level": "Paper proof. Independent review pending.",
+      "evidence": [
+        "research/notes/cp324/RETURN_DEFICIT.md",
+        "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+        "research/notes/cp321/ZERO_SLOWDOWN_LOCKING_AND_410.md",
+        "research/notes/cp322/AUDIT_CP310_321.md"
+      ],
+      "source_sha256": "ef049063f2def0654456bff0b5e1ed4e64ff87b9741bbd85458591155d2dd473"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp324-short-static-cycle-mass",
+      "relation": "uses",
+      "to": "E410-cp324-batch-return-deficit"
+    },
+    {
+      "from": "E410-cp324-short-static-cycle-mass",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp324-short-static-cycle-mass",
+      "relation": "uses",
+      "to": "E410-cp321-zero-slowdown-locking"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp324": "96c17a550d488e2e05262cfd9706a95eb796b63ab149dccb4b7a4cca71b32dc3",
+    "research/notes/cp324": "1de44dac42655f070c92580372ee8f148716f7811e229bb4b54f2a664979532c"
+  },
+  "title": "Arithmetic deficit on short locked returns"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "cp342",
+  "parent": "cp341",
+  "parent_sha256": "b5a8dafa03a4167d1f8c0c830234330a60b852cf338c26770d2a8f4b4c04b49d",
+  "status": "open",
+  "summary": "Every sufficiently large odd divisor sum has log size at least H^(1/4−o(1)) outside any small prime list satisfying the height condition. Under the stated joint width bound, two concentrations two steps apart with any fixed power saving in the log residual force an even final date.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. Positive lower exponential growth and full Erdős #410 remain open.",
+    "Projecting a prime-index cyclotomic factor to its quadratic subfield and using one lattice of principal relations gives a square-root dependence on the index up to logarithms, including the real unit direction.",
+    "For H on the scale of the starting log size, an odd divisor sum leaves at least H^(1/4−o(1)) of log size outside any o(log H/log log H) primes of polynomial size in H. The more general condition (4) controls the product of their logarithmic heights.",
+    "If two endpoint states two updates apart each leave at most H^rho log size outside polynomial size lists, for fixed rho<1 and joint width o(sqrt(log H/log log H)), the final state is even. On zero mean gain prefixes such marked dates have upper density at most one third for widths O((log H)^r), r<1/2."
+  ],
+  "obstacle": "A longer interval can bring in suppliers of the medium primes themselves. Their log sizes need not satisfy the small-height condition. The orbit may also stay more diffuse than the endpoint hypotheses.",
+  "next": [
+    "Quantify how tightly the medium rows at the penultimate date must themselves be concentrated. Test whether their possible prime factors and exponents admit a preceding odd update even with changing labels.",
+    "Look for a bound on the frequency of unrestricted odd dates using the prime-size and length restrictions, including the diffuse case."
+  ],
+  "evidence": [
+    "research/notes/cp342/QUADRATIC_PROJECTION.md",
+    "research/notes/cp342/ODD_VALUES.md",
+    "research/notes/cp342/TWO_UPDATES.md",
+    "research/notes/cp342/CHECKS.md",
+    "research/experiments/cp342/check_projection.py",
+    "research/experiments/cp342/OUTPUT.txt"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp342-quadratic-projection",
+      "source": "research/notes/cp342/QUADRATIC_PROJECTION.md",
+      "location": "Section 1, (1)–(3)",
+      "premises": "Integer p≥2, odd prime ell, (ell−1) log p≤2H, arbitrary selected prime set S and actual log spill W of Phi_ell(p).",
+      "conclusion": "Inequality (1) bounds log p by sqrt(ell) times the cofactor weight, the product of selected log heights, and explicit dimension and logarithmic losses.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp342/CHECKS.md",
+        "research/experiments/cp342/OUTPUT.txt"
+      ],
+      "source_sha256": "8e6f164489fb5e192f5856810c3d7ba969fbf3910f16e3fa83b18ae8be6ceb06"
+    },
+    {
+      "id": "E410-cp342-odd-spill",
+      "source": "research/notes/cp342/ODD_VALUES.md",
+      "location": "Sections 2–3, (4)–(10)",
+      "premises": "Sets satisfying (4), full rows of even exponent with a possible binary row of arbitrary exponent, and input log size at most 2H.",
+      "conclusion": "Their combined mass is at most H^o(1) times (1+W)^4. An odd full successor of input log size at least H has W≥H^(1/4−o(1)). Individual even-exponent base logs satisfy (8).",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp342/CHECKS.md",
+        "research/experiments/cp342/OUTPUT.txt"
+      ],
+      "source_sha256": "83a4485f720a398f8f236d7c6b785aa730da91ad8cc10d3fd64497bc8e700999"
+    },
+    {
+      "id": "E410-cp342-two-updates",
+      "source": "research/notes/cp342/TWO_UPDATES.md",
+      "location": "Sections 4–7, (11) and time consequence",
+      "premises": "Two actual updates with endpoint lists of polynomial size primes, residual log sizes ≤H^rho with rho<1 and joint width as in (11).",
+      "conclusion": "The final date is even at sufficiently large height, without a width condition on the middle state. Along zero mean gain prefixes the marked dates of Section 7 have upper density at most one third.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp342/CHECKS.md",
+        "research/experiments/cp342/OUTPUT.txt"
+      ],
+      "source_sha256": "a9a42fb43ebd1c11f3983dac396c21d92e313a73d8b0a884d68d2636e078ec08"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp342-odd-spill",
+      "relation": "uses",
+      "to": "E410-cp342-quadratic-projection"
+    },
+    {
+      "from": "E410-cp342-odd-spill",
+      "relation": "uses",
+      "to": "E410-cp332-product-threshold"
+    },
+    {
+      "from": "E410-cp342-odd-spill",
+      "relation": "limits",
+      "to": "E410-cp341-dominant-square-completion"
+    },
+    {
+      "from": "E410-cp342-two-updates",
+      "relation": "uses",
+      "to": "E410-cp342-odd-spill"
+    },
+    {
+      "from": "E410-cp342-two-updates",
+      "relation": "uses",
+      "to": "E410-cp339-collective-spill"
+    },
+    {
+      "from": "E410-cp342-two-updates",
+      "relation": "uses",
+      "to": "E410-cp335-massive-small-bases"
+    },
+    {
+      "from": "E410-cp342-two-updates",
+      "relation": "limits",
+      "to": "E410-cp340-two-step-residual-debit"
+    },
+    {
+      "from": "E410-cp342-two-updates",
+      "relation": "uses",
+      "to": "E410-cp338-polynomial-endpoint-replacement"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp342": "856db4fcc93473fdf997967562275ac7ac31c5b16b52d82a2cf013ff40309d4b",
+    "research/notes/cp342": "1e110ad5a9bf2174d7cfa02782f6a0320e1d80e96f6a11ab3f8068352383a32a"
+  },
+  "title": "Quadratic projection and a two-update exclusion for sparse concentrations"
+}

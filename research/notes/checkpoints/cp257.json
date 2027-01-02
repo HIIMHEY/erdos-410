@@ -1,0 +1,105 @@
+{
+  "id": "cp257",
+  "parent": "cp256",
+  "parent_sha256": "a9a78030b982fe0183dee0e102e805bd8e2f591af861360e13155bd89e5f9556",
+  "status": "open",
+  "summary": "In a stationary component of a slow orbit with finite shapes and positive limiting mass at every label, attaining the smallest leading prime fraction forces both algebraic dimension and every product rank strictly above the rational rank of the fractions. Nonattainment gives a separate arithmetic test.",
+  "established": [
+    "Cp238 is the protected uniform superpolynomial theorem. The cp256 count correction remains in force.",
+    "Every bounded rational combination of the log masses tends to zero. A consistently selected monomial size is a rational power of the component product up to a factor tending to one.",
+    "An attained least prime size forces a discrepancy larger than the Euler gain which cannot be comparable to any rational monomial. The weaker hypothesis of an attained least leading fraction still forces both rank gaps.",
+    "When either rank is minimal, the infimum is unattained and tied products have relative error smaller than the component size to the negative infimum. This restricts common divisors and excludes balanced equal-size rows near that infimum."
+  ],
+  "obstacle": "Stationary switching of two positive matrices can avoid its lower endpoint. The exact packet equations are needed to go further. Extra free algebraic dimensions, vanishing mass labels, unbounded exponents and diffuse mass remain possible. Exponential growth and the full root limit are open.",
+  "next": [
+    "Exploit prime divisibility at tied or nearly tied scales to constrain the free directions. Test any extension against nonattainment.",
+    "Seek an arithmetic argument using the exact transfers beyond finite components and leading ranks."
+  ],
+  "evidence": [
+    "research/notes/cp257/STATIONARY_ERRORS.md",
+    "research/notes/cp257/UNATTAINED.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp257-transport",
+      "source": "research/notes/cp257/STATIONARY_ERRORS.md",
+      "location": "Sections 1 to 3",
+      "premises": "Stationary limit on slow intervals, finite exponent sums at all offsets, a connected component with strictly positive limiting normalized masses.",
+      "conclusion": "Bounded rational log pairings vanish in the realizations. A stationary transported rational row class is constant modulo relations and has rational coefficient.",
+      "mathematical_verdict": "Unconditional solo paper argument. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp257/STATIONARY_ERRORS.md",
+        "research/notes/cp240/CURVE_RETURN.md"
+      ],
+      "source_sha256": "b09e1a0112985f3cdd3b828aa4c1ab4bed619e99180d9fed6e8857befa9e18ac"
+    },
+    {
+      "id": "E410-cp257-spacing",
+      "source": "research/notes/cp257/STATIONARY_ERRORS.md",
+      "location": "Sections 4 and 5",
+      "premises": "As in transport. The least asymptotic prime class is attained, or for the leading version the least normalized prime log fraction is attained.",
+      "conclusion": "The algebraic dimension and each transfer product rank exceed the corresponding rational log rank. For the least class a rational discrepancy function has size incomparable to every rational prime monomial.",
+      "mathematical_verdict": "Unconditional solo paper argument. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp257/STATIONARY_ERRORS.md",
+        "research/notes/cp253/LOCAL_INDEPENDENCE.md"
+      ],
+      "source_sha256": "b09e1a0112985f3cdd3b828aa4c1ab4bed619e99180d9fed6e8857befa9e18ac"
+    },
+    {
+      "id": "E410-cp257-floor",
+      "source": "research/notes/cp257/UNATTAINED.md",
+      "location": "Sections 1 to 3",
+      "premises": "As in transport. The algebraic dimension or the minimum product rank equals the rational rank of the leading fractions.",
+      "conclusion": "The infimum mu is unattained. All tied log pairings are o(a^(-mu)), giving an enlarged single-shell residue bound and a parity exclusion below twice the infimum.",
+      "mathematical_verdict": "Unconditional solo paper argument. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/notes/cp257/STATIONARY_ERRORS.md"
+      ],
+      "source_sha256": "e757b03248c23c969943f477854fd455f9880f70df17c914845fa951f89a9f91"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp257-transport",
+      "relation": "uses",
+      "to": "E410-cp240-real-return"
+    },
+    {
+      "from": "E410-cp257-transport",
+      "relation": "uses",
+      "to": "S21-cp236-linked"
+    },
+    {
+      "from": "E410-cp257-spacing",
+      "relation": "uses",
+      "to": "E410-cp257-transport"
+    },
+    {
+      "from": "E410-cp257-spacing",
+      "relation": "uses",
+      "to": "S20-cp235-recurrence"
+    },
+    {
+      "from": "E410-cp257-spacing",
+      "relation": "uses",
+      "to": "E410-cp253-residence"
+    },
+    {
+      "from": "E410-cp257-floor",
+      "relation": "uses",
+      "to": "E410-cp257-spacing"
+    },
+    {
+      "from": "E410-cp257-floor",
+      "relation": "uses",
+      "to": "E410-cp243-powers"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/notes/cp257": "c8c902a46cd0b927bb11ef7deea22bd9ee1b7c6b9edda4072048643ae80ede37"
+  }
+}

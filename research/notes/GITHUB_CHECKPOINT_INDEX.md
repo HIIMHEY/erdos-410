@@ -1,8 +1,8 @@
 # Erdős #410 GitHub checkpoint index
 
-This index covers the files published in [HIIMHEY/erdos-410](https://github.com/HIIMHEY/erdos-410) through **CP323**. It is also kept beside the local project index as `research/notes/GITHUB_CHECKPOINT_INDEX.md`. The local comprehensive index and ledger track the larger working archive, including checkpoints and evidence that are not on GitHub.
+This index covers the files published in [HIIMHEY/erdos-410](https://github.com/HIIMHEY/erdos-410) through **CP348**. It is also kept beside the local project index as `research/notes/GITHUB_CHECKPOINT_INDEX.md`. The local comprehensive index and ledger track the larger working archive, including checkpoints and evidence that are not on GitHub.
 
-[Public research status](../../CURRENT.md) · [Research by direction](EXPONENTIAL.md) · [Handover and replay](../../HANDOVER.md) · [Archive checksums](ARCHIVE_CP276_CP323.sha256)
+[Public research status](../../CURRENT.md) · [Research by direction](EXPONENTIAL.md) · [Handover and replay](../../HANDOVER.md) · [CP324–CP348 checksums](ARCHIVE_CP324_CP348.sha256) · [CP276–CP323 snapshot checksums](ARCHIVE_CP276_CP323.sha256)
 
 ## Results and verification status
 
@@ -10,7 +10,54 @@ This index covers the files published in [HIIMHEY/erdos-410](https://github.com/
 - **CP104 has protected acceptance** for the stated prime and incomparable full exponent recurrence property. Its separate odd square construction is an exact finite result on an actual orbit. **Six CP239 auxiliaries have protected acceptance** at their individual scopes. [CP104 statement and proof](cp104/solver-extended/phase-final/PHASE_FINAL.md) · [Odd square example](cp104/solver-extended/slow-power/ODD_SQUARE_CONSTRUCTIONS.md) · [CP239 formal inventory](EXPONENTIAL.md#formal-record)
 - **CP240–CP323 consist of paper arguments, audits, and computations.** CP322 audits all 34 CP310–CP321 claims. CP323 completes a conditional prefix argument and a separate unconditional pointwise counting result. Conditional results retain the hypotheses stated in their proofs. [CP322 claim dispositions](cp322/AUDIT_CP310_321.md#claim-dispositions) · [CP323 proof](cp323/PREFIX_BANDS.md)
 
+- **CP324–CP345** are paper results with finite controls. CP326 gives unrestricted slow band alternatives, CP330 gives unconditional window escape, and CP342 excludes a class of sparse concentrations two updates apart. **CP346–CP348** record independent verdicts through CP345. A verdict can be qualified or negative. [Public research status](../../CURRENT.md)
+
 A notes entry identifies a primary source or the entire note folder. The controls column links to the archived scripts and outputs where available. A JSON entry is the immutable local checkpoint record copied to GitHub. The seal and the paper audit answer different questions. The subset of seals on GitHub does not replace the complete local chain.
+
+## CP324–CP330 · Transfers and window escape
+
+| Checkpoint | Public notes | Public controls | Local seal on GitHub |
+| --- | --- | --- | --- |
+| CP324 | [Arithmetic deficit on short locked returns](cp324/) | [scripts and outputs](../experiments/cp324/) | [JSON](checkpoints/cp324.json) |
+| CP325 | [External supply for rising quadratic packets](cp325/QUADRATIC_COLLISION_FOREST.md) | [scripts and outputs](../experiments/cp325/) | [JSON](checkpoints/cp325.json) |
+| CP326 | [Receiving multiplicity and quadratic mass across all prime sizes](cp326/) | [scripts and outputs](../experiments/cp326/) | [JSON](checkpoints/cp326.json) |
+| CP327 | [Sparse recipients and transfers above a mass threshold](cp327/) | [scripts and outputs](../experiments/cp327/) | [JSON](checkpoints/cp327.json) |
+| CP328 | [Transfer beyond the square root times a logarithm](cp328/) | [scripts and outputs](../experiments/cp328/) | [JSON](checkpoints/cp328.json) |
+| CP329 | [Two-interval character average and the square-root recipient threshold](cp329/) | [scripts and outputs](../experiments/cp329/) | [JSON](checkpoints/cp329.json) |
+| CP330 | [Unconditional escape to large prime factors on every long window](cp330/) | [scripts and outputs](../experiments/cp330/) | [JSON](checkpoints/cp330.json) |
+
+## CP331–CP341 · Outside supply, returns and square completion
+
+| Checkpoint | Public notes | Public controls | Local seal on GitHub |
+| --- | --- | --- | --- |
+| CP331 | [Asymmetric inflow into large prime powers and a pointwise obstruction](cp331/) | [scripts and outputs](../experiments/cp331/) | [JSON](checkpoints/cp331.json) |
+| CP332 | [A product threshold for large imports from subexponential sources](cp332/) | [scripts and outputs](../experiments/cp332/) | [JSON](checkpoints/cp332.json) |
+| CP333 | [The odd-square condition at a large import with a predecessor](cp333/) | [scripts and outputs](../experiments/cp333/) | [JSON](checkpoints/cp333.json) |
+| CP334 | [Spill from very large prime powers and their actual return routes](cp334/) | [scripts and outputs](../experiments/cp334/) | [JSON](checkpoints/cp334.json) |
+| CP335 | [Net exchange and rebuilding large powers through merged spill](cp335/) | [scripts and outputs](../experiments/cp335/) | [JSON](checkpoints/cp335.json) |
+| CP336 | [Dominant suppliers and the cost of rebuilding through light rows](cp336/) | [scripts and outputs](../experiments/cp336/) | [JSON](checkpoints/cp336.json) |
+| CP337 | [Outside supply for repeated returns through wide intermediate states](cp337/) | [scripts and outputs](../experiments/cp337/) | [JSON](checkpoints/cp337.json) |
+| CP338 | [Longer rebuilding routes and replacement of dominant prime labels](cp338/) | [scripts and outputs](../experiments/cp338/) | [JSON](checkpoints/cp338.json) |
+| CP339 | [Forcing medium bases before a concentrated polynomial size state](cp339/) | [scripts and outputs](../experiments/cp339/) | [JSON](checkpoints/cp339.json) |
+| CP340 | [Necessary smaller-base spill between two concentrated states](cp340/) | [scripts and outputs](../experiments/cp340/) | [JSON](checkpoints/cp340.json) |
+| CP341 | [A class group obstruction to completing a dominant power to a square](cp341/) | [scripts and outputs](../experiments/cp341/) | [JSON](checkpoints/cp341.json) |
+
+## CP342–CP345 · Sparse concentrations and suppliers
+
+| Checkpoint | Public notes | Public controls | Local seal on GitHub |
+| --- | --- | --- | --- |
+| CP342 | [Quadratic projection and a two-update exclusion for sparse concentrations](cp342/) | [scripts and outputs](../experiments/cp342/) | [JSON](checkpoints/cp342.json) |
+| CP343 | [Uniform supplier lists and time spent near concentrations](cp343/) | [scripts and outputs](../experiments/cp343/) | [JSON](checkpoints/cp343.json) |
+| CP344 | [Unique large predecessor and necessary prime lengths on a three-update return](cp344/) | [scripts and outputs](../experiments/cp344/) | [JSON](checkpoints/cp344.json) |
+| CP345 | [Height-independent predecessors and the cost of changing the initial power](cp345/) | [scripts and outputs](../experiments/cp345/) | [JSON](checkpoints/cp345.json) |
+
+## CP346–CP348 · Independent audits
+
+| Checkpoint | Public notes | Public controls | Local seal on GitHub |
+| --- | --- | --- | --- |
+| CP346 | [Independent audit of Codex CP323–CP330](cp346/AUDIT_CP323_330.md) | [scripts and outputs](../experiments/cp346_audit/) | [JSON](checkpoints/cp346.json) |
+| CP347 | [Independent audit of Codex CP331–CP345](cp347/AUDIT_CP331_345.md) | [scripts and outputs](../experiments/cp347_audit/) | [JSON](checkpoints/cp347.json) |
+| CP348 | [Independent audit of CP252–CP258 and post-CP238 audit coverage reconciliation](cp348/AUDIT_CP252_258_AND_COVERAGE.md) | [scripts and outputs](../experiments/cp348_audit/) | [JSON](checkpoints/cp348.json) |
 
 ## CP310–CP323 · Latest transfer, locking, audit and completion
 
@@ -87,14 +134,14 @@ A notes entry identifies a primary source or the entire note folder. The control
 | CP249 | [cp249](cp249/) | [cp249](../experiments/cp249/) | — |
 | CP250 | [WIDTH3_COMPLETE_EXCLUSION.md](cp250/WIDTH3_COMPLETE_EXCLUSION.md) | [cp250](../experiments/cp250/) | — |
 | CP251 | [AUDIT_CP246_250.md](cp251/AUDIT_CP246_250.md) | [cp251](../experiments/cp251/) | — |
-| CP252 | [SWITCH_AND_PRODUCTS.md](cp252/SWITCH_AND_PRODUCTS.md) | [cp252](../experiments/cp252/) | — |
-| CP253 | [LOCAL_INDEPENDENCE.md](cp253/LOCAL_INDEPENDENCE.md) | [cp253](../experiments/cp253/) | — |
-| CP254 | [cp254](cp254/) | [cp254](../experiments/cp254/) | — |
-| CP255 | [SPLIT_RANK.md](cp255/SPLIT_RANK.md) | [cp255](../experiments/cp255/) | — |
-| CP256 | [cp256](cp256/) | [cp256](../experiments/cp256/) | — |
-| CP257 | [cp257](cp257/) | — | — |
-| CP258 | [cp258](cp258/) | — | — |
-| CP259 | [cp259](cp259/) | — | — |
+| CP252 | [SWITCH_AND_PRODUCTS.md](cp252/SWITCH_AND_PRODUCTS.md) | [cp252](../experiments/cp252/) | [JSON](checkpoints/cp252.json) |
+| CP253 | [LOCAL_INDEPENDENCE.md](cp253/LOCAL_INDEPENDENCE.md) | [cp253](../experiments/cp253/) | [JSON](checkpoints/cp253.json) |
+| CP254 | [cp254](cp254/) | [cp254](../experiments/cp254/) | [JSON](checkpoints/cp254.json) |
+| CP255 | [SPLIT_RANK.md](cp255/SPLIT_RANK.md) | [cp255](../experiments/cp255/) | [JSON](checkpoints/cp255.json) |
+| CP256 | [cp256](cp256/) | [cp256](../experiments/cp256/) | [JSON](checkpoints/cp256.json) |
+| CP257 | [cp257](cp257/) | — | [JSON](checkpoints/cp257.json) |
+| CP258 | [cp258](cp258/) | — | [JSON](checkpoints/cp258.json) |
+| CP259 | [cp259](cp259/) | — | [JSON](checkpoints/cp259.json) |
 | CP260 | [cp260](cp260/) | — | — |
 | CP261 | [cp261](cp261/) · [cp261_draft](cp261_draft/) | [cp261](../experiments/cp261/) · [cp261_draft](../experiments/cp261_draft/) | — |
 | CP262 | [cp262](cp262/) | [cp262](../experiments/cp262/) | — |
@@ -120,18 +167,26 @@ These entries are the earlier numbered folders present in the public tree. They 
 | --- | --- | --- | --- |
 | CP027 | [rational-abundancy.md](cp027/rational-abundancy.md) | — | — |
 | CP028 | [finite-height.md](cp028/finite-height.md) | — | — |
+| CP030 | [arithmetic](cp030/arithmetic.md) · [ancestry](cp030/ancestry.md) | — | — |
+| CP031 | [alternative](cp031/alternative.md) | — | — |
+| CP033 | [integer returns](cp033/integer-returns.md) | — | — |
 | CP046 | [sparse-orbits.md](cp046/sparse-orbits.md) | — | — |
 | CP063 | [clean-bands.md](cp063/clean-bands.md) | — | — |
+| CP102 | [square tests](cp102/solver-main/SQUARE_TESTS.md) | — | — |
 | CP104 | [cp104](cp104/) | — | — |
 | CP106 | [DYADIC_RECOVERY.md](cp106/solver-extended/mirzakhani/DYADIC_RECOVERY.md) | — | — |
 | CP118 | [STEWART_CUTOFF.md](cp118/solver/coordinator/STEWART_CUTOFF.md) | — | — |
+| CP119 | [abundance stripping](cp119/solver/noether/ITERATED_ABUNDANCE_STRIPPING.md) | — | — |
 | CP129 | [cp129](cp129/) | [cp129](../experiments/cp129/) | — |
+| CP135 | [saturated low escape](cp135/SATURATED_LOW_ESCAPE.md) | — | — |
+| CP137 | [high order output](cp137/HIGH_ORDER_OUTPUT_GAIN.md) | — | — |
 | CP151 | [QUADRATIC_SOURCE_SIEVE.md](cp151/QUADRATIC_SOURCE_SIEVE.md) | — | — |
 | CP157 | [POSITIVE_DIRECTION.md](cp157/POSITIVE_DIRECTION.md) | — | — |
 | CP159 | [COVERS.md](cp159/COVERS.md) | — | — |
 | CP160 | [TWO_STEPS.md](cp160/TWO_STEPS.md) | — | — |
 | CP167 | [FREQUENCIES.md](cp167/FREQUENCIES.md) | — | — |
 | CP179 | [FOUR_TERMS.md](cp179/FOUR_TERMS.md) | — | — |
+| CP186 | [medium bases](cp186/solver-medium/MEDIUM.md) | — | — |
 | CP201 | [SLOW.md](cp201/SLOW.md) | — | — |
 | CP208 | [SEPARATION.md](cp208/SEPARATION.md) | — | — |
 | CP209 | [SUPPLY.md](cp209/SUPPLY.md) | — | — |
@@ -147,8 +202,8 @@ These entries are the earlier numbered folders present in the public tree. They 
 
 ## What the public archive contains
 
-The index inventories GitHub's default branch at this refresh. It covers CP239–CP323, the separately published CP238 proof and earlier selected checkpoint material. GitHub preserves the CP numbers and original logical relationships. CP276–CP278 use their original _draft folder names even though their checkpoint records are sealed. CP294 and CP308 remain unsealed.
+The index inventories GitHub's default branch at this refresh. It covers CP239–CP348, the separately published CP238 proof and earlier selected checkpoint material. GitHub preserves the CP numbers and original logical relationships. CP276–CP278 use their original _draft folder names even though their checkpoint records are sealed. CP294 and CP308 remain unsealed. The CP333 and CP341 directories with a _draft suffix preserve two unsealed notes reviewed separately in CP347.
 
-Local ledger JSON files are included for CP239, CP275, and the sealed CP276–CP323 records. The public extract omits earlier ledger ancestors, raw intake, local agent prompts, and workstation infrastructure. Some evidence references in the seals point to the local archive. The [provenance notes](../../HANDOVER.md#public-provenance-and-checksums) identify adapted copies and explain the distinction between local digests and this upload.
+Local ledger JSON files are included for CP239, CP252–CP259, CP275, and the sealed CP276–CP348 records. The public extract omits earlier ledger ancestors, raw intake, local agent prompts, and workstation infrastructure. Some evidence references in the seals point to the local archive. The [provenance notes](../../HANDOVER.md#public-provenance-and-checksums) identify adapted copies and explain the distinction between local digests and this upload.
 
 For a later upload, compare the GitHub default branch and the local checkpoint index, select the checkpoint notes, audits and dependencies needed by the reader, update this inventory, and verify the new public links and hashes.

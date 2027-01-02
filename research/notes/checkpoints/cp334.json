@@ -1,0 +1,106 @@
+{
+  "id": "cp334",
+  "parent": "cp333",
+  "parent_sha256": "8d0a3c95acf7b3a0e741e30a4dff4daf9596e57a0ab15b8998c5851385bff577",
+  "title": "Spill from very large prime powers and their actual return routes",
+  "status": "open",
+  "summary": "A cyclotomic logarithmic form prices an almost complete transfer from a very large short row into a small set of smaller primes. An actual return through very large intermediate primes can be compressed by cancelling their full powers, leaving a quantitative bound on spill and outside supply.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. Positive lower exponential growth and full Erdős #410 remain open.",
+    "CP333 preserves the odd-square obstruction: marked imports with a preceding small gain can pass local square checks without giving a square middle state.",
+    "CP334 proves a log-spill bound for short even exponents returning from very large primes to a selected group of smaller recipients, and a uniform version for a growing cyclotomic index.",
+    "The same checkpoint handles actual returns through very large intermediate columns with arbitrary merged exponents and rules out very tightly closed alternation between the prescribed heavy smaller columns and very large bases."
+  ],
+  "obstacle": "A fixed partial return can still take place alongside large spill. It is open whether that spill and subsequent outside supply can repeatedly rebuild the same types of prime powers on a fixed orbit at little reciprocal gain. No construction with three successive small gains and the CP333 marked import has been obtained.",
+  "next": [
+    "Follow the spill through another genuine step and price how much of it can rebuild extremely large short sources, accounting for all other inputs at merged columns.",
+    "Try combining the conjugate-ratio loss with two-step multiplicity and odd-square supply constraints at the critical columns."
+  ],
+  "evidence": [
+    "research/notes/cp334/CYCLOTOMIC_SPILL.md",
+    "research/notes/cp334/TWO_STEP_SPILL.md",
+    "research/notes/cp334/CHECKS.md",
+    "research/experiments/cp334/check_spill.py",
+    "research/experiments/cp334/OUTPUT.txt",
+    "research/handover/CONTINUE_AFTER_CP334.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp334-cyclotomic-spill",
+      "source": "research/notes/cp334/CYCLOTOMIC_SPILL.md",
+      "location": "Sections 1–3, (1)–(4)",
+      "premises": "Fixed odd cyclotomic index d≥3, integer base p≥2, selected receiving primes S, and actual omitted log norm W in the stated factor.",
+      "conclusion": "With M depending on the modified log heights of the selected primes as in (1), 1+W is at least a constant times (log p)/(M(1+log M)). For log p comparable to H and a single polynomial-size target, the resulting spill is at least a constant times H/(log H log log H).",
+      "mathematical_verdict": "Solo paper proof with finite exact controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp334/CHECKS.md",
+        "research/experiments/cp334/OUTPUT.txt"
+      ],
+      "source_sha256": "ecac357f24bffd58b455348f71d47d1ce0c770eed89d2c47da01253fee588298"
+    },
+    {
+      "id": "E410-cp334-uniform-index",
+      "source": "research/notes/cp334/CYCLOTOMIC_SPILL.md",
+      "location": "Section 4, (10)",
+      "premises": "H^θ≤log p≤2H, odd index d≤(log H)^κ, selected primes at most H^x of cardinality O((log H)^r), θ>0 and κ+r<1.",
+      "conclusion": "The selected inflow leaves spill greater than H^(θ−ε) in this cyclotomic factor for every fixed 0<ε<θ eventually. The estimate requires only that the full length contains this index as a divisor.",
+      "mathematical_verdict": "Solo paper proof with finite exact controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp334/CHECKS.md",
+        "research/experiments/cp334/OUTPUT.txt"
+      ],
+      "source_sha256": "ecac357f24bffd58b455348f71d47d1ce0c770eed89d2c47da01253fee588298"
+    },
+    {
+      "id": "E410-cp334-intermediate-cancellation",
+      "source": "research/notes/cp334/TWO_STEP_SPILL.md",
+      "location": "Sections 1–2, (5)–(8)",
+      "premises": "Actual orbit segment with all log heights in [H,2H), with odd initial state, selected polynomial-size endpoints, and selected intermediate primes of logarithm at least U≥H^θ. Every selected initial prime supplies an intermediate prime at the first step. The length is at most exp(U/4).",
+      "conclusion": "The exact ratio (6) cancels all selected intermediate powers, including mergers. Its logarithm is nonzero by parity. The bound (7) forces actual spill and outside supply in the stated fixed or growing endpoint-width regimes.",
+      "mathematical_verdict": "Solo paper proof with finite exact controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp334/CHECKS.md",
+        "research/experiments/cp334/OUTPUT.txt"
+      ],
+      "source_sha256": "b6cdd12fe8f406564671098a573418b04da9f2ac215a8a8a3c1acacd42ec9007"
+    },
+    {
+      "id": "E410-cp334-heavy-alternation",
+      "source": "research/notes/cp334/TWO_STEP_SPILL.md",
+      "location": "Section 3, (9)",
+      "premises": "An actual three-date segment in [H,2H) starting odd. Track polynomial-size primes with full mass above H/(log H)^r at both ends, and middle primes of logarithm at least H^θ, with 0<r<1 and 0<θ≤1.",
+      "conclusion": "The total log size outside the three chosen sets exceeds H^(θ−ε) for every fixed 0<ε<θ at sufficiently large H. Extra supply and normal Euler gains are accounted for separately.",
+      "mathematical_verdict": "Solo paper proof with finite exact controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp334/CHECKS.md",
+        "research/experiments/cp334/OUTPUT.txt"
+      ],
+      "source_sha256": "b6cdd12fe8f406564671098a573418b04da9f2ac215a8a8a3c1acacd42ec9007"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp334-cyclotomic-spill",
+      "relation": "uses",
+      "to": "E410-cp258-isolate"
+    },
+    {
+      "from": "E410-cp334-uniform-index",
+      "relation": "uses",
+      "to": "E410-cp334-cyclotomic-spill"
+    },
+    {
+      "from": "E410-cp334-heavy-alternation",
+      "relation": "uses",
+      "to": "E410-cp334-intermediate-cancellation"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp334": "59a2186794bbbb1b9bc2435fc6629b4a0e1bb1b6a95dfb9974ce6f2753a180d2",
+    "research/notes/cp334": "1a0b35b02107f35f674c503cb64b8caf391e8007866c9f718b5dbe5512fd725f"
+  }
+}

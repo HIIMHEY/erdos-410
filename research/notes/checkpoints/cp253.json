@@ -1,0 +1,111 @@
+{
+  "id": "cp253",
+  "parent": "cp252",
+  "parent_sha256": "77e7be61fb6bddd2b4202ae67cfd239bdc28ef131eaeed7e4c29a81e2fc68740",
+  "status": "open",
+  "summary": "An exact Eisenstein numerator and Roth's theorem force independence of three partner coordinates. The cp249 incidence with any two rows removed is impossible at the expected logarithmic scales. Dense occurrences give a residence bound with no spectral gap hypothesis.",
+  "established": [
+    "Cp238 is the protected uniform superpolynomial theorem. Cp251 records the audit. Cp252 excludes both switching controls.",
+    "A signed quadratic dependence of up to three partners of a common smaller prime is impossible at the specified separated scales. The result includes mixed signs.",
+    "The cp249 incidence has a cut-tolerant obstruction. Under conserved integer weights, a fixed positive density of those blocks on both sides of the transitions gives N << 1 + L_N/log(2+s) with constants depending on the density."
+  ],
+  "obstacle": "Large-girth covers can avoid all these local configurations. The Roth step has a bounded coefficient hypothesis. Arbitrary exponents and unconstrained changes of weight remain open.",
+  "next": [
+    "Try to use angle relations with many terms without a bounded block. Distinguish short kernel coefficients from sparse support and control all external transfers.",
+    "Look for a mechanism forcing defects on arbitrary expanding beads or on unrestricted slow segments."
+  ],
+  "evidence": [
+    "research/notes/cp253/LOCAL_INDEPENDENCE.md",
+    "research/experiments/cp253/incidence.py",
+    "research/experiments/cp253/RESULT.json",
+    "research/notes/cp251/CODEX_HANDOFF_AS_RECEIVED.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp253-independence",
+      "source": "research/notes/cp253/LOCAL_INDEPENDENCE.md",
+      "location": "Sections 1 and 2",
+      "premises": "At most three quadratic packets P^2+P+1=b c with scales P=R^(4+o(1)), b=R^(3+o(1)), and bounded large quadratic rows avoiding b at Q>=R^(8-o(1)).",
+      "conclusion": "The c coordinates restricted to the large signed matrix kernel are independent. For zero-sum coefficients the numerator obstruction tolerates size R^(delta+o(1)) with delta<1/2.",
+      "mathematical_verdict": "Unconditional solo paper proof. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/experiments/cp253/incidence.py",
+        "research/experiments/cp253/RESULT.json",
+        "research/notes/cp251/CODEX_HANDOFF_AS_RECEIVED.md"
+      ],
+      "source_sha256": "29718316a118d9115dcb52eaedcbf3c66b5c40f7cd53a0116c0e70de2c77573c"
+    },
+    {
+      "id": "E410-cp253-cuts",
+      "source": "research/notes/cp253/LOCAL_INDEPENDENCE.md",
+      "location": "Section 3",
+      "premises": "cp249 script incidence at the indicated asymptotic scales with at most two source rows removed.",
+      "conclusion": "No realisation with actual prime labels at arbitrarily large scales.",
+      "mathematical_verdict": "Unconditional solo paper proof. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/experiments/cp253/incidence.py",
+        "research/experiments/cp253/RESULT.json",
+        "research/notes/cp251/CODEX_HANDOFF_AS_RECEIVED.md"
+      ],
+      "source_sha256": "29718316a118d9115dcb52eaedcbf3c66b5c40f7cd53a0116c0e70de2c77573c"
+    },
+    {
+      "id": "E410-cp253-residence",
+      "source": "research/notes/cp253/LOCAL_INDEPENDENCE.md",
+      "location": "Section 4",
+      "premises": "Conserved integer weights throughout, and at least eta s disjoint retained patterns on counted dates.",
+      "conclusion": "The number of counted steps is O_eta((1+L_N)/log(2+s)), with no gap or roughness hypothesis.",
+      "mathematical_verdict": "Unconditional solo paper proof. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/experiments/cp253/incidence.py",
+        "research/experiments/cp253/RESULT.json",
+        "research/notes/cp251/CODEX_HANDOFF_AS_RECEIVED.md"
+      ],
+      "source_sha256": "29718316a118d9115dcb52eaedcbf3c66b5c40f7cd53a0116c0e70de2c77573c"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp253-independence",
+      "relation": "uses",
+      "to": "E410-cp249-eisenstein-rigidity"
+    },
+    {
+      "from": "E410-cp253-independence",
+      "relation": "uses",
+      "to": "E410-cp251-audit-angle"
+    },
+    {
+      "from": "E410-cp253-cuts",
+      "relation": "uses",
+      "to": "E410-cp253-independence"
+    },
+    {
+      "from": "E410-cp253-cuts",
+      "relation": "limits",
+      "to": "E410-cp249-eisenstein-rigidity"
+    },
+    {
+      "from": "E410-cp253-residence",
+      "relation": "uses",
+      "to": "E410-cp253-cuts"
+    },
+    {
+      "from": "E410-cp253-residence",
+      "relation": "uses",
+      "to": "E410-cp243-spread"
+    },
+    {
+      "from": "E410-cp253-residence",
+      "relation": "limits",
+      "to": "E410-cp248-necklace-and-switch"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp253": "8a89886ca521b64ca29af2f90ed6c3da34ca7101e6b8265b3f3393ad4289d346",
+    "research/notes/cp253": "7feae239823698dda60ad8f6f807fa14dc9d48e2d0af66c58dc7b950678bce2d"
+  }
+}

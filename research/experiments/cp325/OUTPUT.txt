@@ -1,0 +1,6 @@
+all rising, p <= 50000: rows=2047 roots=2010 edges=37 depth=3 max_children=1
+rising squarefree semiprime, p <= 50000: rows=959 roots=937 edges=22 depth=3 max_children=1
+branching subfamily: rows 5 and 11 feed row 11867 via 31 and 19
+square-kernel scan p <= 1000000: 39265 primes; 2859 non-squarefree packets; 0 collision groups
+CP104 exact Pell replay: common kernel 7 with no rising factor in either packet
+all exact CP325 controls passed

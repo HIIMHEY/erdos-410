@@ -1,0 +1,105 @@
+{
+  "id": "cp337",
+  "parent": "cp336",
+  "parent_sha256": "9e84e3fee6085451641db9e1cb45bcb0e6759927e9288e5fe621db934318a7a9",
+  "status": "open",
+  "summary": "A backward selection compresses wide intermediate states on a nearly closed route. When intermediate bases are polynomial size or very large, returning to the same huge powers forces outside supply. A single descendant budget bounds repetitions on one actual orbit.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. Positive lower exponential growth and full Erdős #410 remain open.",
+    "An arbitrary width of even-exponent polynomial size rows with little spill into a sparse receiver set can be reduced to a bounded list per receiver, with controlled discarded stock.",
+    "A short return to the same huge labels at nondecreasing powers has outside input greater than H^(1-epsilon) in the stated size ranges. At bounded lengths and macroscopic base thresholds the input is a fixed positive fraction of H.",
+    "For near reunions of one actual descendant family, the same outside supply cannot be charged anew each time. On any band only a bounded number of bounded-length near reunions can occur with odd-square interiors and no stock between the base cutoffs."
+  ],
+  "obstacle": "The bound leaves open frequent returns with replacement of huge labels, substantial stock between the size cutoffs, a persistent background of other reachable rows, or longer delays. The orbit has not been shown to make near reunions often.",
+  "next": [
+    "Try to enlarge the range of bases admitted by the backward selection and account for the intermediate log stock across repeated returns.",
+    "Test whether short rebuilding with changing huge labels can still force either the same descendant budget debit or genuine Euler gain."
+  ],
+  "evidence": [
+    "research/notes/cp337/REBUILD_WITH_WIDE_INTERMEDIATES.md",
+    "research/notes/cp337/CHECKS.md",
+    "research/experiments/cp337/check_descendant_budget.py",
+    "research/experiments/cp337/OUTPUT.txt"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp337-backward-compression",
+      "source": "research/notes/cp337/REBUILD_WITH_WIDE_INTERMEDIATES.md",
+      "location": "Section 1, (1)–(2)",
+      "premises": "Arbitrary width of even-exponent rows on odd primes up to H^x; selected odd recipients up to H^x and number at most (log H)^r with fixed r<1.",
+      "conclusion": "At most a bounded number of surviving suppliers per selected receiver suffice to leave discarded mass at most four times the spill plus O(H^beta), for any fixed beta>0.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp337/CHECKS.md",
+        "research/experiments/cp337/OUTPUT.txt"
+      ],
+      "source_sha256": "8399f87354e1e8c5942cda8a020d1538dff1c51527b9aae2b01ebbb410067500"
+    },
+    {
+      "id": "E410-cp337-wide-return-supply",
+      "source": "research/notes/cp337/REBUILD_WITH_WIDE_INTERMEDIATES.md",
+      "location": "Section 2, (3)–(5)",
+      "premises": "An actual band of length at most c log log H with odd-square interiors and the two allowed base-size ranges. Initial and terminal huge labels agree and no terminal exponent decreases.",
+      "conclusion": "The actual outside supply into the selected route satisfies (3), even with arbitrarily wide intermediate states. It exceeds H^(1-epsilon) for fixed epsilon, and is a fixed positive fraction of H at bounded lengths and macroscopic large-base cutoff.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp337/CHECKS.md",
+        "research/experiments/cp337/OUTPUT.txt"
+      ],
+      "source_sha256": "8399f87354e1e8c5942cda8a020d1538dff1c51527b9aae2b01ebbb410067500"
+    },
+    {
+      "id": "E410-cp337-descendant-reunion-budget",
+      "source": "research/notes/cp337/REBUILD_WITH_WIDE_INTERMEDIATES.md",
+      "location": "Sections 3–4, (6)–(7)",
+      "premises": "One actual full descendant family on a height band. Each short reunion block retains the same huge bundle of powers with nondecreasing exponents, and has a power-small starting residual (an o(H) residual suffices for the fixed-length macroscopic version).",
+      "conclusion": "Disjoint reunion blocks are charged against one descendant input budget. With arbitrary parity and base sizes their count is bounded by (7), with an additional bound in terms of Euler gain and intermediate-size mass divided by H for fixed-length macroscopic returns.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp337/CHECKS.md",
+        "research/experiments/cp337/OUTPUT.txt"
+      ],
+      "source_sha256": "8399f87354e1e8c5942cda8a020d1538dff1c51527b9aae2b01ebbb410067500"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp337-backward-compression",
+      "relation": "uses",
+      "to": "E410-cp336-deep-supplier-lists"
+    },
+    {
+      "from": "E410-cp337-backward-compression",
+      "relation": "uses",
+      "to": "E410-cp332-product-threshold"
+    },
+    {
+      "from": "E410-cp337-wide-return-supply",
+      "relation": "uses",
+      "to": "E410-cp337-backward-compression"
+    },
+    {
+      "from": "E410-cp337-wide-return-supply",
+      "relation": "uses",
+      "to": "E410-cp335-reduced-exchange"
+    },
+    {
+      "from": "E410-cp337-wide-return-supply",
+      "relation": "uses",
+      "to": "E410-cp335-massive-small-bases"
+    },
+    {
+      "from": "E410-cp337-descendant-reunion-budget",
+      "relation": "uses",
+      "to": "E410-cp337-wide-return-supply"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp337": "3fff20d3e5ffd645a1ffddeaa4bc8eb432dd41e9b62a4941139bb3846af12e90",
+    "research/notes/cp337": "d5c4508757d8bcf91b7a68a400a089223b864cd46e257255946b9e7b70fcd7f1"
+  },
+  "title": "Outside supply for repeated returns through wide intermediate states"
+}

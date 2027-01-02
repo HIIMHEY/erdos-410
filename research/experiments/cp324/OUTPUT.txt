@@ -1,0 +1,6 @@
+unordered row batches of sizes 1..4: 4844, with gcd(A,B)>1: 3856
+compatible odd-order cycles of length 2: 2, example=((7, 37), (8, 2), (1, 1))
+compatible odd-order cycles of length 3: 8, example=((7, 29, 23), (6, 10, 2), (1, 1, 1))
+compatible odd-order cycles of length 4: 6, example=((7, 19, 31, 11), (2, 14, 4, 2), (1, 1, 1, 1))
+abstract dilution: exact flow balances and whole-lap debit, k=2..256
+all exact CP324 controls passed

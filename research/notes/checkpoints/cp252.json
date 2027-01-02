@@ -1,0 +1,116 @@
+{
+  "id": "cp252",
+  "parent": "cp251",
+  "parent_sha256": "bc8c31f173e238b2e2dd3aae07c9286984b22cda6c2a4fbec63a9825e98bff12",
+  "status": "open",
+  "summary": "Both switching controls have short unconditional obstructions. The cp235 matrices cannot occur for four transfers starting in phase R, for either digit at each visit. The proposed SWITCH2 fails modulo five. Exponential growth and the full problem remain open.",
+  "established": [
+    "Cp238 remains the protected uniform superpolynomial result. Cp251 records the audit qualifications for cp246–cp250.",
+    "Two distinct odd quartic suppliers x<y sharing a prime power m away from 5 satisfy m<3xy. This suffices for arbitrary switching in the original pattern.",
+    "The general volume and averaged subset bounds hold with the actual subgroup order. The width-two control has consistent real sizes but incompatible exact packets."
+  ],
+  "obstacle": "These results exclude two particular families. A general slow orbit can change all multiplicities and may have unbounded width and exponents.",
+  "next": [
+    "Use the quadratic congruence of the shared receiver on the small three-term angle numerator. Test the higher-rank escapes and large lifts of M5.",
+    "Check short simultaneous kernels and compare with spatial smoothing or other mechanisms that avoid an inverse spectral gap."
+  ],
+  "evidence": [
+    "research/notes/cp252/SWITCH_AND_PRODUCTS.md",
+    "research/experiments/cp252/controls.py",
+    "research/experiments/cp252/RESULT.json",
+    "research/notes/cp251/CODEX_HANDOFF_AS_RECEIVED.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp252-quartic",
+      "source": "research/notes/cp252/SWITCH_AND_PRODUCTS.md",
+      "location": "Section 1",
+      "premises": "Odd primes x<y with common odd prime power m away from 5 in U4.",
+      "conclusion": "max(xy,x^3)>2m and m<3xy.",
+      "mathematical_verdict": "Unconditional solo paper proof. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/experiments/cp252/controls.py",
+        "research/experiments/cp252/RESULT.json",
+        "research/notes/cp251/CODEX_HANDOFF_AS_RECEIVED.md"
+      ],
+      "source_sha256": "2bb86ba0341315ca28cfe0970b9497ee5a49c202cf15de1ccccc824e50478290"
+    },
+    {
+      "id": "E410-cp252-switch",
+      "source": "research/notes/cp252/SWITCH_AND_PRODUCTS.md",
+      "location": "Section 2",
+      "premises": "Full cp235 matrices with any two digits a,b.",
+      "conclusion": "No B_a,A,B_b,A word in an actual orbit.",
+      "mathematical_verdict": "Unconditional solo paper proof. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/experiments/cp252/controls.py",
+        "research/experiments/cp252/RESULT.json",
+        "research/notes/cp251/CODEX_HANDOFF_AS_RECEIVED.md"
+      ],
+      "source_sha256": "2bb86ba0341315ca28cfe0970b9497ee5a49c202cf15de1ccccc824e50478290"
+    },
+    {
+      "id": "E410-cp252-switch2",
+      "source": "research/notes/cp252/SWITCH_AND_PRODUCTS.md",
+      "location": "Section 3",
+      "premises": "The exact width-two B_a,A word of cp251's preserved handoff, Lead 1.",
+      "conclusion": "No residue solution modulo 5 with the required orders, hence no such word.",
+      "mathematical_verdict": "Unconditional solo paper proof. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/experiments/cp252/controls.py",
+        "research/experiments/cp252/RESULT.json",
+        "research/notes/cp251/CODEX_HANDOFF_AS_RECEIVED.md"
+      ],
+      "source_sha256": "2bb86ba0341315ca28cfe0970b9497ee5a49c202cf15de1ccccc824e50478290"
+    },
+    {
+      "id": "E410-cp252-products",
+      "source": "research/notes/cp252/SWITCH_AND_PRODUCTS.md",
+      "location": "Section 4",
+      "premises": "Distinct odd primes sharing an odd prime power in packets with arbitrary exponents.",
+      "conclusion": "The two-simplex volume bound and averaged r/b subset lower bound hold.",
+      "mathematical_verdict": "Unconditional solo paper proof. Independent review pending.",
+      "formal_level": "Paper mathematics only.",
+      "evidence": [
+        "research/experiments/cp252/controls.py",
+        "research/experiments/cp252/RESULT.json",
+        "research/notes/cp251/CODEX_HANDOFF_AS_RECEIVED.md"
+      ],
+      "source_sha256": "2bb86ba0341315ca28cfe0970b9497ee5a49c202cf15de1ccccc824e50478290"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp252-quartic",
+      "relation": "uses",
+      "to": "E410-cp247-cyclotomic-shared"
+    },
+    {
+      "from": "E410-cp252-switch",
+      "relation": "uses",
+      "to": "E410-cp252-quartic"
+    },
+    {
+      "from": "E410-cp252-switch",
+      "relation": "limits",
+      "to": "S20-cp235-switch"
+    },
+    {
+      "from": "E410-cp252-switch",
+      "relation": "limits",
+      "to": "E410-cp248-necklace-and-switch"
+    },
+    {
+      "from": "E410-cp252-products",
+      "relation": "uses",
+      "to": "E410-cp243-powers"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp252": "7ddc6fd8a0fd3985225d95e2d22e8e91389e4eda99149d279b0fa8367bc6371d",
+    "research/notes/cp252": "322f535c77103ef648d4e6643127571c9a80fb403b63addc02ecba374cc47318"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "id": "cp345",
+  "parent": "cp344",
+  "parent_sha256": "a322883c389b0ceecba7832359934337cd9234c58f565166cd05c7f24947bdee",
+  "status": "open",
+  "summary": "In the CP344 range a qualifying final prime fixes one dominant predecessor across all heights and seeds. At three updates, changing the starting length at a fixed prime requires disjoint sets of large intermediate suppliers. Shared divisors of the starting lengths give a related bound across changing initial labels.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. The lower exponential rate and the full Erdős root limit remain open.",
+    "A qualifying odd value in the CP344 range has one dominant predecessor power determined by its terminal prime, independent of the height or seed. Different terminal primes require different powers. If they use the same predecessor base at comparable heights, their occupied heights are separated by a constant multiple of its logarithm.",
+    "For the specified three-update segments with log initial residual at most H^rho0, rho0<1/2, the full intermediate suppliers above the chosen mass threshold are fixed by each initial prime and length. Different lengths at the same initial label have disjoint lists.",
+    "If K counts the stated large prime divisors of q−1 for the common predecessor q^f and M is its log size, distinct initial lengths at a fixed label number O(K log log M/log M), improving to O(K/log M) at the terminal label itself. The first bound also applies across different labels whose lengths have the specified common large divisor."
+  ],
+  "obstacle": "The same initial power may reuse all the large suppliers, and changing both the starting labels and their length divisors can avoid the counting bound. No frequency bound for the profile on an unrestricted orbit is known.",
+  "next": [
+    "Investigate repeated use of a fixed initial power and its fixed intermediate suppliers. The remaining variables are the complementary factors and their full merged exponents.",
+    "On broader profiles, test for an analogue of the required supplier budget without one dominant terminal power."
+  ],
+  "evidence": [
+    "research/notes/cp345/PREDECESSOR_ACROSS_HEIGHTS.md",
+    "research/notes/cp345/DISTINCT_STARTS.md",
+    "research/notes/cp345/CHECKS.md",
+    "research/experiments/cp345/check_distinct_starts.py",
+    "research/experiments/cp345/OUTPUT.txt"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp345-across-heights",
+      "source": "research/notes/cp345/PREDECESSOR_ACROSS_HEIGHTS.md",
+      "location": "Sections 1–2, (1)–(3)",
+      "premises": "The fixed exponent range of CP344 (1) and qualifying odd values at a common terminal prime, at potentially different logarithmic heights.",
+      "conclusion": "The terminal prime fixes its dominant predecessor power at every admissible height. The map is injective on powers, comparable heights for different lengths at one predecessor base are separated, and the same-prime heights have the stated interval covers.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp345/CHECKS.md",
+        "research/experiments/cp345/OUTPUT.txt"
+      ],
+      "source_sha256": "8a4acc0962b2b505396e5da1cdb4cc4c6e054253e5c2af1cf13102d8389e50c1"
+    },
+    {
+      "id": "E410-cp345-same-start-suppliers",
+      "source": "research/notes/cp345/DISTINCT_STARTS.md",
+      "location": "Sections 3–5, (5)–(6) and reuse",
+      "premises": "The three-update profiles of CP344 with two ending odd dates and log initial residual at most H^rho0, rho0<1/2. The fixed supplier threshold lies between the residual exponents and 1/2.",
+      "conclusion": "Each initial pair has a fixed list of full suppliers above the threshold. Different lengths at the same prime use disjoint lists. Each list has the stated logarithmic lower bound.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp345/CHECKS.md",
+        "research/experiments/cp345/OUTPUT.txt"
+      ],
+      "source_sha256": "66d7ed1d245fe0f25ce94a541d6bf49bf6151aee2dd76108f5db3cae08ac0a72"
+    },
+    {
+      "id": "E410-cp345-distinct-start-budget",
+      "source": "research/notes/cp345/DISTINCT_STARTS.md",
+      "location": "Sections 3 and 5, (4) and divisor count",
+      "premises": "The preceding hypotheses, with one initial prime fixed or with a large common divisor of the initial lengths as stated.",
+      "conclusion": "The number of distinct initial pairs is bounded by the number K of large prime factors of q−1 divided by a logarithm, with the stated log log loss when initial and terminal labels may differ.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp345/CHECKS.md",
+        "research/experiments/cp345/OUTPUT.txt"
+      ],
+      "source_sha256": "66d7ed1d245fe0f25ce94a541d6bf49bf6151aee2dd76108f5db3cae08ac0a72"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp345-across-heights",
+      "relation": "uses",
+      "to": "E410-cp344-unique-predecessor"
+    },
+    {
+      "from": "E410-cp345-across-heights",
+      "relation": "uses",
+      "to": "E410-cp343-band-suppliers"
+    },
+    {
+      "from": "E410-cp345-same-start-suppliers",
+      "relation": "uses",
+      "to": "E410-cp345-across-heights"
+    },
+    {
+      "from": "E410-cp345-same-start-suppliers",
+      "relation": "uses",
+      "to": "E410-cp344-three-step-lengths"
+    },
+    {
+      "from": "E410-cp345-distinct-start-budget",
+      "relation": "uses",
+      "to": "E410-cp345-same-start-suppliers"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp345": "bf82bfcecbd14ddcb089a0a146158d13b87ec923d3dd57f3f3abe24be19a5cfb",
+    "research/notes/cp345": "f9a4043f016afb67f350e982088adcb3a984d3fba160d95bddcfbad940b28ad2"
+  },
+  "title": "Height-independent predecessors and the cost of changing the initial power"
+}

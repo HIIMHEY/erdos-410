@@ -1,0 +1,116 @@
+{
+  "id": "cp338",
+  "parent": "cp337",
+  "parent_sha256": "e3af11d4a6787292eca1b64186b6a93a168d6deb11e09f1aa5f366b1d5e0840a",
+  "status": "open",
+  "summary": "A backward count uses the actual traffic into huge bases and allows much longer rebuilding delays. Full powers of smaller primes can be used at the endpoints. A logarithmic form prices even wholesale replacement of polynomial size endpoint labels when the selected stock is rebuilt.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. Positive lower exponential growth and full Erdős #410 remain open.",
+    "For smaller bases through H^x with x<2, one preferred smaller donor per smaller receiver allows the return estimate for durations that are powers of log H. If few dates feed huge receivers the delay can be close to log H. At fixed length the smaller-base cutoff can extend above every polynomial.",
+    "The short-route cost covers a choice of large powers of smaller primes at the endpoints, with a debit for lost original copies. With sufficiently few changing endpoint labels of polynomial size, a logarithmic form instead charges the real decrease in total selected stock, so it allows replacing all those labels.",
+    "On an actual band, frequent concentration near the whole descendant stock on large powers of polynomial size primes forces even dates or intermediate size stock in the stated quantitative sense. This criterion allows the dominant labels and exponents to change."
+  ],
+  "obstacle": "No unrestricted orbit estimate forces the frequent concentrated endpoints or rules out a persistent intermediate-size stock. Huge prime bases that change labels, wide residual stocks, and delays beyond the new length range remain.",
+  "next": [
+    "Find an actual-orbit bound on the intermediate-size stocks that sustain repeated concentration outside the permitted size ranges.",
+    "Test whether the actual ancestry of repeatedly dominant powers forces sufficiently concentrated endpoint bundles without resetting the supply budget."
+  ],
+  "evidence": [
+    "research/notes/cp338/LONGER_RETURN_CORRIDORS.md",
+    "research/notes/cp338/CHANGING_SMALLER_ENDPOINTS.md",
+    "research/notes/cp338/CHECKS.md",
+    "research/experiments/cp338/check_traffic_width.py",
+    "research/experiments/cp338/OUTPUT.txt"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp338-traffic-and-delay",
+      "source": "research/notes/cp338/LONGER_RETURN_CORRIDORS.md",
+      "location": "Sections 1–2, (1)",
+      "premises": "Full-row actual band and odd-square interiors, the specified two base ranges, endpoints supported on large full powers, with the length and traffic width conditions.",
+      "conclusion": "The sum of outside supply and missing original endpoint levels is at least (1). For x<2 the unique preferred smaller supplier permits the longer delay examples. A short-size range above all polynomial sizes is also allowed at bounded lengths.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp338/CHECKS.md",
+        "research/experiments/cp338/OUTPUT.txt"
+      ],
+      "source_sha256": "99ae21acd75f24c2dd49322412a44292fb8a609d34362508d3db7b1eb28fe0f2"
+    },
+    {
+      "id": "E410-cp338-inventory-diversity",
+      "source": "research/notes/cp338/LONGER_RETURN_CORRIDORS.md",
+      "location": "Section 3, (2)",
+      "premises": "One actual descendant family, dates with power-small residual outside a huge inventory or one dominant odd prime power, and the specified macroscopic cutoff.",
+      "conclusion": "Bounds observed dates by the number of distinct inventories or dominant labels times the one-family budget in (2). With one dominant label the exponents may vary. When gains and intermediate-range stock are small in the stated scales, many distinct huge labels are necessary.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp338/CHECKS.md",
+        "research/experiments/cp338/OUTPUT.txt"
+      ],
+      "source_sha256": "99ae21acd75f24c2dd49322412a44292fb8a609d34362508d3db7b1eb28fe0f2"
+    },
+    {
+      "id": "E410-cp338-polynomial-endpoint-replacement",
+      "source": "research/notes/cp338/CHANGING_SMALLER_ENDPOINTS.md",
+      "location": "Sections 1–2, (3)–(4)",
+      "premises": "The actual corridor and width hypotheses, with endpoint changes supported on smaller primes and the stronger sample bound involving their number. The time-averaged criterion also assumes repeatedly near-full smaller-base endpoint bundles.",
+      "conclusion": "A real logarithm bound with the endpoint prime logs separated from the spill cofactor forces the influx or total selected stock decrease in (3), allowing different endpoint labels. Under the concentration assumptions, (4) bounds the dates on a real orbit using actual even dates, outside input and intermediate size stock.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp338/CHECKS.md",
+        "research/experiments/cp338/OUTPUT.txt"
+      ],
+      "source_sha256": "678f349867d0509142115a0a96e993b28ff6a12fa9f59cd25daf516a56d74b55"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp338-traffic-and-delay",
+      "relation": "uses",
+      "to": "E410-cp337-backward-compression"
+    },
+    {
+      "from": "E410-cp338-traffic-and-delay",
+      "relation": "uses",
+      "to": "E410-cp337-wide-return-supply"
+    },
+    {
+      "from": "E410-cp338-traffic-and-delay",
+      "relation": "uses",
+      "to": "E410-cp336-deep-supplier-lists"
+    },
+    {
+      "from": "E410-cp338-inventory-diversity",
+      "relation": "uses",
+      "to": "E410-cp338-traffic-and-delay"
+    },
+    {
+      "from": "E410-cp338-inventory-diversity",
+      "relation": "uses",
+      "to": "E410-cp337-descendant-reunion-budget"
+    },
+    {
+      "from": "E410-cp338-polynomial-endpoint-replacement",
+      "relation": "uses",
+      "to": "E410-cp338-traffic-and-delay"
+    },
+    {
+      "from": "E410-cp338-polynomial-endpoint-replacement",
+      "relation": "uses",
+      "to": "E410-cp337-descendant-reunion-budget"
+    },
+    {
+      "from": "E410-cp338-polynomial-endpoint-replacement",
+      "relation": "uses",
+      "to": "E410-cp335-reduced-exchange"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp338": "886ecb054cb28f7428622728c7e7deadb8f7d4c1c90d152b8a4cc5e555b1297f",
+    "research/notes/cp338": "b9fbfac08828bfc10c9ad36ddc27af0b30f8d79015a6063c3ec4a1ba771feff7"
+  },
+  "title": "Longer rebuilding routes and replacement of dominant prime labels"
+}

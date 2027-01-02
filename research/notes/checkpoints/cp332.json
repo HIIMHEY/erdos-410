@@ -1,0 +1,82 @@
+{
+  "id": "cp332",
+  "parent": "cp331",
+  "parent_sha256": "1cde9bbb87c413e02217a349b6c415bdd4759b031c8016f3d738c416226ba139",
+  "title": "A product threshold for large imports from subexponential sources",
+  "status": "open",
+  "summary": "A simultaneous prime-power threshold suppresses imports from moderately long rows even when the sources are beyond every fixed power of the log height. The refined band estimate applies at twice the receiving mass threshold.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. The positive lower exponential rate and the full root limit remain open.",
+    "CP330 forces log size above a cutoff of order L^(2/3)/(log L)^2 on every sufficiently late window of C(log L)^3 steps.",
+    "CP331 treats ordinary inflow at a superlinear cutoff and constructs varying prime-square starts with large outside supply despite small adjacent gains.",
+    "CP332 bounds exact selected inflow from exponents between two fixed positive powers of log H at source sizes extending to exp(H^(1-o(1))). Its band consequence suppresses this class of imports into the heaviest columns without a slowdown-rate assumption."
+  ],
+  "obstacle": "The remaining supply to the heaviest columns includes exceptionally large primes, short and much longer exponents, and graph inputs below the annulus. The cost of rebuilding those suppliers along an actual orbit is still open.",
+  "next": [
+    "Follow the output of short donors outside the heaviest receiving columns through another step, with all merged exponents and outside inputs accounted for.",
+    "Seek a temporal restriction on rebuilding macroscopic source powers from the remaining intermediate rows."
+  ],
+  "evidence": [
+    "research/notes/cp332/PRODUCT_THRESHOLD.md",
+    "research/notes/cp332/CHECKS.md",
+    "research/experiments/cp332/check_product_threshold.py",
+    "research/experiments/cp332/OUTPUT.txt",
+    "research/handover/CONTINUE_AFTER_CP332.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp332-product-threshold",
+      "source": "research/notes/cp332/PRODUCT_THRESHOLD.md",
+      "location": "Sections 1–2, (1)–(2)",
+      "premises": "a>1, s selected odd receiving primes, source cutoff log p≤U, length d≤D, 0<η≤1/4. For (2) the selected columns exceed H/(log H)^r, 0<r<1, and the exponent range and U are as specified there.",
+      "conclusion": "The aggregate positive excess of transfer above log p is O(ηL+(UD²/η)(12D/η)^s). For e between (log H)^k and (log H)^K0 and log p≤H exp(-C(log H)^r log log H), the full selected transfer is O(H/(log H)^k).",
+      "mathematical_verdict": "Solo paper proof with finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp332/CHECKS.md",
+        "research/experiments/cp332/OUTPUT.txt"
+      ],
+      "source_sha256": "eb4e1f0a7587d8f012c1aca8fc6fc638d68dbcb094180c399cd2b24778b96b0e"
+    },
+    {
+      "id": "E410-cp332-annular-return",
+      "source": "research/notes/cp332/PRODUCT_THRESHOLD.md",
+      "location": "Section 3, (3)",
+      "premises": "N steps with log height in [H,2H) including both endpoints, CP331 annulus parameters, B=H/(log H)^r, 0<r<1, K0>k>3, and actual clipped remaining imports J_rem.",
+      "conclusion": "The total tracked annulus mass at or above 2B is O((log H)^2(1+log log H)^2(H+J_rem+NH/(log H)^k)). The middle length class in (2) from outside the annulus has already been paid for.",
+      "mathematical_verdict": "Solo paper proof with finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp332/CHECKS.md",
+        "research/experiments/cp332/OUTPUT.txt"
+      ],
+      "source_sha256": "eb4e1f0a7587d8f012c1aca8fc6fc638d68dbcb094180c399cd2b24778b96b0e"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp332-annular-return",
+      "relation": "uses",
+      "to": "E410-cp332-product-threshold"
+    },
+    {
+      "from": "E410-cp332-annular-return",
+      "relation": "uses",
+      "to": "E410-cp331-annulus-loss"
+    },
+    {
+      "from": "E410-cp332-annular-return",
+      "relation": "uses",
+      "to": "E410-cp330-row-split"
+    },
+    {
+      "from": "E410-cp331-linnik-import",
+      "relation": "limits",
+      "to": "E410-cp332-annular-return"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp332": "178fc6b8c819ca0784d58d214590b611d78e4daacc140e1175f6daf45c0e416c",
+    "research/notes/cp332": "97e48c851ba6dbbc09b2ff1bee7bd563d70336ab571285f22134ec8b3011dd70"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "id": "cp329",
+  "parent": "cp328",
+  "parent_sha256": "b4990bc3ab8904c98c1a81d3592bcf2c96d952b33f110470d6265181af8c3178",
+  "status": "open",
+  "summary": "A new average over the Fourier frequency and the difference of two primes controls ordinary transfers into any set of at most L^(1/2−κ) recipients. It also reaches q² ≤ L^(1−ε) h for shallow contributions of order h on arbitrarily slow subsequences.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. Both stronger targets remain open.",
+    "CP328 gives vanishing normalized transfer from p ≤ CL through c√L log L log log L for every fixed c whenever G tends to zero, including all orders and valuations.",
+    "CP329 gives solo paper bounds outside the CP310 graph. At cutoff CH on slow bands, ordinary inflow into powers of log size > H^β has vanishing mean for every β > 1/2. With N/H ≥ H^γ, transfer outside the graph saves a power to H^α for α ≤ 1 and α < 1/2 + γ.",
+    "Below L^α for α < 2/3 the remaining appreciable ordinary supply from p ≤ CL must come from lengths below L^λ for every λ > max(0,2α−1), as G tends to zero."
+  ],
+  "obstacle": "Large individual valuations on the static graph, shorter lengths at bases near L, and imports from much larger primes can still sustain the slow-band balances. The pair estimate alone does not limit these transfers.",
+  "next": [
+    "Use the new recipient and source restrictions simultaneously at adjacent dates. Test which long paths with many ordinary suppliers can still be consistent with the next full exponent.",
+    "Investigate the large graph returns separately from small-order transfers and the quadratic mechanism of CP326."
+  ],
+  "evidence": [
+    "research/notes/cp329/COSET_PAIRS.md",
+    "research/notes/cp329/SPARSE_AND_ORDER.md",
+    "research/notes/cp329/CHECKS.md",
+    "research/experiments/cp329/check_pairs.py",
+    "research/experiments/cp329/OUTPUT.txt",
+    "research/notes/cp328/INVERSE_FREQUENCIES.md",
+    "research/notes/cp327/SPARSE_RECIPIENTS.md",
+    "research/notes/cp327/EXCESS_FLOW.md",
+    "research/notes/cp310/STATIC_GRAPH_TWO_THIRDS.md",
+    "research/notes/cp305/TARGET_SIEVE.md"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp329-coset-variance",
+      "source": "research/notes/cp329/COSET_PAIRS.md",
+      "location": "Sections 2–3, equations (2)–(5)",
+      "premises": "s selected primes near Q, D ≤ h < 2D, h | q−1, d | h, common lengths T,M between 1 and 4Q². Nonzero multipliers may vary by tuple.",
+      "conclusion": "The chosen majorants have total coset variance at most Q^o(1) (sD/Q)^(1/2) QTM. The summed squared subgroup Fourier values at c t/m cost at most Q^o(1) times (sTMD + s^(3/4) Q^(3/4) D √(TM)).",
+      "mathematical_verdict": "Solo paper proof with exact finite controls. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp329/COSET_PAIRS.md",
+        "research/notes/cp329/CHECKS.md",
+        "research/experiments/cp329/check_pairs.py",
+        "research/experiments/cp329/OUTPUT.txt"
+      ],
+      "source_sha256": "6f22296bf0def144467ccd9bdfe9eaa955a71dc4f1599c9771f517dafd3a21a6"
+    },
+    {
+      "id": "E410-cp329-pair-error",
+      "source": "research/notes/cp329/COSET_PAIRS.md",
+      "location": "Sections 1 and 4, equation (1)",
+      "premises": "Ordering interval D ≤ h < 2D, 2 ≤ D ≤ Q, s selected primes in (Q/2,Q], arbitrary eligible subsets, one fixed step v coprime to them and arbitrary classes per pair and order.",
+      "conclusion": "The total absolute two-prime discrepancy through Y weighted by 1/φ(h) is at most Q^o(1) times (sQ/D + s^(3/4) Q^(1/4) √(Y/(vD))).",
+      "mathematical_verdict": "Solo paper proof with exact finite controls. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp329/COSET_PAIRS.md",
+        "research/notes/cp329/CHECKS.md",
+        "research/experiments/cp329/check_pairs.py",
+        "research/experiments/cp329/OUTPUT.txt"
+      ],
+      "source_sha256": "6f22296bf0def144467ccd9bdfe9eaa955a71dc4f1599c9771f517dafd3a21a6"
+    },
+    {
+      "id": "E410-cp329-sparse-transfer",
+      "source": "research/notes/cp329/SPARSE_AND_ORDER.md",
+      "location": "Section 1, (1)–(4)",
+      "premises": "3 ≤ Y ≤ CL for fixed C ≥ 1, any s selected primes through Y, sources through Y. Exclude the CP310 graph.",
+      "conclusion": "In (1) the bound depends on s√Y/L and Y/L. At Y=CL and s ≤ L^(1/2−κ) the normalized bound is O(L^(−c)+G^(1/4)) for some c>0.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp329/SPARSE_AND_ORDER.md",
+        "research/notes/cp329/CHECKS.md",
+        "research/experiments/cp329/check_pairs.py",
+        "research/experiments/cp329/OUTPUT.txt"
+      ],
+      "source_sha256": "9d08ddcc4279bf5a24912720b95b00e4a0ed626b0c9a57f3561ec22c0b83bd1c"
+    },
+    {
+      "id": "E410-cp329-large-powers",
+      "source": "research/notes/cp329/SPARSE_AND_ORDER.md",
+      "location": "Section 2 and (5)",
+      "premises": "At Y=L^α, 0<α<1, or Y=CH on slow bands. For the second consequence take N/H ≥ H^γ with γ positive.",
+      "conclusion": "Ordinary inflow saves a power into columns heavier than L^β when β>α/2 in the sublinear case, and vanishes in mean at the linear cutoff for β>1/2. On power slow bands all transfer outside the graph to H^α saves a power for α≤1 and α<1/2+γ.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp329/SPARSE_AND_ORDER.md",
+        "research/notes/cp329/CHECKS.md",
+        "research/experiments/cp329/check_pairs.py",
+        "research/experiments/cp329/OUTPUT.txt"
+      ],
+      "source_sha256": "9d08ddcc4279bf5a24912720b95b00e4a0ed626b0c9a57f3561ec22c0b83bd1c"
+    },
+    {
+      "id": "E410-cp329-order-range",
+      "source": "research/notes/cp329/SPARSE_AND_ORDER.md",
+      "location": "Sections 3–4, (6)–(7) and length consequence",
+      "premises": "p ≤ CL, L→∞, G→0 at any rate. For order h>1 assume q² ≤ L^(1−ε) h, fixed 0<ε<1/4.",
+      "conclusion": "Shallow intrinsic log size and one copy of every hit on this set are o(L). For α<2/3 and λ>max(0,2α−1), the entire transfer outside the graph to q≤L^α from lengths ≥ L^λ is o(L).",
+      "mathematical_verdict": "Solo paper proof with exact finite controls. Independent review pending.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp329/SPARSE_AND_ORDER.md",
+        "research/notes/cp329/CHECKS.md",
+        "research/experiments/cp329/check_pairs.py",
+        "research/experiments/cp329/OUTPUT.txt"
+      ],
+      "source_sha256": "9d08ddcc4279bf5a24912720b95b00e4a0ed626b0c9a57f3561ec22c0b83bd1c"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp329-coset-variance",
+      "relation": "uses",
+      "to": "E410-cp328-inverse-frequency"
+    },
+    {
+      "from": "E410-cp329-coset-variance",
+      "relation": "uses",
+      "to": "E410-cp306-fourier-pair"
+    },
+    {
+      "from": "E410-cp329-pair-error",
+      "relation": "uses",
+      "to": "E410-cp329-coset-variance"
+    },
+    {
+      "from": "E410-cp329-pair-error",
+      "relation": "uses",
+      "to": "E410-cp306-fourier-pair"
+    },
+    {
+      "from": "E410-cp329-sparse-transfer",
+      "relation": "uses",
+      "to": "E410-cp329-pair-error"
+    },
+    {
+      "from": "E410-cp329-sparse-transfer",
+      "relation": "uses",
+      "to": "E410-cp327-sparse-columns"
+    },
+    {
+      "from": "E410-cp329-sparse-transfer",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp329-sparse-transfer",
+      "relation": "uses",
+      "to": "E410-cp305-all-length-transfer"
+    },
+    {
+      "from": "E410-cp329-large-powers",
+      "relation": "uses",
+      "to": "E410-cp329-sparse-transfer"
+    },
+    {
+      "from": "E410-cp329-large-powers",
+      "relation": "uses",
+      "to": "E410-cp327-excess-cycles"
+    },
+    {
+      "from": "E410-cp329-large-powers",
+      "relation": "supersedes",
+      "to": "E410-cp327-large-columns"
+    },
+    {
+      "from": "E410-cp329-order-range",
+      "relation": "uses",
+      "to": "E410-cp329-pair-error"
+    },
+    {
+      "from": "E410-cp329-order-range",
+      "relation": "uses",
+      "to": "E410-cp305-shifted-divisors"
+    },
+    {
+      "from": "E410-cp329-order-range",
+      "relation": "uses",
+      "to": "E410-cp305-all-length-transfer"
+    },
+    {
+      "from": "E410-cp329-order-range",
+      "relation": "uses",
+      "to": "E410-cp306-root-endpoint"
+    },
+    {
+      "from": "E410-cp329-order-range",
+      "relation": "uses",
+      "to": "E410-cp310-static-graph-transfer"
+    },
+    {
+      "from": "E410-cp329-order-range",
+      "relation": "uses",
+      "to": "E410-cp328-strip"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp329": "78f31b8b5762bcb46b4fcbde92fabde1235f83b922e0e00bb7ea9adb48d9218d",
+    "research/notes/cp329": "9154339531837abe710f2812b15f2985e2ce35ded48e659a8dca35668009a758"
+  },
+  "title": "Two-interval character average and the square-root recipient threshold"
+}

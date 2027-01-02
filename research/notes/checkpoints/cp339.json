@@ -1,0 +1,86 @@
+{
+  "id": "cp339",
+  "parent": "cp338",
+  "parent_sha256": "29889284de642964889bd7b8d187e0a8cc40031211f1831fc8874aa0c4bd8cf9",
+  "status": "open",
+  "summary": "A collective spill estimate covers arbitrary exponents and the full receiving powers. If the successor stock is tightly concentrated at sparse polynomial size primes, almost all preceding stock lies on bases above a stretched exponential threshold. Stronger concentration forces rough lengths in a specified intermediate base range.",
+  "established": [
+    "CP238 retains protected acceptance for uniform superpolynomial growth. Positive lower exponential growth and full Erdős #410 remain open.",
+    "A collective spill bound combines a bounded list of deep suppliers per polynomial size recipient with a logarithmic form on each retained packet. It applies to any input width and all full exponent lengths.",
+    "An odd square predecessor of a very concentrated polynomial size state has almost all of its stock on bases above exp(H^alpha) for every fixed alpha below both the concentration exponent and one half.",
+    "If the residual stock is at most H^(1-delta) with delta>1/2, almost all preceding stock lies between the polynomial and macroscopic cutoffs and has lengths with no odd divisor up to a fixed power of log H."
+  ],
+  "obstacle": "The required medium-base rows can still be repeatedly supplied on one orbit. Their rough lengths limit small-factor arguments, and neither a recurrence-frequency bound nor an Euler gain estimate for that region is known.",
+  "next": [
+    "Trace whether the requisite medium-base rows can be repeatedly generated from concentrated polynomial size predecessors, using their rough lengths and the actual supplying packets.",
+    "Test whether the medium-base support required before strong concentration can be localized in scale or width without applying a pointwise bound to a reset stream."
+  ],
+  "evidence": [
+    "research/notes/cp339/PREDECESSOR_OF_A_CONCENTRATED_STATE.md",
+    "research/notes/cp339/CHECKS.md",
+    "research/experiments/cp339/check_spill_packets.py",
+    "research/experiments/cp339/OUTPUT.txt"
+  ],
+  "claims": [
+    {
+      "id": "E410-cp339-collective-spill",
+      "source": "research/notes/cp339/PREDECESSOR_OF_A_CONCENTRATED_STATE.md",
+      "location": "Section 1, (1)–(3)",
+      "premises": "Any actual subset of odd rows with even exponent, source log cutoff U, and a sparse set of odd polynomial size recipients.",
+      "conclusion": "The total selected source stock is bounded in terms of the full packet spill W and U by (1), with explicit logarithms for a fixed number of recipients in (2). The bound includes arbitrary merging and exponent lengths.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp339/CHECKS.md",
+        "research/experiments/cp339/OUTPUT.txt"
+      ],
+      "source_sha256": "e46b005e404ac81ee1f1cf03fdff5f54d7cac41a4d8f763db90059e18a8118e7"
+    },
+    {
+      "id": "E410-cp339-required-medium-predecessor",
+      "source": "research/notes/cp339/PREDECESSOR_OF_A_CONCENTRATED_STATE.md",
+      "location": "Section 2, (4) and the rough-length restriction",
+      "premises": "Actual update from an odd square to a successor whose stock outside sparse polynomial size recipients is at most H^(1-delta). The roughness clause assumes delta>1/2.",
+      "conclusion": "The predecessor stock below exp(H^alpha) is power-small for alpha<min(delta,1/2). In the stronger case nearly all preceding stock has intermediate log base size and full lengths with no odd divisor up to A^kappa. A fixed additional source cutoff also bounds the number of exceptional suppliers.",
+      "mathematical_verdict": "Solo paper proof with exact finite controls, pending independent review.",
+      "formal_level": "Paper only.",
+      "evidence": [
+        "research/notes/cp339/CHECKS.md",
+        "research/experiments/cp339/OUTPUT.txt"
+      ],
+      "source_sha256": "e46b005e404ac81ee1f1cf03fdff5f54d7cac41a4d8f763db90059e18a8118e7"
+    }
+  ],
+  "edges": [
+    {
+      "from": "E410-cp339-collective-spill",
+      "relation": "uses",
+      "to": "E410-cp336-deep-supplier-lists"
+    },
+    {
+      "from": "E410-cp339-collective-spill",
+      "relation": "uses",
+      "to": "E410-cp337-backward-compression"
+    },
+    {
+      "from": "E410-cp339-collective-spill",
+      "relation": "uses",
+      "to": "E410-cp332-product-threshold"
+    },
+    {
+      "from": "E410-cp339-required-medium-predecessor",
+      "relation": "uses",
+      "to": "E410-cp339-collective-spill"
+    },
+    {
+      "from": "E410-cp339-required-medium-predecessor",
+      "relation": "uses",
+      "to": "E410-cp334-uniform-index"
+    }
+  ],
+  "reviewed_inputs": {
+    "research/experiments/cp339": "781483b785ebb0cea6cd65859508fbae85811858d4bdcb971ad0168cf3e3fc36",
+    "research/notes/cp339": "c3550037754c11e18b8611b9b8404807d6a511ec488b887a90fda046b620dbea"
+  },
+  "title": "Forcing medium bases before a concentrated polynomial size state"
+}
